@@ -1,0 +1,57 @@
+name: Android old versions (temporary)
+
+# Temporaire : ouvre d'anciennes versions (release) sur émulateur, mode sombre et animations
+# coupées comme sur les appareils de test de Google, pour retrouver le blocage au lancement.
+on:
+  push:
+    branches: ["claude/relaxed-brahmagupta-03d69t"]
+    paths: [".github/workflows/android-old-versions.yml"]
+
+jobs:
+  launch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: ["32b4b74", "4d8387e", "3c3d298", "claude/relaxed-brahmagupta-03d69t"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ci
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          path: src
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Compilation release
+        working-directory: src/android
+        run: |
+          ./gradlew :app:assembleRelease --console=plain -q
+          apk=$(find app/build/outputs/apk/release -name '*.apk' | head -1)
+          signer=$(ls $ANDROID_HOME/build-tools/*/apksigner | tail -1)
+          $signer sign --ks app/debug.keystore --ks-pass pass:android --key-pass pass:android --out $GITHUB_WORKSPACE/app.apk "$apk"
+      - name: KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Lancement (mode sombre, animations coupées)
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: |
+            adb shell cmd uimode night yes
+            bash ci/android/ci/smoke.sh app.apk smoke
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: old-${{ strategy.job-index }}
+          path: smoke
