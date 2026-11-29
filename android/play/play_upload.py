@@ -36,5 +36,14 @@ code = bundle["versionCode"]
 print(f"Envoyé : version {code}")
 ok(s.put(f"{API}/edits/{edit}/tracks/{track}", json={
     "track": track, "releases": [{"versionCodes": [str(code)], "status": status}]}))
-ok(s.post(f"{API}/edits/{edit}:commit"))
+r = s.post(f"{API}/edits/{edit}:commit")
+manual = False
+if r.status_code == 400 and "changesNotSentForReview" in r.text:
+    # After a rejection, Google Play no longer sends changes for review by itself: the version is
+    # saved, and sent for review by hand in the Play Console.
+    manual = True
+    r = s.post(f"{API}/edits/{edit}:commit", params={"changesNotSentForReview": "true"})
+ok(r)
 print(f"Version {code} placée sur la piste « {track} » ({status}).")
+if manual:
+    print("À faire dans la Play Console : « Vue d'ensemble de la publication » > envoyer les modifications pour examen.")
