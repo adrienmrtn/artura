@@ -52,7 +52,9 @@ android {
 
     buildTypes {
         release {
-            if (System.getenv("ANDROID_KEYSTORE_FILE") != null) signingConfig = signingConfigs.getByName("release")
+            // Without the upload key (release check on GitHub, a developer's computer): signed with the
+            // debug key, so the APK can be installed and tried. Google Play refuses such a file.
+            signingConfig = signingConfigs.getByName(if (System.getenv("ANDROID_KEYSTORE_FILE") != null) "release" else "debug")
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
