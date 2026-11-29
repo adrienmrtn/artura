@@ -2,6 +2,7 @@ package com.vikstudios.artura.services
 
 import android.app.Activity
 import android.content.Context
+import android.util.Log
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -19,7 +20,9 @@ import com.android.billingclient.api.acknowledgePurchase
 import com.android.billingclient.api.queryProductDetails
 import com.android.billingclient.api.queryPurchasesAsync
 import com.vikstudios.artura.core.L
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -71,7 +74,11 @@ class ProStore(private val context: Context) {
     val monthly get() = products.firstOrNull { it.id == MONTHLY }
     val yearlyExtended get() = products.firstOrNull { it.id == YEARLY_GIFT }
 
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    // The subscription must never close the app: an error while talking to Google Play is logged, and the
+    // app goes on with what it has (sample prices, not subscribed).
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main + CoroutineExceptionHandler { _, error ->
+        Log.e("ProStore", "Google Play Billing error", error)
+    })
     private var pendingPurchase: CompletableDeferred<Boolean>? = null
     private var pendingProduct: Product? = null
 
@@ -86,17 +93,32 @@ class ProStore(private val context: Context) {
     }
 
     private fun connect() {
-        client.startConnection(object : BillingClientStateListener {
-            override fun onBillingSetupFinished(result: BillingResult) {
-                if (result.responseCode == BillingClient.BillingResponseCode.OK) {
-                    scope.launch { loadProducts(); refreshEntitlements() }
+        runCatching {
+            client.startConnection(object : BillingClientStateListener {
+                override fun onBillingSetupFinished(result: BillingResult) {
+                    if (result.responseCode == BillingClient.BillingResponseCode.OK) {
+                        // Separately: plans that fail to load do not hide an active subscription.
+                        scope.launch { loadProducts() }
+                        scope.launch { refreshEntitlements() }
+                    }
                 }
-            }
-            override fun onBillingServiceDisconnected() {}
-        })
+                override fun onBillingServiceDisconnected() {}
+            })
+        }.onFailure { Log.e("ProStore", "Google Play Billing could not start", it) }
     }
 
+    /** Never throws: the screens call it too, and show sample prices while there are no products. */
     suspend fun loadProducts() {
+        try {
+            queryProducts()
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Throwable) {
+            Log.e("ProStore", "Loading the plans failed", e)
+        }
+    }
+
+    private suspend fun queryProducts() {
         if (!client.isReady) return
         val params = QueryProductDetailsParams.newBuilder().setProductList(ALL_IDS.map {
             QueryProductDetailsParams.Product.newBuilder().setProductId(it).setProductType(BillingClient.ProductType.SUBS).build()
@@ -106,7 +128,7 @@ class ProStore(private val context: Context) {
             lastError = L("Couldn't load the plans.")
             return
         }
-        products = result.productDetailsList.orEmpty().mapNotNull { product(it) }
+        products = result.productDetailsList.orEmpty().mapNotNull { runCatching { product(it) }.getOrNull() }
     }
 
     /** Picks the offer with a free trial when there is one, else the base plan. */
@@ -115,7 +137,7 @@ class ProStore(private val context: Context) {
         val withTrial = offers.firstOrNull { o -> o.pricingPhases.pricingPhaseList.any { it.priceAmountMicros == 0L } }
         val offer = withTrial ?: offers.firstOrNull() ?: return null
         val phases = offer.pricingPhases.pricingPhaseList
-        val base = phases.last()
+        val base = phases.lastOrNull() ?: return null
         val trial = phases.firstOrNull { it.priceAmountMicros == 0L }?.let { phase ->
             runCatching {
                 val p = Period.parse(phase.billingPeriod)
@@ -125,7 +147,18 @@ class ProStore(private val context: Context) {
         return Product(details.productId, details, offer.offerToken, base.formattedPrice, base.priceAmountMicros, base.priceCurrencyCode, trial)
     }
 
+    /** Never throws: on an error the subscription status stays as it was. */
     suspend fun refreshEntitlements() {
+        try {
+            queryEntitlements()
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Throwable) {
+            Log.e("ProStore", "Reading the subscription failed", e)
+        }
+    }
+
+    private suspend fun queryEntitlements() {
         if (!client.isReady) return
         val result = client.queryPurchasesAsync(QueryPurchasesParams.newBuilder().setProductType(BillingClient.ProductType.SUBS).build())
         var pro = false

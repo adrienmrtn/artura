@@ -33,5 +33,5 @@ if grep -q "FATAL EXCEPTION\|ANR in $PKG" "$OUT/logcat.txt"; then
   fail=1
 fi
 echo "--- warnings and errors of the app"
-grep -E " [EW] " "$OUT/logcat.txt" | grep -i "artura\|AndroidRuntime\|Purchases\|Billing" | head -80
+grep -E " [EW] " "$OUT/logcat.txt" | grep -i "artura\|AndroidRuntime\|Purchases\|Billing\|ProStore" | head -80
 exit $fail

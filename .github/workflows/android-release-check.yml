@@ -42,6 +42,11 @@ jobs:
       fail-fast: false
       matrix:
         api: [26, 31, 36]
+        target: [google_apis]
+        # Un téléphone avec le Play Store : la facturation Google Play répond au démarrage.
+        include:
+          - api: 34
+            target: google_apis_playstore
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -53,16 +58,16 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
-      - name: Lancement sur Android (API ${{ matrix.api }})
+      - name: Lancement sur Android (API ${{ matrix.api }}, ${{ matrix.target }})
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: ${{ matrix.api }}
           arch: x86_64
-          target: google_apis
+          target: ${{ matrix.target }}
           disable-animations: false
           script: bash android/ci/smoke.sh "$(find apk -name '*.apk' | head -1)" smoke
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: launch-api-${{ matrix.api }}
+          name: launch-api-${{ matrix.api }}-${{ matrix.target }}
           path: smoke
