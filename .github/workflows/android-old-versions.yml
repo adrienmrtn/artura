@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ref: ["32b4b74", "4d8387e", "3c3d298", "claude/relaxed-brahmagupta-03d69t"]
+        ref: ["32b4b74532f5e94c33c318362d650d6c73f86d3e", "4d8387ecbc31ff19cc6eb44890977fb10a86b00a", "3c3d2989bf40cfdf3442f0c03eb1ad458f94b79c"]
     steps:
       - uses: actions/checkout@v4
         with:
