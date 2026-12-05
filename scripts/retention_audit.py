@@ -16,7 +16,7 @@ import requests
 
 TERRITORIES = ["USA", "FRA", "GBR", "DEU", "ESP", "ITA", "JPN", "BRA", "TUR", "IND", "CAN", "AUS"]
 ASC = "https://api.appstoreconnect.apple.com"
-STOREKIT = "https://api.storekit.itunes.apple.com"
+BASES = ["https://api.storekit.apple.com", "https://api.storekit.itunes.apple.com", "https://api.storekit-sandbox.apple.com"]
 
 
 def key(raw):
@@ -138,15 +138,18 @@ worked = False
 for label, kid, pem in candidates:
     t = token(kid, pem, BUNDLE)
     h = {"Authorization": f"Bearer {t}"}
-    for path in ["/inApps/v1/messaging/message/list", "/inApps/v1/messaging/image/list"]:
+    for STOREKIT in BASES:
+     for path in ["/inApps/v1/messaging/message/list", "/inApps/v1/messaging/image/list", "/inApps/v1/messaging/realtime/url"]:
         r = requests.get(STOREKIT + path, headers=h, timeout=60)
-        print(f"\n-- {label}: GET {path} -> HTTP {r.status_code}")
+        print(f"\n-- {label}: GET {STOREKIT}{path} -> HTTP {r.status_code}")
         try:
             print(json.dumps(r.json(), indent=1, ensure_ascii=False)[:20000])
         except ValueError:
             print(r.text[:2000])
         if r.status_code == 200:
             worked = True
+     if worked:
+        break
     for pid in products:
         for loc in ["en-US", "fr-FR"]:
             r = requests.get(f"{STOREKIT}/inApps/v1/messaging/default/{pid}/{loc}", headers=h, timeout=60)
