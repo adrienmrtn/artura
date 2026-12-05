@@ -1,0 +1,27 @@
+name: Retention audit
+
+# Read-only: lists the retention messages and their review state, and the
+# subscriptions, offers and prices, from App Store Connect. Writes nothing.
+on:
+  push:
+    branches: [claude/retention-audit]
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyjwt cryptography requests
+      - run: python scripts/retention_audit.py
+        env:
+          BUNDLE_ID: com.vikstudios.artura
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY: ${{ secrets.ASC_KEY_P8 }}
+          IAP_KEY_ID: ${{ secrets.IAP_KEY_ID }}
+          IAP_KEY: ${{ secrets.IAP_KEY }}
