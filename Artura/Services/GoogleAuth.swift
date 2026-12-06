@@ -44,7 +44,9 @@ enum GoogleAuth {
             URLQueryItem(name: "client_id", value: clientID),
             URLQueryItem(name: "redirect_uri", value: redirect),
             URLQueryItem(name: "response_type", value: "code"),
-            URLQueryItem(name: "scope", value: "openid profile"),
+            // "email" is required: without it the identity token carries no verified e-mail,
+            // and Supabase refuses it (422 provider_email_needs_verification).
+            URLQueryItem(name: "scope", value: "openid email profile"),
             URLQueryItem(name: "code_challenge", value: challenge),
             URLQueryItem(name: "code_challenge_method", value: "S256")
         ]
@@ -79,21 +81,11 @@ enum GoogleAuth {
         let (data, _) = try await URLSession.shared.data(for: request)
         guard let json = try JSONSerialization.jsonObject(with: data) as? [String: Any],
               let idToken = json["id_token"] as? String,
-              let payload = payload(of: idToken),
+              let payload = SupabaseAuth.jwtPayload(idToken),
               let userID = payload["sub"] as? String else {
             throw Failure.invalidResponse
         }
         return Account(userID: userID, firstName: payload["given_name"] as? String, idToken: idToken)
-    }
-
-    /// Payload of a JWT (the middle part, base64url-encoded).
-    private static func payload(of token: String) -> [String: Any]? {
-        let parts = token.split(separator: ".")
-        guard parts.count == 3 else { return nil }
-        var encoded = String(parts[1]).replacingOccurrences(of: "-", with: "+").replacingOccurrences(of: "_", with: "/")
-        while encoded.count % 4 != 0 { encoded += "=" }
-        guard let data = Data(base64Encoded: encoded) else { return nil }
-        return (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
     }
 
     private static func randomToken() -> String {

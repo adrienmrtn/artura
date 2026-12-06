@@ -5,6 +5,7 @@ import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
+import androidx.credentials.exceptions.GetCredentialException
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 
@@ -47,6 +48,19 @@ object GoogleAuth {
         val sub = jwtSubject(google.idToken) ?: google.id
         return Account(sub, google.givenName, google.idToken, raw)
     }
+
+    /**
+     * Short reason of a failed sign-in, for the statistics (never an identity). Credential Manager errors
+     * give their type, e.g. "android.credentials.GetCredentialException.TYPE_NO_CREDENTIAL": that one
+     * usually means the app's signing certificate (SHA-1) is not declared in an Android OAuth client.
+     * Class names are shortened by R8, so they are not used for these.
+     */
+    fun reason(error: Throwable): String = when (error) {
+        is GetCredentialException -> listOfNotNull(error.type, error.errorMessage?.toString()).joinToString(": ")
+        is SupabaseAuth.Rejected -> error.message ?: "rejected"
+        is java.io.IOException -> "network: ${error.message}"
+        else -> "${error.javaClass.name}: ${error.message}"
+    }.take(300)
 
     private fun jwtSubject(token: String): String? = runCatching {
         val payload = String(android.util.Base64.decode(token.split(".")[1], android.util.Base64.URL_SAFE or android.util.Base64.NO_PADDING or android.util.Base64.NO_WRAP))

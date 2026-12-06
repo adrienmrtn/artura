@@ -810,7 +810,17 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () -> 
             onMessage("Google sign-in isn't set up yet (webClientId missing in GoogleAuth.kt).")
             return
         }
-        val activity = context as? Activity ?: return
+        // In the profile, the buttons are in a bottom sheet: its context only wraps the Activity, and a plain
+        // cast made the Google button do nothing there. Unwrapped as in MadeByScreen.
+        var c = context
+        while (c !is Activity && c is ContextWrapper) c = c.baseContext
+        val activity = c as? Activity
+        if (activity == null) {
+            Analytics.track("account_failed", mapOf("provider" to "google", "stage" to "provider", "reason" to "no activity"))
+            Haptics.warning()
+            onMessage(L("Google sign-in failed. Please try again in a moment."))
+            return
+        }
         busy = true
         scope.launch {
             try {
@@ -826,8 +836,9 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () -> 
                 onDone()
             } catch (_: GoogleAuth.Cancelled) {
                 busy = false
-            } catch (_: Exception) {
+            } catch (e: Exception) {
                 busy = false
+                Analytics.track("account_failed", mapOf("provider" to "google", "stage" to "provider", "reason" to GoogleAuth.reason(e)))
                 Haptics.warning()
                 onMessage(L("Google sign-in failed. Please try again in a moment."))
             }

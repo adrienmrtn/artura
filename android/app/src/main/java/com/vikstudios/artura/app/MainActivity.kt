@@ -87,7 +87,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         if (savedInstanceState == null) {
             AppDebug.read(intent)
-            Analytics.disabled = AppDebug.hasArguments
+            // Debug runs with arguments, and the release check's emulators (android/ci/smoke.sh), stay out of
+            // the statistics: each emulator counted as a new phone that opens the app and does nothing.
+            Analytics.disabled = AppDebug.hasArguments || intent?.getBooleanExtra("noAnalytics", false) == true
             AppGraph.user.applyDebug { OnboardingDebug.prepare(AppDebug.prepare(it)) }
         }
         val graph = AppGraph

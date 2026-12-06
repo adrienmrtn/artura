@@ -6,6 +6,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.vikstudios.artura.core.AppLanguage
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.GoogleAuth
 import com.vikstudios.artura.services.ProgressSync
 import com.vikstudios.artura.services.SupabaseAuth
 import kotlinx.coroutines.CoroutineScope
@@ -345,8 +346,9 @@ class UserStore(context: Context) {
             accountProvider = provider
             Analytics.track("account_connected", mapOf("provider" to provider))
             pullAndMerge(session)
-        } catch (_: Exception) {
-            Analytics.track("account_failed", mapOf("provider" to provider))
+        } catch (e: Exception) {
+            // stage "supabase": Google gave a token, Supabase refused it (the reason says why).
+            Analytics.track("account_failed", mapOf("provider" to provider, "stage" to "supabase", "reason" to GoogleAuth.reason(e)))
         }
     }
 
