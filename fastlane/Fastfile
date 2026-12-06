@@ -111,6 +111,7 @@ platform :ios do
     end
     UI.message("#{notes.size} langues à envoyer : " + notes.map { |f| File.basename(File.dirname(f)) }.sort.join(", "))
 
+    # Pas d'automatic_release : le mode de publication de la version reste celui choisi dans App Store Connect.
     deliver(
       api_key: api_key,
       app_identifier: "com.vikstudios.artura",
@@ -120,7 +121,6 @@ platform :ios do
       skip_screenshots: true,
       force: true,
       submit_for_review: false,
-      automatic_release: false,
       run_precheck_before_submit: false,
       precheck_include_in_app_purchases: false
     )
