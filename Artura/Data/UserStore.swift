@@ -281,7 +281,8 @@ final class UserStore: ObservableObject {
             Analytics.track("account_connected", ["provider": provider])
             await pullAndMerge(session)
         } catch {
-            Analytics.track("account_failed", ["provider": provider])
+            // stage "supabase": the provider gave a token, Supabase refused it (the reason says why).
+            Analytics.track("account_failed", ["provider": provider, "stage": "supabase", "reason": SupabaseAuth.reason(error)])
         }
     }
 

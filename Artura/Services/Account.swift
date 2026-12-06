@@ -83,6 +83,44 @@ enum SupabaseAuth {
         return (raw, hashed)
     }
 
+    /// Nonces given to Apple and not used yet: SHA-256 (as given to Apple) → raw value.
+    /// Kept here, not in the sign-in button: a second tap, or a screen rebuilt while Apple's sheet is open,
+    /// used to pair a token with the nonce of another request ("Nonces mismatch" in Supabase).
+    private static var appleNonces: [String: String] = [:]
+    private static let nonceLock = NSLock()
+
+    /// Makes a nonce for an Apple request and remembers it; returns the SHA-256 to give to Apple.
+    static func newAppleNonce() -> String {
+        let nonce = makeNonce()
+        nonceLock.lock(); defer { nonceLock.unlock() }
+        appleNonces[nonce.hashed] = nonce.raw
+        return nonce.hashed
+    }
+
+    /// The raw nonce of the request that produced this Apple identity token (read from its `nonce` claim).
+    static func appleNonce(for idToken: String) -> String? {
+        guard let hashed = jwtPayload(idToken)?["nonce"] as? String else { return nil }
+        nonceLock.lock(); defer { nonceLock.unlock() }
+        return appleNonces.removeValue(forKey: hashed)
+    }
+
+    /// Payload of a JWT (the middle part, base64url-encoded).
+    static func jwtPayload(_ token: String) -> [String: Any]? {
+        let parts = token.split(separator: ".")
+        guard parts.count == 3 else { return nil }
+        var encoded = String(parts[1]).replacingOccurrences(of: "-", with: "+").replacingOccurrences(of: "_", with: "/")
+        while encoded.count % 4 != 0 { encoded += "=" }
+        guard let data = Data(base64Encoded: encoded) else { return nil }
+        return (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
+    }
+
+    /// Short reason of a failed sign-in, for the statistics (never an identity: Supabase's message or the error type).
+    static func reason(_ error: Error) -> String {
+        if case Failure.rejected(let message) = error { return message }
+        if let url = error as? URLError { return "network \(url.code.rawValue)" }
+        return String(describing: error)
+    }
+
     // MARK: Requests
 
     @discardableResult

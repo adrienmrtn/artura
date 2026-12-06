@@ -851,8 +851,6 @@ struct SignInButtons: View {
     let onDone: () -> Void
 
     @State private var googleBusy = false
-    /// Raw nonce of the Apple request in progress (its SHA-256 is given to Apple, the raw value to Supabase).
-    @State private var appleNonce = ""
 
     /// The Google button only appears in a release build if sign-in is configured.
     private var showsGoogle: Bool { GoogleAuth.isConfigured || OnboardingDebug.isDebug }
@@ -860,10 +858,9 @@ struct SignInButtons: View {
     var body: some View {
         VStack(spacing: 8) {
             SignInWithAppleButton(.continue) { request in
-                let nonce = SupabaseAuth.makeNonce()
-                appleNonce = nonce.raw
                 request.requestedScopes = [.fullName]
-                request.nonce = nonce.hashed
+                // The raw nonce stays in SupabaseAuth, found again from the token (see appleNonce(for:)).
+                request.nonce = SupabaseAuth.newAppleNonce()
             } onCompletion: { result in
                 switch result {
                 case .success(let authorization):
@@ -871,13 +868,16 @@ struct SignInButtons: View {
                         user.profile.appleUserId = credential.user
                         if let name = credential.fullName?.givenName { user.profile.firstName = name }
                         if let data = credential.identityToken, let token = String(data: data, encoding: .utf8) {
-                            let nonce = appleNonce
+                            let nonce = SupabaseAuth.appleNonce(for: token)
                             Task { await user.connectAccount(provider: "apple", idToken: token, nonce: nonce) }
                         }
                     }
                     Haptics.success()
                     onDone()
-                case .failure:
+                case .failure(let error):
+                    if (error as? ASAuthorizationError)?.code != .canceled {
+                        Analytics.track("account_failed", ["provider": "apple", "stage": "provider", "reason": SupabaseAuth.reason(error)])
+                    }
                     Haptics.warning()
                 }
             }
@@ -935,6 +935,7 @@ struct SignInButtons: View {
                 googleBusy = false
             } catch {
                 googleBusy = false
+                Analytics.track("account_failed", ["provider": "google", "stage": "provider", "reason": SupabaseAuth.reason(error)])
                 Haptics.warning()
                 message = L("Google sign-in failed. Please try again in a moment.")
             }

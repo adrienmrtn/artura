@@ -826,8 +826,9 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () -> 
                 onDone()
             } catch (_: GoogleAuth.Cancelled) {
                 busy = false
-            } catch (_: Exception) {
+            } catch (e: Exception) {
                 busy = false
+                Analytics.track("account_failed", mapOf("provider" to "google", "stage" to "provider", "reason" to GoogleAuth.reason(e)))
                 Haptics.warning()
                 onMessage(L("Google sign-in failed. Please try again in a moment."))
             }

@@ -12,7 +12,7 @@ adb install -r "$APK" || exit 1
 adb logcat -c
 
 for run in 1 2; do
-  adb shell am start -W -n $PKG/.app.MainActivity
+  adb shell am start -W -n $PKG/.app.MainActivity --ez noAnalytics true  # kept out of the statistics
   sleep 25
   adb exec-out screencap -p > "$OUT/launch$run.png"
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
