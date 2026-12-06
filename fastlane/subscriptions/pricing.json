@@ -1,17 +1,21 @@
 {
-  "_comment": "Prix annuels par pays. 'yearly' = Artura_yearly, 'gift' = Artura_yearly_gift (remise de bienvenue), 'discount' = Artura_yearly_discount (test : prix du cadeau, SANS essai gratuit), 'yearly_3999' = Artura_yearly_3999 (test : 39.99 EUR / 39.99 USD, équivalents Apple de 39.99 USD ailleurs). Le mensuel n'est pas touché. Pays en ISO alpha-3. Tout pays non listé passe dans 'default'. ATTENTION : les tranches de 'yearly' n'ont jamais été appliquées (envoi du 22/11 en échec) : l'annuel est encore à 29.99 EUR.",
+  "_comment": "Prix annuels par pays. 'yearly' = Artura_yearly, 'gift' = Artura_yearly_gift (remise de bienvenue) : prix par tranches. Le mensuel n'est pas touché. Pays en ISO alpha-3. Tout pays non listé passe dans 'default'. ATTENTION : les tranches de 'yearly' n'ont jamais été appliquées (envoi du 22/11 en échec) : l'annuel est encore à 29.99 EUR. 'derived' : prix recopiés pays par pays depuis un autre abonnement, multipliés par scale[1]/scale[0] (point de prix Apple le plus proche).",
   "bundle_id": "com.vikstudios.artura",
   "products": {"yearly": "Artura_yearly", "monthly": "Artura_monthly", "gift": "Artura_yearly_gift", "discount": "Artura_yearly_discount", "yearly_3999": "Artura_yearly_3999"},
   "create": {
-    "_comment": "Créés s'ils n'existent pas, dans le groupe de leur modèle (copy_from), avec sa disponibilité par pays et sa capture d'écran pour la review. free_trial: true = même essai gratuit que le modèle. Jamais envoyés en review par le script.",
-    "discount": {"reference_name": "Artura Yearly Discount (no trial)", "period": "ONE_YEAR", "copy_from": "gift", "free_trial": false},
-    "yearly_3999": {"reference_name": "Artura Yearly 39.99 (test)", "period": "ONE_YEAR", "copy_from": "yearly", "free_trial": true}
+    "_comment": "Créés s'ils n'existent pas, dans le groupe de leur modèle (copy_from), avec sa disponibilité par pays et sa capture d'écran pour la review (note pour la review : review_note). free_trial: true = même essai gratuit que le modèle. Jamais envoyés en review par le script.",
+    "discount": {"reference_name": "Yearly subscription discount (no trial)", "period": "ONE_YEAR", "copy_from": "gift", "free_trial": false, "review_note": "Same yearly plan as Artura_yearly, at the lower price of Artura_yearly_gift, without a free trial. Pricing test for an upcoming version of the app."},
+    "yearly_3999": {"reference_name": "Yearly subscription 39.99 (test)", "period": "ONE_YEAR", "copy_from": "yearly", "free_trial": true, "review_note": "Same yearly plan as Artura_yearly, with the same 3-day free trial, at 39.99 EUR instead of 29.99 EUR. Pricing test for an upcoming version of the app."}
+  },
+  "derived": {
+    "discount": {"from": "gift"},
+    "yearly_3999": {"from": "yearly", "scale": ["29.99", "39.99"]}
   },
   "exact_price_currencies": ["USD", "EUR"],
   "tiers": [
-    {"yearly": "49.99", "gift": "19.99", "discount": "19.99", "yearly_3999": "39.99", "territories": ["USA","CAN","AUS","NZL","GBR","CHE","NOR","SWE","DNK","FIN","ISL","IRL","NLD","LUX","AUT","DEU","BEL","SGP","ARE","ISR","JPN"]},
-    {"yearly": "39.99", "gift": "17.99", "discount": "17.99", "yearly_3999": "39.99", "territories": ["FRA","ESP","ITA","PRT","GRC","KOR","TWN","HKG","SAU","QAT","EST","LVA","LTU","SVN","SVK","MLT","CYP","HRV"]},
-    {"yearly": "29.99", "gift": "12.99", "discount": "12.99", "yearly_3999": "39.99", "territories": ["POL","CZE","HUN","ROU","BGR","CHL","MEX","BRA","CHN","MYS","THA","TUR","CRI","URY"]}
+    {"yearly": "49.99", "gift": "19.99", "territories": ["USA","CAN","AUS","NZL","GBR","CHE","NOR","SWE","DNK","FIN","ISL","IRL","NLD","LUX","AUT","DEU","BEL","SGP","ARE","ISR","JPN"]},
+    {"yearly": "39.99", "gift": "17.99", "territories": ["FRA","ESP","ITA","PRT","GRC","KOR","TWN","HKG","SAU","QAT","EST","LVA","LTU","SVN","SVK","MLT","CYP","HRV"]},
+    {"yearly": "29.99", "gift": "12.99", "territories": ["POL","CZE","HUN","ROU","BGR","CHL","MEX","BRA","CHN","MYS","THA","TUR","CRI","URY"]}
   ],
-  "default": {"yearly": "19.99", "gift": "9.99", "discount": "9.99", "yearly_3999": "39.99"}
+  "default": {"yearly": "19.99", "gift": "9.99"}
 }

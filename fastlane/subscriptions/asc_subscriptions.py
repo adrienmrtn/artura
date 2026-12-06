@@ -18,6 +18,7 @@ import argparse
 import base64
 import collections
 import datetime
+import decimal
 import hashlib
 import json
 import os
@@ -47,8 +48,9 @@ def to_create(pricing):
 
 
 def price_kinds(pricing):
-    """Abonnements dont le script gère le prix : ceux qui ont un prix dans "default" (jamais le mensuel)."""
-    return list(pricing["default"])
+    """Abonnements dont le script gère le prix : prix par tranches ("default") ou recopiés ("derived").
+    Jamais le mensuel."""
+    return list(pricing["default"]) + [k for k in pricing.get("derived", {}) if k not in pricing["default"]]
 
 
 def app_name(locale):
@@ -76,9 +78,17 @@ def check():
     for k in kinds:
         if k not in pricing["products"] or k == "monthly":
             errors.append(f"prix « {k} » : pas un abonnement annuel de products")
+    for k, spec in pricing.get("derived", {}).items():
+        if spec.get("from") not in pricing["products"] or spec.get("from") == k:
+            errors.append(f"derived.{k} : abonnement source « {spec.get('from')} » invalide")
+        try:
+            a, b = (decimal.Decimal(x) for x in spec.get("scale", ["1", "1"]))
+            assert a > 0 and b > 0
+        except Exception:
+            errors.append(f"derived.{k} : scale doit être deux prix, ex. [\"29.99\", \"39.99\"]")
     seen = {}
     for t in pricing["tiers"]:
-        for k in kinds:
+        for k in pricing["default"]:
             if k not in t:
                 errors.append(f"tranche {t['territories'][0]}… : pas de prix « {k} »")
         for c in t["territories"]:
@@ -307,8 +317,8 @@ def create_missing(api, found, pricing, dry, keys):
         ma = model["attributes"]
         attrs = {"name": spec["reference_name"], "productId": pricing["products"][key],
                  "subscriptionPeriod": spec["period"], "familySharable": bool(ma.get("familySharable"))}
-        if ma.get("reviewNote"):
-            attrs["reviewNote"] = ma["reviewNote"]
+        if spec.get("review_note"):  # jamais celle du modèle : elle décrit un autre abonnement
+            attrs["reviewNote"] = spec["review_note"]
         print(f"\n+ CRÉATION {attrs['productId']} «{attrs['name']}» {attrs['subscriptionPeriod']}, "
               f"groupe {gid}, modèle {ma.get('productId')}")
         if dry:
@@ -550,6 +560,47 @@ def plan_prices(api, sub, kind, pricing, territories):
     return result
 
 
+def points_by_territory(api, sid, terrs):
+    """{pays: [points de prix]} de l'abonnement sid, 10 pays par appel."""
+    out = collections.defaultdict(list)
+    terrs = sorted(terrs)
+    for i in range(0, len(terrs), 10):
+        params = {"filter[territory]": ",".join(terrs[i:i + 10]), "limit": 8000}
+        try:
+            data, _ = api.pages(f"/v1/subscriptions/{sid}/pricePoints", params)
+        except RuntimeError as e:
+            if "-> 400" not in str(e):
+                raise
+            params["limit"] = 200  # au cas où Apple refuserait la grande page
+            data, _ = api.pages(f"/v1/subscriptions/{sid}/pricePoints", params)
+        for x in data:
+            out[pp_territory(x)].append(x)
+    return out
+
+
+def plan_derived(api, sub, kind, pricing, found):
+    """{pays: (pricePointId, prix)} : prix actuels de l'abonnement source, multipliés par
+    scale[1]/scale[0], arrondis au point de prix Apple le plus proche dans chaque pays."""
+    spec = pricing["derived"][kind]
+    _, source = found[spec["from"]]
+    a, b = (decimal.Decimal(x) for x in spec.get("scale", ["1", "1"]))
+    src = current_prices(api, source["id"])
+    pts = points_by_territory(api, sub["id"], src)
+    plan = {}
+    for terr, price in sorted(src.items()):
+        target = decimal.Decimal(str(price)) * b / a
+        cands = [(decimal.Decimal(str(x["attributes"]["customerPrice"])), x) for x in pts.get(terr, [])]
+        if not cands:
+            print(f"  ! {terr}: aucun point de prix, ignoré")
+            continue
+        value, best = min(cands, key=lambda c: (abs(c[0] - target), c[0]))
+        plan[terr] = (best["id"], best["attributes"]["customerPrice"])
+    shown = [t for t in SHOW if t in plan]
+    print(f"  {source['attributes'].get('productId')} -> {pricing['products'][kind]} : "
+          + "  ".join(f"{t} {src[t]}→{plan[t][1]}" for t in shown))
+    return plan
+
+
 def current_prices(api, sid, with_future=False):
     """{pays: prix en vigueur} ; avec with_future, aussi {pays: (date, prix)} des changements programmés."""
     data, inc = api.pages(f"/v1/subscriptions/{sid}/prices",
@@ -580,14 +631,18 @@ def sync_prices(api, found, pricing, dry, keys):
     territories = {t["id"]: t["attributes"].get("currency") for t in terrs}
     for kind in [k for k in price_kinds(pricing) if k in keys]:
         print(f"\n== Prix {kind} ({pricing['products'][kind]}) ==")
+        derived = kind in pricing.get("derived", {}) and kind not in pricing["default"]
         if kind not in found:  # simulation : pas encore créé, plan calculé avec les points de prix du modèle
             _, model = found[to_create(pricing)[kind]["copy_from"]]
-            plan = plan_prices(api, model, kind, pricing, territories)
+            plan = (plan_derived(api, model, kind, pricing, found) if derived
+                    else plan_prices(api, model, kind, pricing, territories))
             print(f"  {len(plan)} pays sur {len(territories)} : {price_line(plan, territories)}")
             continue
         _, sub = found[kind]
         sid = sub["id"]
-        plan = plan_prices(api, sub, kind, pricing, territories)  # tout est calculé avant d'écrire
+        # tout est calculé avant d'écrire
+        plan = (plan_derived(api, sub, kind, pricing, found) if derived
+                else plan_prices(api, sub, kind, pricing, territories))
         cur = current_prices(api, sid)
         if not cur:
             print(f"  abonnement sans prix : {len(plan)} pays sur {len(territories)} : {price_line(plan, territories)}")
