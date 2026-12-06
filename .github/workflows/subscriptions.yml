@@ -1,14 +1,21 @@
 name: App Store subscriptions
 
 # À lancer à la main : onglet Actions > « App Store subscriptions » > Run workflow.
-#  1. Textes (nom affiché + description) des 3 abonnements dans les 29 langues,
-#     nom du groupe d'abonnements et nom de l'app affiché, par langue.
-#  2. Prix annuels par pays : Artura_yearly (49.99 / 39.99 / 29.99 / 19.99) et
-#     Artura_yearly_gift (19.99 / 17.99 / 12.99 / 9.99). Les abonnés actuels gardent leur prix.
-#     Le mensuel n'est jamais touché. Tranches : fastlane/subscriptions/pricing.json.
-# « dry_run » : affiche ce qui serait fait sans rien écrire (conseillé la première fois).
+#  1. Crée les abonnements de test de fastlane/subscriptions/pricing.json > "create" s'ils n'existent pas,
+#     dans le même groupe que leur modèle, avec la même disponibilité par pays et la même capture
+#     d'écran pour la review d'Apple. Ils ne sont PAS envoyés en review (« Prêt à soumettre »).
+#       Artura_yearly_discount : annuel au prix du cadeau (19.99 / 17.99 / 12.99 / 9.99), SANS essai gratuit
+#       Artura_yearly_3999     : annuel à 39.99 € et 39.99 $ (équivalents Apple ailleurs), même essai que l'annuel
+#  2. Textes (nom affiché + description) dans les 29 langues : fastlane/subscriptions/localizations.json.
+#  3. Prix par pays : fastlane/subscriptions/pricing.json. Le mensuel n'est jamais touché.
+# « abonnements » : clés de pricing.json > products, séparées par des virgules. Par défaut, seulement les
+#  deux abonnements de test : les anciens (annuel, mensuel, cadeau) ne peuvent alors pas être modifiés.
+#  Vide = tous, ce qui applique AUSSI les tranches de prix de l'annuel (49.99 / 39.99 / 29.99 / 19.99),
+#  jamais appliquées jusqu'ici : l'annuel est encore à 29.99 €.
+# « dry_run » : montre l'état actuel et ce qui serait fait, sans rien écrire.
+# Le compte rendu est en haut de la page de l'exécution (Summary).
 # Secrets : les mêmes que « App Store metadata » (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8).
-# La clé API doit avoir le rôle App Manager (ou Admin) pour modifier les prix.
+# La clé API doit avoir le rôle App Manager (ou Admin).
 on:
   workflow_dispatch:
     inputs:
@@ -16,11 +23,15 @@ on:
         description: "Simulation seulement (n'écrit rien)"
         type: boolean
         default: false
+      only:
+        description: "Abonnements à traiter (vide = tous, y compris les prix de l'annuel)"
+        type: string
+        default: "discount,yearly_3999"
 
 jobs:
   subscriptions:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,9 +41,14 @@ jobs:
       - name: Contrôle des fichiers
         run: python3 fastlane/subscriptions/asc_subscriptions.py --check
       - name: Envoi vers App Store Connect
+        shell: bash
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
-        run: python3 fastlane/subscriptions/asc_subscriptions.py $DRY
+          ONLY: ${{ inputs.only }}
+        run: python3 -u fastlane/subscriptions/asc_subscriptions.py $DRY --only "$ONLY" 2>&1 | tee subscriptions.log
+      - name: Compte rendu
+        if: always()
+        run: python3 .github/scripts/annotate.py subscriptions.log "Abonnements"

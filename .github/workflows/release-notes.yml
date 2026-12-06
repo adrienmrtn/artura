@@ -2,7 +2,10 @@ name: App Store release notes
 
 # À lancer à la main : onglet Actions > « App Store release notes » > Run workflow.
 # Envoie UNIQUEMENT « Nouveautés de cette version » pour les 29 langues, à partir de
-# fastlane/metadata/<langue>/release_notes.txt. Rien d'autre n'est modifié.
+# fastlane/metadata/<langue>/release_notes.txt, puis relit App Store Connect pour vérifier.
+# Rien d'autre n'est modifié (ni textes, ni captures, ni mode de publication de la version).
+# La version doit être modifiable (« Prêt à soumettre » / « Préparation pour la soumission »).
+# Le compte rendu est en haut de la page de l'exécution (Summary).
 # Secrets : les mêmes que « App Store metadata » (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8).
 on:
   workflow_dispatch:
@@ -33,3 +36,21 @@ jobs:
           LC_ALL: en_US.UTF-8
           LANG: en_US.UTF-8
         run: bundle exec fastlane release_notes
+      - uses: actions/setup-python@v5
+        if: always()
+        with:
+          python-version: "3.12"
+      - name: Vérification dans App Store Connect
+        if: always()
+        shell: bash
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APP_VERSION: ${{ inputs.version }}
+        run: |
+          pip install -q pyjwt cryptography requests
+          python3 -u fastlane/check_release_notes_online.py 2>&1 | tee release-notes.log
+      - name: Compte rendu
+        if: always()
+        run: python3 .github/scripts/annotate.py release-notes.log "Nouveautés"
