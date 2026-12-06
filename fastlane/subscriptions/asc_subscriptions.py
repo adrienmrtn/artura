@@ -578,9 +578,16 @@ def points_by_territory(api, sid, terrs):
     return out
 
 
+def ending(value):
+    """Fin d'un prix : « 99 » pour 29.99 ou 1299, « 90 » pour 7990 ou 99.9, « 00 » pour 4800."""
+    d = decimal.Decimal(str(value))
+    return str(int(d))[-2:] if d == d.to_integral_value() else f"{d:.2f}"[-2:]
+
+
 def plan_derived(api, sub, kind, pricing, found):
     """{pays: (pricePointId, prix)} : prix actuels de l'abonnement source, multipliés par
-    scale[1]/scale[0], arrondis au point de prix Apple le plus proche dans chaque pays."""
+    scale[1]/scale[0], arrondis au point de prix Apple le plus proche dans chaque pays, en préférant
+    (à 10 % près) un prix qui finit comme celui de la source : 24.99 £ -> 32.99 £ plutôt que 33.49 £."""
     spec = pricing["derived"][kind]
     _, source = found[spec["from"]]
     a, b = (decimal.Decimal(x) for x in spec.get("scale", ["1", "1"]))
@@ -593,7 +600,8 @@ def plan_derived(api, sub, kind, pricing, found):
         if not cands:
             print(f"  ! {terr}: aucun point de prix, ignoré")
             continue
-        value, best = min(cands, key=lambda c: (abs(c[0] - target), c[0]))
+        same = [c for c in cands if ending(c[0]) == ending(price) and abs(c[0] - target) <= target / 10]
+        value, best = min(same or cands, key=lambda c: (abs(c[0] - target), c[0]))
         plan[terr] = (best["id"], best["attributes"]["customerPrice"])
     shown = [t for t in SHOW if t in plan]
     print(f"  {source['attributes'].get('productId')} -> {pricing['products'][kind]} : "
