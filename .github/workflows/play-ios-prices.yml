@@ -1,0 +1,43 @@
+name: "Google Play: iPhone prices"
+
+# Met l'abonnement annuel Android (artura_yearly) au même prix que l'annuel iPhone, pays par pays
+# (android/play/play_match_ios_prices.py). Ne touche ni au mensuel, ni au cadeau, ni à l'essai gratuit.
+# Lancement : onglet Actions > « Google Play: iPhone prices » > Run workflow (une fois ce fichier sur la branche
+# principale), ou un push sur une branche claude/** dont le message de commit contient
+# « [android-prices:dry] » (simulation) ou « [android-prices] » (pour de vrai).
+# Secrets : PLAY_SERVICE_ACCOUNT_JSON, et ceux d'App Store Connect (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8).
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simulation seulement (n'écrit rien)"
+        type: boolean
+        default: true
+  push:
+    branches: ["claude/**"]
+
+jobs:
+  prices:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[android-prices')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests pyjwt cryptography pycountry
+      - name: Prix iPhone recopiés sur Google Play
+        shell: bash
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          DRY: ${{ (inputs.dry_run || contains(github.event.head_commit.message, '[android-prices:dry]')) && '--dry-run' || '' }}
+        run: |
+          set -o pipefail
+          python3 -u android/play/play_match_ios_prices.py $DRY 2>&1 | tee prices.log
+      - name: Compte rendu
+        if: always()
+        run: python3 .github/scripts/annotate.py prices.log "Prix Android"
