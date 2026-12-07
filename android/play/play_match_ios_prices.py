@@ -8,7 +8,8 @@ Apple's equivalents (7 990 Ft, 699.99 TRY...). Android was up to 2.6 times more 
 For every Google Play region:
   - the App Store price of the same country, in the same currency: used as is (7 990 Ft stays 7 990 Ft);
   - the App Store charges another currency there (often USD): Google converts that price into the region's currency;
-  - the App Store does not sell there: the Play price is left unchanged.
+  - the App Store does not sell there: the Play price is left unchanged;
+  - the App Store is dearer there: the Play price is left unchanged too (only decreases, never a price rise).
 Then the subscribers already paying an older, higher price are moved to the new price (a price decrease needs no
 consent). Only artura_yearly is touched: never the monthly plan, the gift plan or the free trial.
 
@@ -87,7 +88,7 @@ def run(dry):
     if plan is None:
         sys.exit(f"{PLAY_ID} : pas d'offre de base « {PLAN_ID} »")
 
-    cache, rows, lower, unchanged = {}, [], [], []
+    cache, rows, lower, unchanged, higher = {}, [], [], [], []
     for cfg in plan["regionalConfigs"]:
         region, old = cfg["regionCode"], cfg.get("price")
         if old is None:
@@ -109,18 +110,22 @@ def run(dry):
                 continue
         if as_decimal(new) == as_decimal(old):
             continue
+        if as_decimal(new) > as_decimal(old):
+            higher.append(f"{region} ({show(old)}, iPhone {show(new)})")
+            continue
         cfg["price"] = new
         rows.append((region, old, new, how))
-        if as_decimal(new) < as_decimal(old):
-            lower.append(region)
+        lower.append(region)
 
     order = [r for r in rows if r[0] in SHOW] + sorted((r for r in rows if r[0] not in SHOW), key=lambda r: r[0])
-    print(f"\n{len(rows)} pays changent de prix ({len(lower)} baisses) :")
+    print(f"\n{len(rows)} pays baissent au prix de l'iPhone :")
     for region, old, new, how in order:
         pct = (as_decimal(new) / as_decimal(old) - 1) * 100
         print(f"  {region}  {show(old):>16} -> {show(new):>16}  ({pct:+.0f} %, {how})")
     if unchanged:
         print(f"\nInchangés (pas de prix App Store comparable) : {', '.join(sorted(unchanged))}")
+    if higher:
+        print(f"\nInchangés, l'iPhone y est plus cher (pas de hausse) : {', '.join(sorted(higher))}")
     if not rows:
         print("\nRien à changer : les prix sont déjà ceux de l'iPhone.")
         return
