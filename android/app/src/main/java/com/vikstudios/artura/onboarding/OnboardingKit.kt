@@ -499,18 +499,21 @@ fun ChoiceRow(
     /** Name of a small grainy illustration shown at the start of the row. */
     image: String? = null,
     multiple: Boolean = false,
+    /** Shorter row, for the questions with many answers. */
+    compact: Boolean = false,
     onClick: () -> Unit,
 ) {
     val shape = RoundedCornerShape(16.dp)
+    val vertical = if (compact) 6.dp else 10.dp
     Row(
         Modifier
             .fillMaxWidth()
-            .heightIn(min = if (image == null) 64.dp else 66.dp)
+            .heightIn(min = if (compact) 48.dp else if (image == null) 64.dp else 66.dp)
             .pressable { Haptics.selection(); onClick() }
             .clip(shape)
             .background(if (selected) Palette.mistLight else Palette.card)
             .border(2.dp, if (selected) Palette.blue else Color.Transparent, shape)
-            .padding(start = if (image == null) 18.dp else 10.dp, end = 16.dp, top = 10.dp, bottom = 10.dp),
+            .padding(start = if (image == null) 18.dp else 10.dp, end = 16.dp, top = vertical, bottom = vertical),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {

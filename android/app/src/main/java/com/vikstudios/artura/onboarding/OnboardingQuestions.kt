@@ -269,12 +269,14 @@ fun ChoiceScreen(
     onSelect: (String) -> Unit,
     onNext: () -> Unit,
     subtitle: String? = null,
+    /** Shorter rows, so that a long list of answers fits on one screen. */
+    compact: Boolean = false,
 ) {
     OnbScaffold(title = title, subtitle = subtitle, spoken = true, ctaEnabled = selection != null, onNext = onNext) {
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Column(verticalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 10.dp)) {
             options.forEachIndexed { i, option ->
                 Box(Modifier.enter(i + 2.0)) {
-                    ChoiceRow(title = option.label ?: option.title, subtitle = option.subtitle, selected = selection == option.title) {
+                    ChoiceRow(title = option.label ?: option.title, subtitle = option.subtitle, selected = selection == option.title, compact = compact) {
                         onSelect(option.title)
                     }
                 }
@@ -362,6 +364,7 @@ fun HeardFromScreen(onNext: () -> Unit) {
         selection = user.profile.heardFrom,
         onSelect = { v -> user.update { it.copy(heardFrom = v) } },
         onNext = onNext,
+        compact = true,
     )
 }
 

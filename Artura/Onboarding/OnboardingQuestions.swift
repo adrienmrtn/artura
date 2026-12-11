@@ -236,14 +236,16 @@ struct ChoiceScreen: View {
     let title: String
     var subtitle: String? = nil
     let options: [ChoiceOption]
+    /// Shorter rows, so that a long list of answers fits on one screen.
+    var compact: Bool = false
     @Binding var selection: String?
     let onNext: () -> Void
 
     var body: some View {
         OnbScaffold(title: title, subtitle: subtitle, spoken: true, ctaEnabled: selection != nil, onNext: onNext) {
-            VStack(spacing: 10) {
+            VStack(spacing: compact ? 8 : 10) {
                 ForEach(Array(options.enumerated()), id: \.offset) { i, option in
-                    ChoiceRow(title: option.label ?? option.title, subtitle: option.subtitle, selected: selection == option.title) {
+                    ChoiceRow(title: option.label ?? option.title, subtitle: option.subtitle, selected: selection == option.title, compact: compact) {
                         selection = option.title
                     }
                     .enter(Double(i) + 2)
@@ -327,6 +329,7 @@ struct HeardFromScreen: View {
                         ChoiceOption(title: "A friend or family", label: L("A friend or family")),
                         ChoiceOption(title: "Other", label: L("Somewhere else"))
                      ],
+                     compact: true,
                      selection: $user.profile.heardFrom, onNext: onNext)
     }
 }

@@ -504,6 +504,8 @@ struct ChoiceRow: View {
     var image: String? = nil
     let selected: Bool
     var multiple: Bool = false
+    /// Shorter row, for the questions with many answers.
+    var compact: Bool = false
     let action: () -> Void
 
     var body: some View {
@@ -548,8 +550,8 @@ struct ChoiceRow: View {
             }
             .padding(.leading, image == nil ? 18 : 10)
             .padding(.trailing, 16)
-            .padding(.vertical, 10)
-            .frame(maxWidth: .infinity, minHeight: image == nil ? 64 : 66, alignment: .leading)
+            .padding(.vertical, compact ? 6 : 10)
+            .frame(maxWidth: .infinity, minHeight: compact ? 48 : (image == nil ? 64 : 66), alignment: .leading)
             .background(RoundedRectangle(cornerRadius: 16).fill(selected ? Palette.mistLight : Palette.card))
             .overlay(RoundedRectangle(cornerRadius: 16).stroke(selected ? Palette.blue : .clear, lineWidth: 2))
         }
