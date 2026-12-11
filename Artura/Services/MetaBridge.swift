@@ -4,8 +4,8 @@ import AppTrackingTransparency
 import FacebookCore
 import RevenueCat
 
-/// Sends the key steps (onboarding finished, trial started, subscription) to Meta, so that ads can be
-/// measured and aimed at people likely to start a trial.
+/// Sends the install and the steps before a purchase (onboarding finished, checkout started) to Meta.
+/// The purchases themselves (trial started, subscription, renewal) are sent by RevenueCat.
 /// Does nothing until the app's identifiers at Meta are filled in below.
 enum MetaBridge {
     /// "App ID" of the Artura app at Meta (developers.facebook.com). Empty: Meta is off.
@@ -33,10 +33,11 @@ enum MetaBridge {
         Settings.shared.appID = appID
         Settings.shared.clientToken = clientToken
         Settings.shared.displayName = "Artura"
-        // Installs and sessions are logged by the SDK. Trials and subscriptions are sent by hand (see `forward`):
-        // keep "log in-app purchases automatically" off in the app's settings at Meta, or they count twice.
-        Settings.shared.isAutoLogAppEventsEnabled = true
+        // Trials, subscriptions and renewals reach Meta from RevenueCat's servers (its Meta integration), so
+        // "log in-app events automatically" is off in the app's settings at Meta, or they would count twice.
+        // With that setting off, the install and each launch are declared here.
         ApplicationDelegate.shared.application(UIApplication.shared, didFinishLaunchingWithOptions: nil)
+        AppEvents.shared.activateApp()
         linkRevenueCat()
     }
 
@@ -66,10 +67,6 @@ enum MetaBridge {
                 AppEvents.shared.logEvent(.completedRegistration)
             case "purchase_started":
                 AppEvents.shared.logEvent(.initiatedCheckout, parameters: [.contentID: product])
-            case "purchase_succeeded":
-                // The yearly plans start with a free trial; the monthly one is paid at once.
-                let isMonthly = product.lowercased().contains("monthly")
-                AppEvents.shared.logEvent(isMonthly ? .subscribe : .startTrial, parameters: [.contentID: product])
             default:
                 break
             }
