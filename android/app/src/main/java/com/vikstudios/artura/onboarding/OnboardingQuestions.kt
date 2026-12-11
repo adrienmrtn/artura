@@ -341,6 +341,30 @@ fun MuseumScreen(onNext: () -> Unit) {
     )
 }
 
+// MARK: How you found the app
+
+@Composable
+fun HeardFromScreen(onNext: () -> Unit) {
+    val user = LocalUser.current
+    // Brand names are shown as they are; the stored value (English) goes to the statistics,
+    // to tell apart the people who came from an ad, from a friend or from the store.
+    ChoiceScreen(
+        title = L("How did you hear about Artura?"),
+        options = listOf(
+            ChoiceOption("TikTok"),
+            ChoiceOption("Instagram"),
+            ChoiceOption("Facebook"),
+            ChoiceOption("YouTube"),
+            ChoiceOption("Google Play"),
+            ChoiceOption("A friend or family", L("A friend or family")),
+            ChoiceOption("Other", L("Somewhere else")),
+        ),
+        selection = user.profile.heardFrom,
+        onSelect = { v -> user.update { it.copy(heardFrom = v) } },
+        onNext = onNext,
+    )
+}
+
 // MARK: Time spent on your phone
 
 @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)

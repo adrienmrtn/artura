@@ -266,6 +266,7 @@ extension UserStore.Profile {
         m.firstName = firstName ?? other.firstName
         m.unknownArt = unknownArt ?? other.unknownArt
         m.museumHabit = museumHabit ?? other.museumHabit
+        m.heardFrom = heardFrom ?? other.heardFrom
         m.appleUserId = appleUserId ?? other.appleUserId
         m.googleUserId = googleUserId ?? other.googleUserId
         var days = other.lessonDays ?? [:]

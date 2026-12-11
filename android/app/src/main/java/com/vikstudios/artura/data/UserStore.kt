@@ -60,6 +60,8 @@ data class Profile(
     /** Answers to the onboarding questions (optional: missing from older profiles). */
     val unknownArt: String? = null,
     val museumHabit: String? = null,
+    /** Where the person heard about the app ("TikTok", "A friend or family"…). */
+    val heardFrom: String? = null,
     /** Motivations chosen in the onboarding (several possible). */
     val goals: List<String>? = null,
     /** Artworks bookmarked from the feed ("save for later"), separate from favorites. */
@@ -102,6 +104,7 @@ data class Profile(
             firstName = firstName ?: other.firstName,
             unknownArt = unknownArt ?: other.unknownArt,
             museumHabit = museumHabit ?: other.museumHabit,
+            heardFrom = heardFrom ?: other.heardFrom,
             appleUserId = appleUserId ?: other.appleUserId,
             googleUserId = googleUserId ?: other.googleUserId,
             reviewDay = later(reviewDay, other.reviewDay),
@@ -142,6 +145,7 @@ data class Profile(
             level?.let { put("level", it) }
             unknownArt?.let { put("unknown_art", it) }
             museumHabit?.let { put("museum_habit", it) }
+            heardFrom?.let { put("heard_from", it) }
             firstCourse?.let { put("first_course", it) }
         }
 }

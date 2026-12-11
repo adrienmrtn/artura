@@ -115,6 +115,7 @@ jobs:
           shoot 12_recognize recognize 5 -noSplash YES
           shoot 13_knowledge knowledge 5 -noSplash YES
           shoot 14_museum museum 5 -noSplash YES
+          shoot 14b_heardFrom heardFrom 5 -noSplash YES
           shoot 15_testIntro testIntro 9 -noSplash YES
           shoot 16_flashTest flashTest 5 -noSplash YES
           shoot 17_flashResult flashResult 7 -noSplash YES

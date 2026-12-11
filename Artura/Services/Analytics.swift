@@ -189,6 +189,7 @@ extension UserStore.Profile {
         if let level { out["level"] = level }
         if let unknownArt { out["unknown_art"] = unknownArt }
         if let museumHabit { out["museum_habit"] = museumHabit }
+        if let heardFrom { out["heard_from"] = heardFrom }
         if let firstCourse { out["first_course"] = firstCourse }
         return out
     }

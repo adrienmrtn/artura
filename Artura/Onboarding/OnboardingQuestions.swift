@@ -308,6 +308,29 @@ struct MuseumScreen: View {
     }
 }
 
+// MARK: How you found the app
+
+struct HeardFromScreen: View {
+    @EnvironmentObject private var user: UserStore
+    let onNext: () -> Void
+
+    // Brand names are shown as they are; the stored value (English) goes to the statistics,
+    // to tell apart the people who came from an ad, from a friend or from the store.
+    var body: some View {
+        ChoiceScreen(title: L("How did you hear about Artura?"),
+                     options: [
+                        ChoiceOption(title: "TikTok"),
+                        ChoiceOption(title: "Instagram"),
+                        ChoiceOption(title: "Facebook"),
+                        ChoiceOption(title: "YouTube"),
+                        ChoiceOption(title: "App Store"),
+                        ChoiceOption(title: "A friend or family", label: L("A friend or family")),
+                        ChoiceOption(title: "Other", label: L("Somewhere else"))
+                     ],
+                     selection: $user.profile.heardFrom, onNext: onNext)
+    }
+}
+
 // MARK: Time spent on your phone
 
 struct PhoneTimeScreen: View {

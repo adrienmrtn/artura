@@ -56,7 +56,7 @@ import kotlinx.coroutines.launch
 @Suppress("EnumEntryName")
 enum class OnbStep {
     welcome, language, hello, daily, pocketMuseum, photo, quotes,
-    questionsIntro, nameStep, gender, motivation, arts, recognize, knowledge, museum,
+    questionsIntro, nameStep, gender, motivation, arts, recognize, knowledge, museum, heardFrom,
     testIntro, flashTest, flashResult,
     study, learnToLook, abilities, chooseCourse, lesson, afterLesson,
     phoneTime, phoneResult, attention, projection, graph,
@@ -236,6 +236,7 @@ private fun Screen(
         OnbStep.recognize -> RecognizeScreen(next)
         OnbStep.knowledge -> KnowledgeScreen(next)
         OnbStep.museum -> MuseumScreen(next)
+        OnbStep.heardFrom -> HeardFromScreen(next)
         OnbStep.testIntro -> TestIntroScreen(next)
         OnbStep.flashTest -> FlashTestScreen(next)
         OnbStep.flashResult -> FlashResultScreen(next)

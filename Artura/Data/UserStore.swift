@@ -33,6 +33,8 @@ final class UserStore: ObservableObject {
         /// Réponses aux questions de l'onboarding (optionnelles : absentes des anciens profils).
         var unknownArt: String?
         var museumHabit: String?
+        /// Where the person heard about the app ("TikTok", "A friend or family"…).
+        var heardFrom: String?
         /// Motivations choisies à l'onboarding (plusieurs possibles).
         var goals: [String]?
         /// Artworks bookmarked from the feed ("save for later"), separate from favorites.

@@ -4,7 +4,7 @@ enum OnbStep: Int, CaseIterable {
     // 1 · The promise
     case welcome, language, hello, daily, pocketMuseum, photo, quotes
     // 2 · Getting to know each other
-    case questionsIntro, name, gender, motivation, arts, recognize, knowledge, museum
+    case questionsIntro, name, gender, motivation, arts, recognize, knowledge, museum, heardFrom
     // 3 · The test
     case testIntro, flashTest, flashResult
     // 4 · The demo
@@ -184,6 +184,7 @@ struct OnboardingFlow: View {
         case .recognize: RecognizeScreen(onNext: next)
         case .knowledge: KnowledgeScreen(onNext: next)
         case .museum: MuseumScreen(onNext: next)
+        case .heardFrom: HeardFromScreen(onNext: next)
         case .testIntro: TestIntroScreen(onNext: next)
         case .flashTest: FlashTestScreen(onNext: next)
         case .flashResult: FlashResultScreen(onNext: next)
