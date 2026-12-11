@@ -9,9 +9,9 @@ import RevenueCat
 /// Does nothing until the app's identifiers at Meta are filled in below.
 enum MetaBridge {
     /// "App ID" of the Artura app at Meta (developers.facebook.com). Empty: Meta is off.
-    private static let appID = ""
+    private static let appID = "1144049328473361"
     /// "Client token" of the same app (Settings > Advanced > Security). Public, safe to ship.
-    private static let clientToken = ""
+    private static let clientToken = "e555156f783e45e8febcf52e5a6bb98a"
 
     static var isEnabled: Bool { !appID.isEmpty && !clientToken.isEmpty && !isDebugRun }
 
