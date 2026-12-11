@@ -125,6 +125,8 @@ struct OnboardingFlow: View {
             "answers": user.profile.onboardingAnswers
         ])
         withAnimation(.glide) { step = target }
+        // Apple's tracking dialog, while the program is being prepared (only once Meta is set up).
+        if target == .loading { MetaBridge.requestTracking() }
         // A small tap when the new screen settles.
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { Haptics.soft() }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { moving = false }

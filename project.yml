@@ -10,6 +10,9 @@ packages:
   RevenueCat:
     url: https://github.com/RevenueCat/purchases-ios-spm.git
     from: 5.72.0
+  Facebook:
+    url: https://github.com/facebook/facebook-ios-sdk.git
+    from: 17.4.0
 targets:
   Artura:
     type: application
@@ -27,6 +30,8 @@ targets:
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Config/Artura-Info.plist
+        INFOPLIST_KEY_NSUserTrackingUsageDescription: "This lets us measure which ads bring people to Artura. Your lessons and answers are never shared."
         INFOPLIST_KEY_CFBundleDisplayName: Artura
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
@@ -40,6 +45,8 @@ targets:
       - target: ArturaWidget
       - package: RevenueCat
         product: RevenueCat
+      - package: Facebook
+        product: FacebookCore
   ArturaWidget:
     type: app-extension
     platform: iOS

@@ -64,6 +64,7 @@ enum Analytics {
         let date = Date()
         let language = AppLanguage.code
         worker.async { enqueue(name, properties, date: date, language: language) }
+        MetaBridge.forward(name, properties)
     }
 
     private static func enqueue(_ name: String, _ properties: Properties, date: Date, language: String) {

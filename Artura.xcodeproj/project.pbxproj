@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		BB0000000000000000000010 /* ArturaWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000001 /* ArturaWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		CC0000000000000000000003 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = CC0000000000000000000002 /* RevenueCat */; };
+		CC0000000000000000000006 /* FacebookCore in Frameworks */ = {isa = PBXBuildFile; productRef = CC0000000000000000000005 /* FacebookCore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -127,6 +128,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CC0000000000000000000003 /* RevenueCat in Frameworks */,
+				CC0000000000000000000006 /* FacebookCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -181,6 +183,7 @@
 			name = Artura;
 			packageProductDependencies = (
 				CC0000000000000000000002 /* RevenueCat */,
+				CC0000000000000000000005 /* FacebookCore */,
 			);
 			productName = Artura;
 			productReference = AA0000000000000000000001 /* Artura.app */;
@@ -266,6 +269,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				CC0000000000000000000001 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+				CC0000000000000000000004 /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = AA0000000000000000000005 /* Products */;
@@ -381,7 +385,9 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Artura-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Artura;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This lets us measure which ads bring people to Artura. Your lessons and answers are never shared.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -411,7 +417,9 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Artura-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Artura;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This lets us measure which ads bring people to Artura. Your lessons and answers are never shared.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -521,6 +529,14 @@
 				minimumVersion = 5.72.0;
 			};
 		};
+		CC0000000000000000000004 /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/facebook-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 17.4.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -528,6 +544,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = CC0000000000000000000001 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
 			productName = RevenueCat;
+		};
+		CC0000000000000000000005 /* FacebookCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC0000000000000000000004 /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */;
+			productName = FacebookCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

@@ -61,6 +61,7 @@ final class ProStore: ObservableObject {
 
     init() {
         RevenueCatBridge.configure()
+        MetaBridge.configure()
         updatesTask = Task { [weak self] in
             for await update in Transaction.updates {
                 if case .verified(let transaction) = update {
