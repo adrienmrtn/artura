@@ -43,7 +43,9 @@ struct HomeFeedView: View {
     private static let sessionSeed = UInt64.random(in: 0...UInt64.max)
     @State private var course: Artwork?
     @State private var sheet: FeedSheet? = FeedSheet.debugInitial
-    @State private var showPaywall = false
+    @State private var showPaywall = AppDebug.string("paywall") == "plans"
+    /// Lesson paywall opened at launch, from the `-paywall quiz` / `-paywall lesson` debug argument (screenshots).
+    @State private var debugWall = ["quiz", "lesson"].contains(AppDebug.string("paywall") ?? "")
     /// The artwork the feed is resting on.
     @State private var current: String?
 
@@ -99,6 +101,19 @@ struct HomeFeedView: View {
         .fullScreenCover(item: $course) { CourseFlow(artwork: $0) }
         .fullScreenCover(isPresented: $showPaywall) {
             PaywallScreen(onClose: { showPaywall = false })
+        }
+        .fullScreenCover(isPresented: $debugWall) {
+            if let artwork = content.artwork("nuit") ?? content.artworks.first {
+                let quiz = AppDebug.string("paywall") == "quiz"
+                LessonPaywall(artwork: artwork,
+                              title: quiz ? L("The quiz is part of Artura Pro") : L("Continue this lesson"),
+                              subtitle: quiz
+                                  ? L("Test what you just read about %@, and remember it for good.", artwork.title)
+                                  : L("Read the rest of %@, and every other lesson, with Artura Pro.", artwork.title),
+                              closeTitle: quiz ? L("Not now") : L("Leave this lesson"),
+                              onClose: { debugWall = false },
+                              onUnlocked: { debugWall = false })
+            }
         }
         .sheet(item: $sheet) { item in
             switch item {

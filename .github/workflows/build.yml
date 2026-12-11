@@ -169,6 +169,9 @@ jobs:
           shootApp 70_profile 5 -appTab profile
           shootApp 74_profileSettings 5 -appTab profile -profileScroll bottom
           shootApp 73_widgetGuide 5 -appTab profile -profileSheet widget
+          shootApp 75_paywallPlans 6 -paywall plans
+          shootApp 76_paywallQuiz 6 -paywall quiz
+          shootApp 77_paywallLesson 6 -paywall lesson
           shootApp 71_reviewEmpty 5 -appTab review -demoEmpty YES
           shootApp 72_feedEmptyProfile 5 -demoEmpty YES
           # Quelques écrans denses sur un petit téléphone, pour vérifier que tout tient
