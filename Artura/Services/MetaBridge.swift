@@ -33,6 +33,7 @@ enum MetaBridge {
         Settings.shared.appID = appID
         Settings.shared.clientToken = clientToken
         Settings.shared.displayName = "Artura"
+        Settings.shared.isAutoLogAppEventsEnabled = false
         // Trials, subscriptions and renewals reach Meta from RevenueCat's servers (its Meta integration), so
         // "log in-app events automatically" is off in the app's settings at Meta, or they would count twice.
         // With that setting off, the install and each launch are declared here.
