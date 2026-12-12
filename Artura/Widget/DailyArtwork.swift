@@ -30,3 +30,16 @@ enum DailyCatalog {
         return artworks[day % artworks.count]
     }
 }
+
+/// What the app tells its widget: whether Artura Pro is active (the widget is part of it).
+/// Kept in the App Group shared by the app and the widget extension.
+enum ProShared {
+    static let group = "group.com.vikstudios.artura"
+    private static let key = "isPro"
+    private static var defaults: UserDefaults? { UserDefaults(suiteName: group) }
+
+    static var isPro: Bool {
+        get { defaults?.bool(forKey: key) ?? false }
+        set { defaults?.set(newValue, forKey: key) }
+    }
+}

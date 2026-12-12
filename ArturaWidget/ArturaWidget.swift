@@ -7,6 +7,8 @@ import SwiftUI
 struct DailyEntry: TimelineEntry {
     let date: Date
     let artwork: DailyArtwork?
+    /// The widget is part of Artura Pro: false shows the padlock instead of the artwork.
+    var unlocked: Bool = ProShared.isPro
 }
 
 struct DailyProvider: TimelineProvider {
@@ -45,10 +47,58 @@ struct DailyEntryView: View {
     }
 
     var body: some View {
-        DailyWidgetContent(artwork: entry.artwork, style: style)
-            .containerBackground(for: .widget) {
-                DailyWidgetBackground(artwork: entry.artwork, style: style)
+        if entry.unlocked {
+            DailyWidgetContent(artwork: entry.artwork, style: style)
+                .containerBackground(for: .widget) {
+                    DailyWidgetBackground(artwork: entry.artwork, style: style)
+                }
+        } else {
+            LockedWidgetContent(compact: family == .systemSmall || family == .accessoryRectangular,
+                                lockScreen: family == .accessoryRectangular)
+                .containerBackground(for: .widget) {
+                    if family == .accessoryRectangular { Color.clear } else { Color.white }
+                }
+        }
+    }
+}
+
+/// Shown to those without Artura Pro: a padlock, and where to unlock the widget.
+struct LockedWidgetContent: View {
+    let compact: Bool
+    let lockScreen: Bool
+    private let ink = Color(red: 0x2D / 255, green: 0x2C / 255, blue: 0x2B / 255)
+    private let muted = Color(red: 0x5C / 255, green: 0x57 / 255, blue: 0x53 / 255)
+    private let blue = Color(red: 0x00 / 255, green: 0x61 / 255, blue: 0xEF / 255)
+
+    var body: some View {
+        if lockScreen {
+            HStack(spacing: 6) {
+                Image(systemName: "lock.fill").font(.system(size: 13, weight: .bold))
+                Text(L("Unlock with Artura Pro")).font(.system(size: 13, weight: .semibold)).lineLimit(2)
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        } else {
+            VStack(spacing: 8) {
+                Image(systemName: "lock.fill")
+                    .font(.system(size: 16, weight: .bold))
+                    .foregroundStyle(.white)
+                    .frame(width: 40, height: 40)
+                    .background(Circle().fill(blue))
+                Text(L("Unlock with Artura Pro"))
+                    .font(.system(size: compact ? 13 : 16, weight: .bold))
+                    .foregroundStyle(ink)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+                if !compact {
+                    Text(L("Open Artura to unlock the artwork of the day."))
+                        .font(.system(size: 13))
+                        .foregroundStyle(muted)
+                        .lineLimit(2)
+                }
+            }
+            .multilineTextAlignment(.center)
+            .padding(14)
+        }
     }
 }
 

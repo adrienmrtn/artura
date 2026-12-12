@@ -96,6 +96,7 @@
 		BB0000000000000000000014 /* Exceptions for "ArturaWidget" folder in "ArturaWidget" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				ArturaWidget.entitlements,
 				Info.plist,
 			);
 			target = BB0000000000000000000006 /* ArturaWidget */;
@@ -445,6 +446,7 @@
 				CURRENT_PROJECT_VERSION = 27;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_ENTITLEMENTS = ArturaWidget/ArturaWidget.entitlements;
 				INFOPLIST_FILE = ArturaWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Artura;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -470,6 +472,7 @@
 				CURRENT_PROJECT_VERSION = 27;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_ENTITLEMENTS = ArturaWidget/ArturaWidget.entitlements;
 				INFOPLIST_FILE = ArturaWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Artura;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";

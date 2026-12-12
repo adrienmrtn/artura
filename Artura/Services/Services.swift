@@ -1,3 +1,4 @@
+import WidgetKit
 import Foundation
 import StoreKit
 import UserNotifications
@@ -99,6 +100,11 @@ final class ProStore: ObservableObject {
         }
         isPro = pro
         Analytics.isPro = pro
+        // The widget is part of Artura Pro: tell it, and redraw it when the status changes.
+        if ProShared.isPro != pro {
+            ProShared.isPro = pro
+            WidgetCenter.shared.reloadAllTimelines()
+        }
         // Subscriptions started before RevenueCat was added: sent to it once.
         if pro { await RevenueCatBridge.syncExistingPurchasesOnce() }
     }
