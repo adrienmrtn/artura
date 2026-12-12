@@ -52,3 +52,19 @@ object DailyCatalog {
         return table[english] ?: L(english)
     }
 }
+
+/**
+ * What the app tells its widget: whether Artura Pro is active (the widget is part of it).
+ * The widget runs in the app's process: plain preferences are enough (iOS needs an App Group).
+ */
+object ProShared {
+    private const val PREFS = "artura.widget"
+    private const val KEY = "isPro"
+
+    fun isPro(context: Context): Boolean =
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY, false)
+
+    fun setPro(context: Context, value: Boolean) {
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY, value).apply()
+    }
+}

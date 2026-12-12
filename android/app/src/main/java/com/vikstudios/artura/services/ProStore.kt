@@ -3,6 +3,7 @@ package com.vikstudios.artura.services
 import android.app.Activity
 import android.content.Context
 import android.util.Log
+import androidx.glance.appwidget.updateAll
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -20,6 +21,8 @@ import com.android.billingclient.api.acknowledgePurchase
 import com.android.billingclient.api.queryProductDetails
 import com.android.billingclient.api.queryPurchasesAsync
 import com.vikstudios.artura.core.L
+import com.vikstudios.artura.widget.DailyArtworkWidget
+import com.vikstudios.artura.widget.ProShared
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineExceptionHandler
@@ -170,6 +173,11 @@ class ProStore(private val context: Context) {
         }
         isPro = pro
         Analytics.isPro = pro
+        // The widget is part of Artura Pro: tell it, and redraw it when the status changes.
+        if (ProShared.isPro(context) != pro) {
+            ProShared.setPro(context, pro)
+            runCatching { DailyArtworkWidget().updateAll(context) }
+        }
         // Subscriptions started before RevenueCat was added: sent to it once.
         if (pro) RevenueCatBridge.syncExistingPurchasesOnce()
     }

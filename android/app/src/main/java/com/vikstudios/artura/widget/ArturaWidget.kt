@@ -33,9 +33,11 @@ import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.fillMaxWidth
 import androidx.glance.layout.height
 import androidx.glance.layout.padding
+import androidx.glance.layout.size
 import androidx.glance.layout.width
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
+import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
 import androidx.glance.unit.ColorProvider
 import com.vikstudios.artura.R
@@ -56,17 +58,21 @@ class DailyArtworkWidget : GlanceAppWidget() {
     override val sizeMode = SizeMode.Responsive(setOf(SMALL, MEDIUM, LARGE))
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
+        // The widget is part of Artura Pro: without it, a padlock instead of the artwork.
+        val unlocked = ProShared.isPro(context)
         val artwork = DailyCatalog.artwork(context)
-        val picture = artwork?.let { loadPicture(context, it.image) }
+        val picture = if (unlocked) artwork?.let { loadPicture(context, it.image) } else null
         val texts = WidgetTexts(
             label = DailyCatalog.text(context, "ARTWORK OF THE DAY"),
             empty = DailyCatalog.text(context, "Open Artura to see today's artwork"),
+            locked = DailyCatalog.text(context, "Unlock with Artura Pro"),
+            lockedDetail = DailyCatalog.text(context, "Open Artura to unlock the artwork of the day."),
         )
-        provideContent { WidgetContent(artwork, picture, texts) }
+        provideContent { WidgetContent(artwork, picture, texts, unlocked) }
     }
 }
 
-private data class WidgetTexts(val label: String, val empty: String)
+private data class WidgetTexts(val label: String, val empty: String, val locked: String, val lockedDetail: String)
 
 // The home-screen widget keeps the light colors (Palette follows the app's appearance).
 private val ink = ColorProvider(hexColor(0x2D2C2B))
@@ -75,7 +81,7 @@ private val blue = ColorProvider(hexColor(0x0061EF))
 private val white = ColorProvider(Color.White)
 
 @Composable
-private fun WidgetContent(artwork: DailyArtwork?, picture: Bitmap?, texts: WidgetTexts) {
+private fun WidgetContent(artwork: DailyArtwork?, picture: Bitmap?, texts: WidgetTexts, unlocked: Boolean) {
     val size = LocalSize.current
     val style = when {
         size.width < 200.dp -> DailyWidgetStyle.Small
@@ -84,6 +90,22 @@ private fun WidgetContent(artwork: DailyArtwork?, picture: Bitmap?, texts: Widge
     }
     val root = GlanceModifier.fillMaxSize().cornerRadius(24.dp).background(Color.White)
         .clickable(actionStartActivity<MainActivity>())
+
+    // Shown to those without Artura Pro: a padlock, and where to unlock the widget.
+    if (!unlocked) {
+        val compact = style == DailyWidgetStyle.Small
+        Column(root.padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalAlignment = Alignment.CenterHorizontally) {
+            Image(ImageProvider(R.drawable.widget_lock), null, GlanceModifier.size(40.dp))
+            Spacer(GlanceModifier.height(8.dp))
+            Text(texts.locked, maxLines = 2,
+                style = TextStyle(color = ink, fontSize = if (compact) 13.sp else 16.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center))
+            if (!compact) {
+                Spacer(GlanceModifier.height(8.dp))
+                Text(texts.lockedDetail, maxLines = 2, style = TextStyle(color = muted, fontSize = 13.sp, textAlign = TextAlign.Center))
+            }
+        }
+        return
+    }
 
     if (artwork == null) {
         Box(root.padding(14.dp), contentAlignment = Alignment.Center) {
