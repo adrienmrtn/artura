@@ -69,8 +69,8 @@ struct ReviewView: View {
         }
         .scrollIndicators(.hidden)
         .ignoresSafeArea(edges: .top)
-        .proLocked(title: L("Reviews are part of Artura Pro"),
-                   message: L("To unlock reviews, activate Artura Pro. You can try it free for 3 days!"))
+        .proLocked(title: L("Memory training is part of Artura Pro"),
+                   message: L("To unlock memory training, activate Artura Pro. You can try it free for 3 days!"))
         .fullScreenCover(item: $deck) { ReviewSessionView(deck: $0) }
         .fullScreenCover(item: $course) { CourseFlow(artwork: $0) }
         .sheet(item: $library) { tab in

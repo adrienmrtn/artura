@@ -1066,7 +1066,7 @@ struct PaywallScreen: View {
     private let benefits = [
         L("Every lesson, as many as you like each day"),
         L("The quiz at the end of each lesson"),
-        L("All games and reviews"),
+        L("All games and memory training"),
         L("The artwork of the day widget")
     ]
 

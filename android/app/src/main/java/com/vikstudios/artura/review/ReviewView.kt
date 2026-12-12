@@ -78,8 +78,8 @@ import com.vikstudios.artura.main.CourseFlow
 @Composable
 fun ReviewView() {
     ProLocked(
-        title = L("Reviews are part of Artura Pro"),
-        message = L("To unlock reviews, activate Artura Pro. You can try it free for 3 days!"),
+        title = L("Memory training is part of Artura Pro"),
+        message = L("To unlock memory training, activate Artura Pro. You can try it free for 3 days!"),
     ) { ReviewContent() }
 }
 
