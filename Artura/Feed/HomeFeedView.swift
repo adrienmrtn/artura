@@ -106,11 +106,12 @@ struct HomeFeedView: View {
             if let artwork = content.artwork("nuit") ?? content.artworks.first {
                 let quiz = AppDebug.string("paywall") == "quiz"
                 LessonPaywall(artwork: artwork,
-                              title: quiz ? L("The quiz is part of Artura Pro") : L("Continue this lesson"),
+                              title: quiz ? L("The quiz is part of Artura Pro") : L("You've already read today's lesson"),
                               subtitle: quiz
                                   ? L("Test what you just read about %@, and remember it for good.", artwork.title)
-                                  : L("Read the rest of %@, and every other lesson, with Artura Pro.", artwork.title),
+                                  : L("Unlock Artura Pro to go on with %@, or come back tomorrow.", artwork.title),
                               closeTitle: quiz ? L("Not now") : L("Leave this lesson"),
+                              showsNextLessonTimer: !quiz,
                               onClose: { debugWall = false },
                               onUnlocked: { debugWall = false })
             }

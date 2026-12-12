@@ -7,7 +7,6 @@ struct ProfileView: View {
     @AppStorage(Appearance.key) private var appearance: Appearance = .light
     @State private var course: Artwork?
     @State private var showPaywall = false
-    @State private var confirmReset = false
 
     private var levelLabel: String {
         let done = user.profile.completedLessons.count
@@ -109,16 +108,6 @@ struct ProfileView: View {
         .fullScreenCover(isPresented: $showPaywall) {
             PaywallScreen(onClose: { showPaywall = false })
         }
-        .confirmationDialog(L("Start over from the beginning?"), isPresented: $confirmReset, titleVisibility: .visible) {
-            Button(L("Erase everything"), role: .destructive) {
-                Haptics.warning()
-                Reminder.cancelDaily()
-                user.resetAll()
-            }
-            Button(L("Cancel"), role: .cancel) {}
-        } message: {
-            Text(L("Your streak, collection, and answers will be erased from this device."))
-        }
     }
 
     /// `text` defaults to dark ink in both appearances (yellow and pink fills don't change).
@@ -219,18 +208,6 @@ struct ProfileView: View {
                     Spacer()
                     Text(pro.isPro ? L("Active") : L("Try 3 days free")).font(.aSmall)
                         .foregroundStyle(pro.isPro ? Palette.green : Palette.blueText)
-                }
-                .frame(minHeight: 56)
-            }
-            .buttonStyle(.pressable)
-            Divider()
-            Button {
-                confirmReset = true
-            } label: {
-                HStack {
-                    Text(L("Redo the intro")).font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
-                    Spacer()
-                    Image(systemName: "arrow.counterclockwise").foregroundStyle(Palette.muted)
                 }
                 .frame(minHeight: 56)
             }

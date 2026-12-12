@@ -249,3 +249,68 @@ extension View {
         modifier(AppearUp(delay: delay))
     }
 }
+
+// MARK: - Artura Pro lock
+
+/// Blurs a screen reserved for Artura Pro and puts a padlock card over it, with the way to the paywall.
+/// Does nothing for subscribers.
+private struct ProLock: ViewModifier {
+    @EnvironmentObject private var pro: ProStore
+    let title: String
+    let message: String
+    @State private var showPaywall = false
+
+    func body(content: Content) -> some View {
+        if pro.isPro {
+            content
+        } else {
+            content
+                .blur(radius: 9)
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
+                .overlay {
+                    VStack(spacing: 12) {
+                        Image(systemName: "lock.fill")
+                            .font(.system(size: 22, weight: .bold))
+                            .foregroundStyle(.white)
+                            .frame(width: 60, height: 60)
+                            .background(Circle().fill(Palette.blue))
+                        Text(title)
+                            .font(.figtree(22, .bold))
+                            .foregroundStyle(Palette.ink)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(message)
+                            .font(.figtree(15))
+                            .foregroundStyle(Palette.muted)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(L("You also unlock every lesson, the quizzes and the artwork of the day widget."))
+                            .font(.figtree(14))
+                            .foregroundStyle(Palette.muted)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Button(L("Try 3 days free")) {
+                            Haptics.tap()
+                            showPaywall = true
+                        }
+                        .buttonStyle(.primary)
+                        .padding(.top, 4)
+                    }
+                    .multilineTextAlignment(.center)
+                    .padding(22)
+                    .background(RoundedRectangle(cornerRadius: 24).fill(Palette.bg))
+                    .shadow(color: .black.opacity(0.12), radius: 24, y: 8)
+                    .padding(.horizontal, 28)
+                }
+                .onAppear { Analytics.track("pro_lock_viewed", ["title": title]) }
+                .fullScreenCover(isPresented: $showPaywall) {
+                    PaywallScreen(onClose: { showPaywall = false })
+                }
+        }
+    }
+}
+
+extension View {
+    /// Reserves this screen for Artura Pro: blurred, with a padlock card, for everyone else.
+    func proLocked(title: String, message: String) -> some View {
+        modifier(ProLock(title: title, message: message))
+    }
+}

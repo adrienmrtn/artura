@@ -762,8 +762,9 @@ struct TrialScreen: View {
                                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { onFinish() }
                                })
                 .presentationDetents([.large])
-                .presentationDragIndicator(.visible)
                 .presentationCornerRadius(34)
+                // No swiping the offer away: the only way out is "No thanks".
+                .interactiveDismissDisabled()
             }
         }
     }
@@ -856,6 +857,9 @@ struct ExitOfferSheet: View {
 
     @State private var filled = 0
     @State private var stamped = false
+    /// "No thanks" appears after a few seconds.
+    @State private var canDecline = false
+    private let declineDelay: Double = 3
 
     private var extraDays: Int { max(0, offer.trialDays - baseDays) }
 
@@ -914,6 +918,8 @@ struct ExitOfferSheet: View {
                 .foregroundStyle(Palette.muted)
                 .underline()
                 .frame(height: 44)
+                .opacity(canDecline ? 1 : 0)
+                .disabled(!canDecline)
 
                 Text(L("%@ today, then %@ per year after %@ days.", offer.zeroPrice, offer.yearlyPrice, "\(offer.trialDays)"))
                     .font(.aCaption)
@@ -926,6 +932,10 @@ struct ExitOfferSheet: View {
         .padding(.bottom, 12)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Palette.bg.ignoresSafeArea())
+        .task {
+            try? await Task.sleep(nanoseconds: UInt64(declineDelay * 1_000_000_000))
+            withAnimation(.easeInOut(duration: 0.6)) { canDecline = true }
+        }
         .onAppear {
             Haptics.soft()
             // The days fill in one by one: first the trial, then the free days.
@@ -1054,10 +1064,10 @@ struct PaywallScreen: View {
     @State private var yearlySelected = true
 
     private let benefits = [
-        L("All games, no daily limit"),
-        L("All paths and their lessons"),
-        L("Stories in audio"),
-        L("No ads")
+        L("Every lesson, as many as you like each day"),
+        L("The quiz at the end of each lesson"),
+        L("All games and reviews"),
+        L("The artwork of the day widget")
     ]
 
     private var selectedProduct: Product? { yearlySelected ? pro.yearly : pro.monthly }

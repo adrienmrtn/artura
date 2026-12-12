@@ -6,6 +6,8 @@ struct SupportSection: View {
     @Environment(\.requestReview) private var requestReview
     @Environment(\.openURL) private var openURL
     @EnvironmentObject private var user: UserStore
+    @EnvironmentObject private var pro: ProStore
+    @State private var showPaywall = false
     @State private var showLibrary = false
     @State private var showSignIn = false
     @State private var showAccountMenu = false
@@ -55,9 +57,11 @@ struct SupportSection: View {
                 Divider()
                 Button {
                     Haptics.tap()
-                    showWidget = true
+                    // The widget is part of Artura Pro.
+                    if pro.isPro { showWidget = true } else { showPaywall = true }
                 } label: {
-                    row("square.grid.2x2.fill", L("Widget"), detail: L("The artwork of the day on your Home Screen"))
+                    row("square.grid.2x2.fill", L("Widget"), detail: L("The artwork of the day on your Home Screen"),
+                        trailing: pro.isPro ? "chevron.right" : "lock.fill")
                 }
                 .buttonStyle(.pressable)
                 Divider()
@@ -121,9 +125,30 @@ struct SupportSection: View {
                     }
                     .buttonStyle(.pressable)
                 }
+                Divider()
+                Button {
+                    Haptics.tap()
+                    Analytics.track("ambassador_opened")
+                    openURL(AppLinks.ambassador)
+                } label: {
+                    row("megaphone.fill", L("Become an ambassador"), detail: L("Help us spread the word"), trailing: "arrow.up.right")
+                }
+                .buttonStyle(.pressable)
+                Divider()
+                Button {
+                    Haptics.tap()
+                    Analytics.track("other_apps_opened")
+                    openURL(AppLinks.otherApps)
+                } label: {
+                    row("sparkles", L("Discover our other apps"), detail: L("Made by the same team"), trailing: "arrow.up.right")
+                }
+                .buttonStyle(.pressable)
             }
             .padding(.horizontal, 16)
             .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
+        }
+        .fullScreenCover(isPresented: $showPaywall) {
+            PaywallScreen(onClose: { showPaywall = false })
         }
         .sheet(isPresented: $showWidget) {
             WidgetGuideView()

@@ -6,6 +6,10 @@ enum AppLinks {
     static let appStore: URL? = nil
     /// Address that receives suggestions. Empty: the "Suggest an idea" row is hidden.
     static let supportEmail = "support@vikstudios.com"
+    /// The studio's other apps.
+    static let otherApps = URL(string: "https://taap.it/vikstudios")!
+    /// Ambassador programme.
+    static let ambassador = URL(string: "https://join.vikstudios.com")!
 }
 
 extension Artwork {

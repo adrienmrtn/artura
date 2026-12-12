@@ -259,10 +259,11 @@ private struct CourseContent: View {
             case .lesson:
                 // No way to go on reading without subscribing: the only way out leaves the lesson.
                 LessonPaywall(artwork: artwork,
-                              title: L("Continue this lesson"),
-                              subtitle: L("Read the rest of %@, and every other lesson, with Artura Pro.", artwork.title),
+                              title: L("You've already read today's lesson"),
+                              subtitle: L("Unlock Artura Pro to go on with %@, or come back tomorrow.", artwork.title),
                               closeTitle: L("Leave this lesson"),
                               closeDelay: 3,
+                              showsNextLessonTimer: true,
                               onClose: {
                                   wall = nil
                                   dismiss()

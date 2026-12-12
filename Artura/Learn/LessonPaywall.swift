@@ -12,6 +12,8 @@ struct LessonPaywall: View {
     let closeTitle: String
     /// Seconds before the way out appears.
     var closeDelay: Double = 0
+    /// Shows, under the subtitle, the time left before tomorrow's free lesson.
+    var showsNextLessonTimer = false
     let onClose: () -> Void
     /// Called once the subscription is active.
     let onUnlocked: () -> Void
@@ -21,8 +23,17 @@ struct LessonPaywall: View {
     private let benefits = [
         L("Every lesson, as many as you like each day"),
         L("The quiz at the end of each lesson"),
-        L("All games, no daily limit")
+        L("All games and reviews"),
+        L("The artwork of the day widget")
     ]
+
+    /// Time left until midnight, when the next free lesson opens: "07:42:15".
+    private func timeLeft(at now: Date) -> String {
+        let calendar = Calendar.current
+        let midnight = calendar.date(byAdding: .day, value: 1, to: calendar.startOfDay(for: now)) ?? now
+        let seconds = max(0, Int(midnight.timeIntervalSince(now)))
+        return String(format: "%02d:%02d:%02d", seconds / 3600, seconds / 60 % 60, seconds % 60)
+    }
 
     private var priceLine: String? {
         guard let yearly = pro.yearly else { return nil }
@@ -36,7 +47,7 @@ struct LessonPaywall: View {
         VStack(spacing: 0) {
             // The painting of the lesson, under the arc
             ArtImage(name: artwork.image, anchor: artwork.focusPoint)
-                .frame(height: 300)
+                .frame(height: showsNextLessonTimer ? 250 : 300)
                 .clipShape(ArcHeaderShape())
                 .overlay(alignment: .bottom) {
                     Image(systemName: "lock.fill")
@@ -58,6 +69,21 @@ struct LessonPaywall: View {
                     .font(.aBody)
                     .foregroundStyle(Palette.muted)
                     .fixedSize(horizontal: false, vertical: true)
+                if showsNextLessonTimer {
+                    TimelineView(.periodic(from: .now, by: 1)) { context in
+                        HStack(spacing: 6) {
+                            Image(systemName: "clock.fill").font(.system(size: 13, weight: .semibold))
+                            Text(L("Next free lesson in %@", timeLeft(at: context.date)))
+                                .font(.figtree(15, .semibold))
+                                .monospacedDigit()
+                        }
+                        .foregroundStyle(Palette.blueText)
+                        .padding(.horizontal, 14)
+                        .frame(height: 34)
+                        .background(Capsule().fill(Palette.mist))
+                    }
+                    .padding(.top, 4)
+                }
             }
             .multilineTextAlignment(.center)
             .padding(.horizontal, 24)
@@ -65,6 +91,8 @@ struct LessonPaywall: View {
             .appearUp(0.05)
 
             VStack(alignment: .leading, spacing: 10) {
+                Text(L("With Artura Pro, you also unlock:"))
+                    .font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
                 ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
                     HStack(spacing: 10) {
                         Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
@@ -77,9 +105,9 @@ struct LessonPaywall: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
             .padding(.horizontal, 24)
-            .padding(.top, 20)
+            .padding(.top, 16)
 
-            Spacer(minLength: 12)
+            Spacer(minLength: 8)
 
             VStack(spacing: 2) {
                 if let error = pro.lastError {
