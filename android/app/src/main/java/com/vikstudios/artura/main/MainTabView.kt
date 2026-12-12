@@ -90,7 +90,7 @@ enum class AppTab {
         get() = when (this) {
             Today -> L("Today")
             Explore -> L("Explore")
-            Review -> L("Review")
+            Review -> L("Training")
             Games -> L("Games")
             Profile -> L("Profile")
         }

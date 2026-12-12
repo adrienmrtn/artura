@@ -40,7 +40,7 @@ struct ReviewView: View {
             VStack(alignment: .leading, spacing: 14) {
                 SkyHeader {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(L("Review")).font(.figtree(28, .semibold))
+                        Text(L("Training")).font(.figtree(28, .semibold))
                         Text(L("Remember what you've seen")).font(.figtree(15))
                     }
                     .foregroundStyle(.white)
@@ -69,8 +69,8 @@ struct ReviewView: View {
         }
         .scrollIndicators(.hidden)
         .ignoresSafeArea(edges: .top)
-        .proLocked(title: L("Memory training is part of Artura Pro"),
-                   message: L("To unlock memory training, activate Artura Pro. You can try it free for 3 days!"))
+        .proLocked(title: L("Training is part of Artura Pro"),
+                   message: L("To unlock training, activate Artura Pro. You can try it free for 3 days!"))
         .fullScreenCover(item: $deck) { ReviewSessionView(deck: $0) }
         .fullScreenCover(item: $course) { CourseFlow(artwork: $0) }
         .sheet(item: $library) { tab in

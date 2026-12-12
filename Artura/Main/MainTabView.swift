@@ -19,7 +19,7 @@ enum AppTab: Int, CaseIterable {
         switch self {
         case .today: return L("Today")
         case .explore: return L("Explore")
-        case .review: return L("Review")
+        case .review: return L("Training")
         case .games: return L("Games")
         case .profile: return L("Profile")
         }

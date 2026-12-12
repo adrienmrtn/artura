@@ -78,8 +78,8 @@ import com.vikstudios.artura.main.CourseFlow
 @Composable
 fun ReviewView() {
     ProLocked(
-        title = L("Memory training is part of Artura Pro"),
-        message = L("To unlock memory training, activate Artura Pro. You can try it free for 3 days!"),
+        title = L("Training is part of Artura Pro"),
+        message = L("To unlock training, activate Artura Pro. You can try it free for 3 days!"),
     ) { ReviewContent() }
 }
 
@@ -114,7 +114,7 @@ private fun ReviewContent() {
     Column(Modifier.fillMaxSize().background(Palette.bg).verticalScroll(rememberScrollState())) {
         SkyHeader {
             Column(Modifier.padding(start = 24.dp, top = 64.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(L("Review"), style = figtree(28, FontWeight.SemiBold), color = Color.White)
+                Text(L("Training"), style = figtree(28, FontWeight.SemiBold), color = Color.White)
                 Text(L("Remember what you've seen"), style = figtree(15), color = Color.White)
             }
         }
