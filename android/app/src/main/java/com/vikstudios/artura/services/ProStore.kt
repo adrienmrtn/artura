@@ -65,7 +65,7 @@ class ProStore(private val context: Context) {
     var products by mutableStateOf<List<Product>>(emptyList())
         private set
     var isPro by mutableStateOf(false)
-        private set
+        internal set // internal: the capture tests open Pro screens as a subscriber
     var isPurchasing by mutableStateOf(false)
         private set
     var lastError by mutableStateOf<String?>(null)
