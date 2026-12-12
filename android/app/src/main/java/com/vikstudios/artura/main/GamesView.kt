@@ -44,6 +44,7 @@ import com.vikstudios.artura.core.ArtImage
 import com.vikstudios.artura.core.L
 import com.vikstudios.artura.core.Palette
 import com.vikstudios.artura.core.PillButton
+import com.vikstudios.artura.core.ProLocked
 import com.vikstudios.artura.core.ProgressTrack
 import com.vikstudios.artura.core.TagPill
 import com.vikstudios.artura.core.appearUp
@@ -57,6 +58,14 @@ import com.vikstudios.artura.games.GameKind
 
 @Composable
 fun GamesView() {
+    ProLocked(
+        title = L("Games are part of Artura Pro"),
+        message = L("To unlock the games, activate Artura Pro. You can try it free for 3 days!"),
+    ) { GamesContent() }
+}
+
+@Composable
+private fun GamesContent() {
     val user = LocalUser.current
     var game by remember { mutableStateOf<GameKind?>(null) }
     /** The daily challenge rotates through the four games. */

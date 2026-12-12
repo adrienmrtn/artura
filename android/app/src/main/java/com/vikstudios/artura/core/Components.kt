@@ -1,6 +1,7 @@
 package com.vikstudios.artura.core
 
 import android.annotation.SuppressLint
+import android.os.Build
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateDpAsState
@@ -39,6 +40,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.LocalFireDepartment
+import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -52,15 +54,19 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.composed
+import androidx.compose.ui.draw.blur
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
@@ -69,6 +75,10 @@ import coil.compose.AsyncImage
 import coil.imageLoader
 import coil.memory.MemoryCache
 import coil.request.ImageRequest
+import com.vikstudios.artura.app.FullScreenCover
+import com.vikstudios.artura.app.LocalPro
+import com.vikstudios.artura.onboarding.PaywallScreen
+import com.vikstudios.artura.services.Analytics
 import kotlinx.coroutines.delay
 
 // MARK: - Press feedback
@@ -350,4 +360,48 @@ fun Modifier.appearUp(delay: Double = 0.0): Modifier = composed {
     }
     val a by animateFloatAsState(if (shown) 1f else 0f, tween(200), label = "appear")
     Modifier.graphicsLayer { alpha = a; translationY = (1 - a) * 6.dp.toPx() }
+}
+
+// MARK: - Artura Pro lock
+
+/**
+ * Blurs a screen reserved for Artura Pro and puts a padlock card over it, with the way to the paywall
+ * (iOS `.proLocked`). Does nothing for subscribers.
+ */
+@Composable
+fun ProLocked(title: String, message: String, content: @Composable () -> Unit) {
+    val locked = !LocalPro.current.isPro
+    var showPaywall by remember { mutableStateOf(false) }
+
+    Box(Modifier.fillMaxSize()) {
+        Box(if (locked) Modifier.fillMaxSize().blur(9.dp).clearAndSetSemantics {} else Modifier.fillMaxSize()) { content() }
+        if (locked) {
+            LaunchedEffect(Unit) { Analytics.track("pro_lock_viewed", mapOf("title" to title)) }
+            // Touches never reach the screen below. Before Android 12 there is no blur: a veil hides the screen instead.
+            Box(
+                Modifier.matchParentSize()
+                    .background(if (Build.VERSION.SDK_INT >= 31) Color.Transparent else Palette.bg.copy(alpha = 0.92f))
+                    .pointerInput(Unit) {}
+            )
+            Column(
+                Modifier.align(Alignment.Center).padding(horizontal = 28.dp).fillMaxWidth()
+                    .shadow(24.dp, RoundedCornerShape(24.dp)).clip(RoundedCornerShape(24.dp)).background(Palette.bg).padding(22.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Box(Modifier.size(60.dp).clip(CircleShape).background(Palette.blue), contentAlignment = Alignment.Center) {
+                    Icon(Icons.Rounded.Lock, null, tint = Color.White, modifier = Modifier.size(24.dp))
+                }
+                Text(title, style = figtree(22, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
+                Text(message, style = figtree(15), color = Palette.muted, textAlign = TextAlign.Center)
+                Text(L("You also unlock every lesson, the quizzes and the artwork of the day widget."),
+                    style = figtree(14), color = Palette.muted, textAlign = TextAlign.Center)
+                PillButton(L("Try 3 days free"), Modifier.padding(top = 4.dp)) { showPaywall = true }
+            }
+        }
+    }
+
+    FullScreenCover(visible = showPaywall, onDismiss = { showPaywall = false }) {
+        PaywallScreen(onClose = { showPaywall = false })
+    }
 }

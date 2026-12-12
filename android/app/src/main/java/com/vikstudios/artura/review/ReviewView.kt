@@ -60,6 +60,7 @@ import com.vikstudios.artura.core.Haptics
 import com.vikstudios.artura.core.L
 import com.vikstudios.artura.core.Palette
 import com.vikstudios.artura.core.PillButton
+import com.vikstudios.artura.core.ProLocked
 import com.vikstudios.artura.core.SkyHeader
 import com.vikstudios.artura.core.appearUp
 import com.vikstudios.artura.core.figtree
@@ -76,6 +77,14 @@ import com.vikstudios.artura.main.CourseFlow
  */
 @Composable
 fun ReviewView() {
+    ProLocked(
+        title = L("Reviews are part of Artura Pro"),
+        message = L("To unlock reviews, activate Artura Pro. You can try it free for 3 days!"),
+    ) { ReviewContent() }
+}
+
+@Composable
+private fun ReviewContent() {
     val user = LocalUser.current
     val content = LocalContent.current
     /** Labels of the two modes, shown by the picker: [Review, Practice]. */

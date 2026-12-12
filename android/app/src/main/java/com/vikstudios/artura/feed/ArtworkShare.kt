@@ -41,6 +41,10 @@ object AppLinks {
     val playStore: String? = null
     /** Address that receives suggestions. Empty: the "Suggest an idea" row is hidden. */
     const val supportEmail = "support@vikstudios.com"
+    /** The studio's other apps. */
+    const val otherApps = "https://taap.it/vikstudios"
+    /** Ambassador programme. */
+    const val ambassador = "https://join.vikstudios.com"
 }
 
 /** Text that goes with a shared artwork. */

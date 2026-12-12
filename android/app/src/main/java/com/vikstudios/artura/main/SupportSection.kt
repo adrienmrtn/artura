@@ -23,10 +23,14 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.AccountCircle
+import androidx.compose.material.icons.rounded.ArrowOutward
+import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Campaign
 import androidx.compose.material.icons.rounded.Email
 import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.LibraryBooks
+import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Notifications
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Star
@@ -55,6 +59,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.vikstudios.artura.app.AppDebug
+import com.vikstudios.artura.app.FullScreenCover
+import com.vikstudios.artura.app.LocalPro
 import com.vikstudios.artura.app.LocalUser
 import com.vikstudios.artura.core.AType
 import com.vikstudios.artura.core.AppLanguage
@@ -65,7 +71,9 @@ import com.vikstudios.artura.core.Palette
 import com.vikstudios.artura.core.figtree
 import com.vikstudios.artura.core.pressable
 import com.vikstudios.artura.feed.AppLinks
+import com.vikstudios.artura.onboarding.PaywallScreen
 import com.vikstudios.artura.onboarding.SignInButtons
+import com.vikstudios.artura.services.Analytics
 import com.vikstudios.artura.services.Reminder
 import com.vikstudios.artura.widget.WidgetGuideView
 import kotlinx.coroutines.launch
@@ -75,8 +83,10 @@ import kotlinx.coroutines.launch
 @Composable
 fun SupportSection() {
     val user = LocalUser.current
+    val pro = LocalPro.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    var showPaywall by remember { mutableStateOf(false) }
     var showLibrary by remember { mutableStateOf(false) }
     var showSignIn by remember { mutableStateOf(false) }
     var showAccountMenu by remember { mutableStateOf(false) }
@@ -97,7 +107,12 @@ fun SupportSection() {
         Card {
             SettingRow(Icons.Rounded.LibraryBooks, L("My library"), L("Favorites, saved and history")) { Haptics.tap(); showLibrary = true }
             HorizontalDivider(color = Palette.line)
-            SettingRow(Icons.Rounded.Widgets, L("Widget"), L("The artwork of the day on your Home Screen")) { Haptics.tap(); showWidget = true }
+            SettingRow(Icons.Rounded.Widgets, L("Widget"), L("The artwork of the day on your Home Screen"),
+                trailing = if (pro.isPro) Icons.AutoMirrored.Rounded.KeyboardArrowRight else Icons.Rounded.Lock) {
+                Haptics.tap()
+                // The widget is part of Artura Pro.
+                if (pro.isPro) showWidget = true else showPaywall = true
+            }
             HorizontalDivider(color = Palette.line)
             // Reminder time: the system time picker, in the app's language.
             Row(
@@ -141,9 +156,24 @@ fun SupportSection() {
                 HorizontalDivider(color = Palette.line)
                 SettingRow(Icons.Rounded.Email, L("Support"), AppLinks.supportEmail) { Haptics.tap(); mail(context, L("Artura support")) }
             }
+            HorizontalDivider(color = Palette.line)
+            SettingRow(Icons.Rounded.Campaign, L("Become an ambassador"), L("Help us spread the word"), trailing = Icons.Rounded.ArrowOutward) {
+                Haptics.tap()
+                Analytics.track("ambassador_opened")
+                openLink(context, AppLinks.ambassador)
+            }
+            HorizontalDivider(color = Palette.line)
+            SettingRow(Icons.Rounded.AutoAwesome, L("Discover our other apps"), L("Made by the same team"), trailing = Icons.Rounded.ArrowOutward) {
+                Haptics.tap()
+                Analytics.track("other_apps_opened")
+                openLink(context, AppLinks.otherApps)
+            }
         }
     }
 
+    FullScreenCover(visible = showPaywall, onDismiss = { showPaywall = false }) {
+        PaywallScreen(onClose = { showPaywall = false })
+    }
     if (showWidget) {
         ModalBottomSheet({ showWidget = false }, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = Palette.bg) {
             WidgetGuideView(onDone = { showWidget = false })
@@ -228,10 +258,14 @@ private fun RowLabel(icon: ImageVector, title: String, detail: String, modifier:
 }
 
 @Composable
-private fun SettingRow(icon: ImageVector, title: String, detail: String, onClick: () -> Unit) {
+private fun SettingRow(
+    icon: ImageVector, title: String, detail: String,
+    trailing: ImageVector = Icons.AutoMirrored.Rounded.KeyboardArrowRight, onClick: () -> Unit,
+) {
+    val chevron = trailing == Icons.AutoMirrored.Rounded.KeyboardArrowRight
     Row(Modifier.fillMaxWidth().heightIn(min = 56.dp).pressable(onClick = onClick), verticalAlignment = Alignment.CenterVertically) {
         RowLabel(icon, title, detail, Modifier.weight(1f))
-        Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null, tint = Palette.muted, modifier = Modifier.size(20.dp))
+        Icon(trailing, null, tint = Palette.muted, modifier = Modifier.size(if (chevron) 20.dp else 16.dp))
     }
 }
 
@@ -243,6 +277,10 @@ private fun pickTime(context: Context, minutes: Int, onPick: (Int) -> Unit) {
 private fun mail(context: Context, subject: String) {
     val uri = Uri.parse("mailto:${AppLinks.supportEmail}?subject=${Uri.encode(subject)}")
     try { context.startActivity(Intent(Intent.ACTION_SENDTO, uri)) } catch (_: ActivityNotFoundException) {}
+}
+
+private fun openLink(context: Context, url: String) {
+    try { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) } catch (_: ActivityNotFoundException) {}
 }
 
 private fun openStorePage(context: Context) {

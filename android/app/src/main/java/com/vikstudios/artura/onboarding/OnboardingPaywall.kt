@@ -45,6 +45,8 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.ModalBottomSheetProperties
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
@@ -714,11 +716,14 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
     }
     val ext = extendedOffer
     if (showExitOffer && ext != null) {
+        // No swiping the offer away, no back gesture, no tap outside: the only way out is "No thanks".
         ModalBottomSheet(
-            onDismissRequest = { showExitOffer = false },
-            sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
+            onDismissRequest = {},
+            sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true, confirmValueChange = { it != SheetValue.Hidden }),
             containerColor = Palette.bg,
             shape = RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp),
+            dragHandle = null,
+            properties = ModalBottomSheetProperties(shouldDismissOnBackPress = false),
         ) {
             ExitOfferSheet(
                 pro = pro, offer = ext, baseDays = offer.trialDays, basePrice = offer.yearlyPrice, discount = discount(ext),
@@ -772,6 +777,9 @@ fun ExitOfferSheet(
 ) {
     var filled by remember { mutableIntStateOf(0) }
     var stamped by remember { mutableStateOf(false) }
+    /** "No thanks" appears after a few seconds. */
+    var canDecline by remember { mutableStateOf(false) }
+    val declineAlpha by animateFloatAsState(if (canDecline) 1f else 0f, tween(600), label = "decline")
     val extraDays = maxOf(0, offer.trialDays - baseDays)
     val title = if (!firstName.isNullOrEmpty()) L("Wait, %@…", firstName) else L("Wait…")
 
@@ -791,6 +799,10 @@ fun ExitOfferSheet(
         Haptics.heavy()
     }
     val stamp by animateFloatAsState(if (stamped) 1f else 0f, Anim.settle(), label = "stamp")
+    LaunchedEffect(Unit) {
+        delay(3000)
+        canDecline = true
+    }
 
     Column(
         Modifier.fillMaxWidth().background(Palette.bg).navigationBarsPadding().padding(horizontal = 24.dp).padding(bottom = 12.dp),
@@ -884,7 +896,8 @@ fun ExitOfferSheet(
                 if (pro.isPurchasing) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
                 else Text(L("Get my %@-day pass", "${offer.trialDays}"), style = AType.bodyStrong, color = Color.White)
             }
-            Box(Modifier.height(44.dp).pressable { Haptics.tap(); onDecline() }, contentAlignment = Alignment.Center) {
+            Box(Modifier.height(44.dp).graphicsLayer { alpha = declineAlpha }.pressable(enabled = canDecline) { Haptics.tap(); onDecline() },
+                contentAlignment = Alignment.Center) {
                 Text(L("No thanks"), style = figtree(15, FontWeight.Medium).copy(textDecoration = TextDecoration.Underline), color = Palette.muted)
             }
             Text(L("%@ today, then %@ per year after %@ days.", offer.zeroPrice, offer.yearlyPrice, "${offer.trialDays}"),
@@ -902,7 +915,12 @@ fun PaywallScreen(onClose: () -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var yearlySelected by remember { mutableStateOf(true) }
-    val benefits = listOf(L("All games, no daily limit"), L("All paths and their lessons"), L("Stories in audio"), L("No ads"))
+    val benefits = listOf(
+        L("Every lesson, as many as you like each day"),
+        L("The quiz at the end of each lesson"),
+        L("All games and reviews"),
+        L("The artwork of the day widget"),
+    )
     val selected = if (yearlySelected) pro.yearly else pro.monthly
 
     LaunchedEffect(Unit) {

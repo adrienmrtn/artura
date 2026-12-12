@@ -317,10 +317,11 @@ private fun CourseContent(artwork: Artwork, onDismiss: () -> Unit) {
     FullScreenCover(visible = wall == LessonWall.Lesson, onDismiss = {}, dismissable = false) {
         LessonPaywall(
             artwork = artwork,
-            title = L("Continue this lesson"),
-            subtitle = L("Read the rest of %@, and every other lesson, with Artura Pro.", artwork.title),
+            title = L("You've already read today's lesson"),
+            subtitle = L("Unlock Artura Pro to go on with %@, or come back tomorrow.", artwork.title),
             closeTitle = L("Leave this lesson"),
             closeDelay = 3,
+            showsNextLessonTimer = true,
             onClose = { wall = null; onDismiss() },
             onUnlocked = { wall = null },
         )

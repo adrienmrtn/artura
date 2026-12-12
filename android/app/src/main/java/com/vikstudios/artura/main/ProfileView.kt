@@ -34,20 +34,17 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.UnfoldMore
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import com.vikstudios.artura.core.Appearance
 import com.vikstudios.artura.services.Analytics
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -94,7 +91,6 @@ fun ProfileView() {
     val context = LocalContext.current
     var course by remember { mutableStateOf<Artwork?>(null) }
     var showPaywall by remember { mutableStateOf(false) }
-    var confirmReset by remember { mutableStateOf(false) }
     val scroll = rememberScrollState()
 
     LaunchedEffect(scroll.maxValue) {
@@ -215,14 +211,6 @@ fun ProfileView() {
                     Text("Artura Pro", style = figtree(15, FontWeight.SemiBold), color = Palette.ink, modifier = Modifier.weight(1f))
                     Text(if (pro.isPro) L("Active") else L("Try 3 days free"), style = AType.small, color = if (pro.isPro) Palette.green else Palette.blueText)
                 }
-                HorizontalDivider(color = Palette.line)
-                Row(
-                    Modifier.fillMaxWidth().heightIn(min = 56.dp).pressable { confirmReset = true },
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Text(L("Redo the intro"), style = figtree(15, FontWeight.SemiBold), color = Palette.ink, modifier = Modifier.weight(1f))
-                    Icon(Icons.Rounded.Refresh, null, tint = Palette.muted, modifier = Modifier.size(20.dp))
-                }
             }
             SupportSection()
         }
@@ -234,24 +222,6 @@ fun ProfileView() {
     }
     FullScreenCover(visible = showPaywall, onDismiss = { showPaywall = false }) {
         PaywallScreen(onClose = { showPaywall = false })
-    }
-
-    if (confirmReset) {
-        AlertDialog(
-            onDismissRequest = { confirmReset = false },
-            containerColor = Palette.bg,
-            title = { Text(L("Start over from the beginning?"), style = AType.cardTitle, color = Palette.ink) },
-            text = { Text(L("Your streak, collection, and answers will be erased from this device."), style = AType.body, color = Palette.muted) },
-            confirmButton = {
-                TextButton({
-                    confirmReset = false
-                    Haptics.warning()
-                    Reminder.cancelDaily(context)
-                    user.resetAll()
-                }) { Text(L("Erase everything"), style = AType.bodyStrong, color = Palette.red) }
-            },
-            dismissButton = { TextButton({ confirmReset = false }) { Text(L("Cancel"), style = AType.bodyStrong, color = Palette.blueText) } },
-        )
     }
 }
 

@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AccessTimeFilled
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material3.CircularProgressIndicator
@@ -59,16 +60,20 @@ import com.vikstudios.artura.services.Analytics
 import com.vikstudios.artura.services.TrialOffer
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import java.time.Duration
+import java.time.ZonedDateTime
+import java.util.Locale
 
 /**
  * Paywall shown inside a lesson, built around the painting being read (port of LessonPaywall.swift).
  * Used when a free reader reaches the quiz, or goes on with a second lesson in the same day.
  * `closeTitle`: label of the way out; `closeDelay`: seconds before it appears; `onUnlocked`: once subscribed.
+ * `showsNextLessonTimer`: shows, under the subtitle, the time left before tomorrow's free lesson.
  */
 @Composable
 fun LessonPaywall(
     artwork: Artwork, title: String, subtitle: String, closeTitle: String, closeDelay: Int = 0,
-    onClose: () -> Unit, onUnlocked: () -> Unit,
+    onClose: () -> Unit, onUnlocked: () -> Unit, showsNextLessonTimer: Boolean = false,
 ) {
     val pro = LocalPro.current
     val context = LocalContext.current
@@ -78,7 +83,8 @@ fun LessonPaywall(
     val benefits = listOf(
         L("Every lesson, as many as you like each day"),
         L("The quiz at the end of each lesson"),
-        L("All games, no daily limit"),
+        L("All games and reviews"),
+        L("The artwork of the day widget"),
     )
     val yearly = pro.yearly
     val trial = TrialOffer.of(yearly)
@@ -105,7 +111,7 @@ fun LessonPaywall(
 
     Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding(), horizontalAlignment = Alignment.CenterHorizontally) {
         // The painting of the lesson, under the arc
-        Box(Modifier.fillMaxWidth().height(300.dp), contentAlignment = Alignment.BottomCenter) {
+        Box(Modifier.fillMaxWidth().height(if (showsNextLessonTimer) 250.dp else 300.dp), contentAlignment = Alignment.BottomCenter) {
             ArtImage(artwork.image, Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = artwork.focusPoint)
             Box(
                 Modifier.offset(y = (-12).dp).size(56.dp).clip(CircleShape).background(Palette.blue).border(4.dp, Palette.bg, CircleShape),
@@ -119,12 +125,14 @@ fun LessonPaywall(
         ) {
             Text(title, style = figtree(28, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
             Text(subtitle, style = AType.body, color = Palette.muted, textAlign = TextAlign.Center)
+            if (showsNextLessonTimer) NextLessonTimer(Modifier.padding(top = 4.dp))
         }
 
         Column(
             Modifier.padding(horizontal = 24.dp).fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Palette.card).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
+            Text(L("With Artura Pro, you also unlock:"), style = figtree(15, FontWeight.SemiBold), color = Palette.ink)
             benefits.forEachIndexed { i, benefit ->
                 Row(Modifier.appearUp(0.1 + 0.06 * i), horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Rounded.Check, null, tint = Palette.green, modifier = Modifier.size(18.dp))
@@ -133,7 +141,7 @@ fun LessonPaywall(
             }
         }
 
-        Spacer(Modifier.weight(1f).heightIn(min = 12.dp))
+        Spacer(Modifier.weight(1f).heightIn(min = 8.dp))
 
         Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -161,5 +169,32 @@ fun LessonPaywall(
                 Text(L("Restore purchases"), style = figtree(12), color = Palette.muted)
             }
         }
+    }
+}
+
+/** Time left until midnight, when the next free lesson opens: "07:42:15". */
+private fun timeLeft(now: ZonedDateTime): String {
+    val midnight = now.toLocalDate().plusDays(1).atStartOfDay(now.zone)
+    val seconds = maxOf(0L, Duration.between(now, midnight).seconds)
+    return String.format(Locale.US, "%02d:%02d:%02d", seconds / 3600, seconds / 60 % 60, seconds % 60)
+}
+
+/** Countdown pill to tomorrow's free lesson, redrawn every second. */
+@Composable
+private fun NextLessonTimer(modifier: Modifier = Modifier) {
+    var now by remember { mutableStateOf(ZonedDateTime.now()) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(1000)
+            now = ZonedDateTime.now()
+        }
+    }
+    Row(
+        modifier.height(34.dp).clip(CircleShape).background(Palette.mist).padding(horizontal = 14.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(Icons.Rounded.AccessTimeFilled, null, tint = Palette.blueText, modifier = Modifier.size(15.dp))
+        Text(L("Next free lesson in %@", timeLeft(now)), style = figtree(15, FontWeight.SemiBold).copy(fontFeatureSettings = "tnum"),
+            color = Palette.blueText)
     }
 }
