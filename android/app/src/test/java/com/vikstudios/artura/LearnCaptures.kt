@@ -156,10 +156,16 @@ class LearnCaptures {
 
     @Test fun reviewPractice() {
         demoProfile()
-        show { ReviewView() }
-        rule.onNodeWithText("Practice").performClick()
-        pause(800)
-        shot("review_practice")
+        // The Review tab is part of Artura Pro: opened here as a subscriber.
+        AppGraph.pro.isPro = true
+        try {
+            show { ReviewView() }
+            rule.onNodeWithText("Practice").performClick()
+            pause(800)
+            shot("review_practice")
+        } finally {
+            AppGraph.pro.isPro = false
+        }
     }
 
     @Test fun reviewEmpty() {
