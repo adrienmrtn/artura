@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--PAGE-->
+<title>Artura</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Landing page for Artura, the app that teaches art with one masterpiece a day. It shows the app's lessons, zoom, games and Home Screen widget on phone screens, with download buttons that lead to the app stores. White and bright blue, with a Mona Lisa mascot and a speech bubble that says Learn art.">
+<meta name="description" content="Artura gives you one masterpiece a day and the story behind it, in a few minutes. Learn to look at art, remember what you learn, and play your way to a sharper eye.">
+<meta property="og:title" content="Artura · Learn art, one masterpiece a day">
+<meta property="og:description" content="One masterpiece a day, and the story behind it in a few minutes.">
+<meta property="og:image" content="img/icon.png">
+<meta name="theme-color" content="#0061EF">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap">
+<style>
+/* Layout: white gallery wall, one loud blue speech bubble per screen, phones as the exhibits. */
+:root {
+  --bg: #FFFFFF;
+  --ink: #2D2C2B;
+  --muted: #5C5753;
+  --card: #F9F4F2;
+  --line: #EFE8E3;
+  --lip: #E4DAD4;
+  --blue: #0061EF;
+  --blue-dark: #0045B5;
+  --blue-text: #0050C8;
+  --mist: #DCEBFF;
+  --mist-light: #EAF2FF;
+  --cloud: #FFD3E4;
+  --yellow: #FFB000;
+  --on-blue: #FFFFFF;
+  --frame: #1B1A19;
+  --font: "Figtree", ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --wrap: 1120px;
+  --r-lg: 32px;
+  --r-md: 22px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141312; --ink: #F3EFEC; --muted: #ACA59F; --card: #201E1C; --line: #2E2B29; --lip: #3B3734;
+    --blue: #2B78FF; --blue-dark: #1A52BE; --blue-text: #75AEFF; --mist: #182A4D; --mist-light: #121E36;
+    --cloud: #4C2536; --yellow: #FFB000; --on-blue: #FFFFFF; --frame: #000000;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141312; --ink: #F3EFEC; --muted: #ACA59F; --card: #201E1C; --line: #2E2B29; --lip: #3B3734;
+  --blue: #2B78FF; --blue-dark: #1A52BE; --blue-text: #75AEFF; --mist: #182A4D; --mist-light: #121E36;
+  --cloud: #4C2536; --yellow: #FFB000; --on-blue: #FFFFFF; --frame: #000000;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; border-radius: 8px; }
+
+.wrap {
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+
+/* ---------- Header ---------- */
+.top { padding-block: 18px; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+
+/* ---------- Buttons (the app's chunky button, with its lip) ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 56px; padding: 0 26px;
+  border-radius: 18px;
+  font: 700 17px/1 var(--font);
+  text-decoration: none; white-space: nowrap;
+  transition: transform .12s ease-out, box-shadow .12s ease-out;
+}
+.btn svg { width: 22px; height: 22px; flex: none; fill: currentColor; }
+.btn small { display: block; font-size: 11px; font-weight: 600; opacity: .8; margin-bottom: 3px; letter-spacing: .02em; }
+.btn span { display: block; text-align: left; }
+.btn-blue { background: var(--blue); color: var(--on-blue); box-shadow: 0 5px 0 var(--blue-dark); }
+.btn-soft { background: var(--card); color: var(--ink); box-shadow: 0 5px 0 var(--lip); }
+.btn-white { background: #FFFFFF; color: #0050C8; box-shadow: 0 5px 0 rgba(0, 0, 0, .22); }
+.btn-ghost { background: rgba(255, 255, 255, .16); color: #FFFFFF; box-shadow: 0 5px 0 rgba(0, 0, 0, .18); }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 transparent; }
+.btn-small { min-height: 44px; padding: 0 18px; font-size: 15px; border-radius: 14px; box-shadow: 0 4px 0 var(--blue-dark); }
+.stores { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* ---------- Hero ---------- */
+.hero { padding-block: 28px 72px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 48px; align-items: center; }
+.bubble {
+  position: relative; display: inline-block;
+  background: var(--blue); color: var(--on-blue);
+  border-radius: 40px;
+  padding: 26px 40px 30px;
+  font-weight: 900; font-size: clamp(64px, 10.5vw, 132px); line-height: .92; letter-spacing: -0.045em;
+  transform: rotate(-2deg);
+}
+.bubble::after {
+  content: ""; position: absolute; left: 22%; bottom: -34px;
+  width: 54px; height: 40px; background: var(--blue);
+  clip-path: polygon(0 0, 100% 0, 18% 100%);
+}
+.hero h1 { margin-bottom: 58px; }
+.lede { font-size: clamp(19px, 2vw, 23px); line-height: 1.4; font-weight: 500; max-width: 30ch; margin-bottom: 30px; }
+.fine { margin-top: 18px; color: var(--muted); font-size: 15px; }
+
+.stage { position: relative; display: flex; justify-content: center; padding: 0 18px 18px 0; }
+/* Screens sit on a white mat, like a print in its frame, with a flat colour block behind. */
+.mat { background: #FFFFFF; border-radius: var(--r-lg); overflow: hidden; display: flex; justify-content: center; }
+.stage .mat { width: min(100%, 400px); padding: 26px 14px 0; box-shadow: 18px 18px 0 var(--mist); }
+.stage .mat img { width: 100%; margin-bottom: -6%; }
+.stage .mascot { position: absolute; left: -9%; bottom: 0; width: 40%; filter: drop-shadow(0 10px 18px rgba(20, 30, 60, .22)); }
+
+/* ---------- Painting wall ---------- */
+.wall { padding-block: 26px 78px; overflow: hidden; }
+.wall-head { text-align: center; margin-bottom: 34px; }
+.eyebrow { font-weight: 700; font-size: 14px; letter-spacing: .09em; text-transform: uppercase; color: var(--blue-text); margin-bottom: 10px; }
+h2 { font-weight: 900; font-size: clamp(38px, 5.4vw, 64px); line-height: 1; letter-spacing: -0.035em; }
+.rows { display: grid; gap: 18px; transform: rotate(-3deg); margin-inline: -6vw; }
+.row { display: flex; gap: 18px; width: max-content; animation: slide 70s linear infinite; }
+.row:nth-child(2) { animation-direction: reverse; animation-duration: 84s; }
+.row img { width: 168px; height: 224px; object-fit: cover; border-radius: 18px; background: var(--card); }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+/* ---------- Feature rows ---------- */
+.feature { padding-block: 44px; }
+.feature .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: center; }
+.feature .shot { padding: 0 18px 18px 0; display: flex; justify-content: center; }
+.feature .mat { width: min(100%, 380px); padding: 26px 14px 0; }
+.feature .mat img { width: 100%; margin-bottom: -6%; }
+.tint-mist .mat { box-shadow: 18px 18px 0 var(--mist); }
+.tint-sun .mat { box-shadow: 18px 18px 0 var(--yellow); }
+.tint-cloud .mat { box-shadow: 18px 18px 0 var(--cloud); }
+.feature.flip .shot { order: 2; }
+.feature h2 { margin-bottom: 18px; }
+.feature p { font-size: 19px; color: var(--muted); max-width: 40ch; }
+.ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
+.ticks li { display: flex; gap: 12px; align-items: flex-start; font-weight: 600; }
+.ticks li::before {
+  content: ""; flex: none; width: 24px; height: 24px; margin-top: 1px; border-radius: 50%;
+  background: var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.5 3.5 7.5-8' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat;
+}
+
+/* ---------- Games ---------- */
+.games { padding-block: 60px 30px; }
+.games-head { margin-bottom: 34px; max-width: 26ch; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.game { background: var(--card); border-radius: var(--r-md); overflow: hidden; box-shadow: 0 5px 0 var(--lip); }
+.game img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.game div { padding: 16px 18px 20px; }
+.game h3 { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 4px; }
+.game p { font-size: 15px; color: var(--muted); line-height: 1.4; }
+
+/* ---------- Final call ---------- */
+.cta { padding-block: 70px 0; }
+.cta-box {
+  position: relative; overflow: hidden;
+  background: var(--blue); color: #FFFFFF;
+  border-radius: var(--r-lg);
+  padding: 62px 56px;
+  display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); gap: 30px; align-items: end;
+}
+.cta-box h2 { font-size: clamp(42px, 6vw, 76px); margin-bottom: 16px; }
+.cta-box p { font-size: 20px; font-weight: 500; opacity: .92; margin-bottom: 30px; max-width: 32ch; }
+.cta-box .mascot { width: min(100%, 300px); margin: 0 0 -62px auto; }
+
+/* ---------- Footer ---------- */
+footer { padding-block: 44px 40px; color: var(--muted); font-size: 15px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; justify-content: space-between; }
+footer nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+footer a { text-decoration: none; font-weight: 600; }
+footer a:hover { color: var(--blue-text); }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 860px) {
+  .hero { padding-block: 14px 48px; }
+  .hero .wrap, .feature .wrap, .cta-box { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap { gap: 44px; }
+  .feature { padding-block: 28px; }
+  .feature .wrap { gap: 26px; }
+  .feature.flip .shot { order: 0; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cta-box { padding: 44px 26px 0; }
+  .cta-box .mascot { margin: 0 auto; width: 210px; }
+  .stage .mat { width: min(100%, 320px); }
+  .stage .mascot { left: -2%; width: 34%; }
+  .feature .mat { width: min(100%, 320px); }
+  .bubble { padding: 20px 28px 24px; border-radius: 30px; }
+  .row img { width: 128px; height: 171px; border-radius: 14px; }
+  .rows, .row { gap: 12px; }
+}
+@media (max-width: 420px) {
+  .stores .btn { flex: 1 1 100%; }
+  .top .btn-small { padding: 0 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .row { animation: none; }
+  .btn { transition: none; }
+}
+</style>
+<!--/PAGE-HEAD-->
+</head>
+<body>
+<!--PAGE-BODY-->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" id="top"><img src="img/icon.png" alt="" width="40" height="40">Artura</a>
+    <a class="btn btn-blue btn-small" href="https://taap.it/artura">Download</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1><span class="bubble">Learn<br>Art.</span></h1>
+        <p class="lede">One masterpiece a day, and the story behind it in a few minutes.</p>
+        <div class="stores">
+          <a class="btn btn-blue" href="https://taap.it/artura" aria-label="Download Artura on the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.400 2-3.500-1.100-1.600-2.800-1.800-3.400-1.800-1.400-.1-2.800.9-3.500.9-.7 0-1.900-.8-3.100-.8-1.600 0-3.100.9-3.900 2.400-1.700 2.900-.4 7.200 1.200 9.500.8 1.100 1.700 2.400 3 2.400 1.200-.1 1.700-.8 3.100-.8 1.400 0 1.900.8 3.100.7 1.300 0 2.100-1.200 2.900-2.300.9-1.300 1.300-2.600 1.300-2.700-.1 0-2.700-1-2.700-4zM14.400 5.700c.6-.8 1.100-1.900 1-3-1 .1-2.100.7-2.800 1.500-.6.7-1.200 1.800-1 2.900 1.100.1 2.200-.6 2.800-1.400z"/></svg>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a class="btn btn-soft" href="https://taap.it/artura" aria-label="Get Artura on Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.200 2.600c-.3.300-.5.800-.5 1.400v16c0 .6.200 1.100.5 1.400l9-9.400-9-9.400zm10.200 10.600l2.700 2.800-10.400 5.900 7.700-8.700zm3.900-3.400l2.600 1.500c.9.500.9 1.400 0 1.900l-2.600 1.500-3-3.200 3-1.700zM6.700 2.100l10.400 5.900-2.700 2.800-7.700-8.700z"/></svg>
+            <span><small>Get it on</small>Google Play</span>
+          </a>
+        </div>
+        <p class="fine">Free to start · iPhone and Android · 30 languages</p>
+      </div>
+      <div class="stage">
+        <div class="mat"><img src="img/phone-story.jpg" alt="An Artura lesson on The Starry Night by Vincent van Gogh" width="702" height="1182"></div>
+        <img class="mascot" src="img/mascot.png" alt="Artura's mascot, a Mona Lisa drawn in navy and gold" width="708" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section class="wall" aria-label="Artworks in Artura">
+    <div class="wrap wall-head">
+      <p class="eyebrow">More than 500 artworks</p>
+      <h2>From Leonardo to Klimt.</h2>
+    </div>
+    <div class="rows" aria-hidden="true">
+      <div class="row">
+        <img src="img/art-joconde.jpg" alt="" loading="lazy"><img src="img/art-vague.jpg" alt="" loading="lazy"><img src="img/art-baiser.jpg" alt="" loading="lazy"><img src="img/art-perle.jpg" alt="" loading="lazy"><img src="img/art-nuit.jpg" alt="" loading="lazy"><img src="img/art-tournesols.jpg" alt="" loading="lazy">
+        <img src="img/art-joconde.jpg" alt="" loading="lazy"><img src="img/art-vague.jpg" alt="" loading="lazy"><img src="img/art-baiser.jpg" alt="" loading="lazy"><img src="img/art-perle.jpg" alt="" loading="lazy"><img src="img/art-nuit.jpg" alt="" loading="lazy"><img src="img/art-tournesols.jpg" alt="" loading="lazy">
+        <img src="img/art-joconde.jpg" alt="" loading="lazy"><img src="img/art-vague.jpg" alt="" loading="lazy"><img src="img/art-baiser.jpg" alt="" loading="lazy"><img src="img/art-perle.jpg" alt="" loading="lazy"><img src="img/art-nuit.jpg" alt="" loading="lazy"><img src="img/art-tournesols.jpg" alt="" loading="lazy">
+        <img src="img/art-joconde.jpg" alt="" loading="lazy"><img src="img/art-vague.jpg" alt="" loading="lazy"><img src="img/art-baiser.jpg" alt="" loading="lazy"><img src="img/art-perle.jpg" alt="" loading="lazy"><img src="img/art-nuit.jpg" alt="" loading="lazy"><img src="img/art-tournesols.jpg" alt="" loading="lazy">
+      </div>
+      <div class="row">
+        <img src="img/art-nympheas.jpg" alt="" loading="lazy"><img src="img/art-menines.jpg" alt="" loading="lazy"><img src="img/art-grandejatte.jpg" alt="" loading="lazy"><img src="img/art-impression.jpg" alt="" loading="lazy"><img src="img/art-glaneuses.jpg" alt="" loading="lazy"><img src="img/art-raboteurs.jpg" alt="" loading="lazy">
+        <img src="img/art-nympheas.jpg" alt="" loading="lazy"><img src="img/art-menines.jpg" alt="" loading="lazy"><img src="img/art-grandejatte.jpg" alt="" loading="lazy"><img src="img/art-impression.jpg" alt="" loading="lazy"><img src="img/art-glaneuses.jpg" alt="" loading="lazy"><img src="img/art-raboteurs.jpg" alt="" loading="lazy">
+        <img src="img/art-nympheas.jpg" alt="" loading="lazy"><img src="img/art-menines.jpg" alt="" loading="lazy"><img src="img/art-grandejatte.jpg" alt="" loading="lazy"><img src="img/art-impression.jpg" alt="" loading="lazy"><img src="img/art-glaneuses.jpg" alt="" loading="lazy"><img src="img/art-raboteurs.jpg" alt="" loading="lazy">
+        <img src="img/art-nympheas.jpg" alt="" loading="lazy"><img src="img/art-menines.jpg" alt="" loading="lazy"><img src="img/art-grandejatte.jpg" alt="" loading="lazy"><img src="img/art-impression.jpg" alt="" loading="lazy"><img src="img/art-glaneuses.jpg" alt="" loading="lazy"><img src="img/art-raboteurs.jpg" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="feature">
+    <div class="wrap">
+      <div class="shot tint-mist"><div class="mat"><img src="img/phone-look.jpg" alt="Artura zooming into the moon of The Starry Night" width="702" height="1182" loading="lazy"></div></div>
+      <div>
+        <p class="eyebrow">Short lessons</p>
+        <h2>Take a closer look.</h2>
+        <p>The camera moves into the painting and points at what makes it great: a brushstroke, a source of light, a symbol you had never noticed.</p>
+        <ul class="ticks">
+          <li>Read one block at a time, in a few minutes</li>
+          <li>No degree, no jargon</li>
+          <li>A quick quiz at the end so it sticks</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature flip">
+    <div class="wrap">
+      <div class="shot tint-sun"><div class="mat"><img src="img/phone-games.jpg" alt="The games screen of Artura, with a 12-day streak" width="702" height="1182" loading="lazy"></div></div>
+      <div>
+        <p class="eyebrow">Training</p>
+        <h2>Play. Remember.</h2>
+        <p>Cards from the lessons you have read come back a little every day, so names, dates and ideas stay with you.</p>
+        <ul class="ticks">
+          <li>A daily session that takes two minutes</li>
+          <li>Free practice whenever you want more</li>
+          <li>A streak to keep you coming back</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="games">
+    <div class="wrap">
+      <div class="games-head">
+        <p class="eyebrow">Four games</p>
+        <h2>Train your eye.</h2>
+      </div>
+      <div class="grid">
+        <article class="game"><img src="img/ill-zoom.jpg" alt="" width="480" height="480" loading="lazy"><div><h3>Mystery Zoom</h3><p>Guess the artwork from a tiny detail.</p></div></article>
+        <article class="game"><img src="img/ill-chrono.jpg" alt="" width="480" height="480" loading="lazy"><div><h3>Timeline</h3><p>Put paintings in the right order.</p></div></article>
+        <article class="game"><img src="img/ill-vraifaux.jpg" alt="" width="480" height="480" loading="lazy"><div><h3>True or False</h3><p>Test the stories you thought you knew.</p></div></article>
+        <article class="game"><img src="img/ill-palette.jpg" alt="" width="480" height="480" loading="lazy"><div><h3>Palette</h3><p>Spot the colors behind the masterpiece.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature">
+    <div class="wrap">
+      <div class="shot tint-cloud"><div class="mat"><img src="img/phone-widget.jpg" alt="The Artura widget on an iPhone Home Screen, showing Sunflowers by Van Gogh" width="702" height="1182" loading="lazy"></div></div>
+      <div>
+        <p class="eyebrow">Widget</p>
+        <h2>Art on your Home Screen.</h2>
+        <p>The artwork of the day sits next to your apps. A new painting every morning, on your Home Screen and your Lock Screen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="download">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>Your first masterpiece is waiting.</h2>
+          <p>Start today with one painting and a few minutes.</p>
+          <div class="stores">
+            <a class="btn btn-white" href="https://taap.it/artura" aria-label="Download Artura on the App Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.400 2-3.500-1.100-1.600-2.800-1.800-3.400-1.800-1.400-.1-2.800.9-3.500.9-.7 0-1.900-.8-3.100-.8-1.600 0-3.100.9-3.900 2.400-1.700 2.900-.4 7.200 1.200 9.500.8 1.100 1.700 2.400 3 2.400 1.200-.1 1.700-.8 3.100-.8 1.400 0 1.900.8 3.100.7 1.300 0 2.100-1.200 2.900-2.300.9-1.300 1.300-2.600 1.300-2.700-.1 0-2.700-1-2.700-4zM14.400 5.700c.6-.8 1.100-1.900 1-3-1 .1-2.100.7-2.800 1.500-.6.7-1.200 1.800-1 2.900 1.100.1 2.200-.6 2.800-1.400z"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+            <a class="btn btn-ghost" href="https://taap.it/artura" aria-label="Get Artura on Google Play">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.200 2.600c-.3.300-.5.800-.5 1.400v16c0 .6.200 1.100.5 1.400l9-9.400-9-9.400zm10.200 10.600l2.700 2.800-10.400 5.900 7.700-8.700zm3.900-3.400l2.600 1.500c.9.500.9 1.400 0 1.900l-2.600 1.500-3-3.200 3-1.700zM6.700 2.100l10.400 5.900-2.700 2.800-7.700-8.700z"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+          </div>
+        </div>
+        <img class="mascot" src="img/mascot.png" alt="" width="708" height="720" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Vik Studios</span>
+    <nav aria-label="Links">
+      <a href="https://taap.it/artura">Download Artura</a>
+      <a href="https://taap.it/vikstudios">Our other apps</a>
+      <a href="https://join.vikstudios.com">Become an ambassador</a>
+    </nav>
+  </div>
+</footer>
+<!--/PAGE-BODY-->
+</body>
+</html>
