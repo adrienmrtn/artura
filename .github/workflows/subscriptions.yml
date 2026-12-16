@@ -7,6 +7,9 @@ name: App Store subscriptions
 #       Artura_yearly_discount : annuel au prix du cadeau (19.99 / 17.99 / 12.99 / 9.99), SANS essai gratuit
 #       Artura_yearly_3999     : annuel à 39.99 € et 39.99 $ (équivalents Apple ailleurs), même essai que l'annuel
 #       Artura_yearly_7d       : annuel au même prix que l'annuel, essai gratuit de 7 jours au lieu de 3
+#       Artura_yearly_3999_7d  : comme Artura_yearly_3999, avec 7 jours d'essai
+#       Artura_yearly_4999     : annuel à 49.99 € et 49.99 $ (équivalents Apple ailleurs), même essai que l'annuel
+#       Artura_yearly_4999_7d  : comme Artura_yearly_4999, avec 7 jours d'essai
 #  2. Textes (nom affiché + description) dans les 29 langues : fastlane/subscriptions/localizations.json.
 #  3. Prix par pays : fastlane/subscriptions/pricing.json. Le mensuel n'est jamais touché.
 # « abonnements » : clés de pricing.json > products, séparées par des virgules. Par défaut, seulement les
@@ -27,7 +30,7 @@ on:
       only:
         description: "Abonnements à traiter (vide = tous, y compris les prix de l'annuel)"
         type: string
-        default: "discount,yearly_3999,yearly_7d"
+        default: "discount,yearly_3999,yearly_7d,yearly_3999_7d,yearly_4999,yearly_4999_7d"
 
 jobs:
   subscriptions:

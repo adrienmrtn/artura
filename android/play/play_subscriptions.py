@@ -8,6 +8,9 @@ Test plans, the same as on the App Store (pricing.json > "create"):
 - artura_yearly_discount  base plan "yearly"  (P1Y), price of artura_yearly_gift, no free trial
 - artura_yearly_3999      base plan "yearly"  (P1Y), price of artura_yearly x 39.99/29.99, free trial of 3 days
 - artura_yearly_7d        base plan "yearly"  (P1Y), price of artura_yearly, free trial of 7 days
+- artura_yearly_3999_7d   base plan "yearly"  (P1Y), price of artura_yearly x 39.99/29.99, free trial of 7 days
+- artura_yearly_4999      base plan "yearly"  (P1Y), price of artura_yearly x 49.99/29.99, free trial of 3 days
+- artura_yearly_4999_7d   base plan "yearly"  (P1Y), price of artura_yearly x 49.99/29.99, free trial of 7 days
 
 Prices, only when a subscription is created (an existing subscription keeps its prices):
 - the 3 original plans: the tiers of fastlane/subscriptions/pricing.json: the tier price in US dollars
@@ -46,6 +49,9 @@ PRODUCTS = {
     "artura_yearly_discount": ("Artura_yearly_discount", "discount", "yearly", "P1Y", None),
     "artura_yearly_3999": ("Artura_yearly_3999", "yearly_3999", "yearly", "P1Y", "P3D"),
     "artura_yearly_7d": ("Artura_yearly_7d", "yearly_7d", "yearly", "P1Y", "P7D"),
+    "artura_yearly_3999_7d": ("Artura_yearly_3999_7d", "yearly_3999_7d", "yearly", "P1Y", "P7D"),
+    "artura_yearly_4999": ("Artura_yearly_4999", "yearly_4999", "yearly", "P1Y", "P3D"),
+    "artura_yearly_4999_7d": ("Artura_yearly_4999_7d", "yearly_4999_7d", "yearly", "P1Y", "P7D"),
 }
 PLAY_ID = {kind: play_id for play_id, (_ios, kind, *_rest) in PRODUCTS.items()}
 

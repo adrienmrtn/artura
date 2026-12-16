@@ -3,7 +3,7 @@ name: Google Play store
 # Met à jour l'appli Android dans la Play Console, sans les captures d'écran :
 #  1. la fiche du Store dans toutes les langues (nom, description courte, description complète,
 #     e-mail de contact), reprise des textes App Store de fastlane/metadata (android/play/play_listing.py) ;
-#  2. les abonnements Artura Pro (les 3 d'origine et les 3 de test, comme sur l'App Store) avec leurs essais
+#  2. les abonnements Artura Pro (les 3 d'origine et ceux de test, comme sur l'App Store) avec leurs essais
 #     gratuits, leurs prix par pays et leurs textes (android/play/play_subscriptions.py).
 #  3. avec « [play:shots] » dans le message de commit : les captures d'écran Android de chaque langue,
 #     l'image de présentation et l'icône (screenshots/render_android.py, puis android/play/play_images.py).
