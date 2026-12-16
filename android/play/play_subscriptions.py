@@ -11,6 +11,10 @@ Test plans, the same as on the App Store (pricing.json > "create"):
 - artura_yearly_3999_7d   base plan "yearly"  (P1Y), price of artura_yearly x 39.99/29.99, free trial of 7 days
 - artura_yearly_4999      base plan "yearly"  (P1Y), price of artura_yearly x 49.99/29.99, free trial of 3 days
 - artura_yearly_4999_7d   base plan "yearly"  (P1Y), price of artura_yearly x 49.99/29.99, free trial of 7 days
+Discount tests (the offer shown once when the first one is declined), base plan "yearly" (P1Y):
+- artura_yearly_2099_7d / _notrial  price of artura_yearly x 20.99/29.99 (-30 %), free trial of 7 days / none
+- artura_yearly_1499_7d / _notrial  price of artura_yearly x 14.99/29.99 (-50 %), free trial of 7 days / none
+- artura_yearly_999_7d / _notrial  price of artura_yearly x 9.99/29.99 (-67 %), free trial of 7 days / none
 
 Prices, only when a subscription is created (an existing subscription keeps its prices):
 - the 3 original plans: the tiers of fastlane/subscriptions/pricing.json: the tier price in US dollars
@@ -52,6 +56,12 @@ PRODUCTS = {
     "artura_yearly_3999_7d": ("Artura_yearly_3999_7d", "yearly_3999_7d", "yearly", "P1Y", "P7D"),
     "artura_yearly_4999": ("Artura_yearly_4999", "yearly_4999", "yearly", "P1Y", "P3D"),
     "artura_yearly_4999_7d": ("Artura_yearly_4999_7d", "yearly_4999_7d", "yearly", "P1Y", "P7D"),
+    "artura_yearly_2099_7d": ("Artura_yearly_2099_7d", "yearly_2099_7d", "yearly", "P1Y", "P7D"),
+    "artura_yearly_2099_notrial": ("Artura_yearly_2099_notrial", "yearly_2099_notrial", "yearly", "P1Y", None),
+    "artura_yearly_1499_7d": ("Artura_yearly_1499_7d", "yearly_1499_7d", "yearly", "P1Y", "P7D"),
+    "artura_yearly_1499_notrial": ("Artura_yearly_1499_notrial", "yearly_1499_notrial", "yearly", "P1Y", None),
+    "artura_yearly_999_7d": ("Artura_yearly_999_7d", "yearly_999_7d", "yearly", "P1Y", "P7D"),
+    "artura_yearly_999_notrial": ("Artura_yearly_999_notrial", "yearly_999_notrial", "yearly", "P1Y", None),
 }
 PLAY_ID = {kind: play_id for play_id, (_ios, kind, *_rest) in PRODUCTS.items()}
 
