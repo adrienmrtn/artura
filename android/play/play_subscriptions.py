@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
-"""Creates (or updates) the 3 Artura Pro subscriptions on Google Play, like asc_subscriptions.py for iOS.
+"""Creates (or updates) the Artura Pro subscriptions on Google Play, like asc_subscriptions.py for iOS.
 
-- artura_yearly       base plan "yearly"  (P1Y), free trial offer "trial" of 3 days
-- artura_monthly      base plan "monthly" (P1M), no free trial (an existing "trial" offer is deactivated)
-- artura_yearly_gift  base plan "yearly"  (P1Y), free trial offer "trial" of 7 days
+- artura_yearly           base plan "yearly"  (P1Y), free trial offer "trial" of 3 days
+- artura_monthly          base plan "monthly" (P1M), no free trial (an existing "trial" offer is deactivated)
+- artura_yearly_gift      base plan "yearly"  (P1Y), free trial offer "trial" of 7 days
+Test plans, the same as on the App Store (pricing.json > "create"):
+- artura_yearly_discount  base plan "yearly"  (P1Y), price of artura_yearly_gift, no free trial
+- artura_yearly_3999      base plan "yearly"  (P1Y), price of artura_yearly x 39.99/29.99, free trial of 3 days
+- artura_yearly_7d        base plan "yearly"  (P1Y), price of artura_yearly, free trial of 7 days
 
-Prices: the same tiers as the App Store (fastlane/subscriptions/pricing.json): the tier price in US dollars
-is converted by Google into every currency; in the countries that pay in USD or EUR the tier price is used
-as is (29.99 stays 29.99). The monthly plan costs MONTHLY_USD everywhere (converted).
+Prices, only when a subscription is created (an existing subscription keeps its prices):
+- the 3 original plans: the tiers of fastlane/subscriptions/pricing.json: the tier price in US dollars
+  is converted by Google into every currency; in the countries that pay in USD or EUR the tier price is used
+  as is (29.99 stays 29.99). The monthly plan costs MONTHLY_USD everywhere (converted).
+- the test plans (pricing.json > "derived"): the current Google Play prices of their source plan, region by
+  region, multiplied by scale[1]/scale[0] and rounded to a price that ends like the source one (29.99 € -> 39.99 €,
+  7 990 Ft -> 10 690 Ft). Their free trial is only for people who never had an Artura subscription, as on the
+  App Store (one free trial per subscription group).
 Names and descriptions: fastlane/subscriptions/localizations.json (the App Store texts), in every language.
 
 Usage (GitHub Actions, "Google Play subscriptions" workflow):
@@ -33,7 +42,12 @@ PRODUCTS = {
     "artura_yearly": ("Artura_yearly", "yearly", "yearly", "P1Y", "P3D"),
     "artura_monthly": ("Artura_monthly", "monthly", "monthly", "P1M", None),
     "artura_yearly_gift": ("Artura_yearly_gift", "gift", "yearly", "P1Y", "P7D"),
+    # Test plans: priced from another plan (pricing.json > "derived"), so they come after their source.
+    "artura_yearly_discount": ("Artura_yearly_discount", "discount", "yearly", "P1Y", None),
+    "artura_yearly_3999": ("Artura_yearly_3999", "yearly_3999", "yearly", "P1Y", "P3D"),
+    "artura_yearly_7d": ("Artura_yearly_7d", "yearly_7d", "yearly", "P1Y", "P7D"),
 }
+PLAY_ID = {kind: play_id for play_id, (_ios, kind, *_rest) in PRODUCTS.items()}
 
 # App Store language folders (localizations.json) → Google Play language codes.
 LANGUAGES = {
@@ -75,7 +89,14 @@ def load_files():
         for t in tier["territories"]:
             if t not in ALPHA3:
                 problems.append(f"pays inconnu : {t}")
-    for play_id, (ios_id, *_rest) in PRODUCTS.items():
+    for play_id, (ios_id, kind, *_rest) in PRODUCTS.items():
+        if pricing["products"].get(kind) != ios_id:
+            problems.append(f"{play_id}: {ios_id} n'est pas products.{kind} de pricing.json")
+        spec = pricing.get("derived", {}).get(kind)
+        if spec and spec.get("from") not in PLAY_ID:
+            problems.append(f"{play_id}: abonnement source « {spec.get('from')} » sans équivalent Google Play")
+        elif spec and list(PRODUCTS).index(PLAY_ID[spec["from"]]) > list(PRODUCTS).index(play_id):
+            problems.append(f"{play_id}: doit venir après {PLAY_ID[spec['from']]} dans PRODUCTS")
         for folder, value in texts.items():
             sub = value.get("subscriptions", {}).get(ios_id)
             if not sub:
@@ -91,11 +112,34 @@ def listings(texts, ios_id):
         sub = value["subscriptions"][ios_id]
         out.append({"languageCode": LANGUAGES[folder], "title": sub["name"], "description": sub["description"]})
     if not any(l["languageCode"] == "en-US" for l in out):
-        en = {"Artura_yearly": ("Artura Pro yearly", "Unlocks every feature of Artura Pro"),
-              "Artura_monthly": ("Artura Pro monthly", "Unlocks every feature of Artura Pro"),
-              "Artura_yearly_gift": ("Artura Pro yearly gift", "Yearly plan with a welcome discount")}[ios_id]
+        en = {"Artura_monthly": ("Artura Pro monthly", "Unlocks every feature of Artura Pro"),
+              "Artura_yearly_gift": ("Artura Pro yearly gift", "Yearly plan with a welcome discount")}.get(
+            ios_id, ("Artura Pro yearly", "Unlocks every feature of Artura Pro"))
         out.append({"languageCode": "en-US", "title": en[0], "description": en[1]})
     return out
+
+
+def as_decimal(m):
+    return Decimal(str(m.get("units", "0"))) + Decimal(int(m.get("nanos", 0))) / Decimal(1_000_000_000)
+
+
+def scaled(m, a, b):
+    """Money m multiplied by b/a, rounded to a price that ends like m: 29.99 -> 39.99, 99.90 -> 132.90,
+    7990 -> 10690, 4800 -> 6400. Same price when a == b."""
+    from decimal import ROUND_HALF_UP
+    price = as_decimal(m)
+    if a == b:
+        return money(m["currencyCode"], price)
+    target = price * b / a
+    frac = price - int(price)
+    if frac:
+        new = (target - frac).quantize(Decimal(1), ROUND_HALF_UP) + frac
+    elif price >= 100:
+        end = int(price) % 100
+        new = ((target - end) / 100).quantize(Decimal(1), ROUND_HALF_UP) * 100 + end
+    else:
+        new = target.quantize(Decimal(1), ROUND_HALF_UP)
+    return money(m["currencyCode"], new)
 
 
 def tier_price(region, kind, pricing):
@@ -163,6 +207,34 @@ class Play:
         return configs
 
 
+def derived_prices(play, kind, pricing, plan_id):
+    """Prices of a test plan: those of its source plan on Google Play, scaled (pricing.json > "derived")."""
+    spec = pricing["derived"][kind]
+    source_id = PLAY_ID[spec["from"]]
+    a, b = (Decimal(x) for x in spec.get("scale", ["1", "1"]))
+    source = play.call("GET", f"/subscriptions/{source_id}", write=False)
+    plan = next((p for p in (source or {}).get("basePlans", []) if p["basePlanId"] == plan_id), None)
+    if plan is None:
+        sys.exit(f"{source_id} (offre de base « {plan_id} ») introuvable sur Google Play : prix impossibles à recopier")
+    print(f"  prix recopiés de {source_id}" + (f" x {b}/{a}" if a != b else ""))
+    regional, other = [], None
+    for cfg in plan["regionalConfigs"]:
+        if cfg.get("price"):
+            regional.append({"regionCode": cfg["regionCode"],
+                             "newSubscriberAvailability": cfg.get("newSubscriberAvailability", True),
+                             "price": scaled(cfg["price"], a, b)})
+    if plan.get("otherRegionsConfig"):
+        o = plan["otherRegionsConfig"]
+        other = {"newSubscriberAvailability": o.get("newSubscriberAvailability", True),
+                 **{k: scaled(o[k], a, b) for k in ("usdPrice", "eurPrice") if o.get(k)}}
+    before = {c["regionCode"]: c["price"] for c in plan["regionalConfigs"] if c.get("price")}
+    return regional, other, before
+
+
+def show_price(m):
+    return f"{as_decimal(m).normalize():f} {m['currencyCode']}"
+
+
 def run(dry):
     pricing, texts, problems = load_files()
     if problems:
@@ -170,12 +242,17 @@ def run(dry):
     play = Play(dry)
     for play_id, (ios_id, kind, plan_id, period, trial) in PRODUCTS.items():
         print(f"\n== {play_id} ({period}, essai {trial or 'aucun'})")
-        regional = play.regional_prices(kind, pricing)
+        other, before = None, {}
+        if kind in pricing.get("derived", {}):
+            play.converted("1.00")  # learns the current regions version
+            regional, other, before = derived_prices(play, kind, pricing, plan_id)
+        else:
+            regional = play.regional_prices(kind, pricing)
         sample = {c["regionCode"]: c["price"] for c in regional}
-        for r in ("US", "FR", "DE", "BR", "IN"):
+        for r in ("US", "FR", "DE", "IT", "ES", "HU", "TR", "BR", "GB", "PL", "IN"):
             if r in sample:
-                p = sample[r]
-                print(f"  {r}: {p['units']}.{str(p.get('nanos', 0)).zfill(9)[:2]} {p['currencyCode']}")
+                was = f" (source {show_price(before[r])})" if r in before else ""
+                print(f"  {r}: {show_price(sample[r])}{was}")
         base_plan = {
             "basePlanId": plan_id,
             "regionalConfigs": regional,
@@ -187,11 +264,13 @@ def run(dry):
                 "legacyCompatible": True,
             },
         }
+        if other:
+            base_plan["otherRegionsConfig"] = other
         body = {"packageName": PACKAGE, "productId": play_id, "listings": listings(texts, ios_id), "basePlans": [base_plan]}
         params = {"regionsVersion.version": play.regions_version}
         existing = play.call("GET", f"/subscriptions/{play_id}", write=False)
         if existing is None:
-            print("  création de l'abonnement")
+            print(f"  création de l'abonnement ({len(regional)} pays)")
             play.call("POST", "/subscriptions", body, {**params, "productId": play_id})
         else:
             print("  mise à jour des noms et descriptions (les prix ne changent pas)")
@@ -220,7 +299,9 @@ def run(dry):
                 **offer_ids,
                 "phases": [{"recurrenceCount": 1, "duration": trial,
                             "regionalConfigs": [{"regionCode": c["regionCode"], "free": {}} for c in regional]}],
-                "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
+                # Test plans: no second free trial for someone who already had an Artura subscription.
+                "targeting": {"acquisitionRule": {"scope": (
+                    {"anySubscriptionInApp": {}} if kind in pricing.get("derived", {}) else {"thisSubscription": {}})}},
                 "regionalConfigs": [{"regionCode": c["regionCode"], "newSubscriberAvailability": True} for c in regional],
             }
             play.call("POST", f"{plan_path}/offers", offer, {**params, "offerId": "trial"})

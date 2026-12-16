@@ -11,7 +11,8 @@ Ce script ne touche JAMAIS au prix de l'abonnement mensuel.
 
 Les abonnements de pricing.json > "create" sont créés s'ils n'existent pas encore, dans le groupe de
 leur modèle ("copy_from"), avec la même disponibilité par pays et la même capture d'écran pour la
-review d'Apple ; l'essai gratuit du modèle est copié seulement si "free_trial" vaut true.
+review d'Apple ; l'essai gratuit du modèle est copié si "free_trial" vaut true, et si "free_trial" est une
+durée (ex. "ONE_WEEK"), l'essai a cette durée, dans les mêmes pays que l'essai du modèle.
 Ils ne sont jamais envoyés en review : ils restent « Prêt à soumettre » (testables en sandbox / TestFlight).
 """
 import argparse
@@ -31,6 +32,8 @@ META = HERE.parent / "metadata"
 API = "https://api.appstoreconnect.apple.com"
 LIMITS = {"name": 30, "description": 55, "group": 64, "app": 30, "reference": 64}
 PERIODS = {"ONE_WEEK", "ONE_MONTH", "TWO_MONTHS", "THREE_MONTHS", "SIX_MONTHS", "ONE_YEAR"}
+# Durées possibles d'un essai gratuit (offre de lancement FREE_TRIAL).
+TRIALS = {"THREE_DAYS", "ONE_WEEK", "TWO_WEEKS", "ONE_MONTH", "TWO_MONTHS", "THREE_MONTHS", "SIX_MONTHS", "ONE_YEAR"}
 BASE = ("yearly", "monthly", "gift")
 # Pays montrés en premier dans les résumés.
 SHOW = ["USA", "FRA", "ITA", "DEU", "ESP", "GRC", "FIN", "NLD", "GBR", "HUN", "TUR", "BRA", "POL", "JPN"]
@@ -105,6 +108,9 @@ def check():
             errors.append(f"create.{k} : nom de référence manquant ou trop long")
         if spec.get("period") not in PERIODS:
             errors.append(f"create.{k} : durée « {spec.get('period')} » invalide")
+        trial = spec.get("free_trial", False)
+        if not isinstance(trial, bool) and trial not in TRIALS:
+            errors.append(f"create.{k} : free_trial « {trial} » invalide (true, false ou {', '.join(sorted(TRIALS))})")
     refs = [spec.get("reference_name") for spec in new.values()]
     if len(set(refs)) != len(refs):
         errors.append("create : deux abonnements ont le même nom de référence")
@@ -370,28 +376,37 @@ def ensure_availability(api, key, model, sid, spec, dry):
 
 def ensure_intro_offers(api, key, model, sid, spec, dry):
     have = intro_offers(api, sid) if sid else []
-    if not spec.get("free_trial"):
+    trial = spec.get("free_trial")
+    if not trial:
         if have:
             return [f"{key} : {len(have)} offres de lancement présentes alors qu'il doit être SANS essai gratuit (à retirer dans App Store Connect)"]
         print(f"  {key} : sans essai gratuit (voulu)")
         return []
+    # true : la durée du modèle ; une durée (ex. ONE_WEEK) : celle-là, une fois.
+    fixed = None if trial is True else trial
+    wrong = [o for o in have if fixed and (o["attributes"].get("offerMode"), o["attributes"].get("duration")) != ("FREE_TRIAL", fixed)]
+    if wrong:
+        return [f"{key} : {len(wrong)} offres de lancement qui ne sont pas un essai gratuit {fixed} (à corriger dans App Store Connect)"]
     done = {rel_id(o, "territory") for o in have}
     todo = [o for o in intro_offers(api, model["id"])
             if o["attributes"].get("offerMode") == "FREE_TRIAL" and rel_id(o, "territory") not in done]
-    kinds = collections.Counter((o["attributes"].get("duration"), o["attributes"].get("numberOfPeriods")) for o in todo)
-    print(f"  {key} : essai gratuit copié du modèle dans {len(todo)} pays "
+
+    def length(oa):
+        return (fixed, 1) if fixed else (oa["duration"], oa.get("numberOfPeriods") or 1)
+
+    kinds = collections.Counter(length(o["attributes"]) for o in todo)
+    print(f"  {key} : essai gratuit {'de ' + fixed if fixed else 'copié du modèle'} dans {len(todo)} pays "
           f"({', '.join(f'{d} x{n}' for d, n in kinds) or 'rien'}), déjà fait dans {len(done)} pays")
     if dry or not sid:
         return []
     errors = []
     for o in todo:
-        oa = o["attributes"]
+        duration, periods = length(o["attributes"])
         terr = rel_id(o, "territory")
         try:
             api.call("POST", "/v1/subscriptionIntroductoryOffers", {"data": {
                 "type": "subscriptionIntroductoryOffers",
-                "attributes": {"offerMode": "FREE_TRIAL", "duration": oa["duration"],
-                               "numberOfPeriods": oa.get("numberOfPeriods") or 1},
+                "attributes": {"offerMode": "FREE_TRIAL", "duration": duration, "numberOfPeriods": periods},
                 "relationships": {
                     "subscription": {"data": {"type": "subscriptions", "id": sid}},
                     "territory": {"data": {"type": "territories", "id": terr}}}}})

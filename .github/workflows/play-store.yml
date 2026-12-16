@@ -3,13 +3,14 @@ name: Google Play store
 # Met à jour l'appli Android dans la Play Console, sans les captures d'écran :
 #  1. la fiche du Store dans toutes les langues (nom, description courte, description complète,
 #     e-mail de contact), reprise des textes App Store de fastlane/metadata (android/play/play_listing.py) ;
-#  2. les 3 abonnements Artura Pro avec leurs essais gratuits, leurs prix par pays et leurs textes
-#     (android/play/play_subscriptions.py).
+#  2. les abonnements Artura Pro (les 3 d'origine et les 3 de test, comme sur l'App Store) avec leurs essais
+#     gratuits, leurs prix par pays et leurs textes (android/play/play_subscriptions.py).
 #  3. avec « [play:shots] » dans le message de commit : les captures d'écran Android de chaque langue,
 #     l'image de présentation et l'icône (screenshots/render_android.py, puis android/play/play_images.py).
 # Lancement : onglet Actions > « Google Play store » > Run workflow (une fois ce fichier sur la branche
 # principale), ou un push sur une branche claude/** dont le message de commit contient
-# « [play:dry] » (simulation) ou « [play] » (pour de vrai).
+# « [play:dry] » (simulation) ou « [play] » (pour de vrai). Seulement les abonnements, sans la fiche :
+# « [play:subs:dry] » (simulation) ou « [play:subs] » (pour de vrai), ou « subs_only » au lancement à la main.
 # Secret : PLAY_SERVICE_ACCOUNT_JSON. Prérequis : une première version envoyée en test interne.
 on:
   workflow_dispatch:
@@ -18,6 +19,10 @@ on:
         description: "Simulation seulement (n'écrit rien)"
         type: boolean
         default: true
+      subs_only:
+        description: "Seulement les abonnements (pas la fiche du Store)"
+        type: boolean
+        default: false
   push:
     branches: ["claude/**"]
 
@@ -28,7 +33,7 @@ jobs:
     timeout-minutes: 20
     env:
       PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
-      DRY: ${{ (inputs.dry_run || contains(github.event.head_commit.message, '[play:dry]')) && '--dry-run' || '' }}
+      DRY: ${{ (inputs.dry_run || contains(github.event.head_commit.message, '[play:dry]') || contains(github.event.head_commit.message, '[play:subs:dry]')) && '--dry-run' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -61,7 +66,7 @@ jobs:
         if: contains(github.event.head_commit.message, '[play:check]')
         run: python3 android/play/play_listing.py --verify
       - name: Fiche du Store (toutes les langues)
-        if: "!contains(github.event.head_commit.message, '[play:check]')"
+        if: "!contains(github.event.head_commit.message, '[play:check]') && !contains(github.event.head_commit.message, '[play:subs') && !inputs.subs_only"
         id: listing
         continue-on-error: true
         run: python3 android/play/play_listing.py $DRY
