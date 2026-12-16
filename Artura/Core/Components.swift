@@ -257,7 +257,8 @@ extension View {
 private struct ProLock: ViewModifier {
     @EnvironmentObject private var pro: ProStore
     let title: String
-    let message: String
+    /// The text under the title, given the length of the free trial in days.
+    let message: (Int) -> String
     @State private var showPaywall = false
 
     func body(content: Content) -> some View {
@@ -279,7 +280,7 @@ private struct ProLock: ViewModifier {
                             .font(.figtree(22, .bold))
                             .foregroundStyle(Palette.ink)
                             .fixedSize(horizontal: false, vertical: true)
-                        Text(message)
+                        Text(message(pro.trialDays))
                             .font(.figtree(15))
                             .foregroundStyle(Palette.muted)
                             .fixedSize(horizontal: false, vertical: true)
@@ -287,7 +288,7 @@ private struct ProLock: ViewModifier {
                             .font(.figtree(14))
                             .foregroundStyle(Palette.muted)
                             .fixedSize(horizontal: false, vertical: true)
-                        Button(L("Try 3 days free")) {
+                        Button(L("Try %@ days free", "\(pro.trialDays)")) {
                             Haptics.tap()
                             showPaywall = true
                         }
@@ -310,7 +311,8 @@ private struct ProLock: ViewModifier {
 
 extension View {
     /// Reserves this screen for Artura Pro: blurred, with a padlock card, for everyone else.
-    func proLocked(title: String, message: String) -> some View {
+    /// `message` gets the length of the free trial in days.
+    func proLocked(title: String, message: @escaping (Int) -> String) -> some View {
         modifier(ProLock(title: title, message: message))
     }
 }

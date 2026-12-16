@@ -209,7 +209,7 @@ fun ProfileView() {
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text("Artura Pro", style = figtree(15, FontWeight.SemiBold), color = Palette.ink, modifier = Modifier.weight(1f))
-                    Text(if (pro.isPro) L("Active") else L("Try 3 days free"), style = AType.small, color = if (pro.isPro) Palette.green else Palette.blueText)
+                    Text(if (pro.isPro) L("Active") else L("Try %@ days free", "${pro.trialDays}"), style = AType.small, color = if (pro.isPro) Palette.green else Palette.blueText)
                 }
             }
             SupportSection()

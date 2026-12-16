@@ -5,6 +5,8 @@ import com.revenuecat.purchases.LogLevel
 import com.revenuecat.purchases.Purchases
 import com.revenuecat.purchases.PurchasesAreCompletedBy
 import com.revenuecat.purchases.PurchasesConfiguration
+import com.revenuecat.purchases.awaitOfferings
+import kotlinx.coroutines.withTimeoutOrNull
 
 /**
  * Sends the app's Google Play purchases to RevenueCat, for its dashboard (trials, revenue, renewals).
@@ -34,6 +36,24 @@ object RevenueCatBridge {
                     .build()
             )
         }
+    }
+
+    /**
+     * Products of RevenueCat's current offering (see [PlanSet]). null if RevenueCat can't be reached in
+     * 8 seconds or the offering has no yearly plan: the app keeps the plans it has.
+     */
+    suspend fun currentPlans(): PlanSet? {
+        if (!Purchases.isConfigured) return null
+        val offerings = withTimeoutOrNull(8_000) {
+            runCatching { Purchases.sharedInstance.awaitOfferings() }.getOrNull()
+        } ?: return null
+        val current = offerings.current ?: return null
+        // RevenueCat names a Play subscription "product:base plan"; Google Play Billing wants the product.
+        fun id(p: com.revenuecat.purchases.Package?) = p?.product?.id?.substringBefore(':')
+        val yearly = id(current.annual) ?: return null
+        val exitOff = current.metadata["exit_offer"] == false
+        val exit = if (exitOff) null else id(current.availablePackages.firstOrNull { it.identifier == "exit" }) ?: PlanSet.BUILT_IN.exit
+        return PlanSet(yearly, id(current.monthly) ?: PlanSet.BUILT_IN.monthly, exit, current.identifier)
     }
 
     /** After a purchase or a restore: RevenueCat reads the Play purchases and records the new ones. */

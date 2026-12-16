@@ -206,7 +206,7 @@ struct ProfileView: View {
                 HStack {
                     Text("Artura Pro").font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
                     Spacer()
-                    Text(pro.isPro ? L("Active") : L("Try 3 days free")).font(.aSmall)
+                    Text(pro.isPro ? L("Active") : L("Try %@ days free", "\(pro.trialDays)")).font(.aSmall)
                         .foregroundStyle(pro.isPro ? Palette.green : Palette.blueText)
                 }
                 .frame(minHeight: 56)

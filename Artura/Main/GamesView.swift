@@ -85,7 +85,7 @@ struct GamesView: View {
         .scrollIndicators(.hidden)
         .ignoresSafeArea(edges: .top)
         .proLocked(title: L("Games are part of Artura Pro"),
-                   message: L("To unlock the games, activate Artura Pro. You can try it free for 3 days!"))
+                   message: { L("To unlock the games, activate Artura Pro. You can try it free for %@ days!", "\($0)") })
         .fullScreenCover(item: $game) { kind in
             GameHost(kind: kind)
         }

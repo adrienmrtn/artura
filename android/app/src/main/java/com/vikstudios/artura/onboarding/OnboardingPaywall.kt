@@ -583,10 +583,11 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
         return (ratio.toDouble() * 100).roundToInt()
     }
 
-    /** Shows the gift offer if it hasn't been shown yet. Returns false when there is nothing to show. */
+    /** Shows the gift offer if it hasn't been shown yet. Returns false when there is nothing to show:
+     *  the exit offer must give more free days or a lower price than the main offer. */
     fun presentExitOffer(): Boolean {
         val ext = extendedOffer ?: return false
-        if (exitOfferSeen || ext.trialDays <= offer.trialDays) return false
+        if (exitOfferSeen || (ext.trialDays <= offer.trialDays && discount(ext) <= 0)) return false
         exitOfferSeen = true
         Haptics.press()
         Analytics.track("paywall_viewed", mapOf("kind" to "exit_offer", "product" to (ext.product?.id ?: "preview")))
@@ -781,10 +782,18 @@ fun ExitOfferSheet(
     var canDecline by remember { mutableStateOf(false) }
     val declineAlpha by animateFloatAsState(if (canDecline) 1f else 0f, tween(600), label = "decline")
     val extraDays = maxOf(0, offer.trialDays - baseDays)
+    /** The exit offer has no free trial: only the lower price. */
+    val noTrial = offer.trialDays == 0
     val title = if (!firstName.isNullOrEmpty()) L("Wait, %@…", firstName) else L("Wait…")
 
     LaunchedEffect(Unit) {
         Haptics.soft()
+        if (noTrial) {
+            delay(900)
+            stamped = true
+            Haptics.heavy()
+            return@LaunchedEffect
+        }
         // The days fill in one by one: first the trial, then the free days.
         launch {
             delay(800)
@@ -813,7 +822,8 @@ fun ExitOfferSheet(
             Text(title, style = figtree(26, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
             Spacer(Modifier.height(6.dp))
             Text(
-                if (discount > 0) L("Before you go: %@ days free and %@%% off, so you can at least try Artura.", "${offer.trialDays}", "$discount")
+                if (noTrial) L("Before you go: Artura Pro at %@%% off.", "$discount")
+                else if (discount > 0) L("Before you go: %@ days free and %@%% off, so you can at least try Artura.", "${offer.trialDays}", "$discount")
                 else L("Here are %@ extra days to explore all of Artura.", "$extraDays"),
                 style = figtree(16), color = Palette.muted, textAlign = TextAlign.Center,
             )
@@ -826,9 +836,14 @@ fun ExitOfferSheet(
         Column(
             Modifier.fillMaxWidth().enter(2.0)
                 .semantics {
-                    contentDescription = if (discount > 0)
-                        L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "${offer.trialDays}", "$baseDays", offer.yearlyPrice, basePrice)
-                    else L("Visitor pass: %@ days free instead of %@", "${offer.trialDays}", "$baseDays")
+                    contentDescription = when {
+                        noTrial -> L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
+                        discount > 0 && extraDays == 0 ->
+                            L("Visitor pass: %@ days free, then %@ per year instead of %@", "${offer.trialDays}", offer.yearlyPrice, basePrice)
+                        discount > 0 ->
+                            L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "${offer.trialDays}", "$baseDays", offer.yearlyPrice, basePrice)
+                        else -> L("Visitor pass: %@ days free instead of %@", "${offer.trialDays}", "$baseDays")
+                    }
                 }
                 .shadow(16.dp, ticket, ambientColor = Palette.blueDark.copy(alpha = 0.12f), spotColor = Palette.blueDark.copy(alpha = 0.18f))
                 .background(Palette.bg, ticket)
@@ -836,23 +851,37 @@ fun ExitOfferSheet(
         ) {
             Column(Modifier.padding(horizontal = 18.dp).padding(top = 16.dp, bottom = 14.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text(L("ARTURA PRO · VISITOR PASS"), style = figtree(11, FontWeight.Bold).copy(letterSpacing = 2.sp), color = Palette.muted)
-                Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text(L("%@ days free", "${offer.trialDays}"), style = figtree(30, FontWeight.Bold), color = Palette.ink,
-                        modifier = Modifier.alignByBaseline())
-                    Text(L("%@ days", "$baseDays"), style = figtree(16, FontWeight.Medium).copy(textDecoration = TextDecoration.LineThrough),
-                        color = Palette.muted, modifier = Modifier.alignByBaseline())
-                }
-                Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
-                    for (i in 0 until maxOf(1, offer.trialDays)) {
-                        val color = if (i < filled) (if (i < baseDays) Palette.blue else Palette.green) else Palette.line
-                        val c by androidx.compose.animation.animateColorAsState(color, tween(250), label = "day$i")
-                        Box(Modifier.weight(1f).height(20.dp).clip(RoundedCornerShape(7.dp)).background(c))
+                if (noTrial) {
+                    // No free trial: the pass is the lower price.
+                    Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Text(L("%@ / year", offer.yearlyPrice), style = figtree(30, FontWeight.Bold), color = Palette.ink, maxLines = 1,
+                            modifier = Modifier.alignByBaseline())
+                        Text(basePrice, style = figtree(16, FontWeight.Medium).copy(textDecoration = TextDecoration.LineThrough),
+                            color = Palette.muted, maxLines = 1, modifier = Modifier.alignByBaseline())
                     }
-                }
-                Row {
-                    Text(L("Days 1–%@: your trial", "$baseDays"), style = figtree(13, FontWeight.Medium), color = Palette.blue)
-                    Spacer(Modifier.weight(1f).width(8.dp))
-                    Text(L("Days %@–%@: on us", "${baseDays + 1}", "${offer.trialDays}"), style = figtree(13, FontWeight.Bold), color = Palette.green)
+                } else {
+                    Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Text(L("%@ days free", "${offer.trialDays}"), style = figtree(30, FontWeight.Bold), color = Palette.ink,
+                            modifier = Modifier.alignByBaseline())
+                        if (extraDays > 0) {
+                            Text(L("%@ days", "$baseDays"), style = figtree(16, FontWeight.Medium).copy(textDecoration = TextDecoration.LineThrough),
+                                color = Palette.muted, modifier = Modifier.alignByBaseline())
+                        }
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                        for (i in 0 until maxOf(1, offer.trialDays)) {
+                            val color = if (i < filled) (if (i < baseDays) Palette.blue else Palette.green) else Palette.line
+                            val c by androidx.compose.animation.animateColorAsState(color, tween(250), label = "day$i")
+                            Box(Modifier.weight(1f).height(20.dp).clip(RoundedCornerShape(7.dp)).background(c))
+                        }
+                    }
+                    if (extraDays > 0) {
+                        Row {
+                            Text(L("Days 1–%@: your trial", "$baseDays"), style = figtree(13, FontWeight.Medium), color = Palette.blue)
+                            Spacer(Modifier.weight(1f).width(8.dp))
+                            Text(L("Days %@–%@: on us", "${baseDays + 1}", "${offer.trialDays}"), style = figtree(13, FontWeight.Bold), color = Palette.green)
+                        }
+                    }
                 }
             }
             // The tear line of the stub
@@ -862,7 +891,7 @@ fun ExitOfferSheet(
             }
             Row(Modifier.padding(horizontal = 18.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
-                    if (discount > 0) {
+                    if (discount > 0 && !noTrial) {
                         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             Text(L("%@ / year", offer.yearlyPrice), style = figtree(17, FontWeight.Bold), color = Palette.ink, maxLines = 1,
                                 modifier = Modifier.alignByBaseline())
@@ -894,13 +923,14 @@ fun ExitOfferSheet(
             pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
             PillButton(enabled = !pro.isPurchasing, onClick = onAccept) {
                 if (pro.isPurchasing) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
-                else Text(L("Get my %@-day pass", "${offer.trialDays}"), style = AType.bodyStrong, color = Color.White)
+                else Text(if (noTrial) L("Unlock Artura Pro") else L("Get my %@-day pass", "${offer.trialDays}"), style = AType.bodyStrong, color = Color.White)
             }
             Box(Modifier.height(44.dp).graphicsLayer { alpha = declineAlpha }.pressable(enabled = canDecline) { Haptics.tap(); onDecline() },
                 contentAlignment = Alignment.Center) {
                 Text(L("No thanks"), style = figtree(15, FontWeight.Medium).copy(textDecoration = TextDecoration.Underline), color = Palette.muted)
             }
-            Text(L("%@ today, then %@ per year after %@ days.", offer.zeroPrice, offer.yearlyPrice, "${offer.trialDays}"),
+            Text(if (noTrial) L("%@ per year", offer.yearlyPrice) + ". " + L("No commitment. Cancel anytime.")
+                else L("%@ today, then %@ per year after %@ days.", offer.zeroPrice, offer.yearlyPrice, "${offer.trialDays}"),
                 style = AType.caption, color = Palette.muted, textAlign = TextAlign.Center)
         }
     }
@@ -951,7 +981,7 @@ fun PaywallScreen(onClose: () -> Unit) {
             Modifier.padding(horizontal = 24.dp).offset(y = (-20).dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            Text(L("Start your 3 days of Artura Pro"), style = AType.titleSmall, color = Palette.ink, textAlign = TextAlign.Center)
+            Text(L("Start your %@ days of Artura Pro", "${pro.trialDays}"), style = AType.titleSmall, color = Palette.ink, textAlign = TextAlign.Center)
             Column(Modifier.fillMaxWidth().padding(horizontal = 6.dp), verticalArrangement = Arrangement.spacedBy(9.dp)) {
                 benefits.forEachIndexed { i, benefit ->
                     Row(Modifier.appearUp(0.06 * i), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -960,7 +990,7 @@ fun PaywallScreen(onClose: () -> Unit) {
                     }
                 }
             }
-            PlanRow(L("Yearly"), pro.yearly?.let { L("%@ per year", it.displayPrice) }, L("3 days free"), yearlySelected) { yearlySelected = true }
+            PlanRow(L("Yearly"), pro.yearly?.let { L("%@ per year", it.displayPrice) }, pro.yearly?.trialDays?.let { L("%@ days free", "$it") }, yearlySelected) { yearlySelected = true }
             PlanRow(L("Monthly"), pro.monthly?.let { L("%@ per month", it.displayPrice) }, null, !yearlySelected) { yearlySelected = false }
             pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
         }

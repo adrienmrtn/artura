@@ -108,7 +108,9 @@ fun OnboardingFlow() {
 
     val course = content.artwork(user.profile.firstCourse) ?: content.artwork("nuit") ?: content.artworks.firstOrNull()
     val offer: TrialOffer? = TrialOffer.of(pro.yearly) ?: TrialOffer.preview(3)
-    val extendedOffer: TrialOffer? = TrialOffer.of(pro.yearlyExtended) ?: TrialOffer.preview(7, gift = true)
+    // Exit offer (the offering's "exit" package, see PlanSet): more free days and/or a lower price. None if the offering has none.
+    val extendedOffer: TrialOffer? = if (pro.plans.exit == null) null
+        else TrialOffer.of(pro.yearlyExtended, allowNoTrial = true) ?: TrialOffer.preview(7, gift = true)
 
     fun move(target: OnbStep) {
         Analytics.track("onboarding_step", mapOf(

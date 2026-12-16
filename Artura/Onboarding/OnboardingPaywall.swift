@@ -776,10 +776,12 @@ struct TrialScreen: View {
         if !presentExitOffer() { onFinish() }
     }
 
-    /// Shows the gift offer if it hasn't been shown yet. Returns false when there is nothing to show.
+    /// Shows the gift offer if it hasn't been shown yet. Returns false when there is nothing to show:
+    /// the exit offer must give more free days or a lower price than the main offer.
     @discardableResult
     private func presentExitOffer() -> Bool {
-        guard let extendedOffer, !exitOfferSeen, extendedOffer.trialDays > offer.trialDays else { return false }
+        guard let extendedOffer, !exitOfferSeen,
+              extendedOffer.trialDays > offer.trialDays || discount(of: extendedOffer) > 0 else { return false }
         exitOfferSeen = true
         Haptics.press()
         Analytics.track("paywall_viewed", ["kind": "exit_offer", "product": extendedOffer.product?.id ?? "preview"])
@@ -862,6 +864,8 @@ struct ExitOfferSheet: View {
     private let declineDelay: Double = 3
 
     private var extraDays: Int { max(0, offer.trialDays - baseDays) }
+    /// The exit offer has no free trial: only the lower price.
+    private var noTrial: Bool { offer.trialDays == 0 }
 
     private var title: String {
         if let firstName, !firstName.isEmpty { return L("Wait, %@…", firstName) }
@@ -876,7 +880,9 @@ struct ExitOfferSheet: View {
                     Text(title)
                         .font(.figtree(26, .bold))
                         .foregroundStyle(Palette.ink)
-                    Text(discount > 0
+                    Text(noTrial
+                         ? L("Before you go: Artura Pro at %@%% off.", "\(discount)")
+                         : discount > 0
                          ? L("Before you go: %@ days free and %@%% off, so you can at least try Artura.", "\(offer.trialDays)", "\(discount)")
                          : L("Here are %@ extra days to explore all of Artura.", "\(extraDays)"))
                         .font(.figtree(16))
@@ -904,7 +910,7 @@ struct ExitOfferSheet: View {
                     if pro.isPurchasing {
                         ProgressView().tint(.white)
                     } else {
-                        Text(L("Get my %@-day pass", "\(offer.trialDays)"))
+                        Text(noTrial ? L("Unlock Artura Pro") : L("Get my %@-day pass", "\(offer.trialDays)"))
                     }
                 }
                 .buttonStyle(.primary)
@@ -921,7 +927,9 @@ struct ExitOfferSheet: View {
                 .opacity(canDecline ? 1 : 0)
                 .disabled(!canDecline)
 
-                Text(L("%@ today, then %@ per year after %@ days.", offer.zeroPrice, offer.yearlyPrice, "\(offer.trialDays)"))
+                Text(noTrial
+                     ? L("%@ per year", offer.yearlyPrice) + ". " + L("No commitment. Cancel anytime.")
+                     : L("%@ today, then %@ per year after %@ days.", offer.zeroPrice, offer.yearlyPrice, "\(offer.trialDays)"))
                     .font(.aCaption)
                     .foregroundStyle(Palette.muted)
                     .multilineTextAlignment(.center)
@@ -938,6 +946,13 @@ struct ExitOfferSheet: View {
         }
         .onAppear {
             Haptics.soft()
+            if noTrial {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) {
+                    withAnimation(.settle) { stamped = true }
+                    Haptics.heavy()
+                }
+                return
+            }
             // The days fill in one by one: first the trial, then the free days.
             for i in 1...max(1, offer.trialDays) {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.8 + Double(i) * 0.14) {
@@ -963,28 +978,47 @@ struct ExitOfferSheet: View {
                         .foregroundStyle(Palette.muted)
                     Spacer(minLength: 0)
                 }
-                HStack(alignment: .firstTextBaseline, spacing: 10) {
-                    Text(L("%@ days free", "\(offer.trialDays)"))
-                        .font(.figtree(30, .bold))
-                        .foregroundStyle(Palette.ink)
-                    Text(L("%@ days", "\(baseDays)"))
-                        .font(.figtree(16, .medium))
-                        .foregroundStyle(Palette.muted)
-                        .strikethrough()
-                }
-                HStack(spacing: 5) {
-                    ForEach(0..<max(1, offer.trialDays), id: \.self) { i in
-                        RoundedRectangle(cornerRadius: 7)
-                            .fill(i < filled ? (i < baseDays ? Palette.blue : Palette.green) : Palette.line)
-                            .frame(height: 20)
+                if noTrial {
+                    // No free trial: the pass is the lower price.
+                    HStack(alignment: .firstTextBaseline, spacing: 10) {
+                        Text(L("%@ / year", offer.yearlyPrice))
+                            .font(.figtree(30, .bold))
+                            .foregroundStyle(Palette.ink)
+                        Text(basePrice)
+                            .font(.figtree(16, .medium))
+                            .foregroundStyle(Palette.muted)
+                            .strikethrough()
                     }
-                }
-                HStack {
-                    Text(L("Days 1–%@: your trial", "\(baseDays)"))
-                        .font(.figtree(13, .medium)).foregroundStyle(Palette.blue)
-                    Spacer(minLength: 8)
-                    Text(L("Days %@–%@: on us", "\(baseDays + 1)", "\(offer.trialDays)"))
-                        .font(.figtree(13, .bold)).foregroundStyle(Palette.green)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                } else {
+                    HStack(alignment: .firstTextBaseline, spacing: 10) {
+                        Text(L("%@ days free", "\(offer.trialDays)"))
+                            .font(.figtree(30, .bold))
+                            .foregroundStyle(Palette.ink)
+                        if extraDays > 0 {
+                            Text(L("%@ days", "\(baseDays)"))
+                                .font(.figtree(16, .medium))
+                                .foregroundStyle(Palette.muted)
+                                .strikethrough()
+                        }
+                    }
+                    HStack(spacing: 5) {
+                        ForEach(0..<max(1, offer.trialDays), id: \.self) { i in
+                            RoundedRectangle(cornerRadius: 7)
+                                .fill(i < filled ? (i < baseDays ? Palette.blue : Palette.green) : Palette.line)
+                                .frame(height: 20)
+                        }
+                    }
+                    if extraDays > 0 {
+                        HStack {
+                            Text(L("Days 1–%@: your trial", "\(baseDays)"))
+                                .font(.figtree(13, .medium)).foregroundStyle(Palette.blue)
+                            Spacer(minLength: 8)
+                            Text(L("Days %@–%@: on us", "\(baseDays + 1)", "\(offer.trialDays)"))
+                                .font(.figtree(13, .bold)).foregroundStyle(Palette.green)
+                        }
+                    }
                 }
             }
             .padding(.horizontal, 18)
@@ -999,7 +1033,7 @@ struct ExitOfferSheet: View {
 
             HStack {
                 VStack(alignment: .leading, spacing: 1) {
-                    if discount > 0 {
+                    if discount > 0 && !noTrial {
                         HStack(alignment: .firstTextBaseline, spacing: 6) {
                             Text(L("%@ / year", offer.yearlyPrice))
                                 .font(.figtree(17, .bold)).foregroundStyle(Palette.ink)
@@ -1040,7 +1074,11 @@ struct ExitOfferSheet: View {
         .background(TicketShape().fill(Color(light: 0xFFFFFF, dark: 0x201E1C)).shadow(color: Palette.blueDark.opacity(0.12), radius: 16, y: 8))
         .overlay(TicketShape().stroke(Palette.blue, lineWidth: 1.5))
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(discount > 0
+        .accessibilityLabel(noTrial
+            ? L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
+            : discount > 0 && extraDays == 0
+            ? L("Visitor pass: %@ days free, then %@ per year instead of %@", "\(offer.trialDays)", offer.yearlyPrice, basePrice)
+            : discount > 0
             ? L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "\(offer.trialDays)", "\(baseDays)", offer.yearlyPrice, basePrice)
             : L("Visitor pass: %@ days free instead of %@", "\(offer.trialDays)", "\(baseDays)"))
     }
@@ -1094,7 +1132,7 @@ struct PaywallScreen: View {
             }
 
             VStack(spacing: 14) {
-                Text(L("Start your 3 days of Artura Pro"))
+                Text(L("Start your %@ days of Artura Pro", "\(pro.trialDays)"))
                     .font(.aTitleSmall).foregroundStyle(Palette.ink).multilineTextAlignment(.center)
 
                 VStack(alignment: .leading, spacing: 9) {
@@ -1109,7 +1147,7 @@ struct PaywallScreen: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, 6)
 
-                planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: L("3 days free"), selected: yearlySelected) {
+                planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: pro.yearly?.trialDays.map { L("%@ days free", "\($0)") }, selected: yearlySelected) {
                     yearlySelected = true
                 }
                 planRow(title: L("Monthly"), price: pro.monthly.map { L("%@ per month", $0.displayPrice) }, badge: nil, selected: !yearlySelected) {

@@ -79,7 +79,7 @@ import com.vikstudios.artura.main.CourseFlow
 fun ReviewView() {
     ProLocked(
         title = L("Training is part of Artura Pro"),
-        message = L("To unlock training, activate Artura Pro. You can try it free for 3 days!"),
+        message = { L("To unlock training, activate Artura Pro. You can try it free for %@ days!", "$it") },
     ) { ReviewContent() }
 }
 

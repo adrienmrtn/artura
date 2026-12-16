@@ -39,6 +39,34 @@ enum RevenueCatBridge {
         }
     }
 
+    /// Products of RevenueCat's current offering (see `PlanSet`). nil if RevenueCat can't be reached in
+    /// 8 seconds or the offering has no yearly plan the App Store knows: the app keeps the plans it has.
+    static func currentPlans() async -> PlanSet? {
+        guard Purchases.isConfigured else { return nil }
+        return await withTaskGroup(of: PlanSet?.self) { group in
+            group.addTask {
+                guard let offerings = try? await Purchases.shared.offerings() else { return nil }
+                return plans(of: offerings.current)
+            }
+            group.addTask {
+                try? await Task.sleep(nanoseconds: 8_000_000_000)
+                return nil
+            }
+            let first = await group.next() ?? nil
+            group.cancelAll()
+            return first
+        }
+    }
+
+    private static func plans(of current: Offering?) -> PlanSet? {
+        guard let current, let yearly = current.annual?.storeProduct.productIdentifier else { return nil }
+        let exitOff = (current.metadata["exit_offer"] as? Bool) == false
+        let exit = exitOff ? nil : (current.package(identifier: "exit")?.storeProduct.productIdentifier ?? PlanSet.builtIn.exit)
+        return PlanSet(yearly: yearly,
+                       monthly: current.monthly?.storeProduct.productIdentifier ?? PlanSet.builtIn.monthly,
+                       exit: exit, offering: current.identifier)
+    }
+
     /// After "Restore purchases": lets RevenueCat see the restored subscription too.
     static func syncAfterRestore() async {
         guard Purchases.isConfigured else { return }

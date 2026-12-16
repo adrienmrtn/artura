@@ -44,15 +44,45 @@ enum Reminder {
 
 // MARK: - Artura Pro subscription (StoreKit 2)
 
+/// The 3 products the paywalls show. They come from RevenueCat's current offering, so a price or free
+/// trial test is run from the RevenueCat dashboard (Experiments, or by changing the current offering),
+/// without a new version of the app. In the offering:
+///  - package "$rc_annual" (Annual): the yearly plan of every paywall;
+///  - package "$rc_monthly" (Monthly): the monthly plan of the plans screen;
+///  - custom package "exit": the offer shown once when the visitor is about to leave the onboarding paywall
+///    (more free days and/or a lower price). Missing: the gift offer below. To show no exit offer at all,
+///    set `"exit_offer": false` in the offering's metadata.
+struct PlanSet: Codable, Equatable, Sendable {
+    var yearly: String
+    var monthly: String
+    /// nil: no exit offer.
+    var exit: String?
+    /// RevenueCat offering identifier, for the analytics ("built-in" when RevenueCat could not be reached).
+    var offering: String
+
+    /// The plans of the app before the tests: shown until RevenueCat answers, and if it never does.
+    static let builtIn = PlanSet(yearly: "Artura_yearly", monthly: "Artura_monthly",
+                                 exit: "Artura_yearly_gift", offering: "built-in")
+
+    private static let savedKey = "planSet"
+
+    /// The plans RevenueCat gave last time: the same visitor keeps seeing the same prices from one launch to the next.
+    static var saved: PlanSet? {
+        UserDefaults.standard.data(forKey: savedKey).flatMap { try? JSONDecoder().decode(PlanSet.self, from: $0) }
+    }
+
+    func save() {
+        if let data = try? JSONEncoder().encode(self) { UserDefaults.standard.set(data, forKey: Self.savedKey) }
+    }
+
+    var ids: Set<String> { Set([yearly, monthly] + (exit.map { [$0] } ?? [])) }
+}
+
 @MainActor
 final class ProStore: ObservableObject {
-    static let yearlyID = "Artura_yearly"
-    static let monthlyID = "Artura_monthly"
-    /// Gift offer: the yearly subscription 40% cheaper, with a 7-day trial instead of 3 (last-minute offer).
-    static let yearlyExtendedID = "Artura_yearly_gift"
-    static let allIDs: Set<String> = [yearlyID, monthlyID, yearlyExtendedID]
-
     @Published var products: [Product] = []
+    /// Products shown by the paywalls (see `PlanSet`).
+    @Published private(set) var plans = PlanSet.saved ?? .builtIn
     @Published var isPro = false
     @Published var isPurchasing = false
     @Published var lastError: String?
@@ -76,13 +106,36 @@ final class ProStore: ObservableObject {
         }
     }
 
-    var yearly: Product? { products.first { $0.id == Self.yearlyID } }
-    var monthly: Product? { products.first { $0.id == Self.monthlyID } }
-    var yearlyExtended: Product? { products.first { $0.id == Self.yearlyExtendedID } }
+    /// The offering's product, or the built-in one if the App Store doesn't return it.
+    private func product(_ id: String?, fallback: String?) -> Product? {
+        products.first { $0.id == id } ?? products.first { $0.id == fallback }
+    }
+
+    var yearly: Product? { product(plans.yearly, fallback: PlanSet.builtIn.yearly) }
+    var monthly: Product? { product(plans.monthly, fallback: PlanSet.builtIn.monthly) }
+    /// Exit offer of the onboarding paywall (nil: none).
+    var yearlyExtended: Product? { plans.exit.flatMap { product($0, fallback: PlanSet.builtIn.exit) } }
+
+    /// Free trial of the yearly plan, for the texts that announce it ("Try 3 days free").
+    var trialDays: Int { yearly?.trialDays ?? 3 }
 
     func loadProducts() async {
+        // First the plans known on this phone, so the paywalls never wait for RevenueCat…
+        await load(plans)
+        // …then the ones of RevenueCat's current offering (they change only with a test or a new offering).
+        if let fresh = await RevenueCatBridge.currentPlans(), fresh != plans {
+            fresh.save()
+            plans = fresh
+            await load(fresh)
+        }
+        Analytics.track("plans_loaded", ["offering": plans.offering, "yearly": yearly?.id ?? "none",
+                                         "exit": yearlyExtended?.id ?? "none"])
+    }
+
+    private func load(_ set: PlanSet) async {
         do {
-            products = try await Product.products(for: Self.allIDs)
+            products = try await Product.products(for: set.ids.union(PlanSet.builtIn.ids))
+            lastError = nil
         } catch {
             lastError = L("Couldn't load the plans.")
         }
@@ -91,8 +144,9 @@ final class ProStore: ObservableObject {
     func refreshEntitlements() async {
         var pro = false
         for await entitlement in Transaction.currentEntitlements {
+            // Every Artura subscription unlocks Artura Pro, including the test plans of the offerings.
             if case .verified(let transaction) = entitlement,
-               Self.allIDs.contains(transaction.productID),
+               transaction.productType == .autoRenewable,
                transaction.revocationDate == nil {
                 pro = true
             }
@@ -172,8 +226,9 @@ struct TrialOffer {
     /// Yearly price as a number, to compute the discount of the gift offer.
     let yearlyAmount: Decimal
 
-    init?(_ product: Product?) {
-        guard let product, let days = product.trialDays else { return nil }
+    /// `allowNoTrial`: also a plan without free trial (trialDays 0), for the exit offer.
+    init?(_ product: Product?, allowNoTrial: Bool = false) {
+        guard let product, let days = product.trialDays ?? (allowNoTrial ? 0 : nil) else { return nil }
         self.product = product
         trialDays = days
         yearlyPrice = product.displayPrice

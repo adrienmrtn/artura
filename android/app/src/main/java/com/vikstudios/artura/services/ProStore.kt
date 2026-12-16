@@ -34,10 +34,49 @@ import java.time.Period
 import java.util.Currency
 
 /**
- * Artura Pro subscription (Google Play Billing). Same offers as iOS:
- * - `artura_yearly`, `artura_monthly`: 3-day free trial;
- * - `artura_yearly_gift`: the yearly plan 40% cheaper, 7-day free trial (last-minute gift offer).
- * Each is a subscription in the Play Console with one base plan and a free-trial offer.
+ * The 3 products the paywalls show. They come from RevenueCat's current offering, so a price or free
+ * trial test is run from the RevenueCat dashboard (Experiments, or by changing the current offering),
+ * without a new version of the app. Same rules as iOS (`PlanSet` in Services.swift): package "$rc_annual"
+ * = the yearly plan, "$rc_monthly" = the monthly plan, custom package "exit" = the offer shown once when
+ * the visitor is about to leave the onboarding paywall (missing: the gift offer; `"exit_offer": false`
+ * in the offering's metadata: none).
+ */
+data class PlanSet(
+    val yearly: String,
+    val monthly: String,
+    /** null: no exit offer. */
+    val exit: String?,
+    /** RevenueCat offering identifier, for the analytics ("built-in" when RevenueCat could not be reached). */
+    val offering: String,
+) {
+    val ids get() = listOfNotNull(yearly, monthly, exit)
+
+    fun save(context: Context) {
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
+            .putString("yearly", yearly).putString("monthly", monthly)
+            .putString("exit", exit ?: "").putString("offering", offering).apply()
+    }
+
+    companion object {
+        /** The plans of the app before the tests: shown until RevenueCat answers, and if it never does. */
+        val BUILT_IN = PlanSet("artura_yearly", "artura_monthly", "artura_yearly_gift", "built-in")
+        private const val PREFS = "plans"
+
+        /** The plans RevenueCat gave last time: the same visitor keeps seeing the same prices. */
+        fun saved(context: Context): PlanSet? {
+            val p = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            val yearly = p.getString("yearly", null) ?: return null
+            return PlanSet(yearly, p.getString("monthly", null) ?: BUILT_IN.monthly,
+                p.getString("exit", "")?.ifEmpty { null }, p.getString("offering", null) ?: "saved")
+        }
+    }
+}
+
+/**
+ * Artura Pro subscription (Google Play Billing). The products shown come from RevenueCat ([PlanSet]):
+ * by default `artura_yearly` (3-day free trial), `artura_monthly` and `artura_yearly_gift` (the yearly plan
+ * 40% cheaper, 7-day free trial, last-minute offer). Each is a subscription in the Play Console with one
+ * base plan and, for the trials, a free-trial offer.
  */
 class ProStore(private val context: Context) {
     /** A subscription as the screens see it (product + chosen offer). */
@@ -70,9 +109,21 @@ class ProStore(private val context: Context) {
         private set
     var lastError by mutableStateOf<String?>(null)
 
-    val yearly get() = products.firstOrNull { it.id == YEARLY }
-    val monthly get() = products.firstOrNull { it.id == MONTHLY }
-    val yearlyExtended get() = products.firstOrNull { it.id == YEARLY_GIFT }
+    /** Products shown by the paywalls (see [PlanSet]). */
+    var plans by mutableStateOf(PlanSet.saved(context) ?: PlanSet.BUILT_IN)
+        private set
+
+    /** The offering's product, or the built-in one if Google Play doesn't return it. */
+    private fun find(id: String?, fallback: String?) =
+        products.firstOrNull { it.id == id } ?: products.firstOrNull { it.id == fallback }
+
+    val yearly get() = find(plans.yearly, PlanSet.BUILT_IN.yearly)
+    val monthly get() = find(plans.monthly, PlanSet.BUILT_IN.monthly)
+    /** Exit offer of the onboarding paywall (null: none). */
+    val yearlyExtended get() = plans.exit?.let { find(it, PlanSet.BUILT_IN.exit) }
+
+    /** Free trial of the yearly plan, for the texts that announce it ("Try 3 days free"). */
+    val trialDays get() = yearly?.trialDays ?: 3
 
     // The subscription must never close the app: an error while talking to Google Play is logged, and the
     // app goes on with what it has (sample prices, not subscribed).
@@ -110,7 +161,17 @@ class ProStore(private val context: Context) {
     /** Never throws: the screens call it too, and show sample prices while there are no products. */
     suspend fun loadProducts() {
         try {
+            // First the plans known on this phone, so the paywalls never wait for RevenueCat…
             queryProducts()
+            // …then the ones of RevenueCat's current offering.
+            val fresh = RevenueCatBridge.currentPlans()
+            if (fresh != null && fresh != plans) {
+                fresh.save(context)
+                plans = fresh
+                queryProducts()
+            }
+            Analytics.track("plans_loaded", mapOf("offering" to plans.offering, "yearly" to (yearly?.id ?: "none"),
+                "exit" to (yearlyExtended?.id ?: "none")))
         } catch (e: CancellationException) {
             throw e
         } catch (e: Throwable) {
@@ -120,7 +181,8 @@ class ProStore(private val context: Context) {
 
     private suspend fun queryProducts() {
         if (!client.isReady) return
-        val params = QueryProductDetailsParams.newBuilder().setProductList(ALL_IDS.map {
+        val ids = (plans.ids + PlanSet.BUILT_IN.ids).distinct()
+        val params = QueryProductDetailsParams.newBuilder().setProductList(ids.map {
             QueryProductDetailsParams.Product.newBuilder().setProductId(it).setProductType(BillingClient.ProductType.SUBS).build()
         }).build()
         val result = client.queryProductDetails(params)
@@ -163,7 +225,8 @@ class ProStore(private val context: Context) {
         val result = client.queryPurchasesAsync(QueryPurchasesParams.newBuilder().setProductType(BillingClient.ProductType.SUBS).build())
         var pro = false
         for (purchase in result.purchasesList) {
-            if (purchase.purchaseState == Purchase.PurchaseState.PURCHASED && purchase.products.any { it in ALL_IDS }) {
+            // Every Artura subscription unlocks Artura Pro, including the test plans of the offerings.
+            if (purchase.purchaseState == Purchase.PurchaseState.PURCHASED && purchase.products.isNotEmpty()) {
                 pro = true
                 acknowledge(purchase)
             }
@@ -244,13 +307,6 @@ class ProStore(private val context: Context) {
         RevenueCatBridge.sync()
     }
 
-    companion object {
-        const val YEARLY = "artura_yearly"
-        const val MONTHLY = "artura_monthly"
-        /** Gift offer: the yearly subscription 40% cheaper, with a 7-day trial instead of 3. */
-        const val YEARLY_GIFT = "artura_yearly_gift"
-        val ALL_IDS = listOf(YEARLY, MONTHLY, YEARLY_GIFT)
-    }
 }
 
 /** What the free trial screens display: price and duration, read from the Play product. */
@@ -267,10 +323,10 @@ class TrialOffer private constructor(
     val yearlyAmount: BigDecimal,
 ) {
     companion object {
-        /** Null when the product is not loaded or has no free trial. */
-        fun of(product: ProStore.Product?): TrialOffer? {
+        /** Null when the product is not loaded or has no free trial (`allowNoTrial`: trialDays 0, for the exit offer). */
+        fun of(product: ProStore.Product?, allowNoTrial: Boolean = false): TrialOffer? {
             val p = product ?: return null
-            val days = p.trialDays ?: return null
+            val days = p.trialDays ?: (if (allowNoTrial) 0 else return null)
             return TrialOffer(p, days, p.displayPrice, p.format(p.price.divide(BigDecimal(12), 2, RoundingMode.HALF_UP)),
                 p.format(BigDecimal.ZERO), p.price)
         }

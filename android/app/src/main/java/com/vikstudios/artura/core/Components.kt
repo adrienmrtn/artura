@@ -369,8 +369,9 @@ fun Modifier.appearUp(delay: Double = 0.0): Modifier = composed {
  * (iOS `.proLocked`). Does nothing for subscribers.
  */
 @Composable
-fun ProLocked(title: String, message: String, content: @Composable () -> Unit) {
+fun ProLocked(title: String, message: (trialDays: Int) -> String, content: @Composable () -> Unit) {
     val locked = !LocalPro.current.isPro
+    val trialDays = LocalPro.current.trialDays
     var showPaywall by remember { mutableStateOf(false) }
 
     Box(Modifier.fillMaxSize()) {
@@ -393,10 +394,10 @@ fun ProLocked(title: String, message: String, content: @Composable () -> Unit) {
                     Icon(Icons.Rounded.Lock, null, tint = Color.White, modifier = Modifier.size(24.dp))
                 }
                 Text(title, style = figtree(22, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
-                Text(message, style = figtree(15), color = Palette.muted, textAlign = TextAlign.Center)
+                Text(message(trialDays), style = figtree(15), color = Palette.muted, textAlign = TextAlign.Center)
                 Text(L("You also unlock every lesson, the quizzes and the artwork of the day widget."),
                     style = figtree(14), color = Palette.muted, textAlign = TextAlign.Center)
-                PillButton(L("Try 3 days free"), Modifier.padding(top = 4.dp)) { showPaywall = true }
+                PillButton(L("Try %@ days free", "$trialDays"), Modifier.padding(top = 4.dp)) { showPaywall = true }
             }
         }
     }

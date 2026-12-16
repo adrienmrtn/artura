@@ -99,9 +99,11 @@ struct OnboardingFlow: View {
         TrialOffer(pro.yearly) ?? TrialOffer(previewDays: 3)
     }
 
-    /// Gift offer, shown once when the visitor is about to leave: a longer trial and a lower yearly price.
+    /// Exit offer, shown once when the visitor is about to leave: more free days and/or a lower yearly price
+    /// (the offering's "exit" package, see `PlanSet`). nil when the offering has none.
     private var extendedOffer: TrialOffer? {
-        TrialOffer(pro.yearlyExtended) ?? TrialOffer(previewDays: 7, gift: true)
+        guard pro.plans.exit != nil else { return nil }
+        return TrialOffer(pro.yearlyExtended, allowNoTrial: true) ?? TrialOffer(previewDays: 7, gift: true)
     }
 
     // MARK: Navigation

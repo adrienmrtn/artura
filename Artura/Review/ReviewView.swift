@@ -70,7 +70,7 @@ struct ReviewView: View {
         .scrollIndicators(.hidden)
         .ignoresSafeArea(edges: .top)
         .proLocked(title: L("Training is part of Artura Pro"),
-                   message: L("To unlock training, activate Artura Pro. You can try it free for 3 days!"))
+                   message: { L("To unlock training, activate Artura Pro. You can try it free for %@ days!", "\($0)") })
         .fullScreenCover(item: $deck) { ReviewSessionView(deck: $0) }
         .fullScreenCover(item: $course) { CourseFlow(artwork: $0) }
         .sheet(item: $library) { tab in
