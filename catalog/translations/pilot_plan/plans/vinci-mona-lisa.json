@@ -1,0 +1,59 @@
+{
+ "notes": [
+  "Thread of the whole lesson: the expression cannot be pinned down, and that was deliberate. The lesson opens on the smile and closes by sending the reader back to the corners of the mouth.",
+  "Two experiments by Leonardo: the face (sfumato) and the background (a landscape that does not match left and right). Then the fame story: the 1911 theft.",
+  "The painting hangs in the Louvre, in Paris. For a French reader it is 'at home': you may use that, without adding facts.",
+  "The English says Italians call it La Gioconda. In French the name is La Joconde: both come from the husband's surname, Giocondo."
+ ],
+ "teaser": {"role": "hook", "points": ["the smile: is it starting or ending?", "Leonardo arranged it so that nobody can tell"], "chars": 90},
+ "lesson": [
+  {"type": "text", "text": {"role": "hook", "points": ["a smile takes about half a second to appear, about as long to fade", "the portrait sits inside that half second", "impossible to say if the smile is coming or going", "each time you look again, the answer seems to change"], "chars": 260}},
+  {"type": "text", "text": {"role": "explain", "points": ["this doubt was built on purpose", "Leonardo da Vinci had noticed: we read a face mainly at the corners of the mouth and of the eyes", "so exactly there, he drew nothing precise"], "chars": 220}},
+  {"type": "tour",
+   "title": {"means": "where the expression is hidden"},
+   "text": {"role": "intro to 3 spots", "points": ["three places where you expect a line and find a haze"], "chars": 70},
+   "spots": [
+    {"title": {"means": "the mouth"}, "text": {"points": ["try to find where the lips end: impossible", "each corner melts into soft shadow", "the brain must guess the curve, and guesses differently each time"], "chars": 170}},
+    {"title": {"means": "the eyes"}, "text": {"points": ["outer corners fade into the same brown haze", "she looks at you, but the muscles that would show her mood are hidden"], "chars": 130}},
+    {"title": {"means": "the hands"}, "text": {"points": ["right hand resting on left wrist", "no outline between the fingers, only slow shifts from light to dark", "a pose completely at rest"], "chars": 150}}
+   ]},
+  {"type": "text", "text": {"role": "name the technique", "points": ["this smoky blending is called sfumato, from the Italian word for smoke", "oil paint thinned until almost transparent", "applied in layer after layer, each a few thousandths of a millimetre thick", "no brushstroke visible anywhere on the face"], "chars": 280}},
+  {"type": "fact", "text": {"role": "surprising fact", "points": ["she has no eyebrows and no eyelashes", "a 16th-century writer described them in detail", "so they probably existed and faded, or were removed by cleanings, over five centuries"], "chars": 180}},
+  {"type": "text", "text": {"role": "who she is", "points": ["the model: Lisa Gherardini", "wife of a Florentine silk merchant, Francesco del Giocondo", "hence the name La Gioconda in Italian (La Joconde in French)", "begun in Florence around 1503", "Lisa was about 25"], "chars": 230}},
+  {"type": "text", "text": {"role": "twist", "points": ["then Leonardo did what a portrait painter on commission was not supposed to do: he never delivered it", "carried the panel with him from city to city, finally to France", "died there in 1519", "kept retouching it for years", "the merchant never got the portrait of his wife"], "ends_on": "the merchant never got his portrait", "chars": 265}},
+  {"type": "key", "text": {"role": "key idea", "points": ["a commission that became a personal experiment", "testing how much a face can express when nothing in it is sharply drawn"], "chars": 160}},
+  {"type": "text", "text": {"role": "set up the find block", "points": ["a second experiment, in the background", "an imaginary landscape: rocks, water, winding paths", "no houses, no people", "yet one single thing in it was built by humans"], "ends_on": "the teaser for the search: one human-made thing", "chars": 200}},
+  {"type": "find",
+   "text": {"role": "search instruction", "points": ["one human-made structure in this wild landscape", "look in the background"], "chars": 75},
+   "spots": [
+    {"title": {"means": "the bridge"}, "text": {"points": ["low stone bridge with several arches", "crosses the river just above her shoulder", "the only trace of human life in the whole landscape"], "chars": 140}}
+   ]},
+  {"type": "text", "text": {"role": "second reveal", "points": ["look at that side, then jump to the other", "the water behind her right shoulder and behind her left shoulder are not at the same height", "her head hides the place where the two halves should meet"], "chars": 215}},
+  {"type": "lines",
+   "text": {"role": "instruction", "points": ["compare the two halves of the background", "then see how the figure holds them together"], "chars": 90},
+   "lines": [
+    {"label": {"means": "left side (viewer's left)"}, "text": {"points": ["lake and land low, around the level of her chin"], "chars": 75}},
+    {"label": {"means": "right side (viewer's right)"}, "text": {"points": ["the high lake clearly higher, near eye level", "the two views cannot belong to one continuous landscape"], "chars": 110}},
+    {"label": {"means": "the pyramid"}, "text": {"points": ["her body forms a broad triangle from the hands to the head", "this stable shape hides the join and keeps the picture calm"], "chars": 125}}
+   ]},
+  {"type": "text", "text": {"role": "consequence + novelty of the pose", "points": ["the mismatch gives a slight instability: as if she rises a little when your eye crosses from one side to the other", "the pose was new too", "Italian portraits until then: mostly stiff profiles cut at chest level", "Leonardo turned her toward the viewer and included her hands"], "chars": 280}},
+  {"type": "fact", "text": {"role": "surprising fact", "points": ["smaller than visitors expect: 77 x 53 cm", "imperial units: drop", "painted on a single plank of poplar, not on canvas", "a fine crack runs down from the top of the plank"], "chars": 170}},
+  {"type": "text", "text": {"role": "start of the theft story", "points": ["for centuries: admired by artists, little known beyond them", "mass fame: 21 August 1911", "Vincenzo Peruggia, Italian handyman who had worked at the Louvre", "took it off the wall and walked out with it hidden under his work smock"], "chars": 255}},
+  {"type": "fact", "text": {"role": "surprising fact", "points": ["police questioned the young Pablo Picasso about the theft", "his friend the poet Guillaume Apollinaire was briefly jailed", "both innocent", "meanwhile crowds queued at the Louvre to look at the empty space on the wall"], "chars": 220}},
+  {"type": "text", "text": {"role": "end of the theft story", "points": ["missing more than two years", "Peruggia caught in Florence in 1913, trying to sell it to an art dealer", "by then her face had been on front pages worldwide", "today behind bulletproof glass, seen by millions of visitors a year"], "chars": 255}},
+  {"type": "text", "text": {"role": "closing question", "points": ["standing in that crowd, what are you looking at?", "a study in smoke a painter could not bring himself to finish?", "or the most famous stolen object in history?", "before answering, go back to the corners of her mouth"], "ends_on": "the invitation to look again at the corners of the mouth", "chars": 215}}
+ ],
+ "quiz": [
+  {"asks": "what the word sfumato describes", "options": ["a way of blending tones so softly that no outline shows", "a kind of wooden panel", "a style of gilded frame"], "answer": 0, "key_term": "sfumato", "explanation": ["the word comes from the Italian for smoke"]},
+  {"asks": "why the smile is so hard to read", "options": ["the paint has cracked over the lips", "the corners of the mouth and eyes dissolve into shadow", "a veil partly hides her"], "answer": 1, "key_term": "corners of the mouth and of the eyes", "explanation": ["Leonardo blurred exactly the places where we read expression"]},
+  {"asks": "the only human-made thing in the landscape", "options": ["a tower", "a boat", "a bridge"], "answer": 2, "key_term": "bridge", "explanation": ["a stone bridge with arches crosses the river above her shoulder"]},
+  {"asks": "what became of the portrait once painted", "options": ["he kept it until his death", "he delivered it to Lisa's husband", "he sold it to the Pope"], "answer": 0, "key_term": "kept it", "explanation": ["never delivered", "took it with him to France"]},
+  {"asks": "the event that made the painting famous worldwide", "options": ["a fire at the Louvre", "its theft in 1911", "a royal wedding"], "answer": 1, "key_term": "theft, 1911", "explanation": ["stolen by Vincenzo Peruggia", "missing more than two years"]},
+  {"asks": "what is odd about the background", "options": ["it shows a real view of Florence", "it is painted on a separate panel", "left and right sides do not line up"], "answer": 2, "key_term": "the two sides are not at the same height", "explanation": ["the water on the right is higher than on the left"]}
+ ],
+ "facts": [
+  {"claim": "the Mona Lisa is painted on canvas", "truth": false, "explanation": ["a single plank of poplar"]},
+  {"claim": "Picasso was questioned by the police after the 1911 theft", "truth": true, "explanation": ["he was questioned and was innocent", "the thief was Vincenzo Peruggia"]},
+  {"claim": "Lisa's husband received the finished portrait in 1503", "truth": false, "explanation": ["Leonardo never delivered it", "kept it until his death in 1519"]}
+ ]
+}

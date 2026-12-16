@@ -1,0 +1,80 @@
+{
+ "notes": [
+  "Thread of the whole lesson: a lazy Sunday painted with the method of an engineer. A crowd that should be noisy, frozen still; colours mixed in the eye, not on the palette; a strict skeleton under the shimmer.",
+  "The island is near Paris and the painting was shown in Paris: for a French reader these places are familiar. Do not add facts.",
+  "The English explains a French pun (pêcher / pécher). In French you can use it directly, the way a French writer would.",
+  "Terms: 'pointillisme', 'divisionnisme', 'chromo-luminarisme', 'néo-impressionnisme' are the French terms."
+ ],
+ "teaser": {"role": "hook", "points": ["two years of work", "about sixty studies", "a wall-sized canvas", "all that to paint a lazy Sunday afternoon"], "chars": 90},
+ "lesson": [
+  {"type": "text", "text": {"role": "hook: physical scale", "points": ["canvas about 2 m high, 3 m wide", "imperial units: drop", "in Chicago, the nearest figures are almost the viewer's height", "Georges Seurat was 24 when he started", "covered the whole surface with strokes no bigger than a grain of rice"], "chars": 270}},
+  {"type": "text", "text": {"role": "the place", "points": ["a real place: La Grande Jatte, long island in the Seine, just west of Paris", "1880s: people of every class took the ferry there on Sundays", "to stroll, row, fish, flirt", "Seurat went again and again with a small wooden panel and a paint box"], "chars": 260}},
+  {"type": "text", "text": {"role": "the method", "points": ["the big picture was not painted outdoors", "about sixty studies: small oil sketches and soft black crayon drawings", "the final scene built in the studio, like an architect assembling a facade", "each figure tried out, moved, enlarged or dropped"], "chars": 265}},
+  {"type": "tour",
+   "title": {"means": "who came to the island"},
+   "text": {"role": "intro to 4 spots", "points": ["about fifty people share this lawn", "meet a few, from the front of the stage to the back"], "chars": 100},
+   "spots": [
+    {"title": {"means": "the fashionable couple"}, "text": {"points": ["top hat, cane", "skirt puffed out by a bustle (a padded frame worn at the back): explain it if the word is not obvious", "tallest and stiffest figures, cut out like paper silhouettes"], "chars": 165}},
+    {"title": {"means": "three strangers"}, "text": {"points": ["a rower in a sleeveless shirt smoking a pipe", "behind him a woman sewing and a gentleman in a top hat", "three social worlds on one patch of grass", "nobody talks"], "chars": 165}},
+    {"title": {"means": "horn and soldiers"}, "text": {"points": ["a man blows a brass horn toward the river", "just to his right two soldiers at attention, like tin soldiers", "Seurat freezes even the noise of the park"], "chars": 165}},
+    {"title": {"means": "the girl in white"}, "text": {"points": ["almost everyone is seen in profile or from behind", "this child dressed in white is the only one facing you", "right at the heart of the canvas"], "chars": 165}}
+   ]},
+  {"type": "text", "text": {"role": "make the reader notice the silence", "points": ["opens by asking the reader if they felt how quiet it is", "a park full of people, dogs and music should be noisy", "Seurat admired ancient Egyptian and Greek friezes (long carved bands of figures on temples)", "he wanted modern Parisians to walk with the same solemn dignity"], "chars": 250}},
+  {"type": "fact", "text": {"role": "surprising fact", "points": ["Seurat disliked the word pointillism, used by critics half mockingly", "he preferred divisionism, or the grander chromo-luminarism (painting with colour and light)"], "chars": 180}},
+  {"type": "text", "text": {"role": "explain the dots", "points": ["now the famous dots", "Seurat had read scientists such as the chemist Chevreul", "Chevreul: two colours side by side change each other", "orange next to blue: both look stronger", "so: no mixing on the palette; small touches of pure colour side by side; the eye blends them from a distance"], "chars": 340}},
+  {"type": "tour",
+   "title": {"means": "what the grass is made of"},
+   "text": {"role": "intro to 3 spots", "points": ["from far: lawn green, shadows dark green", "come closer and it is no longer true"], "chars": 105},
+   "spots": [
+    {"title": {"means": "grass in the sun"}, "text": {"points": ["yellow, light green, specks of orange", "the orange is the warmth of the sun, sprinkled over the lawn"], "chars": 115}},
+    {"title": {"means": "grass in the shade"}, "text": {"points": ["the shadow is not just darker", "it contains blue and violet touches, cool opposites of sunlight, among deep greens"], "chars": 125}},
+    {"title": {"means": "the dark skirt"}, "text": {"points": ["no flat black anywhere", "the dress is woven from blues, violets and reds", "that is why it seems to glow instead of making a hole in the picture"], "chars": 150}}
+   ]},
+  {"type": "key", "text": {"role": "key idea", "points": ["colour is not mixed in the paint but in the viewer's eye", "small touches of pure colour side by side merge when you step back"], "chars": 150}},
+  {"type": "text", "text": {"role": "chronology of the dots", "points": ["the dots came late", "1884 and 1885: first version with ordinary crisscrossed strokes", "then, convinced by his reading, he went over the whole canvas again with tiny touches", "this second campaign is why the surface shimmers"], "chars": 250}},
+  {"type": "text", "text": {"role": "set up the lines block", "points": ["under the shimmer: a very strict skeleton", "every figure either upright or lying flat", "the island itself slides away in one long slant", "trace this scaffolding and you see why nothing in the crowd seems able to move"], "chars": 230}},
+  {"type": "lines",
+   "text": {"role": "instruction", "points": ["three kinds of line (diagonal, verticals, horizontal) hold fifty people in place"], "chars": 50},
+   "lines": [
+    {"label": {"means": "the shore"}, "text": {"points": ["the riverbank cuts the picture on a long diagonal", "leads the eye from the reclining rower at lower left to the tiny walkers in the distance"], "chars": 140}},
+    {"label": {"means": "the couple's vertical"}, "text": {"points": ["the couple on the right stands like a column, from top hat to hem", "tallest vertical in the picture, anchors the whole right side"], "chars": 135}},
+    {"label": {"means": "the central axis"}, "text": {"points": ["the woman under the red parasol and the girl in white mark the middle of the canvas", "the rest of the crowd is arranged around this quiet pair"], "chars": 140}},
+    {"label": {"means": "the far bank"}, "text": {"points": ["a flat horizontal closes the distance", "verticals, one horizontal, one diagonal: built like a stage set"], "chars": 115}}
+   ]},
+  {"type": "text", "text": {"role": "set up the find block", "points": ["with the structure in mind, the oddities stand out", "Seurat slipped a few strange guests into this orderly Sunday", "Parisians of 1886 noticed them at once"], "chars": 165}},
+  {"type": "find",
+   "text": {"role": "search instruction", "points": ["one visitor brought a pet that is certainly not a dog", "can you find it?"], "chars": 80},
+   "spots": [
+    {"title": {"means": "the monkey"}, "text": {"points": ["a small monkey on a leash, tail curled, next to the lady's skirt", "pet monkeys were a fashionable luxury", "some historians see a sly hint about its owner's morals", "nobody knows"], "chars": 190}}
+   ]},
+  {"type": "text", "text": {"role": "second ambiguity", "points": ["same doubt about the woman fishing at the far left edge", "the pun: to fish / to sin sound almost the same in French (pêcher / pécher)", "some writers think Seurat was joking about women looking for clients", "he never explained", "he let his stiff silhouettes keep their secrets"], "chars": 280}},
+  {"type": "fact", "text": {"role": "surprising fact", "points": ["one of his modern pigments betrayed him", "zinc yellow mixed into the sunny grass", "turned a dull brownish ochre within a few years", "so the lawn we see is less bright than the one he painted"], "chars": 210}},
+  {"type": "text", "text": {"role": "reception", "points": ["shown in May 1886 at the eighth and last Impressionist exhibition", "many visitors laughed at the wooden figures", "the young critic Félix Fénéon saw something new and named it: Neo-Impressionism", "contrast: Impressionists caught a fleeting moment by instinct; Seurat wanted to rebuild it with method"], "chars": 310}},
+  {"type": "text", "text": {"role": "set up the explore block", "points": ["he had not quite finished with it", "a couple of years later he painted a border of coloured dots all around the image", "its colours change to contrast with the part of the scene it touches", "the speckled band is still visible at the edges"], "chars": 240}},
+  {"type": "explore",
+   "spots": [
+    {"title": {"means": "the painted border"}, "text": {"points": ["reds, blues and oranges in tiny dots", "added later so the picture carries its own transition to the frame"], "chars": 130}},
+    {"title": {"means": "the woman fishing"}, "text": {"points": ["holds a rod over the Seine in her Sunday dress", "simply fishing, or part of a pun: Seurat left it open"], "chars": 115}},
+    {"title": {"means": "the black dog"}, "text": {"points": ["a big dog sniffing the remains of a picnic", "its curved back and tail: among the few supple lines in a picture of stiff verticals"], "chars": 130}},
+    {"title": {"means": "the little dog"}, "text": {"points": ["a small dog with a ribbon leaps toward the black one", "the liveliest creature on the island"], "chars": 95}},
+    {"title": {"means": "sails on the Seine"}, "text": {"points": ["white sails, a rowing boat, a small steamboat", "on Sundays the river was as crowded as the lawn"], "chars": 90}},
+    {"title": {"means": "the running girl"}, "text": {"points": ["a child in orange runs across the sunny grass", "one of the rare figures caught in motion"], "chars": 90}},
+    {"title": {"means": "the red parasol"}, "text": {"points": ["a warm orange-red dome against cool green leaves", "opposite colours side by side brighten each other: the rule behind the whole picture"], "chars": 145}}
+   ]},
+  {"type": "fact", "text": {"role": "surprising fact", "points": ["1924: the Chicago collector Frederic Clay Bartlett bought it for about 20,000 dollars", "two years later he gave it to the Art Institute of Chicago", "it has become the museum's best-known painting"], "chars": 210}},
+  {"type": "text", "text": {"role": "closing", "points": ["it nearly did not survive a trip", "1958: on loan to the Museum of Modern Art in New York when a fire broke out in the building", "carried out unharmed", "Chicago has never lent it since", "to see it you have to go to Chicago: the dots do not travel"], "ends_on": "you have to travel to the painting, it no longer travels to you", "chars": 275}}
+ ],
+ "quiz": [
+  {"asks": "roughly how big the painting is", "options": ["about the size of a book", "about 1 x 1.5 m", "about 2 x 3 m"], "answer": 2, "key_term": "2 m by 3 m", "explanation": ["about 2 by 3 metres"]},
+  {"asks": "where Seurat wanted the colours to mix", "options": ["in the viewer's eye", "on the palette", "in a layer of varnish"], "answer": 0, "key_term": "the eye", "explanation": ["pure touches side by side, the eye blends them from a distance"]},
+  {"asks": "which figure faces the viewer", "options": ["the man with the pipe", "the girl in white", "the woman fishing"], "answer": 1, "key_term": "girl in white", "explanation": ["the child in white at the centre is the only one seen fully from the front"]},
+  {"asks": "what unusual pet appears at lower right", "options": ["a parrot", "a monkey", "a cat"], "answer": 1, "key_term": "monkey", "explanation": ["a small monkey on a leash next to the fashionable lady"]},
+  {"asks": "what happened to the zinc yellow in the grass", "options": ["it faded to white", "it turned brownish", "it cracked and fell off"], "answer": 1, "key_term": "brownish", "explanation": ["the pigment darkened to a dull ochre within a few years"]},
+  {"asks": "who named Seurat's new approach Neo-Impressionism", "options": ["the critic Félix Fénéon", "the chemist Chevreul", "the collector Frederic Bartlett"], "answer": 0, "key_term": "Félix Fénéon", "explanation": ["Fénéon coined the term after seeing the painting in 1886"]}
+ ],
+ "facts": [
+  {"claim": "Seurat painted the big canvas outdoors on the island in a few Sundays", "truth": false, "explanation": ["about sixty studies on site", "then the picture built in the studio over two years"]},
+  {"claim": "the border of dots was added by Seurat a couple of years after the first showing", "truth": true, "explanation": ["he painted the band of coloured dots later, to link the image to its frame"]},
+  {"claim": "Seurat proudly called his method pointillism", "truth": false, "explanation": ["he disliked the word", "preferred divisionism or chromo-luminarism"]}
+ ]
+}
