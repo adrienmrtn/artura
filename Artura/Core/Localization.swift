@@ -25,7 +25,7 @@ extension Notification.Name {
 enum AppLanguage {
     /// The app's languages, in the order of the language lists.
     static let all = ["en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv", "hu", "bg",
-                      "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja"]
+                      "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja", "ko"]
 
     /// Current language: "en", "fr", "pt-BR", "sr-Latn"… At launch, the one iOS chose for the app
     /// (Settings > Artura > Language, or the phone's language); then the one picked in the onboarding.

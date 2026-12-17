@@ -1,0 +1,780 @@
+{
+ "artworks": {
+  "thutmose-bust-of-nefertiti": {
+   "title": "네페르티티 흉상",
+   "artist": "투트모세",
+   "year_label": "기원전 1345년",
+   "museum": "노이에스 박물관, 베를린"
+  },
+  "mask-of-tutankhamun": {
+   "title": "투탕카멘의 황금 마스크",
+   "artist": "작자 미상(이집트)",
+   "year_label": "기원전 1323년",
+   "museum": "이집트 대박물관, 기자"
+  },
+  "winged-victory-of-samothrace": {
+   "title": "사모트라케의 니케",
+   "artist": "작자 미상(그리스)",
+   "year_label": "기원전 190년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "antioch-venus-de-milo": {
+   "title": "밀로의 비너스",
+   "artist": "안티오키아의 알렉산드로스",
+   "year_label": "기원전 120년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "giotto-lamentation-the-mourning-of-christ": {
+   "title": "그리스도의 애도",
+   "artist": "조토",
+   "year_label": "1305년",
+   "museum": "스크로베니 예배당, 파도바"
+  },
+  "brothers-tres-riches-heures-du-duc-de-berry": {
+   "title": "베리 공의 매우 호화로운 기도서: 1월",
+   "artist": "랭부르 형제",
+   "year_label": "1416년",
+   "museum": "콩데 미술관, 샹티이"
+  },
+  "eyck-arnolfini-portrait": {
+   "title": "아르놀피니 부부의 초상",
+   "artist": "얀 판 에이크",
+   "year_label": "1434년",
+   "museum": "내셔널 갤러리, 런던"
+  },
+  "weyden-the-descent-from-the-cross": {
+   "title": "십자가에서 내림",
+   "artist": "로히어르 판 데르 베이던",
+   "year_label": "1435년",
+   "museum": "프라도 미술관, 마드리드"
+  },
+  "bosch-the-garden-of-earthly-delights": {
+   "title": "쾌락의 정원",
+   "artist": "히에로니뮈스 보스",
+   "year_label": "1500년",
+   "museum": "프라도 미술관, 마드리드"
+  },
+  "botticelli-the-birth-of-venus": {
+   "title": "비너스의 탄생",
+   "artist": "산드로 보티첼리",
+   "year_label": "1485년",
+   "museum": "우피치 미술관, 피렌체"
+  },
+  "vinci-mona-lisa": {
+   "title": "모나리자",
+   "artist": "레오나르도 다 빈치",
+   "year_label": "1503년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "vinci-the-last-supper": {
+   "title": "최후의 만찬",
+   "artist": "레오나르도 다 빈치",
+   "year_label": "1498년",
+   "museum": "산타 마리아 델레 그라치에 성당, 밀라노"
+  },
+  "vinci-vitruvian-man": {
+   "title": "비트루비우스적 인간",
+   "artist": "레오나르도 다 빈치",
+   "year_label": "1490년",
+   "museum": "아카데미아 미술관, 베네치아"
+  },
+  "michelangelo-the-creation-of-adam": {
+   "title": "아담의 창조",
+   "artist": "미켈란젤로",
+   "year_label": "1512년",
+   "museum": "시스티나 성당, 바티칸"
+  },
+  "michelangelo-david": {
+   "title": "다비드",
+   "artist": "미켈란젤로",
+   "year_label": "1504년",
+   "museum": "아카데미아 미술관, 피렌체"
+  },
+  "michelangelo-pieta": {
+   "title": "피에타",
+   "artist": "미켈란젤로",
+   "year_label": "1499년",
+   "museum": "성 베드로 대성당, 바티칸"
+  },
+  "raphael-the-school-of-athens": {
+   "title": "아테네 학당",
+   "artist": "라파엘로",
+   "year_label": "1511년",
+   "museum": "바티칸 박물관, 바티칸"
+  },
+  "titian-venus-of-urbino": {
+   "title": "우르비노의 비너스",
+   "artist": "티치아노",
+   "year_label": "1538년",
+   "museum": "우피치 미술관, 피렌체"
+  },
+  "durer-young-hare": {
+   "title": "어린 산토끼",
+   "artist": "알브레히트 뒤러",
+   "year_label": "1502년",
+   "museum": "알베르티나 미술관, 빈"
+  },
+  "younger-the-ambassadors": {
+   "title": "대사들",
+   "artist": "소 한스 홀바인",
+   "year_label": "1533년",
+   "museum": "내셔널 갤러리, 런던"
+  },
+  "elder-the-hunters-in-the-snow": {
+   "title": "눈 속의 사냥꾼",
+   "artist": "대 피터르 브뤼헐",
+   "year_label": "1565년",
+   "museum": "빈 미술사 박물관, 빈"
+  },
+  "elder-the-tower-of-babel": {
+   "title": "바벨탑",
+   "artist": "대 피터르 브뤼헐",
+   "year_label": "1563년",
+   "museum": "빈 미술사 박물관, 빈"
+  },
+  "parmigianino-madonna-with-the-long-neck": {
+   "title": "목이 긴 성모",
+   "artist": "파르미자니노",
+   "year_label": "1540년",
+   "museum": "우피치 미술관, 피렌체"
+  },
+  "greco-the-burial-of-the-count-of-orgaz": {
+   "title": "오르가스 백작의 매장",
+   "artist": "엘 그레코",
+   "year_label": "1586년",
+   "museum": "산토 토메 성당, 톨레도"
+  },
+  "arcimboldo-vertumnus": {
+   "title": "베르툼누스",
+   "artist": "주세페 아르침볼도",
+   "year_label": "1591년",
+   "museum": "스코클로스터 성, 스웨덴"
+  },
+  "caravaggio-the-calling-of-saint-matthew": {
+   "title": "성 마태오의 소명",
+   "artist": "카라바조",
+   "year_label": "1600년",
+   "museum": "산 루이지 데이 프란체시 성당, 로마"
+  },
+  "gentileschi-judith-slaying-holofernes": {
+   "title": "홀로페르네스의 목을 베는 유디트",
+   "artist": "아르테미시아 젠틸레스키",
+   "year_label": "1620년",
+   "museum": "우피치 미술관, 피렌체"
+  },
+  "velazquez-las-meninas": {
+   "title": "시녀들",
+   "artist": "디에고 벨라스케스",
+   "year_label": "1656년",
+   "museum": "프라도 미술관, 마드리드"
+  },
+  "rubens-the-three-graces": {
+   "title": "삼미신",
+   "artist": "페테르 파울 루벤스",
+   "year_label": "1635년",
+   "museum": "프라도 미술관, 마드리드"
+  },
+  "bernini-apollo-and-daphne": {
+   "title": "아폴론과 다프네",
+   "artist": "잔 로렌초 베르니니",
+   "year_label": "1625년",
+   "museum": "보르게세 미술관, 로마"
+  },
+  "bernini-ecstasy-of-saint-teresa": {
+   "title": "성녀 테레사의 환희",
+   "artist": "잔 로렌초 베르니니",
+   "year_label": "1652년",
+   "museum": "산타 마리아 델라 비토리아 성당, 로마"
+  },
+  "rembrandt-the-night-watch": {
+   "title": "야경",
+   "artist": "렘브란트",
+   "year_label": "1642년",
+   "museum": "레이크스 미술관, 암스테르담"
+  },
+  "rembrandt-the-anatomy-lesson-of-dr-nicolaes-tulp": {
+   "title": "니콜라스 튈프 박사의 해부학 강의",
+   "artist": "렘브란트",
+   "year_label": "1632년",
+   "museum": "마우리츠하위스 미술관, 헤이그"
+  },
+  "vermeer-girl-with-a-pearl-earring": {
+   "title": "진주 귀걸이를 한 소녀",
+   "artist": "요하너스 페르메이르",
+   "year_label": "1665년",
+   "museum": "마우리츠하위스 미술관, 헤이그"
+  },
+  "vermeer-the-milkmaid": {
+   "title": "우유 따르는 여인",
+   "artist": "요하너스 페르메이르",
+   "year_label": "1660년",
+   "museum": "레이크스 미술관, 암스테르담"
+  },
+  "fabritius-the-goldfinch": {
+   "title": "황금방울새",
+   "artist": "카렐 파브리티위스",
+   "year_label": "1654년",
+   "museum": "마우리츠하위스 미술관, 헤이그"
+  },
+  "watteau-pilgrimage-to-cythera": {
+   "title": "키테라섬의 순례",
+   "artist": "앙투안 바토",
+   "year_label": "1717년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "fragonard-the-swing": {
+   "title": "그네",
+   "artist": "장 오노레 프라고나르",
+   "year_label": "1767년",
+   "museum": "월리스 컬렉션, 런던"
+  },
+  "brun-self-portrait-in-a-straw-hat": {
+   "title": "밀짚모자를 쓴 자화상",
+   "artist": "엘리자베트 비제 르브룅",
+   "year_label": "1782년",
+   "museum": "내셔널 갤러리, 런던"
+  },
+  "david-the-death-of-marat": {
+   "title": "마라의 죽음",
+   "artist": "자크 루이 다비드",
+   "year_label": "1793년",
+   "museum": "벨기에 왕립미술관, 브뤼셀"
+  },
+  "david-napoleon-crossing-the-alps": {
+   "title": "알프스를 넘는 나폴레옹",
+   "artist": "자크 루이 다비드",
+   "year_label": "1801년",
+   "museum": "말메종 성"
+  },
+  "ingres-grande-odalisque": {
+   "title": "그랑드 오달리스크",
+   "artist": "장 오귀스트 도미니크 앵그르",
+   "year_label": "1814년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "canova-psyche-revived-by-cupid-s-kiss": {
+   "title": "큐피드의 키스로 되살아나는 프시케",
+   "artist": "안토니오 카노바",
+   "year_label": "1793년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "goya-the-third-of-may-1808": {
+   "title": "1808년 5월 3일",
+   "artist": "프란시스코 고야",
+   "year_label": "1814년",
+   "museum": "프라도 미술관, 마드리드"
+  },
+  "delacroix-liberty-leading-the-people": {
+   "title": "민중을 이끄는 자유의 여신",
+   "artist": "외젠 들라크루아",
+   "year_label": "1830년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "gericault-the-raft-of-the-medusa": {
+   "title": "메두사호의 뗏목",
+   "artist": "테오도르 제리코",
+   "year_label": "1819년",
+   "museum": "루브르 박물관, 파리"
+  },
+  "friedrich-wanderer-above-the-sea-of-fog": {
+   "title": "안개 바다 위의 방랑자",
+   "artist": "카스파르 다비트 프리드리히",
+   "year_label": "1818년",
+   "museum": "함부르크 미술관"
+  },
+  "turner-the-fighting-temeraire": {
+   "title": "전함 테메레르호",
+   "artist": "J. M. W. 터너",
+   "year_label": "1839년",
+   "museum": "내셔널 갤러리, 런던"
+  },
+  "hayez-the-kiss": {
+   "title": "키스",
+   "artist": "프란체스코 아예츠",
+   "year_label": "1859년",
+   "museum": "브레라 미술관, 밀라노"
+  },
+  "hokusai-the-great-wave-off-kanagawa": {
+   "title": "가나가와 해변의 큰 파도",
+   "artist": "가쓰시카 호쿠사이",
+   "year_label": "1831년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "hokusai-fine-wind-clear-morning-red-fuji": {
+   "title": "맑게 갠 날의 시원한 바람(붉은 후지)",
+   "artist": "가쓰시카 호쿠사이",
+   "year_label": "1831년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "hiroshige-sudden-shower-over-shin-ohashi-bridge-and-atake": {
+   "title": "오하시 다리의 소나기와 아타케",
+   "artist": "우타가와 히로시게",
+   "year_label": "1857년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "zeduan-along-the-river-during-the-qingming-festival": {
+   "title": "청명상하도",
+   "artist": "장택단",
+   "year_label": "1100년",
+   "museum": "고궁박물원, 베이징"
+  },
+  "sotatsu-wind-god-and-thunder-god": {
+   "title": "풍신뇌신도",
+   "artist": "다와라야 소타쓰",
+   "year_label": "1630년",
+   "museum": "겐닌지, 교토"
+  },
+  "courbet-the-desperate-man": {
+   "title": "절망에 빠진 남자",
+   "artist": "귀스타브 쿠르베",
+   "year_label": "1845년",
+   "museum": "개인 소장"
+  },
+  "millet-the-gleaners": {
+   "title": "이삭 줍는 여인들",
+   "artist": "장 프랑수아 밀레",
+   "year_label": "1857년",
+   "museum": "오르세 미술관, 파리"
+  },
+  "manet-olympia": {
+   "title": "올랭피아",
+   "artist": "에두아르 마네",
+   "year_label": "1863년",
+   "museum": "오르세 미술관, 파리"
+  },
+  "manet-le-dejeuner-sur-l-herbe": {
+   "title": "풀밭 위의 점심 식사",
+   "artist": "에두아르 마네",
+   "year_label": "1863년",
+   "museum": "오르세 미술관, 파리"
+  },
+  "wood-american-gothic": {
+   "title": "아메리칸 고딕",
+   "artist": "그랜트 우드",
+   "year_label": "1930년",
+   "museum": "시카고 미술관"
+  },
+  "sargent-madame-x": {
+   "title": "마담 X",
+   "artist": "존 싱어 사전트",
+   "year_label": "1884년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "whistler-arrangement-in-grey-and-black-no-1-whistler-s-mother": {
+   "title": "회색과 검정의 편곡 1번(휘슬러의 어머니)",
+   "artist": "제임스 맥닐 휘슬러",
+   "year_label": "1871년",
+   "museum": "오르세 미술관, 파리"
+  },
+  "millais-ophelia": {
+   "title": "오필리아",
+   "artist": "존 에버렛 밀레이",
+   "year_label": "1852년",
+   "museum": "테이트 브리튼, 런던"
+  },
+  "waterhouse-the-lady-of-shalott": {
+   "title": "샬롯의 아가씨",
+   "artist": "존 윌리엄 워터하우스",
+   "year_label": "1888년",
+   "museum": "테이트 브리튼, 런던"
+  },
+  "cabanel-the-birth-of-venus": {
+   "title": "비너스의 탄생",
+   "artist": "알렉상드르 카바넬",
+   "year_label": "1863년",
+   "museum": "오르세 미술관, 파리"
+  },
+  "gerome-pollice-verso": {
+   "title": "폴리체 베르소",
+   "artist": "장 레옹 제롬",
+   "year_label": "1872년",
+   "museum": "피닉스 미술관"
+  },
+  "monet-impression-sunrise": {
+   "title": "인상, 해돋이",
+   "artist": "클로드 모네",
+   "year_label": "1872년",
+   "museum": "마르모탕 모네 미술관, 파리"
+  },
+  "monet-woman-with-a-parasol-madame-monet-and-her-son": {
+   "title": "파라솔을 든 여인: 모네 부인과 아들",
+   "artist": "클로드 모네",
+   "year_label": "1875년",
+   "museum": "워싱턴 국립미술관"
+  },
+  "monet-water-lilies": {
+   "title": "수련",
+   "artist": "클로드 모네",
+   "year_label": "1906년",
+   "museum": "시카고 미술관"
+  },
+  "renoir-bal-du-moulin-de-la-galette": {
+   "title": "물랭 드 라 갈레트의 무도회",
+   "artist": "피에르 오귀스트 르누아르",
+   "year_label": "1876년",
+   "museum": "오르세 미술관, 파리"
+  },
+  "degas-the-dance-class": {
+   "title": "무용 수업",
+   "artist": "에드가 드가",
+   "year_label": "1874년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "morisot-the-cradle": {
+   "title": "요람",
+   "artist": "베르트 모리조",
+   "year_label": "1872년",
+   "museum": "오르세 미술관, 파리"
+  },
+  "sorolla-walk-on-the-beach": {
+   "title": "해변 산책",
+   "artist": "호아킨 소로야",
+   "year_label": "1909년",
+   "museum": "소로야 미술관, 마드리드"
+  },
+  "seurat-a-sunday-on-la-grande-jatte": {
+   "title": "그랑드자트섬의 일요일 오후",
+   "artist": "조르주 쇠라",
+   "year_label": "1886년",
+   "museum": "시카고 미술관"
+  },
+  "gogh-the-starry-night": {
+   "title": "별이 빛나는 밤",
+   "artist": "빈센트 반 고흐",
+   "year_label": "1889년",
+   "museum": "현대미술관(MoMA), 뉴욕"
+  },
+  "gogh-sunflowers": {
+   "title": "해바라기",
+   "artist": "빈센트 반 고흐",
+   "year_label": "1888년",
+   "museum": "내셔널 갤러리, 런던"
+  },
+  "cezanne-the-card-players": {
+   "title": "카드놀이 하는 사람들",
+   "artist": "폴 세잔",
+   "year_label": "1892년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "gauguin-where-do-we-come-from-what-are-we-where-are-we-going": {
+   "title": "우리는 어디서 왔는가, 우리는 무엇인가, 우리는 어디로 가는가",
+   "artist": "폴 고갱",
+   "year_label": "1897년",
+   "museum": "보스턴 미술관"
+  },
+  "toulouse-lautrec-moulin-rouge-la-goulue": {
+   "title": "물랭 루주: 라 굴뤼",
+   "artist": "앙리 드 툴루즈로트레크",
+   "year_label": "1891년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "rousseau-the-sleeping-gypsy": {
+   "title": "잠자는 집시",
+   "artist": "앙리 루소",
+   "year_label": "1897년",
+   "museum": "현대미술관(MoMA), 뉴욕"
+  },
+  "munch-the-scream": {
+   "title": "절규",
+   "artist": "에드바르 뭉크",
+   "year_label": "1893년",
+   "museum": "국립미술관, 오슬로"
+  },
+  "bocklin-island-of-the-dead": {
+   "title": "죽음의 섬",
+   "artist": "아르놀트 뵈클린",
+   "year_label": "1880년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "rodin-the-thinker": {
+   "title": "생각하는 사람",
+   "artist": "오귀스트 로댕",
+   "year_label": "1904년",
+   "museum": "로댕 미술관, 파리"
+  },
+  "klimt-the-kiss": {
+   "title": "키스",
+   "artist": "구스타프 클림트",
+   "year_label": "1908년",
+   "museum": "벨베데레 미술관, 빈"
+  },
+  "klimt-portrait-of-adele-bloch-bauer-i": {
+   "title": "아델레 블로흐바우어의 초상 I",
+   "artist": "구스타프 클림트",
+   "year_label": "1907년",
+   "museum": "노이에 갤러리, 뉴욕"
+  },
+  "matisse-dance": {
+   "title": "춤",
+   "artist": "앙리 마티스",
+   "year_label": "1910년",
+   "museum": "예르미타시 미술관, 상트페테르부르크"
+  },
+  "matisse-woman-with-a-hat": {
+   "title": "모자를 쓴 여인",
+   "artist": "앙리 마티스",
+   "year_label": "1905년",
+   "museum": "샌프란시스코 현대미술관"
+  },
+  "marc-the-large-blue-horses": {
+   "title": "커다란 푸른 말들",
+   "artist": "프란츠 마르크",
+   "year_label": "1911년",
+   "museum": "워커 아트 센터, 미니애폴리스"
+  },
+  "modigliani-reclining-nude": {
+   "title": "누워 있는 누드",
+   "artist": "아메데오 모딜리아니",
+   "year_label": "1917년",
+   "museum": "메트로폴리탄 미술관, 뉴욕"
+  },
+  "gris-portrait-of-pablo-picasso": {
+   "title": "파블로 피카소의 초상",
+   "artist": "후안 그리스",
+   "year_label": "1912년",
+   "museum": "시카고 미술관"
+  },
+  "delaunay-eiffel-tower": {
+   "title": "에펠탑과 나무들",
+   "artist": "로베르 들로네",
+   "year_label": "1910년",
+   "museum": "솔로몬 R. 구겐하임 미술관, 뉴욕"
+  },
+  "boccioni-unique-forms-of-continuity-in-space": {
+   "title": "공간 속 연속성의 독특한 형태",
+   "artist": "움베르토 보초니",
+   "year_label": "1913년",
+   "museum": "현대미술관(MoMA), 뉴욕"
+  },
+  "boccioni-the-city-rises": {
+   "title": "도시가 일어선다",
+   "artist": "움베르토 보초니",
+   "year_label": "1910년",
+   "museum": "현대미술관(MoMA), 뉴욕"
+  },
+  "kandinsky-composition-viii": {
+   "title": "구성 8",
+   "artist": "바실리 칸딘스키",
+   "year_label": "1923년",
+   "museum": "솔로몬 R. 구겐하임 미술관, 뉴욕"
+  },
+  "malevich-black-square": {
+   "title": "검은 정사각형",
+   "artist": "카지미르 말레비치",
+   "year_label": "1915년",
+   "museum": "트레티야코프 미술관, 모스크바"
+  },
+  "mondrian-composition-ii-in-red-blue-and-yellow": {
+   "title": "빨강, 파랑, 노랑의 구성 II",
+   "artist": "피터르 몬드리안",
+   "year_label": "1930년",
+   "museum": "취리히 미술관"
+  },
+  "klee-senecio": {
+   "title": "세네치오",
+   "artist": "파울 클레",
+   "year_label": "1922년",
+   "museum": "바젤 미술관"
+  },
+  "schwitters-das-undbild": {
+   "title": "운트빌트",
+   "artist": "쿠르트 슈비터스",
+   "year_label": "1919년",
+   "museum": "슈투트가르트 주립미술관"
+  },
+  "terracotta-army": {
+   "title": "병마용",
+   "artist": "작자 미상(중국)",
+   "year_label": "기원전 210년",
+   "museum": "진시황릉, 시안"
+  },
+  "aztec-sun-stone": {
+   "title": "아즈텍 태양석",
+   "artist": "작자 미상(아즈텍)",
+   "year_label": "1510년",
+   "museum": "국립 인류학 박물관, 멕시코시티"
+  },
+  "hoa-hakananai-a-moai": {
+   "title": "호아 하카나나이아(모아이)",
+   "artist": "작자 미상(라파누이)",
+   "year_label": "1200년",
+   "museum": "대영박물관, 런던"
+  }
+ },
+ "movements": {
+  "antiquity": {
+   "name": "고대 세계",
+   "period": "기원전 2600년~기원후 300년",
+   "summary": "신과 지배자, 그리고 이상적인 몸",
+   "description": "이집트에서 그리스와 로마까지, 예술가들은 영원히 남을 지배자와 신, 운동선수를 조각했어요. 이상적인 몸을 찾아 나선 이들의 시도는 서양 미술이 수 세기 동안 따른 본보기가 되었어요."
+  },
+  "gothic": {
+   "name": "고딕과 프로토 르네상스",
+   "period": "1280~1430년",
+   "summary": "금빛 배경 속에서 피어난 첫 감정",
+   "description": "교회와 예배당에서 화가들은 여전히 금박 위에 그림을 그렸지만, 인물들은 이제 눈물을 흘리고 몸을 돌리고 무게를 갖기 시작해요. 그림으로 이야기하는 방식이 새로 태어나고 있었어요."
+  },
+  "early_netherlandish": {
+   "name": "초기 네덜란드 회화",
+   "period": "1420~1500년",
+   "summary": "유화 물감과 눈부신 디테일",
+   "description": "플랑드르의 화가들은 유화 물감을 완성해 털, 유리, 눈물 한 방울, 거울에 비친 모습까지 하나하나 그려 냈어요. 성스러운 장면은 실제 집 같은 방 안으로 들어와요."
+  },
+  "renaissance": {
+   "name": "이탈리아 르네상스",
+   "period": "1420~1570년",
+   "summary": "원근법, 그리고 고대로의 귀환",
+   "description": "이탈리아에서, 이어 유럽 전역에서 예술가들은 고대를 다시 발견하고 인체를 연구하며 원근법을 발명해요. 그림은 세상을 향해 난 창이 되어요."
+  },
+  "northern_renaissance": {
+   "name": "북유럽 르네상스",
+   "period": "1490~1570년",
+   "summary": "날카로운 선, 판화, 낯선 환상",
+   "description": "알프스 북쪽의 예술가들은 이탈리아의 생각에 세부 묘사와 일상에 대한 애정을 섞었어요. 판화 덕분에 그들의 이미지는 유럽 곳곳으로 퍼져 나가요."
+  },
+  "mannerism": {
+   "name": "매너리즘",
+   "period": "1520~1610년",
+   "summary": "한계까지 늘인 우아함",
+   "description": "거장들 이후, 화가들은 일부러 규칙을 비틀어요. 길쭉한 몸, 꼬인 자세, 톡 쏘는 색깔이 등장해요. 양식 그 자체가 주제가 되어요."
+  },
+  "baroque": {
+   "name": "바로크",
+   "period": "1600~1700년",
+   "summary": "극적인 장면, 움직임, 깊은 그림자",
+   "description": "예술은 보는 사람의 마음을 움직이려고 해요. 강한 명암 대비와 역동적인 몸, 연극 같은 연출이 우리를 장면 속으로 끌어당겨요."
+  },
+  "siecledor": {
+   "name": "네덜란드 황금기",
+   "period": "1600~1700년",
+   "summary": "일상과 빛",
+   "description": "부유했던 네덜란드 공화국에서 예술가들은 시민들의 집을 위해 그렸어요. 고요한 실내, 초상화, 정물화가 많았고, 진짜 주인공은 빛이었어요."
+  },
+  "rococo": {
+   "name": "로코코와 18세기",
+   "period": "1715~1790년",
+   "summary": "가벼움, 즐거움, 파스텔 색조",
+   "description": "18세기 살롱에서 그림은 장난기 있고 친밀해져요. 정원 파티와 초상화, 부드러운 색이 가득해요. 한편에서는 몇몇 화가가 평범한 삶을 조용히 바라보았어요."
+  },
+  "neoclassicism": {
+   "name": "신고전주의",
+   "period": "1760~1860년",
+   "summary": "분명한 선과 고대의 미덕",
+   "description": "로마와 폼페이의 유적에서 영감을 얻은 예술가들은 절제된 소묘와 영웅적인 주제로 돌아가요. 그림은 즐거움만큼이나 가르침을 주어야 했어요."
+  },
+  "romanticism": {
+   "name": "낭만주의",
+   "period": "1780~1860년",
+   "summary": "감정, 자연, 숭고",
+   "description": "이성 대신 감정이 앞서요. 폭풍과 폐허, 반란, 외로운 인물을 통해 예술가는 다 알 수 없을 만큼 거대한 세상 앞에서 느낀 마음을 표현해요."
+  },
+  "ukiyoe": {
+   "name": "우키요에",
+   "period": "1680~1860년",
+   "summary": "“부유하는 세상”을 담은 판화",
+   "description": "일본에서는 목판화가 연작으로 만들어져 배우, 풍경, 일상의 모습을 보여 주었어요. 평평한 색면과 대담한 구도는 유럽 화가들에게 큰 충격을 주게 돼요."
+  },
+  "east_asian": {
+   "name": "중국화와 일본화",
+   "period": "750~1720년",
+   "summary": "먹, 비단, 그리고 여백",
+   "description": "중국과 일본의 화가들은 비단, 종이, 병풍 위에 붓과 먹으로 그려요. 몇 번의 붓질과 넉넉한 여백만으로도 산이나 계절을 떠올리게 할 수 있어요."
+  },
+  "realism": {
+   "name": "사실주의",
+   "period": "1845~1890년",
+   "summary": "평범한 사람들을 있는 그대로",
+   "description": "화가들은 영웅과 신화에서 돌아서서 농민과 노동자, 현대의 삶을 꾸밈없이 보여 줘요. 진실을 그리는 일 자체가 하나의 선언이 되어요."
+  },
+  "american": {
+   "name": "미국 회화",
+   "period": "1780~1930년",
+   "summary": "새로운 나라가 자신을 바라보다",
+   "description": "젊은 공화국의 초상화에서 광활한 풍경과 도시의 풍경까지, 미국 화가들은 자기만의 주제와 자기만의 빛을 찾아 나서요."
+  },
+  "preraphaelite": {
+   "name": "라파엘 전파와 빅토리아 시대 회화",
+   "period": "1848~1900년",
+   "summary": "선명한 색, 전설, 디테일",
+   "description": "빅토리아 시대 영국에서 한 무리의 젊은 화가들이 아카데미의 공식을 거부해요. 이들은 전설과 시를 강렬한 색과 집요할 만큼 정밀한 묘사로 그렸어요."
+  },
+  "academic": {
+   "name": "아카데미 미술",
+   "period": "1830~1900년",
+   "summary": "공식 살롱의 매끈한 예술",
+   "description": "명문 미술학교에서 교육받은 이 화가들은 해부학과 역사화, 완벽하게 매끄러운 마감을 익혔어요. 아방가르드에 가려지기 전까지는 당대의 스타였어요."
+  },
+  "impressionnisme": {
+   "name": "인상주의",
+   "period": "1867~1910년",
+   "summary": "순간의 빛을 그리다",
+   "description": "한 무리의 화가들이 작업실을 나와 야외에서 재빠른 붓질로 그려요. 이들이 쫓은 것은 세부가 아니라 한순간의 빛이 만드는 효과였어요."
+  },
+  "neo_impressionism": {
+   "name": "신인상주의",
+   "period": "1884~1910년",
+   "summary": "점 하나하나가 색이 되다",
+   "description": "화가들은 색에 과학을 적용해요. 순수한 물감을 작은 점으로 나란히 찍으면 보는 사람의 눈 속에서 섞여요. 그림은 모자이크처럼 천천히 쌓여 가요."
+  },
+  "postimp": {
+   "name": "후기 인상주의",
+   "period": "1885~1910년",
+   "summary": "색과 감정이 먼저",
+   "description": "인상주의 이후, 저마다 자기만의 길을 찾아요. 색은 더 이상 현실을 흉내 내지 않고, 화가가 느끼는 것을 표현해요."
+  },
+  "symbolism": {
+   "name": "상징주의",
+   "period": "1860~1915년",
+   "summary": "꿈, 신화, 내면의 세계",
+   "description": "눈에 보이는 세계를 그리기보다, 이 예술가들은 생각과 꿈, 두려움을 넌지시 보여 줘요. 이들의 그림은 이해하기 전에 먼저 느껴야 해요."
+  },
+  "secession": {
+   "name": "아르누보와 빈 분리파",
+   "period": "1890~1918년",
+   "summary": "황금빛, 장식, 곡선",
+   "description": "빈의 젊은 예술가들은 아카데미와 결별해요. 회화와 장식, 공예를 하나로 엮고, 장식을 하나의 독자적인 언어로 만들어요."
+  },
+  "fauvism": {
+   "name": "야수파",
+   "period": "1904~1917년",
+   "summary": "튜브에서 막 짜낸 순수한 색",
+   "description": "폭발 같은 몇 해 동안 화가들은 강렬하고 비현실적인 색과 거침없는 붓질을 썼어요. 비평가들이 이들을 야수라고 불렀고, 그 이름이 그대로 굳었어요."
+  },
+  "expressionism": {
+   "name": "표현주의",
+   "period": "1903~1925년",
+   "summary": "일그러진 형태, 날것의 감정",
+   "description": "예술가들은 불안과 욕망, 반항을 표현하려고 형태를 비틀고 색을 밀어붙여요. 중요한 것은 세상이 어떻게 보이는지가 아니라 어떻게 느껴지는지예요."
+  },
+  "cubism": {
+   "name": "입체주의",
+   "period": "1909~1925년",
+   "summary": "여러 면에서 동시에 본 사물",
+   "description": "화가들은 사물을 여러 면으로 쪼개 한 화면에 여러 각도에서 보여 줘요. 500년 동안 이어진 원근법이 갑자기 흔들려요."
+  },
+  "futurism": {
+   "name": "미래주의",
+   "period": "1909~1920년",
+   "summary": "속도, 기계, 현대 도시",
+   "description": "이탈리아의 예술가들은 자동차와 군중, 전기를 찬양해요. 형태를 반복하고 쪼개서 움직임 그 자체를 그리려 했어요."
+  },
+  "abstraction": {
+   "name": "추상미술과 아방가르드",
+   "period": "1907~1930년",
+   "summary": "주제 없는 회화",
+   "description": "선과 형태, 색은 더 이상 무언가를 재현하지 않아요. 그것 자체가 그림이에요. 예술가들은 음악만큼 직접적인 시각 언어를 찾아요."
+  },
+  "dada_surrealism": {
+   "name": "다다와 초기 초현실주의",
+   "period": "1912~1930년",
+   "summary": "우연, 난센스, 꿈",
+   "description": "제1차 세계대전에 대한 혐오에서 태어난 다다는 예술 자체를 조롱해요. 뒤이어 초현실주의가 꿈과 우연, 무의식을 탐구해요."
+  },
+  "world": {
+   "name": "아프리카, 아시아, 아메리카",
+   "period": "기원전 1200년~1600년",
+   "summary": "신성한 오브제와 궁정 예술",
+   "description": "아프리카, 아시아, 아메리카의 청동상과 가면, 거대한 석상, 의례용 물건들이에요. 박물관이 생기기 훨씬 전에 의식과 신전, 왕을 위해 만들어졌어요."
+  }
+ }
+}

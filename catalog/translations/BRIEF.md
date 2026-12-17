@@ -54,3 +54,4 @@ Besides the languages named at the top, you may be asked for: European Portugues
 - Character limits in this brief (teaser 130, spot/line text 300) count characters; they are comfortable for every language, but keep spot texts short in all of them.
 
 - European Portuguese (`pt-PT`) uses « » for quotations (not the “ ” given for Brazilian Portuguese above).
+- Korean (`ko`): polite informal 해요체 throughout (the style of friendly Korean apps and popular art books), never 반말 and never the stiff 합니다체 except in short labels where it is the norm; leave out "당신" and address the reader without a pronoun. Quotation marks “ ” (single ‘ ’ inside). BC is 기원전, AD dates without a prefix, centuries in digits (19세기). Established Korean names for artworks, artists and places (as on Korean museum labels and Korean Wikipedia): 모나리자, 레오나르도 다 빈치, 루브르 박물관, 피렌체. Numbers with comma thousands separators (20,000프랑).
