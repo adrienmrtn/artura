@@ -24,8 +24,8 @@ android {
         minSdk = 26
         targetSdk = 36
         // Each upload to Google Play needs a higher number: the release workflow passes its run number.
-        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 28
-        versionName = "2.5"
+        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 29
+        versionName = "2.6"
     }
 
     signingConfigs {
