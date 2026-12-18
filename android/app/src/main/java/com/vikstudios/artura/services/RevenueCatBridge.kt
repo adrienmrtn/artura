@@ -86,6 +86,19 @@ object RevenueCatBridge {
         return remember(info)
     }
 
+    /**
+     * The link shown and e-mailed after a purchase on the web (scheme `rc-b8304c47be`, see the manifest):
+     * gives that purchase to this phone's customer, with or without an account. Other intents are ignored.
+     */
+    fun redeem(intent: android.content.Intent?) {
+        if (intent == null || !Purchases.isConfigured) return
+        runCatching {
+            val redemption = Purchases.parseAsWebPurchaseRedemption(intent) ?: return
+            // Success arrives through the customer listener. An expired link makes RevenueCat e-mail a new one.
+            Purchases.sharedInstance.redeemWebPurchase(redemption) { }
+        }
+    }
+
     private fun remember(info: CustomerInfo): Boolean {
         val active = info.entitlements.active[ENTITLEMENT]?.store in webStores
         prefs.edit().putBoolean(WEB_PRO, active).apply()

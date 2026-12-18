@@ -14,5 +14,17 @@
 			<string>n38lu8286q.skadnetwork</string>
 		</dict>
 	</array>
+	<!-- Link sent after a purchase on the web: opens the app, which gives Artura Pro to this phone (RevenueCatBridge.redeem). -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>RevenueCat web purchase</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>rc-8c5e78f56b</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>

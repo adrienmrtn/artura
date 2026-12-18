@@ -69,6 +69,14 @@ enum RevenueCatBridge {
         }
     }
 
+    /// The link shown and e-mailed after a purchase on the web (scheme `rc-8c5e78f56b`, see Config/Artura-Info.plist):
+    /// gives that purchase to this phone's customer, with or without an account. Other links are ignored.
+    static func redeem(_ url: URL) async {
+        guard Purchases.isConfigured, let redemption = url.asWebPurchaseRedemption else { return }
+        // Success arrives through `webProChanges`. An expired link makes RevenueCat e-mail a new one.
+        _ = await Purchases.shared.redeemWebPurchase(redemption)
+    }
+
     private static func remember(_ info: CustomerInfo) -> Bool {
         let stores: Set<Store> = [.rcBilling, .stripe, .promotional]
         let active = info.entitlements.active[entitlement].map { stores.contains($0.store) } ?? false

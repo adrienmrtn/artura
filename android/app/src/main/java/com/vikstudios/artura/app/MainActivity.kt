@@ -72,6 +72,7 @@ import com.vikstudios.artura.main.MainTabView
 import com.vikstudios.artura.onboarding.OnboardingDebug
 import com.vikstudios.artura.onboarding.OnboardingFlow
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.RevenueCatBridge
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -79,6 +80,11 @@ class MainActivity : ComponentActivity() {
     override fun attachBaseContext(newBase: Context) {
         AppGraph.init(newBase)
         super.attachBaseContext(AppLanguage.wrap(newBase))
+    }
+
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        RevenueCatBridge.redeem(intent)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -93,6 +99,7 @@ class MainActivity : ComponentActivity() {
             AppGraph.user.applyDebug { OnboardingDebug.prepare(AppDebug.prepare(it)) }
         }
         val graph = AppGraph
+        RevenueCatBridge.redeem(intent)
         ProcessLifecycleOwner.get().lifecycle.addObserver(LifecycleEventObserver { _, event ->
             // Whatever is waiting leaves before the app is suspended; progress saved from another phone comes back.
             if (event == Lifecycle.Event.ON_STOP) Analytics.flush()

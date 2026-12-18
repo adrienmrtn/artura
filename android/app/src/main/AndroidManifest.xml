@@ -30,6 +30,13 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <!-- Link sent after a purchase on the web: gives Artura Pro to this phone (RevenueCatBridge.redeem). -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="rc-b8304c47be" />
+            </intent-filter>
         </activity>
 
         <receiver android:name=".services.ReminderReceiver" android:exported="false">
