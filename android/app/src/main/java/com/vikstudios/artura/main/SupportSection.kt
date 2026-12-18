@@ -73,6 +73,7 @@ import com.vikstudios.artura.core.pressable
 import com.vikstudios.artura.feed.AppLinks
 import com.vikstudios.artura.onboarding.PaywallScreen
 import com.vikstudios.artura.onboarding.SignInButtons
+import com.vikstudios.artura.services.SupabaseAuth
 import com.vikstudios.artura.services.Analytics
 import com.vikstudios.artura.services.Reminder
 import com.vikstudios.artura.widget.WidgetGuideView
@@ -98,6 +99,7 @@ fun SupportSection() {
     val accountDetail = when (user.accountProvider) {
         "apple" -> L("Signed in with Apple")
         "google" -> L("Signed in with Google")
+        "email" -> SupabaseAuth.email ?: L("Signed in with email")
         else -> L("Save your progress online")
     }
 
@@ -327,5 +329,7 @@ fun SignInSheet(onDone: () -> Unit) {
         }
         message?.let { Text(it, style = AType.caption, color = Palette.red, textAlign = TextAlign.Center) }
         SignInButtons(message = message, onMessage = { message = it }, onDone = onDone)
+        com.vikstudios.artura.onboarding.EmailAuthLink(large = false,
+            mode = com.vikstudios.artura.onboarding.EmailAuthMode.Create, onDone = onDone)
     }
 }

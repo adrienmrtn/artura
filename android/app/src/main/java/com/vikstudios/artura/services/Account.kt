@@ -37,11 +37,19 @@ object SupabaseAuth {
         /** Seconds since 1970. */
         val expiresAt: Double,
         val userId: String,
-        /** "apple" or "google". */
+        /** "apple", "google" or "email". */
         val provider: String,
+        /** The address, for an account opened with an e-mail and a password (shown in the profile). */
+        val email: String? = null,
     )
 
     class Rejected(message: String) : Exception(message)
+
+    /** The account was created but Supabase waits for the address to be confirmed (no session yet). */
+    class ConfirmationRequired : Exception("confirmation required")
+
+    /** What went wrong with an e-mail sign-in, as a kind the screen can explain. */
+    enum class EmailProblem { WrongPassword, AlreadyRegistered, WeakPassword, InvalidEmail, TooManyAttempts, Confirm, Network, Other }
 
     private lateinit var prefs: SharedPreferences
     private const val sessionKey = "supabase.session"
@@ -70,6 +78,47 @@ object SupabaseAuth {
         return session
     }
 
+    /** Signs in with an e-mail and a password. */
+    suspend fun signIn(email: String, password: String): Session {
+        val json = post("/auth/v1/token?grant_type=password",
+            buildJsonObject { put("email", email); put("password", password) }, RemoteCatalog.key)
+        val session = session(json, "email").copy(email = email)
+        store(session)
+        return session
+    }
+
+    /** Creates an account with an e-mail and a password and signs in at once ("Confirm email" is off in Supabase). */
+    suspend fun signUp(email: String, password: String): Session {
+        val json = post("/auth/v1/signup",
+            buildJsonObject { put("email", email); put("password", password) }, RemoteCatalog.key)
+        // With "Confirm email" on, Supabase answers with the user only: nothing to sign in with yet.
+        if (json["access_token"] == null) throw ConfirmationRequired()
+        val session = session(json, "email").copy(email = email)
+        store(session)
+        return session
+    }
+
+    /** Sends the "reset your password" e-mail. Its link opens artura-app.com, where the new password is chosen. */
+    suspend fun sendPasswordReset(email: String) {
+        post("/auth/v1/recover?redirect_to=https%3A%2F%2Fartura-app.com%2Freset%2F",
+            buildJsonObject { put("email", email) }, RemoteCatalog.key)
+    }
+
+    fun emailProblem(error: Throwable): EmailProblem {
+        if (error is ConfirmationRequired) return EmailProblem.Confirm
+        if (error !is Rejected) return if (error is IOException) EmailProblem.Network else EmailProblem.Other
+        val m = (error.message ?: "").lowercase()
+        return when {
+            "invalid login" in m || "invalid_credentials" in m -> EmailProblem.WrongPassword
+            "already" in m -> EmailProblem.AlreadyRegistered
+            "password" in m -> EmailProblem.WeakPassword
+            "not confirmed" in m -> EmailProblem.Confirm
+            "rate limit" in m || "security purposes" in m || "429" in m -> EmailProblem.TooManyAttempts
+            "email" in m || "valid" in m -> EmailProblem.InvalidEmail
+            else -> EmailProblem.Other
+        }
+    }
+
     /** The saved session, refreshed if it expires within a minute. Null when signed out or when it cannot be refreshed. */
     suspend fun validSession(): Session? {
         val saved = load() ?: return null
@@ -77,7 +126,7 @@ object SupabaseAuth {
         return try {
             val json = post("/auth/v1/token?grant_type=refresh_token",
                 buildJsonObject { put("refresh_token", saved.refreshToken) }, RemoteCatalog.key)
-            session(json, saved.provider).also { store(it) }
+            session(json, saved.provider).copy(email = saved.email).also { store(it) }
         } catch (_: Rejected) {
             clear() // The refresh token is no longer valid: signed out.
             null
@@ -88,6 +137,7 @@ object SupabaseAuth {
 
     val isSignedIn: Boolean get() = load() != null
     val provider: String? get() = load()?.provider
+    val email: String? get() = load()?.email
 
     suspend fun signOut() {
         load()?.let { runCatching { post("/auth/v1/logout", JsonObject(emptyMap()), it.accessToken) } }

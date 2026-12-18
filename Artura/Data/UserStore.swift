@@ -279,14 +279,37 @@ final class UserStore: ObservableObject {
     func connectAccount(provider: String, idToken: String, nonce: String?) async {
         do {
             let session = try await SupabaseAuth.signIn(provider: provider, idToken: idToken, nonce: nonce)
-            accountProvider = provider
-            Analytics.track("account_connected", ["provider": provider])
-            await RevenueCatBridge.identify(session.userId)
-            await pullAndMerge(session)
+            await adopt(session)
         } catch {
             // stage "supabase": the provider gave a token, Supabase refused it (the reason says why).
             Analytics.track("account_failed", ["provider": provider, "stage": "supabase", "reason": SupabaseAuth.reason(error)])
         }
+    }
+
+    /// With an e-mail and a password: signs in, or creates the account when `create` is true.
+    /// Throws so the screen can say what went wrong (wrong password, address already used…).
+    @MainActor
+    func connectEmail(_ email: String, password: String, create: Bool) async throws {
+        do {
+            let session = create
+                ? try await SupabaseAuth.signUp(email: email, password: password)
+                : try await SupabaseAuth.signIn(email: email, password: password)
+            if create { Analytics.track("account_created", ["provider": "email"]) }
+            await adopt(session)
+        } catch {
+            Analytics.track("account_failed", ["provider": "email", "stage": create ? "signup" : "signin",
+                                               "reason": SupabaseAuth.reason(error)])
+            throw error
+        }
+    }
+
+    /// A new session: the account is this phone's, Pro bought with it follows, progress is combined.
+    @MainActor
+    private func adopt(_ session: SupabaseAuth.Session) async {
+        accountProvider = session.provider
+        Analytics.track("account_connected", ["provider": session.provider])
+        await RevenueCatBridge.identify(session.userId)
+        await pullAndMerge(session)
     }
 
     /// At launch and when the app comes back: brings in what was saved from another phone.

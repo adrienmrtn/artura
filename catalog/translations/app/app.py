@@ -20,7 +20,7 @@ sys.path.insert(0, TR)
 import build  # noqa: E402
 
 LANGS = build.LANGS
-IOS_CODE = {'pt': 'pt-BR', 'sr': 'sr-Latn'}
+IOS_CODE = {'pt': 'pt-BR', 'sr': 'sr-Latn', 'zh': 'zh-Hans'}
 ITEMS = {'spots': ('title', 'text'), 'lines': ('label', 'text'), 'swatches': ('name', 'text')}
 PLACEHOLDER = re.compile(r'%(?:\d+\$)?@')
 

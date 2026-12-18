@@ -12,13 +12,17 @@ enum SupabaseAuth {
         /// Seconds since 1970.
         var expiresAt: Double
         var userId: String
-        /// "apple" or "google".
+        /// "apple", "google" or "email".
         var provider: String
+        /// The address, for an account opened with an e-mail and a password (shown in the profile).
+        var email: String? = nil
     }
 
     enum Failure: Error {
         case rejected(String)
         case invalidResponse
+        /// The account was created but Supabase waits for the address to be confirmed (no session yet).
+        case confirmationRequired
     }
 
     private static var base: String { RemoteCatalog.base }
@@ -37,6 +41,55 @@ enum SupabaseAuth {
         return session
     }
 
+    // MARK: E-mail and password
+
+    /// Signs in with an e-mail and a password.
+    static func signIn(email: String, password: String) async throws -> Session {
+        let json = try await post("/auth/v1/token?grant_type=password",
+                                  body: ["email": email, "password": password], bearer: anonKey)
+        var session = try session(from: json, provider: "email")
+        session.email = email
+        store(session)
+        return session
+    }
+
+    /// Creates an account with an e-mail and a password, and signs in at once
+    /// (the address is not confirmed by e-mail: "Confirm email" is off in Supabase).
+    static func signUp(email: String, password: String) async throws -> Session {
+        let json = try await post("/auth/v1/signup", body: ["email": email, "password": password], bearer: anonKey)
+        // With "Confirm email" on, Supabase answers with the user only: nothing to sign in with yet.
+        guard json["access_token"] != nil else { throw Failure.confirmationRequired }
+        var session = try session(from: json, provider: "email")
+        session.email = email
+        store(session)
+        return session
+    }
+
+    /// Sends the "reset your password" e-mail. Its link opens artura-app.com, where the new password is chosen.
+    static func sendPasswordReset(email: String) async throws {
+        try await post("/auth/v1/recover?redirect_to=https%3A%2F%2Fartura-app.com%2Freset%2F",
+                       body: ["email": email], bearer: anonKey)
+    }
+
+    /// What went wrong with an e-mail sign-in, as a kind the screen can explain.
+    enum EmailProblem {
+        case wrongPassword, alreadyRegistered, weakPassword, invalidEmail, tooManyAttempts, confirm, network, other
+    }
+
+    static func emailProblem(_ error: Error) -> EmailProblem {
+        if case Failure.confirmationRequired = error { return .confirm }
+        if error is URLError { return .network }
+        guard case Failure.rejected(let message) = error else { return .other }
+        let m = message.lowercased()
+        if m.contains("invalid login") || m.contains("invalid_credentials") { return .wrongPassword }
+        if m.contains("already") { return .alreadyRegistered }
+        if m.contains("password") { return .weakPassword }
+        if m.contains("not confirmed") { return .confirm }
+        if m.contains("rate limit") || m.contains("security purposes") || m.contains("429") { return .tooManyAttempts }
+        if m.contains("email") || m.contains("valid") { return .invalidEmail }
+        return .other
+    }
+
     /// The saved session, refreshed if it expires within a minute. Nil when signed out or when it cannot be refreshed.
     static func validSession() async -> Session? {
         guard let saved = load() else { return nil }
@@ -44,7 +97,8 @@ enum SupabaseAuth {
         do {
             let json = try await post("/auth/v1/token?grant_type=refresh_token",
                                       body: ["refresh_token": saved.refreshToken], bearer: anonKey)
-            let fresh = try session(from: json, provider: saved.provider)
+            var fresh = try session(from: json, provider: saved.provider)
+            fresh.email = saved.email
             store(fresh)
             return fresh
         } catch Failure.rejected {
@@ -57,6 +111,7 @@ enum SupabaseAuth {
 
     static var isSignedIn: Bool { load() != nil }
     static var provider: String? { load()?.provider }
+    static var email: String? { load()?.email }
 
     static func signOut() async {
         if let session = load() {

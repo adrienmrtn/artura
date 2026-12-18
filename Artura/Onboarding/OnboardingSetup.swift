@@ -763,6 +763,8 @@ struct SocialProofScreen: View {
 // MARK: Account
 
 struct AccountScreen: View {
+    /// Reached through "I already have an account": signing in with an e-mail gets a full button.
+    var login = false
     let onBack: () -> Void
     let onNext: () -> Void
 
@@ -820,6 +822,12 @@ struct AccountScreen: View {
                 }
 
                 SignInButtons(message: $message, onDone: onNext)
+
+                if login {
+                    EmailAuthLink(style: .large, mode: .signIn, onDone: onNext)
+                } else {
+                    EmailAuthLink(style: .small, mode: .create, onDone: onNext)
+                }
 
                 TextLinkButton(title: L("Continue without an account"), action: onNext)
 

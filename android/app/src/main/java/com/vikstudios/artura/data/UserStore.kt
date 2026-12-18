@@ -347,15 +347,35 @@ class UserStore(context: Context) {
     /** After Google sign-in: opens (or creates) the Supabase account, brings back the progress saved online and combines it with this phone's. */
     suspend fun connectAccount(provider: String, idToken: String, nonce: String?) {
         try {
-            val session = SupabaseAuth.signIn(provider, idToken, nonce)
-            accountProvider = provider
-            Analytics.track("account_connected", mapOf("provider" to provider))
-            RevenueCatBridge.identify(session.userId)
-            pullAndMerge(session)
+            adopt(SupabaseAuth.signIn(provider, idToken, nonce))
         } catch (e: Exception) {
             // stage "supabase": Google gave a token, Supabase refused it (the reason says why).
             Analytics.track("account_failed", mapOf("provider" to provider, "stage" to "supabase", "reason" to GoogleAuth.reason(e)))
         }
+    }
+
+    /**
+     * With an e-mail and a password: signs in, or creates the account when [create] is true.
+     * Throws so the screen can say what went wrong (wrong password, address already used…).
+     */
+    suspend fun connectEmail(email: String, password: String, create: Boolean) {
+        try {
+            val session = if (create) SupabaseAuth.signUp(email, password) else SupabaseAuth.signIn(email, password)
+            if (create) Analytics.track("account_created", mapOf("provider" to "email"))
+            adopt(session)
+        } catch (e: Exception) {
+            Analytics.track("account_failed", mapOf("provider" to "email", "stage" to (if (create) "signup" else "signin"),
+                "reason" to GoogleAuth.reason(e)))
+            throw e
+        }
+    }
+
+    /** A new session: the account is this phone's, Pro bought with it follows, progress is combined. */
+    private suspend fun adopt(session: SupabaseAuth.Session) {
+        accountProvider = session.provider
+        Analytics.track("account_connected", mapOf("provider" to session.provider))
+        RevenueCatBridge.identify(session.userId)
+        pullAndMerge(session)
     }
 
     /** At launch and when the app comes back: brings in what was saved from another phone. */

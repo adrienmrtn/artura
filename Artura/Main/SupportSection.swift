@@ -162,7 +162,7 @@ struct SupportSection: View {
         }
         .sheet(isPresented: $showSignIn) {
             SignInSheet()
-                .presentationDetents([.medium])
+                .presentationDetents([.medium, .large])
                 .presentationDragIndicator(.visible)
         }
         .confirmationDialog(L("Account"), isPresented: $showAccountMenu, titleVisibility: .visible) {
@@ -196,6 +196,7 @@ struct SupportSection: View {
         switch user.accountProvider {
         case "apple": return L("Signed in with Apple")
         case "google": return L("Signed in with Google")
+        case "email": return SupabaseAuth.email ?? L("Signed in with email")
         default: return L("Save your progress online")
         }
     }
@@ -252,6 +253,7 @@ struct SignInSheet: View {
                     .multilineTextAlignment(.center)
             }
             SignInButtons(message: $message) { dismiss() }
+            EmailAuthLink(style: .small, mode: .create) { dismiss() }
         }
         .padding(.horizontal, 24)
         .padding(.top, 28)

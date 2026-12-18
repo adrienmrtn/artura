@@ -50,7 +50,7 @@ fun formatIos(format: String, values: List<String>): String {
 object AppLanguage {
     /** The app's languages, in the order of the language lists. */
     val all = listOf("en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv", "hu", "bg",
-        "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja", "ko")
+        "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja", "ko", "zh-Hans")
 
     private const val prefsKey = "artura.language"
     private lateinit var app: Context
@@ -79,6 +79,7 @@ object AppLanguage {
             lang == "sr" -> "sr-Latn"
             lang == "no" || lang == "nb" || lang == "nn" -> "nb"
             lang == "iw" -> "he"
+            lang == "zh" -> "zh-Hans"
             all.contains(tag) -> tag
             all.contains(lang) -> lang
             else -> "en"

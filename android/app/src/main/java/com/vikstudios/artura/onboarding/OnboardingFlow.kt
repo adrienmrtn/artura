@@ -275,7 +275,7 @@ private fun Screen(
         OnbStep.loading -> LoadingScreen(onNext = next)
         OnbStep.plan -> PlanScreen(onNext = next)
         OnbStep.socialProof -> SocialProofScreen(onNext = next)
-        OnbStep.account -> AccountScreen(onBack = back, onNext = next)
+        OnbStep.account -> AccountScreen(onBack = back, onNext = next, login = s.loginShortcut)
         OnbStep.gift -> if (offer != null) GiftScreen(offer = offer, onNext = next)
         OnbStep.trialNotif -> if (offer != null) TrialNotifScreen(
             offer = offer, reminder = OnbState.trialReminder, onReminderChange = { OnbState.trialReminder = it }, onNext = next)
