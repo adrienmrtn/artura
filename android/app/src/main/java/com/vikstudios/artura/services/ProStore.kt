@@ -138,9 +138,30 @@ class ProStore(private val context: Context) {
         .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
         .build()
 
+    /** A Google Play subscription is active on this Google account. */
+    private var storePro = false
+    /** The Artura account has Pro from the web (see [RevenueCatBridge.webPro]). */
+    private var webPro = false
+
     init {
         RevenueCatBridge.configure(context)
+        setPro(web = RevenueCatBridge.savedWebPro)
+        RevenueCatBridge.onWebPro = { setPro(web = it) }
+        scope.launch { setPro(web = RevenueCatBridge.webPro()) }
         connect()
+    }
+
+    /** Artura Pro: a Google Play subscription, or Pro bought on the web with the account. */
+    private fun setPro(store: Boolean? = null, web: Boolean? = null) {
+        val before = storePro || webPro
+        store?.let { storePro = it }
+        web?.let { webPro = it }
+        val pro = storePro || webPro
+        // Only on a change: the capture tests set isPro themselves.
+        if (pro != before) {
+            isPro = pro
+            Analytics.isPro = pro
+        }
     }
 
     private fun connect() {
@@ -231,8 +252,7 @@ class ProStore(private val context: Context) {
                 acknowledge(purchase)
             }
         }
-        isPro = pro
-        Analytics.isPro = pro
+        setPro(store = pro)
         // Subscriptions started before RevenueCat was added: sent to it once.
         if (pro) RevenueCatBridge.syncExistingPurchasesOnce()
     }

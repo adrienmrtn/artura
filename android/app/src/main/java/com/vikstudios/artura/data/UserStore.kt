@@ -6,6 +6,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.vikstudios.artura.core.AppLanguage
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.RevenueCatBridge
 import com.vikstudios.artura.services.GoogleAuth
 import com.vikstudios.artura.services.ProgressSync
 import com.vikstudios.artura.services.SupabaseAuth
@@ -349,6 +350,7 @@ class UserStore(context: Context) {
             val session = SupabaseAuth.signIn(provider, idToken, nonce)
             accountProvider = provider
             Analytics.track("account_connected", mapOf("provider" to provider))
+            RevenueCatBridge.identify(session.userId)
             pullAndMerge(session)
         } catch (e: Exception) {
             // stage "supabase": Google gave a token, Supabase refused it (the reason says why).
@@ -364,6 +366,7 @@ class UserStore(context: Context) {
             accountProvider = SupabaseAuth.provider
             return
         }
+        RevenueCatBridge.identify(session.userId)
         pullAndMerge(session)
     }
 
@@ -382,6 +385,7 @@ class UserStore(context: Context) {
     suspend fun signOut() {
         uploadJob?.cancel()
         SupabaseAuth.signOut()
+        RevenueCatBridge.forget()
         accountProvider = null
         Analytics.track("account_signed_out")
     }
@@ -390,6 +394,7 @@ class UserStore(context: Context) {
     suspend fun deleteAccount() {
         uploadJob?.cancel()
         SupabaseAuth.deleteAccount()
+        RevenueCatBridge.forget()
         accountProvider = null
         update { it.copy(appleUserId = null, googleUserId = null) }
         Analytics.track("account_deleted")

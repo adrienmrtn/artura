@@ -281,6 +281,7 @@ final class UserStore: ObservableObject {
             let session = try await SupabaseAuth.signIn(provider: provider, idToken: idToken, nonce: nonce)
             accountProvider = provider
             Analytics.track("account_connected", ["provider": provider])
+            await RevenueCatBridge.identify(session.userId)
             await pullAndMerge(session)
         } catch {
             // stage "supabase": the provider gave a token, Supabase refused it (the reason says why).
@@ -296,6 +297,7 @@ final class UserStore: ObservableObject {
             accountProvider = SupabaseAuth.provider
             return
         }
+        await RevenueCatBridge.identify(session.userId)
         await pullAndMerge(session)
     }
 
@@ -315,6 +317,7 @@ final class UserStore: ObservableObject {
     func signOut() async {
         uploadTask?.cancel()
         await SupabaseAuth.signOut()
+        await RevenueCatBridge.forget()
         accountProvider = nil
         Analytics.track("account_signed_out")
     }
@@ -324,6 +327,7 @@ final class UserStore: ObservableObject {
     func deleteAccount() async throws {
         uploadTask?.cancel()
         try await SupabaseAuth.deleteAccount()
+        await RevenueCatBridge.forget()
         accountProvider = nil
         profile.appleUserId = nil
         profile.googleUserId = nil

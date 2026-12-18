@@ -87,11 +87,22 @@ final class ProStore: ObservableObject {
     @Published var isPurchasing = false
     @Published var lastError: String?
 
+    /// An App Store subscription is active on this Apple account.
+    private var storePro = false
+    /// The Artura account has Pro from the web (see `RevenueCatBridge.webPro`).
+    private var webPro = RevenueCatBridge.savedWebPro
+
     private var updatesTask: Task<Void, Never>?
+    private var webTask: Task<Void, Never>?
 
     init() {
         RevenueCatBridge.configure()
         MetaBridge.configure()
+        isPro = webPro
+        Analytics.isPro = webPro
+        webTask = Task { [weak self] in
+            for await active in RevenueCatBridge.webProChanges() { self?.setPro(web: active) }
+        }
         updatesTask = Task { [weak self] in
             for await update in Transaction.updates {
                 if case .verified(let transaction) = update {
@@ -151,10 +162,23 @@ final class ProStore: ObservableObject {
                 pro = true
             }
         }
-        isPro = pro
-        Analytics.isPro = pro
+        setPro(store: pro)
         // Subscriptions started before RevenueCat was added: sent to it once.
         if pro { await RevenueCatBridge.syncExistingPurchasesOnce() }
+        // Not awaited: a purchase or a restore doesn't wait for RevenueCat's answer.
+        Task { [weak self] in
+            let web = await RevenueCatBridge.webPro()
+            self?.setPro(web: web)
+        }
+    }
+
+    /// Artura Pro: an App Store subscription, or Pro bought on the web with the account.
+    private func setPro(store: Bool? = nil, web: Bool? = nil) {
+        if let store { storePro = store }
+        if let web { webPro = web }
+        let pro = storePro || webPro
+        if isPro != pro { isPro = pro }
+        Analytics.isPro = pro
     }
 
     /// Starts the purchase. Returns true if the subscription is active at the end.
