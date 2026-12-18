@@ -74,6 +74,7 @@ object Analytics {
         val language = AppLanguage.code
         val pro = isPro
         worker.post { enqueue(name, properties, date, language, pro) }
+        MetaBridge.forward(name, properties)
     }
 
     private fun enqueue(name: String, properties: Map<String, Any?>, date: String, language: String, pro: Boolean) {

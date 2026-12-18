@@ -62,11 +62,17 @@ object RevenueCatBridge {
 
     /**
      * Ties RevenueCat's customer to the Supabase account, so that a subscription bought on the web
-     * with the same account is found here. Does nothing when it is already that customer.
+     * with the same account is found here. When it is already that customer (each time the app comes back),
+     * asks RevenueCat again: a purchase just made on the web shows at once, not when the cache expires.
      */
     suspend fun identify(userId: String) {
-        if (!Purchases.isConfigured || Purchases.sharedInstance.appUserID == userId) return
-        runCatching { Purchases.sharedInstance.awaitLogIn(userId) }
+        if (!Purchases.isConfigured) return
+        if (Purchases.sharedInstance.appUserID != userId) {
+            runCatching { Purchases.sharedInstance.awaitLogIn(userId) }
+            return
+        }
+        Purchases.sharedInstance.invalidateCustomerInfoCache()
+        runCatching { Purchases.sharedInstance.awaitCustomerInfo() }.getOrNull()?.let { onWebPro?.invoke(remember(it)) }
     }
 
     /** After signing out or deleting the account: back to an anonymous customer. */
@@ -82,7 +88,10 @@ object RevenueCatBridge {
      */
     suspend fun webPro(): Boolean {
         if (!Purchases.isConfigured) return savedWebPro
+        val customer = Purchases.sharedInstance.appUserID
         val info = runCatching { Purchases.sharedInstance.awaitCustomerInfo() }.getOrNull() ?: return savedWebPro
+        // Signed in or out meanwhile: this answer is about the previous customer, the listener has the new one.
+        if (Purchases.sharedInstance.appUserID != customer) return savedWebPro
         return remember(info)
     }
 

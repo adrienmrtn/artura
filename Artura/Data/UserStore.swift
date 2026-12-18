@@ -295,6 +295,8 @@ final class UserStore: ObservableObject {
         guard accountProvider != nil else { return }
         guard let session = await SupabaseAuth.validSession() else {
             accountProvider = SupabaseAuth.provider
+            // The account was refused (not just offline): Pro bought with it on the web leaves this phone too.
+            if accountProvider == nil { await RevenueCatBridge.forget() }
             return
         }
         await RevenueCatBridge.identify(session.userId)

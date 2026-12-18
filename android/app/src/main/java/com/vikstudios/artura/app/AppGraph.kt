@@ -13,6 +13,7 @@ import com.vikstudios.artura.data.CatalogImageInterceptor
 import com.vikstudios.artura.data.ContentStore
 import com.vikstudios.artura.data.UserStore
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.MetaBridge
 import com.vikstudios.artura.services.ProStore
 import com.vikstudios.artura.services.SupabaseAuth
 
@@ -38,6 +39,7 @@ object AppGraph {
         content = ContentStore(app)
         user = UserStore(app)
         pro = ProStore(app)
+        (app as? Application)?.let { MetaBridge.configure(it) }
         AppLanguage.addListener { from, to ->
             Analytics.track("language_changed", mapOf("from" to from, "to" to to))
             content.languageChanged()

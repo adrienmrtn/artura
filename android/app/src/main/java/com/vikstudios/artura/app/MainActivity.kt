@@ -97,9 +97,10 @@ class MainActivity : ComponentActivity() {
             // the statistics: each emulator counted as a new phone that opens the app and does nothing.
             Analytics.disabled = AppDebug.hasArguments || intent?.getBooleanExtra("noAnalytics", false) == true
             AppGraph.user.applyDebug { OnboardingDebug.prepare(AppDebug.prepare(it)) }
+            // A web purchase link that opened the app (not again when the screen is recreated).
+            RevenueCatBridge.redeem(intent)
         }
         val graph = AppGraph
-        RevenueCatBridge.redeem(intent)
         ProcessLifecycleOwner.get().lifecycle.addObserver(LifecycleEventObserver { _, event ->
             // Whatever is waiting leaves before the app is suspended; progress saved from another phone comes back.
             if (event == Lifecycle.Event.ON_STOP) Analytics.flush()

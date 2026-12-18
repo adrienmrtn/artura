@@ -34,10 +34,17 @@ enum RevenueCatBridge {
     static var savedWebPro: Bool { UserDefaults.standard.bool(forKey: webProKey) }
 
     /// Ties RevenueCat's customer to the Supabase account, so that a subscription bought on the web
-    /// with the same account is found here. Does nothing when it is already that customer.
+    /// with the same account is found here. When it is already that customer (each time the app comes back),
+    /// asks RevenueCat again: a purchase just made on the web shows at once, not when the cache expires.
     static func identify(_ userId: String) async {
-        guard Purchases.isConfigured, Purchases.shared.appUserID != userId else { return }
-        _ = try? await Purchases.shared.logIn(userId)
+        guard Purchases.isConfigured else { return }
+        if Purchases.shared.appUserID != userId {
+            _ = try? await Purchases.shared.logIn(userId)
+            return
+        }
+        Purchases.shared.invalidateCustomerInfoCache()
+        // The answer arrives through `webProChanges`.
+        _ = try? await Purchases.shared.customerInfo()
     }
 
     /// After signing out or deleting the account: back to an anonymous customer.
@@ -51,9 +58,11 @@ enum RevenueCatBridge {
     /// When RevenueCat can't be reached, the last known answer.
     static func webPro() async -> Bool {
         guard Purchases.isConfigured else { return savedWebPro }
+        let customer = Purchases.shared.appUserID
         var info = try? await Purchases.shared.customerInfo()
         if info == nil { info = try? await Purchases.shared.customerInfo(fetchPolicy: .fromCacheOnly) }
-        guard let info else { return savedWebPro }
+        // Signed in or out meanwhile: this answer is about the previous customer, `webProChanges` has the new one.
+        guard let info, Purchases.shared.appUserID == customer else { return savedWebPro }
         return remember(info)
     }
 

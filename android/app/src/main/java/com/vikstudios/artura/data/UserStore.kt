@@ -364,6 +364,8 @@ class UserStore(context: Context) {
         val session = SupabaseAuth.validSession()
         if (session == null) {
             accountProvider = SupabaseAuth.provider
+            // The account was refused (not just offline): Pro bought with it on the web leaves this phone too.
+            if (accountProvider == null) RevenueCatBridge.forget()
             return
         }
         RevenueCatBridge.identify(session.userId)
