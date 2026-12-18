@@ -52,7 +52,7 @@ object RevenueCatBridge {
     /** Entitlement of the RevenueCat project "Artura". */
     private const val ENTITLEMENT = "premium"
     private const val WEB_PRO = "web_pro"
-    private val webStores = setOf(Store.RC_BILLING, Store.STRIPE, Store.PROMOTIONAL)
+    private val webStores = setOf(Store.RC_BILLING, Store.STRIPE, Store.PADDLE, Store.PROMOTIONAL)
 
     /** Called (on the main thread) each time RevenueCat tells whether the account has Pro from the web. */
     var onWebPro: ((Boolean) -> Unit)? = null

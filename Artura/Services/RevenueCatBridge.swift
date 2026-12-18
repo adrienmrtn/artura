@@ -78,7 +78,7 @@ enum RevenueCatBridge {
     }
 
     private static func remember(_ info: CustomerInfo) -> Bool {
-        let stores: Set<Store> = [.rcBilling, .stripe, .promotional]
+        let stores: Set<Store> = [.rcBilling, .stripe, .paddle, .promotional]
         let active = info.entitlements.active[entitlement].map { stores.contains($0.store) } ?? false
         UserDefaults.standard.set(active, forKey: webProKey)
         return active
