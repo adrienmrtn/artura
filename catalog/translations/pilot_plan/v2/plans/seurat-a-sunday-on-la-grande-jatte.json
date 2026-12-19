@@ -1,0 +1,641 @@
+{
+ "thread": "Un dimanche tranquille sur une île de la Seine : le lesson passe de l'échelle énorme et du travail d'atelier à la science des couleurs (mélange dans l'œil), puis à la structure rigide qui fige la foule, aux détails énigmatiques, et finit sur le destin du tableau à Chicago.",
+ "notes": "Quiz singe : 'en bas à droite' n'est jamais dit dans le texte anglais ; le singe est près de la jupe de la dame élégante (garder ce lien). Doute sur le sens du singe et de la pêcheuse (jeu de mots pêcher/pécher) : rester incertain, ne pas trancher. Jeu de mots 'fish/sin' : en français pêcher/pécher, à reformuler librement. Dimensions 2 x 3 m (7 x 10 ft) dans bloc 1 (quiz). 'Couple de années' pour la bordure : vague dans l'anglais, ne pas préciser. Fénéon et Neo-Impressionism en bloc 'exposition 1886' (quiz). Zinc yellow brunissant en peu d'années (quiz). 'Pointillisme' détesté, préférence 'divisionnisme' ou 'chromo-luminarisme' (vrai/faux) : bloc fact après la visite. Environ soixante études + travail d'atelier de 2 ans (vrai/faux) : études en bloc 3, durée 'deux ans' dans le teaser, à garder.",
+ "teaser": {
+  "job": "accroche chiffrée : travail énorme pour une scène oisive",
+  "facts": [
+   "2 ans",
+   "~60 études",
+   "toile grande comme un mur",
+   "sujet : après-midi paresseux"
+  ],
+  "chars": 85
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "job": "donner l'échelle de la toile et l'âge du peintre, puis la finesse des touches",
+    "facts": [
+     "~2 m de haut x 3 m de large (7 x 10 ft)",
+     "Seurat 24 ans au début",
+     "touches de la taille d'un grain de riz",
+     "figures proches à taille humaine, musée de Chicago"
+    ],
+    "chars": 280
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "ancrer le lieu réel et les habitudes du dimanche",
+    "facts": [
+     "île de la Grande Jatte, Seine, à l'ouest de Paris",
+     "années 1880, bac, toutes classes sociales",
+     "promenade, canotage, pêche, flirt",
+     "Seurat y revient avec petit panneau et boîte de peinture"
+    ],
+    "chars": 260
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "expliquer la méthode : études puis assemblage en atelier",
+    "facts": [
+     "~60 études (esquisses à l'huile, dessins au crayon noir gras)",
+     "scène finale construite en atelier, comme une façade d'architecte",
+     "chaque figure essayée, déplacée, agrandie ou supprimée",
+     "pas peint en plein air pour la grande toile"
+    ],
+    "chars": 266
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Qui vient sur l'île"
+   },
+   "text": {
+    "job": "présenter quelques personnages, de l'avant-scène au fond",
+    "facts": [
+     "~50 personnes sur la pelouse",
+     "du premier plan au fond"
+    ],
+    "chars": 96
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Le couple élégant"
+     },
+     "text": {
+      "job": "décrire le couple, grand et raide",
+      "facts": [
+       "haut-de-forme, canne, jupe à tournure (armature rembourrée dans le dos)",
+       "figures les plus grandes et rigides",
+       "silhouettes découpées comme du papier"
+      ],
+      "chars": 164
+     }
+    },
+    {
+     "title": {
+      "means": "Trois inconnus"
+     },
+     "text": {
+      "job": "montrer trois mondes sociaux juxtaposés sans échange",
+      "facts": [
+       "canotier en maillot sans manches, fume la pipe",
+       "derrière lui : couseuse et monsieur en haut-de-forme",
+       "trois mondes sur un carré d'herbe, personne ne parle"
+      ],
+      "chars": 166
+     }
+    },
+    {
+     "title": {
+      "means": "Cor et soldats"
+     },
+     "text": {
+      "job": "montrer le bruit figé",
+      "facts": [
+       "homme souffle dans un cor vers la rivière",
+       "à sa droite, deux soldats au garde-à-vous, jouets en plomb",
+       "même le bruit du parc est immobile"
+      ],
+      "chars": 165
+     }
+    },
+    {
+     "title": {
+      "means": "La fille en blanc"
+     },
+     "text": {
+      "job": "montrer la seule figure de face, au cœur de la toile",
+      "facts": [
+       "fillette en blanc, seule de face",
+       "presque tous de profil ou de dos",
+       "au centre de la toile"
+      ],
+      "chars": 164
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "faire sentir le silence du parc et en donner la raison",
+    "facts": [
+     "parc plein de monde, chiens, musique, pourtant silencieux",
+     "Seurat admire les frises égyptiennes et grecques",
+     "veut une dignité solennelle pour les Parisiens modernes"
+    ],
+    "chars": 249
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "job": "curiosité : le mot pointillisme que Seurat n'aimait pas",
+    "facts": [
+     "critiques : 'pointillisme', mot à demi moqueur",
+     "Seurat préfère 'divisionnisme'",
+     "ou 'chromo-luminarisme' : peindre avec couleur et lumière"
+    ],
+    "chars": 176
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "expliquer la théorie des couleurs derrière les points",
+    "facts": [
+     "Chevreul, chimiste : deux couleurs côte à côte se modifient",
+     "orange près de bleu : les deux plus forts",
+     "touches pures côte à côte, mélange par l'œil à distance",
+     "pas de mélange sur la palette"
+    ],
+    "chars": 352
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "De quoi l'herbe est faite"
+   },
+   "text": {
+    "job": "opposer la pelouse vue de loin (verte) et de près (autre)",
+    "facts": [
+     "de loin : herbe verte, ombres vert sombre",
+     "de près : faux"
+    ],
+    "chars": 103
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Herbe au soleil"
+     },
+     "text": {
+      "job": "composition des touches au soleil",
+      "facts": [
+       "jaune, vert clair, points d'orange",
+       "orange = chaleur du soleil"
+      ],
+      "chars": 110
+     }
+    },
+    {
+     "title": {
+      "means": "Herbe à l'ombre"
+     },
+     "text": {
+      "job": "composition de l'ombre",
+      "facts": [
+       "touches bleues et violettes, opposées du soleil",
+       "mêlées à des verts profonds",
+       "pas seulement plus sombre"
+      ],
+      "chars": 121
+     }
+    },
+    {
+     "title": {
+      "means": "La jupe sombre"
+     },
+     "text": {
+      "job": "montrer qu'un sombre n'est pas noir",
+      "facts": [
+       "aucun noir plat",
+       "bleus, violets, rouges",
+       "donne l'éclat, pas un trou dans l'image"
+      ],
+      "chars": 148
+     }
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "text": {
+    "job": "message clé : la couleur se mélange dans l'œil, pas dans la peinture",
+    "facts": [
+     "touches pures côte à côte",
+     "fusion quand on recule",
+     "couleur mélangée dans l'œil"
+    ],
+    "chars": 147
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "révéler que les points sont venus après",
+    "facts": [
+     "d'abord traits croisés ordinaires, 1884-1885",
+     "puis retouche de toute la toile avec petites touches, par conviction de ses lectures",
+     "d'où la surface qui scintille"
+    ],
+    "chars": 248
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "montrer le squelette strict qui fige la foule",
+    "facts": [
+     "figures verticales ou couchées",
+     "île qui glisse en une longue oblique",
+     "d'où l'impression que rien ne bouge"
+    ],
+    "chars": 227
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "job": "annoncer trois sortes de lignes qui tiennent la foule",
+    "facts": [
+     "~50 personnes tenues par des lignes"
+    ],
+    "chars": 47
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "La rive"
+     },
+     "text": {
+      "job": "décrire la diagonale",
+      "facts": [
+       "berge = longue diagonale",
+       "du canotier couché en bas à gauche aux promeneurs minuscules au loin"
+      ],
+      "chars": 139
+     }
+    },
+    {
+     "label": {
+      "means": "La verticale du couple"
+     },
+     "text": {
+      "job": "décrire la verticale du couple",
+      "facts": [
+       "couple à droite, colonne du chapeau à l'ourlet",
+       "plus haute verticale, ancre la droite du tableau"
+      ],
+      "chars": 136
+     }
+    },
+    {
+     "label": {
+      "means": "L'axe central"
+     },
+     "text": {
+      "job": "décrire l'axe central",
+      "facts": [
+       "femme à l'ombrelle rouge + fille en blanc au milieu",
+       "le reste de la foule s'organise autour"
+      ],
+      "chars": 142
+     }
+    },
+    {
+     "label": {
+      "means": "La rive lointaine"
+     },
+     "text": {
+      "job": "décrire l'horizontale et résumer la construction",
+      "facts": [
+       "horizontale plate au fond",
+       "verticales + horizontale + une diagonale",
+       "scène construite comme un décor de théâtre"
+      ],
+      "chars": 114
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "passer aux bizarreries, après la structure",
+    "facts": [
+     "quelques invités étranges",
+     "remarqués dès 1886 par les Parisiens"
+    ],
+    "must_end_on": "annonce du visiteur étrange que le bloc suivant fait chercher",
+    "chars": 162
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "job": "lancer la recherche d'un animal qui n'est pas un chien",
+    "facts": [
+     "animal de compagnie pas un chien"
+    ],
+    "chars": 76
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Le singe"
+     },
+     "text": {
+      "job": "révéler le singe",
+      "facts": [
+       "petit singe en laisse, queue enroulée, près de la jupe de la dame",
+       "singe de compagnie = luxe à la mode",
+       "lecture possible : allusion aux mœurs de la maîtresse, incertain"
+      ],
+      "chars": 190
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "même doute pour la pêcheuse, jeu de mots possible",
+    "facts": [
+     "femme qui pêche, bord gauche",
+     "pêcher / pécher : sons presque semblables",
+     "hypothèse : femmes en quête de clients",
+     "Seurat n'a jamais expliqué"
+    ],
+    "chars": 283
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "job": "curiosité : un pigment moderne a trahi Seurat",
+    "facts": [
+     "jaune de zinc dans l'herbe ensoleillée",
+     "vire à un ocre brunâtre terne en quelques années",
+     "pelouse actuelle moins vive"
+    ],
+    "chars": 208
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "raconter la réception de 1886 et le nom de Neo-Impressionnisme",
+    "facts": [
+     "mai 1886, 8e et dernière exposition impressionniste",
+     "visiteurs rient des figures en bois",
+     "critique Félix Fénéon invente 'néo-impressionnisme'",
+     "impressionnistes : instant fugitif par instinct / Seurat : reconstruire par méthode"
+    ],
+    "chars": 312
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "signaler la bordure ajoutée plus tard",
+    "facts": [
+     "environ deux ans plus tard, bordure de points colorés autour de l'image",
+     "teintes contrastées avec la partie de scène voisine",
+     "encore visible aux bords"
+    ],
+    "chars": 242
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "La bordure peinte"
+     },
+     "text": {
+      "job": "décrire la bordure et son rôle",
+      "facts": [
+       "rouges, bleus, oranges en petits points",
+       "ajoutée plus tard",
+       "transition vers le cadre"
+      ],
+      "chars": 131
+     }
+    },
+    {
+     "title": {
+      "means": "La pêcheuse"
+     },
+     "text": {
+      "job": "décrire la pêcheuse et laisser l'ambiguïté",
+      "facts": [
+       "canne au-dessus de la Seine, robe du dimanche",
+       "pêche simple ou jeu de mots : laissé ouvert"
+      ],
+      "chars": 117
+     }
+    },
+    {
+     "title": {
+      "means": "Le chien noir"
+     },
+     "text": {
+      "job": "décrire le gros chien",
+      "facts": [
+       "grand chien renifle les restes d'un pique-nique",
+       "dos et queue courbes",
+       "rares lignes souples dans les verticales raides"
+      ],
+      "chars": 129
+     }
+    },
+    {
+     "title": {
+      "means": "Le petit chien"
+     },
+     "text": {
+      "job": "décrire le petit chien",
+      "facts": [
+       "petit chien avec un ruban",
+       "bondit vers le noir",
+       "créature la plus vivante de l'île"
+      ],
+      "chars": 97
+     }
+    },
+    {
+     "title": {
+      "means": "Voiles sur la Seine"
+     },
+     "text": {
+      "job": "décrire la rivière animée",
+      "facts": [
+       "voiles blanches, barque, vedette à vapeur",
+       "aussi animée que la pelouse le dimanche"
+      ],
+      "chars": 92
+     }
+    },
+    {
+     "title": {
+      "means": "La fillette qui court"
+     },
+     "text": {
+      "job": "décrire la figure en mouvement",
+      "facts": [
+       "enfant en orange, court sur l'herbe ensoleillée",
+       "une des rares figures en mouvement"
+      ],
+      "chars": 91
+     }
+    },
+    {
+     "title": {
+      "means": "L'ombrelle rouge"
+     },
+     "text": {
+      "job": "lier l'ombrelle à la règle des contraires",
+      "facts": [
+       "dôme orange-rouge chaud contre feuilles vertes froides",
+       "couleurs opposées côte à côte se renforcent",
+       "règle de tout le tableau"
+      ],
+      "chars": 144
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "job": "curiosité : l'achat et le don du tableau",
+    "facts": [
+     "1924 : Frederic Clay Bartlett, collectionneur de Chicago, achète ~20 000 dollars",
+     "deux ans plus tard, don à l'Art Institute of Chicago",
+     "œuvre la plus célèbre du musée"
+    ],
+    "chars": 211
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "conclure sur le voyage qui a failli le détruire et sur le fait qu'il faut aller à Chicago",
+    "facts": [
+     "1958 : prêt au MoMA New York, incendie du bâtiment",
+     "sorti intact",
+     "Chicago ne l'a plus jamais prêté",
+     "7 x 10 ft : il faut venir à lui"
+    ],
+    "chars": 275
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "asks": "demander la taille approximative du tableau",
+   "options": [
+    "taille d'un livre",
+    "1 x 1,5 m",
+    "2 x 3 m"
+   ],
+   "answer": 2,
+   "key_term": "2 m de haut x 3 m de large",
+   "explanation": [
+    "~2 x 3 m (7 x 10 ft)"
+   ]
+  },
+  {
+   "asks": "demander où Seurat voulait que les couleurs se mélangent",
+   "options": [
+    "dans l'œil du spectateur",
+    "sur la palette",
+    "dans une couche de vernis"
+   ],
+   "answer": 0,
+   "key_term": "mélange par l'œil",
+   "explanation": [
+    "touches pures côte à côte, l'œil mélange à distance"
+   ]
+  },
+  {
+   "asks": "demander quelle figure fait face au spectateur",
+   "options": [
+    "l'homme à la pipe",
+    "la fille en blanc",
+    "la pêcheuse"
+   ],
+   "answer": 1,
+   "key_term": "seule de face",
+   "explanation": [
+    "fillette en blanc, au centre, seule vue de face"
+   ]
+  },
+  {
+   "asks": "demander l'animal inhabituel, en bas à droite",
+   "options": [
+    "perroquet",
+    "singe",
+    "chat"
+   ],
+   "answer": 1,
+   "key_term": "petit singe en laisse",
+   "explanation": [
+    "petit singe en laisse près de la dame élégante"
+   ]
+  },
+  {
+   "asks": "demander ce qu'est devenu le jaune de zinc dans l'herbe",
+   "options": [
+    "pâli jusqu'au blanc",
+    "viré au brunâtre",
+    "craquelé et tombé"
+   ],
+   "answer": 1,
+   "key_term": "jaune de zinc",
+   "explanation": [
+    "ocre brunâtre terne en quelques années"
+   ]
+  },
+  {
+   "asks": "demander qui a nommé la nouvelle approche néo-impressionnisme",
+   "options": [
+    "le critique Félix Fénéon",
+    "le chimiste Chevreul",
+    "le collectionneur Frederic Bartlett"
+   ],
+   "answer": 0,
+   "key_term": "Félix Fénéon",
+   "explanation": [
+    "Fénéon invente le terme après avoir vu la toile en 1886"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Seurat a peint la grande toile en plein air sur l'île en quelques dimanches",
+   "truth": false,
+   "explanation": [
+    "~60 études sur place",
+    "toile construite en atelier sur deux ans"
+   ]
+  },
+  {
+   "claim": "La bordure de points a été ajoutée par Seurat quelques années après la première présentation",
+   "truth": true,
+   "explanation": [
+    "bande de points colorés peinte plus tard",
+    "lier l'image à son cadre"
+   ]
+  },
+  {
+   "claim": "Seurat appelait fièrement sa méthode 'pointillisme'",
+   "truth": false,
+   "explanation": [
+    "détestait ce mot",
+    "préférait 'divisionnisme' ou 'chromo-luminarisme'"
+   ]
+  }
+ ]
+}

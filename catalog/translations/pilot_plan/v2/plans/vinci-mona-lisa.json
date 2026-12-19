@@ -1,0 +1,431 @@
+{
+ "thread": "Une femme dont on ne sait pas si elle commence à sourire ou arrête : le lesson montre comment Leonardo a fabriqué ce doute (contours effacés), puis comment une commande est devenue une expérience privée, et comment un vol l'a rendue célèbre ; il revient aux coins de la bouche.",
+ "notes": "Le tableau à la bouche floue : garder la précision 'coins de la bouche et des yeux' dans le bloc 2 (quiz). Le pont doit être dans le bloc 'find' avec arches et position au-dessus de l'épaule (quiz). Eau côté droit plus haute que côté gauche : à garder dans le bloc après 'find' et dans 'lines' (quiz). Sfumato = 'fumée' en italien (quiz). Peruggia, 21 août 1911, disparu plus de 2 ans, retrouvé à Florence en 1913 (quiz + vrai/faux). Picasso interrogé mais innocent (vrai/faux). Panneau en peuplier, pas de toile (vrai/faux). Léonard a gardé le tableau jusqu'à sa mort en 1519, jamais livré au mari (quiz + vrai/faux). Jeu de mots/idiomes anglais : aucun à reproduire.",
+ "teaser": {
+  "job": "accroche en question : le sourire arrive-t-il ou part-il, et c'est voulu",
+  "facts": [
+   "doute voulu par Leonardo"
+  ],
+  "chars": 86
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "job": "accroche : faire douter le lecteur de ce qu'il voit",
+    "facts": [
+     "sourire : arrive ou part, indécidable",
+     "un sourire met ~0,5 s à naître et autant à disparaître",
+     "la réponse semble changer à chaque regard"
+    ],
+    "chars": 258
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "révéler que le doute est fabriqué, et où",
+    "facts": [
+     "Leonardo : on lit un visage aux coins de la bouche et des yeux",
+     "il y a refusé tout trait net"
+    ],
+    "chars": 216
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Où se cache l'expression"
+   },
+   "text": {
+    "job": "annoncer trois endroits où l'on attend un trait et où il y a du flou",
+    "facts": [
+     "3 endroits, brume au lieu d'un trait"
+    ],
+    "chars": 68
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "La bouche"
+     },
+     "text": {
+      "job": "faire chercher la fin des lèvres en vain",
+      "facts": [
+       "coins de la bouche fondus dans l'ombre",
+       "le cerveau devine la courbe, autrement à chaque fois"
+      ],
+      "chars": 172
+     }
+    },
+    {
+     "title": {
+      "means": "Les yeux"
+     },
+     "text": {
+      "job": "montrer que le regard est direct mais l'humeur cachée",
+      "facts": [
+       "coins externes fondus dans la même brume brune",
+       "regard vers le spectateur",
+       "muscles de l'humeur cachés"
+      ],
+      "chars": 127
+     }
+    },
+    {
+     "title": {
+      "means": "Les mains"
+     },
+     "text": {
+      "job": "montrer le même effet sur les mains, pose au repos",
+      "facts": [
+       "main droite posée sur le poignet gauche",
+       "pas de contour entre les doigts, passages lent lumière-ombre",
+       "pose parfaitement détendue"
+      ],
+      "chars": 150
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "nommer la technique et dire comment elle est faite",
+    "facts": [
+     "sfumato = 'fumée' en italien",
+     "huile très diluée, presque transparente, en couches successives",
+     "chaque couche quelques millièmes de mm",
+     "aucun coup de pinceau visible sur le visage"
+    ],
+    "chars": 280
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "job": "curiosité : ni sourcils ni cils",
+    "facts": [
+     "pas de sourcils ni de cils",
+     "un écrivain du XVIe siècle les décrit en détail",
+     "probablement effacés ou nettoyés en cinq siècles"
+    ],
+    "chars": 175
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "présenter le modèle et le début du tableau",
+    "facts": [
+     "Lisa Gherardini, épouse de Francesco del Giocondo, marchand de soie florentin",
+     "d'où le nom italien La Gioconda",
+     "commencé à Florence vers 1503, Lisa a la vingtaine passée"
+    ],
+    "chars": 224
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "montrer que Leonardo a enfreint la règle du portraitiste de commande",
+    "facts": [
+     "jamais remis au client",
+     "le panneau le suit de ville en ville, jusqu'en France",
+     "mort en 1519, retouches pendant des années",
+     "le marchand n'a jamais eu le portrait"
+    ],
+    "chars": 263
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "job": "message clé : commande devenue expérience privée",
+    "facts": [
+     "test : ce que dit un visage sans trait net",
+     "commande -> expérience privée"
+    ],
+    "chars": 159
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "lancer la seconde expérience : le fond, et annoncer une trace humaine unique",
+    "facts": [
+     "paysage inexistant : rochers, eau, chemins sinueux",
+     "ni maisons ni personnes",
+     "une seule construction humaine"
+    ],
+    "must_end_on": "teaser de la construction unique, que le bloc suivant fait chercher",
+    "chars": 200
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "job": "lancer la recherche de la seule construction humaine",
+    "facts": [
+     "une seule construction humaine dans le décor"
+    ],
+    "chars": 72
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Le pont"
+     },
+     "text": {
+      "job": "révéler le pont",
+      "facts": [
+       "pont de pierre bas, plusieurs arches",
+       "traverse la rivière juste au-dessus de son épaule",
+       "seule trace de vie humaine du paysage"
+      ],
+      "chars": 140
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "faire comparer les deux côtés du fond",
+    "facts": [
+     "eau derrière l'épaule droite et eau derrière l'épaule gauche à des hauteurs différentes",
+     "la tête cache la jonction"
+    ],
+    "chars": 216
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "job": "faire comparer les deux moitiés du fond et voir ce qui les relie",
+    "facts": [
+     "deux moitiés du fond, une figure qui les tient"
+    ],
+    "chars": 86
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "Côté gauche"
+     },
+     "text": {
+      "job": "décrire le niveau bas",
+      "facts": [
+       "lac et terre bas, niveau du menton"
+      ],
+      "chars": 73
+     }
+    },
+    {
+     "label": {
+      "means": "Côté droit"
+     },
+     "text": {
+      "job": "décrire le niveau haut et l'impossibilité d'un seul paysage",
+      "facts": [
+       "lac haut, niveau des yeux",
+       "les deux vues ne forment pas un paysage continu"
+      ],
+      "chars": 111
+     }
+    },
+    {
+     "label": {
+      "means": "La pyramide"
+     },
+     "text": {
+      "job": "expliquer comment le corps masque la jonction",
+      "facts": [
+       "corps = large triangle des mains à la tête",
+       "forme stable qui cache la jonction et calme l'image"
+      ],
+      "chars": 123
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "tirer l'effet du décalage et ajouter la nouveauté de la pose",
+    "facts": [
+     "léger déséquilibre, elle semble monter quand l'œil passe d'un côté à l'autre",
+     "portraits italiens : profils raides coupés à la poitrine",
+     "Leonardo : de face vers le spectateur, mains incluses"
+    ],
+    "chars": 278
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "job": "curiosité : le tableau est petit et peint sur bois",
+    "facts": [
+     "77 x 53 cm (~30 x 21 in)",
+     "un seul panneau de peuplier, pas de toile",
+     "fine fissure du haut vers le bas"
+    ],
+    "chars": 204
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "raconter le vol qui a créé la célébrité",
+    "facts": [
+     "21 août 1911, vol par Vincenzo Peruggia, ouvrier italien ayant travaillé au Louvre",
+     "sorti sous sa blouse de travail",
+     "avant : admiré des artistes seulement"
+    ],
+    "chars": 254
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "job": "curiosité : effets du vol, innocents inquiétés et foule devant le vide",
+    "facts": [
+     "police interroge le jeune Pablo Picasso",
+     "Guillaume Apollinaire, poète ami, brièvement emprisonné",
+     "tous deux innocents",
+     "foule au Louvre devant le mur vide"
+    ],
+    "chars": 221
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "conclure l'histoire : retrouvaille et situation actuelle",
+    "facts": [
+     "disparu plus de 2 ans",
+     "Peruggia pris à Florence en 1913 en vendant le tableau à un marchand",
+     "visage en une du monde entier",
+     "aujourd'hui derrière une vitre pare-balles, des millions de visiteurs par an"
+    ],
+    "chars": 254
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "job": "clôture : poser la question de ce qu'on regarde et renvoyer à la bouche",
+    "facts": [
+     "deux lectures : étude de fumée inachevée / objet volé le plus célèbre de l'histoire",
+     "retour aux coins de sa bouche avant de répondre"
+    ],
+    "must_end_on": "un retour aux coins de la bouche",
+    "chars": 215
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "asks": "demander ce que décrit 'sfumato'",
+   "options": [
+    "fondu des tons sans contours",
+    "type de panneau de bois",
+    "style de cadre doré"
+   ],
+   "answer": 0,
+   "key_term": "sfumato",
+   "explanation": [
+    "sfumato = 'fumée' en italien"
+   ]
+  },
+  {
+   "asks": "demander pourquoi le sourire est difficile à lire",
+   "options": [
+    "peinture craquelée sur les lèvres",
+    "coins de la bouche et des yeux dissous dans l'ombre",
+    "partiellement cachée par un voile"
+   ],
+   "answer": 1,
+   "key_term": "coins de la bouche et des yeux",
+   "explanation": [
+    "Leonardo a flouté les endroits où l'on lit l'expression"
+   ]
+  },
+  {
+   "asks": "demander la seule construction humaine du paysage",
+   "options": [
+    "tour",
+    "bateau",
+    "pont"
+   ],
+   "answer": 2,
+   "key_term": "pont",
+   "explanation": [
+    "pont de pierre à arches sur la rivière au-dessus de son épaule"
+   ]
+  },
+  {
+   "asks": "demander ce qui est advenu du portrait après sa peinture",
+   "options": [
+    "gardé jusqu'à sa mort",
+    "livré au mari de Lisa",
+    "vendu au pape"
+   ],
+   "answer": 0,
+   "key_term": "jamais remis",
+   "explanation": [
+    "jamais remis, emporté en France"
+   ]
+  },
+  {
+   "asks": "demander l'événement qui l'a rendu célèbre",
+   "options": [
+    "incendie au Louvre",
+    "son vol en 1911",
+    "un mariage royal"
+   ],
+   "answer": 1,
+   "key_term": "21 août 1911",
+   "explanation": [
+    "Vincenzo Peruggia l'a volé, disparu plus de 2 ans"
+   ]
+  },
+  {
+   "asks": "demander ce qui est étrange dans le fond",
+   "options": [
+    "vue réelle de Florence",
+    "peint sur un autre panneau",
+    "côtés gauche et droit non alignés"
+   ],
+   "answer": 2,
+   "key_term": "hauteurs différentes",
+   "explanation": [
+    "eau plus haute à droite qu'à gauche"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Peinte sur toile",
+   "truth": false,
+   "explanation": [
+    "un seul panneau de peuplier"
+   ]
+  },
+  {
+   "claim": "Picasso interrogé par la police après le vol de 1911",
+   "truth": true,
+   "explanation": [
+    "interrogé, innocent",
+    "le voleur : Vincenzo Peruggia"
+   ]
+  },
+  {
+   "claim": "Le mari de Lisa a reçu le portrait fini en 1503",
+   "truth": false,
+   "explanation": [
+    "jamais livré, gardé par Leonardo jusqu'à sa mort en 1519"
+   ]
+  }
+ ]
+}
