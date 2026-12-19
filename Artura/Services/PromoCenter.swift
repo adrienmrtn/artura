@@ -21,6 +21,8 @@ struct PromoCampaign: Codable, Equatable, Sendable {
     let minAppVersion: String?
     let maxShows: Int
     let hoursBetweenShows: Int
+    /// After closing, the offer stays open this many minutes (a pill in the app reopens it). nil: 60.
+    var reopenMinutes: Int? = nil
 }
 
 /// The moments when an offer can appear.
@@ -35,6 +37,8 @@ enum PromoTrigger: String {
     case appOpen = "app_open"
     /// Opened from the Tests section of the profile, in a test build.
     case test = "test"
+    /// Reopened from the pill, during the hour that follows closing it.
+    case reopen = "reopen"
 }
 
 /// An offer on screen.
@@ -43,6 +47,20 @@ struct PromoPresentation: Identifiable {
     let trigger: PromoTrigger
     let product: Product
     var id: String { campaign.id }
+
+    /// "−50 %": how much cheaper than the visitor's regular yearly plan (nil when it isn't).
+    func discount(from regular: Product?) -> String? {
+        guard let regular, regular.id != product.id, regular.price > product.price else { return nil }
+        let ratio = NSDecimalNumber(decimal: 1 - product.price / regular.price).doubleValue
+        let percent = (ratio * 100).rounded() / 100
+        return "−" + percent.formatted(.percent.precision(.fractionLength(0)).locale(AppLanguage.locale))
+    }
+}
+
+/// An offer closed a moment ago, still open until `until`.
+struct PromoReminder {
+    let offer: PromoPresentation
+    let until: Date
 }
 
 /// Reads the campaigns at launch and shows the right one at the right moment (see `PromoTrigger`).
@@ -53,6 +71,8 @@ final class PromoCenter: ObservableObject {
 
     /// The offer to show now (nil: none).
     @Published var presented: PromoPresentation?
+    /// The offer closed less than an hour ago (`reopen_minutes`): a pill in the app reopens it.
+    @Published private(set) var reminder: PromoReminder?
 
     private var campaigns: [PromoCampaign] = PromoCenter.savedCampaigns
     private var products: [String: Product] = [:]
@@ -63,6 +83,7 @@ final class PromoCenter: ObservableObject {
 
     private static let campaignsKey = "promo.campaigns"
     private static let showsKey = "promo.shows"
+    private static let reopenKey = "promo.reopenUntil"
 
     private static let decoder: JSONDecoder = {
         let decoder = JSONDecoder()
@@ -95,6 +116,7 @@ final class PromoCenter: ObservableObject {
         let ids = Set(campaigns.compactMap(\.iosProductId))
         guard !ids.isEmpty, let found = try? await Product.products(for: ids) else { return }
         products = Dictionary(found.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        restoreReminder()
         // An "app_open" offer starts counting once everything is ready.
         fire(.appOpen)
     }
@@ -137,6 +159,54 @@ final class PromoCenter: ObservableObject {
         return true
     }
 
+    // MARK: The hour after closing
+
+    /// "No thanks" on the offer: it stays open for `reopen_minutes` (60 by default), behind a pill.
+    func offerDismissed(_ offer: PromoPresentation) {
+        // Reopened from the pill: the hour is already running.
+        guard offer.trigger != .reopen else { return }
+        let minutes = offer.campaign.reopenMinutes ?? 60
+        guard minutes > 0 else { return }
+        let until = Date().addingTimeInterval(Double(minutes) * 60)
+        var all = UserDefaults.standard.dictionary(forKey: Self.reopenKey) as? [String: Double] ?? [:]
+        all[offer.campaign.id] = until.timeIntervalSince1970
+        UserDefaults.standard.set(all, forKey: Self.reopenKey)
+        reminder = PromoReminder(offer: offer, until: until)
+    }
+
+    /// The pill was tapped: the offer again, while the hour lasts.
+    func reopen() {
+        guard let reminder, presented == nil else { return }
+        guard reminder.until > Date() else { self.reminder = nil; return }
+        let offer = PromoPresentation(campaign: reminder.offer.campaign, trigger: .reopen, product: reminder.offer.product)
+        Analytics.track("promo_reopened", ["campaign": offer.campaign.id, "trigger": offer.trigger.rawValue, "product": offer.product.id])
+        presented = offer
+    }
+
+    /// Bought, or the hour is over: no more pill.
+    func endReminder() {
+        if let id = reminder?.offer.campaign.id {
+            var all = UserDefaults.standard.dictionary(forKey: Self.reopenKey) as? [String: Double] ?? [:]
+            all[id] = nil
+            UserDefaults.standard.set(all, forKey: Self.reopenKey)
+        }
+        reminder = nil
+    }
+
+    /// At launch: an offer closed less than an hour ago keeps its pill.
+    private func restoreReminder() {
+        let all = UserDefaults.standard.dictionary(forKey: Self.reopenKey) as? [String: Double] ?? [:]
+        let now = Date()
+        for (id, time) in all where time > now.timeIntervalSince1970 {
+            guard let campaign = campaigns.first(where: { $0.id == id }),
+                  campaign.endsAt.map({ now < $0 }) ?? true,
+                  let productId = campaign.iosProductId, let product = products[productId] else { continue }
+            reminder = PromoReminder(offer: PromoPresentation(campaign: campaign, trigger: .reopen, product: product),
+                                     until: Date(timeIntervalSince1970: time))
+            return
+        }
+    }
+
     /// True if the onboarding paywall should leave its exit offer to a campaign.
     func replacesExitOffer() -> Bool { eligible(for: .paywallExit) != nil }
 
@@ -153,27 +223,32 @@ final class PromoCenter: ObservableObject {
 
     /// Opens the first campaign's offer now, whatever its rules (dates, groups, shows, subscription).
     /// Without any campaign (network), the Christmas offer.
-    func simulate() async {
+    /// Returns false when the App Store didn't give the product.
+    @discardableResult
+    func simulate() async -> Bool {
         let campaign = campaigns.first ?? PromoCampaign(
             id: "xmas_2026", startsAt: nil, endsAt: nil, priority: 0, platforms: ["ios"],
             iosProductId: "Artura_yearly_1499_notrial", triggers: [], scrollCards: 5, openDelaySeconds: 20,
             rolloutPercent: 100, languages: nil, countries: nil, offerings: nil, minAppVersion: nil,
             maxShows: 1, hoursBetweenShows: 24)
-        guard let productId = campaign.iosProductId else { return }
+        guard let productId = campaign.iosProductId else { return false }
         var product = products[productId]
         if product == nil, let found = try? await Product.products(for: [productId]).first {
             products[productId] = found
             product = found
         }
-        guard let product else { return }
+        guard let product else { return false }
         pending?.cancel()
         pending = nil
         presented = PromoPresentation(campaign: campaign, trigger: .test, product: product)
+        return true
     }
 
     /// Forgets that the offers were shown on this phone (test builds).
     func resetShows() {
         UserDefaults.standard.removeObject(forKey: Self.showsKey)
+        UserDefaults.standard.removeObject(forKey: Self.reopenKey)
+        reminder = nil
         feedCards = 0
     }
 

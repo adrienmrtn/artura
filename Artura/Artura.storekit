@@ -84,6 +84,26 @@
           "referenceName" : "Artura Pro annuel (essai 7 jours)",
           "subscriptionGroupID" : "21500001",
           "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "14.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6750000004",
+          "localizations" : [
+            {
+              "description" : "Tous les jeux, parcours et histoires audio",
+              "displayName" : "Artura Pro annuel",
+              "locale" : "fr"
+            }
+          ],
+          "productID" : "Artura_yearly_1499_notrial",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Artura Pro annuel 14,99 sans essai (Noël)",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
         }
       ]
     }

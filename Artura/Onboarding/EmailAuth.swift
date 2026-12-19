@@ -22,6 +22,8 @@ struct EmailAuthSheet: View {
     /// The reset e-mail was sent: the message is good news, not an error.
     @State private var notice: String?
     @FocusState private var field: Field?
+    /// Height of the form, so the sheet is just as tall as what it shows.
+    @State private var contentHeight: CGFloat = 460
 
     private enum Field { case email, password }
 
@@ -132,8 +134,11 @@ struct EmailAuthSheet: View {
             .padding(.horizontal, 24)
             .padding(.top, 28)
             .padding(.bottom, 24)
+            .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { contentHeight = $0 }
         }
+        .scrollBounceBehavior(.basedOnSize)
         .scrollDismissesKeyboard(.interactively)
+        .presentationDetents([.height(contentHeight)])
         .background(Palette.bg)
         .onAppear {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { field = .email }
@@ -256,8 +261,8 @@ struct EmailAuthLink: View {
         }
         .buttonStyle(.pressable)
         .sheet(isPresented: $showSheet) {
+            // The sheet sets its own height, from its content.
             EmailAuthSheet(mode: mode, onDone: onDone)
-                .presentationDetents([.large])
                 .presentationDragIndicator(.visible)
         }
     }

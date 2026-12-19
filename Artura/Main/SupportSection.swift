@@ -14,6 +14,8 @@ struct SupportSection: View {
     @State private var confirmDelete = false
     @State private var accountError: String?
     @State private var showWidget = AppDebug.string("profileSheet") == "widget"
+    /// Test builds: why "Simulate the offer" opened nothing.
+    @State private var promoTestError: String?
 
     private var shareText: String {
         var text = L("I'm learning art with Artura: one masterpiece a day, and the story behind it.")
@@ -153,7 +155,11 @@ struct SupportSection: View {
                 VStack(spacing: 0) {
                     Button {
                         Haptics.tap()
-                        Task { await PromoCenter.shared.simulate() }
+                        Task {
+                            if !(await PromoCenter.shared.simulate()) {
+                                promoTestError = "L'App Store n'a pas donné le produit de l'offre. Vérifie qu'il est dans Artura.storekit (simulateur) ou dans App Store Connect."
+                            }
+                        }
                     } label: {
                         row("gift.fill", "Simuler l'offre de Noël", detail: "Visible seulement en Xcode et TestFlight")
                     }
@@ -173,6 +179,11 @@ struct SupportSection: View {
         }
         .fullScreenCover(isPresented: $showPaywall) {
             PaywallScreen(onClose: { showPaywall = false })
+        }
+        .alert("Offre introuvable", isPresented: Binding(get: { promoTestError != nil }, set: { if !$0 { promoTestError = nil } })) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(promoTestError ?? "")
         }
         .sheet(isPresented: $showWidget) {
             WidgetGuideView()

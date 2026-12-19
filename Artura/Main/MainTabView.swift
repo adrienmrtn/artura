@@ -56,6 +56,10 @@ struct MainTabView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .transition(.opacity)
             .id(tab)
+            // The special offer closed a moment ago, still open for a while (see `PromoCenter`).
+            .overlay(alignment: .bottom) {
+                PromoReminderPill().padding(.bottom, 12)
+            }
 
             HStack(spacing: 0) {
                 ForEach(AppTab.allCases, id: \.rawValue) { item in

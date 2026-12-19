@@ -28,12 +28,7 @@ struct PromoOfferScreen: View {
         return yearly
     }
 
-    private var discount: String? {
-        guard let regular else { return nil }
-        let ratio = NSDecimalNumber(decimal: 1 - product.price / regular.price).doubleValue
-        let percent = (ratio * 100).rounded() / 100
-        return "−" + percent.formatted(.percent.precision(.fractionLength(0)).locale(AppLanguage.locale))
-    }
+    private var discount: String? { offer.discount(from: regular) }
 
     var body: some View {
         ZStack {
@@ -65,7 +60,13 @@ struct PromoOfferScreen: View {
                 Button {
                     Haptics.tap()
                     Analytics.track("promo_close_tapped", properties)
-                    confirming = true
+                    if offer.trigger == .reopen {
+                        // Reopened from the pill: the hour is running, no need to ask again.
+                        Analytics.track("promo_dismissed", properties)
+                        onClose()
+                    } else {
+                        confirming = true
+                    }
                 } label: {
                     Image(systemName: "xmark")
                         .font(.system(size: 16, weight: .semibold))
@@ -214,6 +215,18 @@ struct PromoOfferScreen: View {
 
     // MARK: "Are you sure?"
 
+    /// With the hour that follows closing (the default), the text says so; without it, the price is gone at once.
+    private var confirmationText: String {
+        let hourKey = "If you close, you have one hour left to get **%@ / year**. After that, it's gone for good."
+        // Until this sentence is translated in a language, that language keeps the previous one.
+        let translated = AppLanguage.code == "en"
+            || AppLanguage.bundle.localizedString(forKey: hourKey, value: nil, table: nil) != hourKey
+        if (offer.campaign.reopenMinutes ?? 60) == 60, translated {
+            return L(hourKey, product.displayPrice)
+        }
+        return L("This is the last time you'll see this price. If you close, **%@ / year** is gone for good.", product.displayPrice)
+    }
+
     private var confirmation: some View {
         ZStack {
             Color.black.opacity(0.45).ignoresSafeArea()
@@ -228,7 +241,7 @@ struct PromoOfferScreen: View {
                     .font(.figtree(24, .bold))
                     .foregroundStyle(Palette.ink)
                     .padding(.top, 6)
-                Text(Self.markdown(L("This is the last time you'll see this price. If you close, **%@ / year** is gone for good.", product.displayPrice)))
+                Text(Self.markdown(confirmationText))
                     .font(.figtree(15))
                     .foregroundStyle(Palette.muted)
                     .multilineTextAlignment(.center)
@@ -245,6 +258,7 @@ struct PromoOfferScreen: View {
                 .padding(.top, 20)
                 Button {
                     Analytics.track("promo_dismissed", properties)
+                    PromoCenter.shared.offerDismissed(offer)
                     onClose()
                 } label: {
                     Text(L("No thanks, I'll let the offer go"))
@@ -271,6 +285,7 @@ struct PromoOfferScreen: View {
         Task {
             if await pro.purchase(product) {
                 Analytics.track("promo_purchased", properties)
+                PromoCenter.shared.endReminder()
                 Haptics.success()
                 onClose()
             }
@@ -282,6 +297,7 @@ struct PromoOfferScreen: View {
             await pro.restore()
             if pro.isPro {
                 Haptics.success()
+                PromoCenter.shared.endReminder()
                 onClose()
             }
         }
@@ -343,5 +359,50 @@ private struct ShineButtonStyle: ButtonStyle {
             .onChange(of: configuration.isPressed) { _, pressed in
                 if pressed { Haptics.press() }
             }
+    }
+}
+
+/// The pill shown in the app during the hour after closing the offer: "🎁 −50 % · 59:12". Tapping reopens it.
+struct PromoReminderPill: View {
+    @EnvironmentObject private var pro: ProStore
+    @ObservedObject private var promo = PromoCenter.shared
+
+    var body: some View {
+        if let reminder = promo.reminder, !pro.isPro {
+            TimelineView(.periodic(from: .now, by: 1)) { context in
+                let left = Int(reminder.until.timeIntervalSince(context.date).rounded(.up))
+                if left > 0 {
+                    Button {
+                        Haptics.tap()
+                        promo.reopen()
+                    } label: {
+                        HStack(spacing: 8) {
+                            Image(systemName: "gift.fill").font(.system(size: 15, weight: .bold))
+                            if let discount = reminder.offer.discount(from: pro.yearly) {
+                                Text(discount).font(.figtree(15, .bold))
+                                Text("·").font(.figtree(15, .bold)).opacity(0.7)
+                            }
+                            Text(Self.clock(left))
+                                .font(.figtree(15, .bold))
+                                .monospacedDigit()
+                        }
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 16)
+                        .frame(height: 40)
+                        .background(Capsule().fill(Palette.red))
+                        .shadow(color: Palette.red.opacity(0.35), radius: 10, y: 4)
+                    }
+                    .buttonStyle(.pressable)
+                    .accessibilityLabel(L("One-time Christmas offer") + ", " + Self.clock(left))
+                    .transition(.scale.combined(with: .opacity))
+                }
+            }
+        }
+    }
+
+    /// "59:12", or "1:02:05" over an hour.
+    private static func clock(_ seconds: Int) -> String {
+        let h = seconds / 3600, m = (seconds % 3600) / 60, s = seconds % 60
+        return h > 0 ? String(format: "%d:%02d:%02d", h, m, s) : String(format: "%d:%02d", m, s)
     }
 }
