@@ -1,5 +1,6 @@
 import Foundation
 import StoreKit
+import SwiftUI
 
 /// A special offer (the Christmas offer…), as stored in the Supabase table `promo_campaigns`.
 /// The table says who sees it and when; this file applies it on the phone. See the migration
@@ -174,7 +175,8 @@ final class PromoCenter: ObservableObject {
 
     /// Without the cover's own slide: the gift fades in over the app, the offer slides up itself (`PromoFlowView`).
     private func show(_ offer: PromoPresentation) {
-        var transaction = Transaction()
+        // SwiftUI's, not StoreKit's purchase transaction.
+        var transaction = SwiftUI.Transaction()
         transaction.disablesAnimations = true
         withTransaction(transaction) { presented = offer }
     }
