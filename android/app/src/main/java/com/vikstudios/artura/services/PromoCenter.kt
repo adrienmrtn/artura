@@ -339,14 +339,21 @@ object PromoCenter {
             pro.include(setOf(productId))
             // Already asked for before without an answer: asks Google Play again.
             if (pro.product(productId) == null) pro.loadProducts()
-            withTimeoutOrNull(8_000) { snapshotFlow { pro.product(productId) != null }.first { it } }
+            withTimeoutOrNull(4_000) { snapshotFlow { pro.product(productId) != null }.first { it } }
         }
-        val product = pro.product(productId) ?: return false
+        // In a build from Android Studio, Google Play usually gives no subscription (the app must come from
+        // the Play Store, with a tester account): the offer is shown with a preview price, not buyable.
+        val product = pro.product(productId) ?: previewProduct(productId)
         pending?.cancel()
         pending = null
         // Same flow as a real offer: the gift first (when the campaign has one), then the offer.
         present(PromoPresentation(campaign, PromoTrigger.Test, product))
         return true
+    }
+
+    private fun previewProduct(productId: String): ProStore.Product {
+        val preview = ProStore.Product(productId, null, "", "", 14_990_000L, "EUR", null)
+        return preview.copy(displayPrice = preview.format(preview.price))
     }
 
     /** Forgets that the offers were shown on this phone, and the paintings seen in the feed (test builds). */

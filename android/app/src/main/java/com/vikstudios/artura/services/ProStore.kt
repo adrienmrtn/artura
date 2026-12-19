@@ -82,7 +82,8 @@ class ProStore(private val context: Context) {
     /** A subscription as the screens see it (product + chosen offer). */
     data class Product(
         val id: String,
-        val details: ProductDetails,
+        /** null: a preview without Google Play (test builds), which can't be bought. */
+        val details: ProductDetails?,
         val offerToken: String,
         /** "$29.99": price of the base plan. */
         val displayPrice: String,
@@ -285,15 +286,21 @@ class ProStore(private val context: Context) {
     /** Starts the purchase. Returns true if the subscription is active at the end. */
     suspend fun purchase(activity: Activity, product: Product): Boolean {
         Analytics.track("purchase_started", mapOf("product" to product.id, "price" to product.displayPrice))
-        isPurchasing = true
         lastError = null
+        val details = product.details
+        if (details == null) {
+            // A preview (test builds without Google Play): nothing to buy.
+            lastError = L("The purchase failed. Try again in a moment.")
+            return false
+        }
+        isPurchasing = true
         try {
             val deferred = CompletableDeferred<Boolean>()
             pendingPurchase = deferred
             pendingProduct = product
             val params = BillingFlowParams.newBuilder().setProductDetailsParamsList(listOf(
                 BillingFlowParams.ProductDetailsParams.newBuilder()
-                    .setProductDetails(product.details).setOfferToken(product.offerToken).build()
+                    .setProductDetails(details).setOfferToken(product.offerToken).build()
             )).build()
             val launch = client.launchBillingFlow(activity, params)
             if (launch.responseCode != BillingClient.BillingResponseCode.OK) {
