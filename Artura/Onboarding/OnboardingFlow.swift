@@ -221,7 +221,7 @@ struct OnboardingFlow: View {
         case .loading: LoadingScreen(onNext: next)
         case .plan: PlanScreen(onNext: next)
         case .socialProof: SocialProofScreen(onNext: next)
-        case .account: AccountScreen(onBack: back, onNext: next)
+        case .account: AccountScreen(login: loginShortcut, onBack: back, onNext: next)
         case .gift:
             if let offer { GiftScreen(offer: offer, onNext: next) }
         case .trialNotif:

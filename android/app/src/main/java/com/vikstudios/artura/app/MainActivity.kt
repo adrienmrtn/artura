@@ -78,6 +78,7 @@ import com.vikstudios.artura.onboarding.OnboardingDebug
 import com.vikstudios.artura.onboarding.OnboardingFlow
 import com.vikstudios.artura.services.Analytics
 import com.vikstudios.artura.services.PromoCenter
+import com.vikstudios.artura.services.RevenueCatBridge
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -85,6 +86,11 @@ class MainActivity : ComponentActivity() {
     override fun attachBaseContext(newBase: Context) {
         AppGraph.init(newBase)
         super.attachBaseContext(AppLanguage.wrap(newBase))
+    }
+
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        RevenueCatBridge.redeem(intent)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -97,6 +103,8 @@ class MainActivity : ComponentActivity() {
             // the statistics: each emulator counted as a new phone that opens the app and does nothing.
             Analytics.disabled = AppDebug.hasArguments || intent?.getBooleanExtra("noAnalytics", false) == true
             AppGraph.user.applyDebug { OnboardingDebug.prepare(AppDebug.prepare(it)) }
+            // A web purchase link that opened the app (not again when the screen is recreated).
+            RevenueCatBridge.redeem(intent)
         }
         val graph = AppGraph
         ProcessLifecycleOwner.get().lifecycle.addObserver(LifecycleEventObserver { _, event ->

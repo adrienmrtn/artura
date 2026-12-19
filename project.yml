@@ -26,7 +26,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.vikstudios.artura
         MARKETING_VERSION: "2.7"
-        CURRENT_PROJECT_VERSION: "31"
+        CURRENT_PROJECT_VERSION: "33"
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
@@ -72,6 +72,7 @@ targets:
       - path: Artura/Resources/content.it.json
       - path: Artura/Resources/content.ja.json
       - path: Artura/Resources/content.ko.json
+      - path: Artura/Resources/content.zh-Hans.json
       - path: Artura/Resources/content.lt.json
       - path: Artura/Resources/content.lv.json
       - path: Artura/Resources/content.nb.json
@@ -93,7 +94,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.vikstudios.artura.widget
         MARKETING_VERSION: "2.7"
-        CURRENT_PROJECT_VERSION: "31"
+        CURRENT_PROJECT_VERSION: "33"
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES

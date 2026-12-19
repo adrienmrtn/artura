@@ -24,6 +24,7 @@ struct ArturaApp: App {
                 .onAppear { appearance.apply() }
                 .onChange(of: appearance) { _, chosen in chosen.apply() }
                 .tint(Palette.blue)
+                .onOpenURL { url in Task { await RevenueCatBridge.redeem(url) } }
                 .environment(\.locale, Locale(identifier: language))
                 .environment(\.layoutDirection, AppLanguage.isRightToLeft ? .rightToLeft : .leftToRight)
                 .environment(\.appLanguage, language)

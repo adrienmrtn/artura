@@ -745,7 +745,7 @@ fun SocialProofScreen(onNext: () -> Unit) {
 // MARK: Account
 
 @Composable
-fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit) {
+fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit, login: Boolean = false) {
     var message by remember { mutableStateOf<String?>(null) }
 
     Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding().padding(bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -780,6 +780,8 @@ fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit) {
         ) {
             message?.let { Text(it, style = AType.caption, color = Palette.red, textAlign = TextAlign.Center) }
             SignInButtons(message, { message = it }, onNext)
+            // Signing in ("I already have an account"): a full button; creating an account: a small link.
+            EmailAuthLink(large = login, mode = if (login) EmailAuthMode.SignIn else EmailAuthMode.Create, onDone = onNext)
             TextLinkButton(L("Continue without an account"), onClick = onNext)
             Text(L("By continuing, you agree to the Terms of Use and the Privacy Policy."), style = figtree(12),
                 color = Palette.muted, textAlign = TextAlign.Center)
