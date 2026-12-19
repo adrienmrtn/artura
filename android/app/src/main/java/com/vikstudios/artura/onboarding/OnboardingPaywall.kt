@@ -955,7 +955,7 @@ fun ExitOfferSheet(
  * `firesPromo`: closing without subscribing may bring a special offer (see PromoCenter); not from inside the onboarding.
  */
 @Composable
-fun PaywallScreen(onClose: () -> Unit, firesPromo: Boolean = true) {
+fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
     val pro = LocalPro.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
