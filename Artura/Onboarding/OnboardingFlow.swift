@@ -69,6 +69,24 @@ struct OnboardingFlow: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Palette.bg.ignoresSafeArea())
+        #if DEBUG
+        // Debug builds only (Xcode): straight from the first screen to the loading screen.
+        .overlay(alignment: .topTrailing) {
+            if step == .welcome {
+                Button { go(.loading) } label: {
+                    Text("⏩ Chargement")
+                        .font(.figtree(13, .bold))
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 8)
+                        .background(Capsule().fill(Color(hex: 0xB3261E)))
+                }
+                .buttonStyle(.pressable)
+                .padding(.top, 8)
+                .padding(.trailing, 12)
+            }
+        }
+        #endif
     }
 
     /// Shared bar: it stays in place from one screen to the next, only the progress moves.

@@ -9,6 +9,13 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Text
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import com.vikstudios.artura.BuildConfig
+import com.vikstudios.artura.core.figtree
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -202,6 +209,18 @@ fun OnboardingFlow() {
             }
             Box(Modifier.fillMaxSize().then(inset)) {
                 Screen(current, course, offer, extendedOffer, ::next, ::back, ::go, ::finish)
+                // Debug builds only (Android Studio): straight from the first screen to the loading screen.
+                if (BuildConfig.DEBUG && current == OnbStep.welcome) {
+                    Text(
+                        "⏩ Chargement",
+                        style = figtree(13, FontWeight.Bold),
+                        color = Color.White,
+                        modifier = Modifier.align(Alignment.TopEnd).padding(top = 8.dp, end = 12.dp)
+                            .clip(RoundedCornerShape(50)).background(Color(0xFFB3261E))
+                            .pressable { go(OnbStep.loading) }
+                            .padding(horizontal = 12.dp, vertical = 8.dp),
+                    )
+                }
             }
         }
     }
