@@ -146,6 +146,30 @@ struct SupportSection: View {
             }
             .padding(.horizontal, 16)
             .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
+
+            // Test builds only (Xcode, TestFlight): opens the special offer whatever the rules say.
+            if PromoCenter.isTestBuild {
+                Text("Tests").font(.aHeading).foregroundStyle(Palette.ink).padding(.top, 4)
+                VStack(spacing: 0) {
+                    Button {
+                        Haptics.tap()
+                        Task { await PromoCenter.shared.simulate() }
+                    } label: {
+                        row("gift.fill", "Simuler l'offre de Noël", detail: "Visible seulement en Xcode et TestFlight")
+                    }
+                    .buttonStyle(.pressable)
+                    Divider()
+                    Button {
+                        Haptics.tap()
+                        PromoCenter.shared.resetShows()
+                    } label: {
+                        row("arrow.counterclockwise", "Remettre l'offre à zéro", detail: "Elle peut réapparaître comme pour un nouveau visiteur")
+                    }
+                    .buttonStyle(.pressable)
+                }
+                .padding(.horizontal, 16)
+                .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
+            }
         }
         .fullScreenCover(isPresented: $showPaywall) {
             PaywallScreen(onClose: { showPaywall = false })

@@ -57,6 +57,8 @@ import com.vikstudios.artura.core.figtree
 import com.vikstudios.artura.core.pressable
 import com.vikstudios.artura.data.Artwork
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.PromoCenter
+import com.vikstudios.artura.services.PromoTrigger
 import com.vikstudios.artura.services.TrialOffer
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -157,6 +159,7 @@ fun LessonPaywall(
             TextLinkButton(closeTitle, Modifier.graphicsLayer { alpha = closeAlpha }) {
                 if (canClose) {
                     Analytics.track("paywall_closed", mapOf("kind" to "lesson", "title" to title, "artwork" to artwork.id))
+                    if (!pro.isPro) PromoCenter.fire(PromoTrigger.AfterPaywall, delaySeconds = 0.8)
                     onClose()
                 }
             }

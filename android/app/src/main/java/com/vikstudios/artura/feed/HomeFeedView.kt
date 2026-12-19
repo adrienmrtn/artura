@@ -98,6 +98,7 @@ import com.vikstudios.artura.main.CourseFlow
 import com.vikstudios.artura.onboarding.MascotBubble
 import com.vikstudios.artura.onboarding.PaywallScreen
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.PromoCenter
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
@@ -166,8 +167,11 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
                 snapshotFlow { pager.currentPage }.distinctUntilChanged().collect { page ->
                     // A tick under the finger each time another artwork comes up.
                     if (previous != null) Haptics.rigid()
+                    val counts = previous != null
                     previous = page
                     items.getOrNull(page)?.let { Analytics.track("feed_artwork_viewed", mapOf("artwork" to it.id)) }
+                    // A special offer may come after a few paintings (see PromoCenter).
+                    if (counts && items.getOrNull(page) != null) PromoCenter.feedCardViewed()
                     // The next paintings load while this one is on screen: no waiting when scrolling.
                     items.subList(minOf(page + 1, items.size), minOf(page + 4, items.size))
                         .map { it.image }.filter { it.startsWith("http") }

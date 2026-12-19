@@ -125,6 +125,26 @@ class ProStore(private val context: Context) {
     /** Free trial of the yearly plan, for the texts that announce it ("Try 3 days free"). */
     val trialDays get() = yearly?.trialDays ?: 3
 
+    /** Products sold by the special offers (see [PromoCenter]), loaded with the plans. */
+    private var extraIds: Set<String> = emptySet()
+
+    /** A loaded product, by its Play id (null until Google Play returns it). */
+    fun product(id: String): Product? = products.firstOrNull { it.id == id }
+
+    /** Adds products to load with the plans (the special offers'). Never throws. */
+    suspend fun include(ids: Set<String>) {
+        if (ids.isEmpty() || extraIds.containsAll(ids)) return
+        extraIds = extraIds + ids
+        try {
+            // Not connected yet: they come with the plans, once Google Play Billing is ready.
+            queryProducts()
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Throwable) {
+            Log.e("ProStore", "Loading the offer products failed", e)
+        }
+    }
+
     // The subscription must never close the app: an error while talking to Google Play is logged, and the
     // app goes on with what it has (sample prices, not subscribed).
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main + CoroutineExceptionHandler { _, error ->
@@ -181,7 +201,7 @@ class ProStore(private val context: Context) {
 
     private suspend fun queryProducts() {
         if (!client.isReady) return
-        val ids = (plans.ids + PlanSet.BUILT_IN.ids).distinct()
+        val ids = (plans.ids + PlanSet.BUILT_IN.ids + extraIds).distinct()
         val params = QueryProductDetailsParams.newBuilder().setProductList(ids.map {
             QueryProductDetailsParams.Product.newBuilder().setProductId(it).setProductType(BillingClient.ProductType.SUBS).build()
         }).build()

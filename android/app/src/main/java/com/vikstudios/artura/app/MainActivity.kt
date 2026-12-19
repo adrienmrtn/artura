@@ -13,6 +13,8 @@ import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -49,6 +51,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
@@ -62,6 +65,7 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ProcessLifecycleOwner
 import com.vikstudios.artura.R
 import com.vikstudios.artura.core.AType
+import com.vikstudios.artura.core.Anim
 import com.vikstudios.artura.core.AppLanguage
 import com.vikstudios.artura.core.Haptics
 import com.vikstudios.artura.core.L
@@ -69,9 +73,11 @@ import com.vikstudios.artura.core.Palette
 import com.vikstudios.artura.core.Appearance
 import com.vikstudios.artura.core.figtree
 import com.vikstudios.artura.main.MainTabView
+import com.vikstudios.artura.main.PromoOfferScreen
 import com.vikstudios.artura.onboarding.OnboardingDebug
 import com.vikstudios.artura.onboarding.OnboardingFlow
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.PromoCenter
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -147,6 +153,8 @@ private var splashPlayed = false
 @Composable
 fun RootView() {
     val user = LocalUser.current
+    val pro = LocalPro.current
+    val context = LocalContext.current
     val host = remember { CoverHost() }
     // Played once per launch: changing the language rebuilds the screens, not the splash.
     var splash by remember { mutableStateOf(!splashPlayed && !OnboardingDebug.flag("noSplash")) }
@@ -164,6 +172,10 @@ fun RootView() {
         delay(2400)
         splash = false
     }
+    // Special offers (Christmas…), from the Supabase table promo_campaigns. Once per launch.
+    LaunchedEffect(Unit) { PromoCenter.start(context, pro) }
+    val offer = PromoCenter.presented
+    val shownOffer = rememberLastNonNull(offer)
 
     CompositionLocalProvider(LocalCoverHost provides host) {
         Box(Modifier.fillMaxSize().background(Palette.bg), contentAlignment = Alignment.TopCenter) {
@@ -180,6 +192,14 @@ fun RootView() {
             }
             AnimatedVisibility(splash, enter = fadeIn(), exit = fadeOut(tween(450, easing = FastOutSlowInEasing))) {
                 SplashView()
+            }
+            // The special offer, full screen above everything (`.fullScreenCover` at the root on iOS).
+            AnimatedVisibility(
+                offer != null,
+                enter = slideInVertically(Anim.glide()) { it } + fadeIn(Anim.gentle()),
+                exit = slideOutVertically(Anim.gentle()) { it } + fadeOut(Anim.gentle()),
+            ) {
+                shownOffer?.let { PromoOfferScreen(it, onClose = { PromoCenter.dismiss() }) }
             }
         }
     }

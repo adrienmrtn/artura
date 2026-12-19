@@ -119,6 +119,8 @@ import com.vikstudios.artura.core.hexColor
 import com.vikstudios.artura.core.pressable
 import com.vikstudios.artura.services.Analytics
 import com.vikstudios.artura.services.ProStore
+import com.vikstudios.artura.services.PromoCenter
+import com.vikstudios.artura.services.PromoTrigger
 import com.vikstudios.artura.services.Reminder
 import com.vikstudios.artura.services.TrialOffer
 import kotlinx.coroutines.delay
@@ -586,6 +588,8 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
     /** Shows the gift offer if it hasn't been shown yet. Returns false when there is nothing to show:
      *  the exit offer must give more free days or a lower price than the main offer. */
     fun presentExitOffer(): Boolean {
+        // A special offer that takes the place of the exit offer (see PromoCenter).
+        if (PromoCenter.replacesExitOffer()) return false
         val ext = extendedOffer ?: return false
         if (exitOfferSeen || (ext.trialDays <= offer.trialDays && discount(ext) <= 0)) return false
         exitOfferSeen = true
@@ -618,14 +622,22 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
             } else if (pro.lastError == null && !showExitOffer) {
                 // The Play sheet was opened, then dismissed: this is the moment for the gift offer.
                 delay(450)
-                presentExitOffer()
+                if (!presentExitOffer()) PromoCenter.fire(PromoTrigger.PaywallExit)
             }
         }
     }
 
+    /** Leaves the paywall without subscribing: a special offer (Christmas…) may follow, see PromoCenter. */
+    fun leave() {
+        if (!pro.isPro && !PromoCenter.fire(PromoTrigger.PaywallExit, delaySeconds = 0.8)) {
+            PromoCenter.fire(PromoTrigger.AfterPaywall, delaySeconds = 0.8)
+        }
+        onFinish()
+    }
+
     fun close() {
         // One last offer before leaving, only once.
-        if (!presentExitOffer()) onFinish()
+        if (!presentExitOffer()) leave()
     }
 
     Column(Modifier.fillMaxSize().background(Palette.bg).systemBarsPadding().padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -712,7 +724,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
             PaywallScreen(onClose = {
                 showPlans = false
                 if (pro.isPro) onFinish()
-            })
+            }, firesPromo = false)
         }
     }
     val ext = extendedOffer
@@ -732,7 +744,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
                 onAccept = { buy(ext) },
                 onDecline = {
                     showExitOffer = false
-                    scope.launch { delay(350); onFinish() }
+                    scope.launch { delay(350); leave() }
                 },
             )
         }
@@ -938,9 +950,12 @@ fun ExitOfferSheet(
 
 // MARK: - Profile paywall (yearly or monthly choice)
 
-/** The Artura Pro paywall opened from the app (feed, profile). Present it in a FullScreenCover. */
+/**
+ * The Artura Pro paywall opened from the app (feed, profile). Present it in a FullScreenCover.
+ * `firesPromo`: closing without subscribing may bring a special offer (see PromoCenter); not from inside the onboarding.
+ */
 @Composable
-fun PaywallScreen(onClose: () -> Unit) {
+fun PaywallScreen(onClose: () -> Unit, firesPromo: Boolean = true) {
     val pro = LocalPro.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -958,6 +973,11 @@ fun PaywallScreen(onClose: () -> Unit) {
         if (pro.products.isEmpty()) pro.loadProducts()
     }
 
+    fun close() {
+        if (firesPromo && !pro.isPro) PromoCenter.fire(PromoTrigger.AfterPaywall, delaySeconds = 0.8)
+        onClose()
+    }
+
     fun purchase() {
         val product = selected ?: return
         val activity = context as? Activity ?: return
@@ -972,7 +992,7 @@ fun PaywallScreen(onClose: () -> Unit) {
             Box(
                 Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(end = 16.dp, top = 8.dp).size(44.dp)
                     .semantics { contentDescription = L("Close and continue for free") }
-                    .pressable(onClick = onClose).clip(CircleShape).background(Palette.bg),
+                    .pressable(onClick = { close() }).clip(CircleShape).background(Palette.bg),
                 contentAlignment = Alignment.Center,
             ) { Icon(Icons.Rounded.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp)) }
         }
@@ -1006,7 +1026,7 @@ fun PaywallScreen(onClose: () -> Unit) {
                 else Text(if (selected != null && selected.trialDays == null) L("Continue") else L("Start free trial"),
                     style = AType.bodyStrong, color = Color.White)
             }
-            TextLinkButton(L("Not now"), onClick = onClose)
+            TextLinkButton(L("Not now"), onClick = { close() })
             Box(Modifier.heightIn(min = 44.dp).pressable {
                 scope.launch {
                     pro.restore()

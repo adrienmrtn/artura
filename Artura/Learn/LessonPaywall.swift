@@ -135,6 +135,7 @@ struct LessonPaywall: View {
 
                 TextLinkButton(title: closeTitle) {
                     Analytics.track("paywall_closed", ["kind": "lesson", "title": title, "artwork": artwork.id])
+                    if !pro.isPro { PromoCenter.shared.fire(.afterPaywall, delay: 0.8) }
                     onClose()
                 }
                     .opacity(canClose ? 1 : 0)

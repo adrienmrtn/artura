@@ -749,7 +749,7 @@ struct TrialScreen: View {
             PaywallScreen(onClose: {
                 showPlans = false
                 if pro.isPro { onFinish() }
-            })
+            }, firesPromo: false)
         }
         .sheet(isPresented: $showExitOffer) {
             if let extendedOffer {
@@ -759,7 +759,7 @@ struct TrialScreen: View {
                                onAccept: { buy(extendedOffer) },
                                onDecline: {
                                    showExitOffer = false
-                                   DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { onFinish() }
+                                   DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { leave() }
                                })
                 .presentationDetents([.large])
                 .presentationCornerRadius(34)
@@ -773,13 +773,23 @@ struct TrialScreen: View {
 
     private func close() {
         // One last offer before leaving, only once.
-        if !presentExitOffer() { onFinish() }
+        if !presentExitOffer() { leave() }
+    }
+
+    /// Leaves the paywall without subscribing: a special offer (Christmas…) may follow, see `PromoCenter`.
+    private func leave() {
+        if !pro.isPro, !PromoCenter.shared.fire(.paywallExit, delay: 0.8) {
+            PromoCenter.shared.fire(.afterPaywall, delay: 0.8)
+        }
+        onFinish()
     }
 
     /// Shows the gift offer if it hasn't been shown yet. Returns false when there is nothing to show:
     /// the exit offer must give more free days or a lower price than the main offer.
     @discardableResult
     private func presentExitOffer() -> Bool {
+        // A special offer that takes the place of the exit offer (see `PromoCenter`).
+        if PromoCenter.shared.replacesExitOffer() { return false }
         guard let extendedOffer, !exitOfferSeen,
               extendedOffer.trialDays > offer.trialDays || discount(of: extendedOffer) > 0 else { return false }
         exitOfferSeen = true
@@ -812,7 +822,7 @@ struct TrialScreen: View {
             } else if pro.lastError == nil, !showExitOffer {
                 // The App Store sheet was opened, then dismissed: this is the moment for the gift offer.
                 try? await Task.sleep(nanoseconds: 450_000_000)
-                presentExitOffer()
+                if !presentExitOffer() { PromoCenter.shared.fire(.paywallExit) }
             }
         }
     }
@@ -1099,6 +1109,8 @@ private struct Line: Shape {
 struct PaywallScreen: View {
     @EnvironmentObject private var pro: ProStore
     let onClose: () -> Void
+    /// Closing without subscribing may bring a special offer (see `PromoCenter`); not from inside the onboarding.
+    var firesPromo: Bool = true
     @State private var yearlySelected = true
 
     private let benefits = [
@@ -1110,6 +1122,11 @@ struct PaywallScreen: View {
 
     private var selectedProduct: Product? { yearlySelected ? pro.yearly : pro.monthly }
 
+    private func close() {
+        if firesPromo, !pro.isPro { PromoCenter.shared.fire(.afterPaywall, delay: 0.8) }
+        onClose()
+    }
+
     var body: some View {
         VStack(spacing: 0) {
             ZStack(alignment: .topTrailing) {
@@ -1117,7 +1134,7 @@ struct PaywallScreen: View {
                     .frame(height: 240)
                     .clipShape(ArcHeaderShape())
                     .ignoresSafeArea(edges: .top)
-                Button(action: onClose) {
+                Button(action: close) {
                     // White button over the illustration in both appearances, so the icon stays dark.
                     Image(systemName: "xmark")
                         .font(.system(size: 15, weight: .bold))
@@ -1179,7 +1196,7 @@ struct PaywallScreen: View {
                 .disabled(selectedProduct == nil || pro.isPurchasing)
                 .opacity(selectedProduct == nil ? 0.4 : 1)
 
-                TextLinkButton(title: L("Not now"), action: onClose)
+                TextLinkButton(title: L("Not now"), action: close)
                 Button(L("Restore purchases")) {
                     Task {
                         await pro.restore()

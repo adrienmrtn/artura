@@ -1,0 +1,299 @@
+package com.vikstudios.artura.services
+
+import android.content.Context
+import android.content.SharedPreferences
+import android.util.Log
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
+import com.vikstudios.artura.BuildConfig
+import com.vikstudios.artura.core.AppLanguage
+import com.vikstudios.artura.data.AppJson
+import com.vikstudios.artura.data.RemoteCatalog
+import kotlinx.coroutines.CoroutineExceptionHandler
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
+import java.time.Instant
+import java.time.OffsetDateTime
+import java.util.Locale
+
+/**
+ * A special offer (the Christmas offer…), as stored in the Supabase table `promo_campaigns`.
+ * The table says who sees it and when; [PromoCenter] applies it on the phone. See the migration
+ * `supabase/migrations/20261219120000_promo_campaigns.sql` for what each column means.
+ */
+@Serializable
+data class PromoCampaign(
+    val id: String,
+    @SerialName("starts_at") val startsAt: String? = null,
+    @SerialName("ends_at") val endsAt: String? = null,
+    val priority: Int = 0,
+    val platforms: List<String> = emptyList(),
+    @SerialName("android_product_id") val androidProductId: String? = null,
+    val triggers: List<String> = emptyList(),
+    @SerialName("scroll_cards") val scrollCards: Int = 5,
+    @SerialName("open_delay_seconds") val openDelaySeconds: Int = 20,
+    @SerialName("rollout_percent") val rolloutPercent: Int = 100,
+    val languages: List<String>? = null,
+    val countries: List<String>? = null,
+    val offerings: List<String>? = null,
+    @SerialName("min_app_version") val minAppVersion: String? = null,
+    @SerialName("max_shows") val maxShows: Int = 1,
+    @SerialName("hours_between_shows") val hoursBetweenShows: Int = 24,
+) {
+    val start: Instant? get() = startsAt?.let { promoInstant(it) }
+    val end: Instant? get() = endsAt?.let { promoInstant(it) }
+
+    /** False when a date can't be read: the campaign is then left aside rather than shown at the wrong time. */
+    val hasValidDates: Boolean get() = (startsAt == null || start != null) && (endsAt == null || end != null)
+}
+
+/** Supabase writes `2026-12-19T23:00:00+00:00`, sometimes with fractions of a second. */
+private fun promoInstant(text: String): Instant? =
+    runCatching { OffsetDateTime.parse(text).toInstant() }.getOrNull() ?: runCatching { Instant.parse(text) }.getOrNull()
+
+/** The moments when an offer can appear. */
+enum class PromoTrigger(val raw: String) {
+    /** Instead of the exit offer, when closing the onboarding paywall. */
+    PaywallExit("paywall_exit"),
+    /** Right after closing a paywall without subscribing. */
+    AfterPaywall("after_paywall"),
+    /** After a few paintings in the Today feed. */
+    FeedScroll("feed_scroll"),
+    /** A few seconds after opening the app. */
+    AppOpen("app_open"),
+    /** Opened from the profile's "Tests" section (test builds only), whatever the rules. */
+    Test("test"),
+}
+
+/** An offer on screen. */
+data class PromoPresentation(val campaign: PromoCampaign, val trigger: PromoTrigger, val product: ProStore.Product) {
+    val id: String get() = campaign.id
+
+    /** Sent with every event of the offer. */
+    val properties: Map<String, Any?> get() = mapOf("campaign" to campaign.id, "trigger" to trigger.raw, "product" to product.id)
+}
+
+/**
+ * Reads the campaigns at launch and shows the right one at the right moment (see [PromoTrigger]).
+ * The offer itself is drawn by `PromoOfferScreen`, presented from `RootView`. Port of PromoCenter.swift.
+ * Called from the main thread.
+ */
+object PromoCenter {
+    /** The offer to show now (null: none). Observable. */
+    var presented by mutableStateOf<PromoPresentation?>(null)
+        private set
+
+    private const val PREFS = "promo"
+    private const val CAMPAIGNS_KEY = "campaigns"
+    private const val SHOWS_KEY = "shows"
+
+    private var prefs: SharedPreferences? = null
+    private var campaigns: List<PromoCampaign> = emptyList()
+    private var pro: ProStore? = null
+    private var started = false
+    /** Paintings seen in the Today feed since the app was opened. */
+    private var feedCards = 0
+    private var pending: Job? = null
+
+    // An offer must never close the app: an error is logged, and the app goes on without the offer.
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main + CoroutineExceptionHandler { _, error ->
+        Log.e("PromoCenter", "Special offer error", error)
+    })
+
+    private val campaignsSerializer = ListSerializer(PromoCampaign.serializer())
+    private val showsSerializer = MapSerializer(String.serializer(), ListSerializer(Double.serializer()))
+
+    // MARK: Loading
+
+    /** Called once at launch (later calls do nothing). */
+    fun start(context: Context, pro: ProStore) {
+        if (started) return
+        started = true
+        this.pro = pro
+        val prefs = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        this.prefs = prefs
+        // The campaigns read last time: an offer can still appear when the network is slow at launch.
+        campaigns = prefs.getString(CAMPAIGNS_KEY, null)
+            ?.let { runCatching { AppJson.decodeFromString(campaignsSerializer, it) }.getOrNull() }.orEmpty()
+        scope.launch {
+            fetch()?.let { fresh ->
+                campaigns = fresh
+                prefs.edit().putString(CAMPAIGNS_KEY, AppJson.encodeToString(campaignsSerializer, fresh)).apply()
+            }
+            val ids = campaigns.mapNotNull { it.androidProductId }.toSet()
+            if (ids.isEmpty()) return@launch
+            pro.include(ids)
+            // Google Play may still be connecting: the products come with the plans.
+            withTimeoutOrNull(60_000) { snapshotFlow { pro.products.any { it.id in ids } }.first { it } } ?: return@launch
+            // An "app_open" offer starts counting once everything is ready.
+            fire(PromoTrigger.AppOpen)
+        }
+    }
+
+    private suspend fun fetch(): List<PromoCampaign>? = withContext(Dispatchers.IO) {
+        runCatching {
+            val query = "select=*&enabled=eq.true&order=priority.desc"
+            val (status, body) = RemoteCatalog.get("${RemoteCatalog.base}/rest/v1/promo_campaigns?$query")
+            if (status !in 200..299) null else AppJson.decodeFromString(campaignsSerializer, body)
+        }.getOrNull()
+    }
+
+    // MARK: Moments
+
+    /** A painting of the Today feed came up. */
+    fun feedCardViewed() {
+        feedCards += 1
+        fire(PromoTrigger.FeedScroll)
+    }
+
+    /** Shows the offer of this moment, if there is one for this visitor. Returns true if it will appear. */
+    fun fire(trigger: PromoTrigger, delaySeconds: Double? = null): Boolean {
+        if (presented != null || pending != null) return false
+        val (campaign, product) = eligible(trigger) ?: return false
+        val wait = delaySeconds ?: if (trigger == PromoTrigger.AppOpen) campaign.openDelaySeconds.toDouble() else 0.4
+        // Dispatchers.Main (not immediate): `pending` is set before the body runs.
+        pending = scope.launch {
+            try {
+                delay((wait * 1000).toLong())
+            } finally {
+                pending = null
+            }
+            // Subscribed in the meantime, or another offer took the place: nothing.
+            if (pro?.isPro != false || presented != null) return@launch
+            recordShow(campaign.id)
+            val offer = PromoPresentation(campaign, trigger, product)
+            Analytics.track("promo_viewed", offer.properties)
+            presented = offer
+        }
+        return true
+    }
+
+    /** True if the onboarding paywall should leave its exit offer to a campaign. */
+    fun replacesExitOffer(): Boolean = eligible(PromoTrigger.PaywallExit) != null
+
+    // MARK: Tests
+
+    /** Debug builds: the profile shows a "Tests" section to open the offer on demand. */
+    val isTestBuild: Boolean get() = BuildConfig.DEBUG
+
+    /**
+     * Opens the first campaign's offer now, whatever its rules (dates, groups, shows, subscription).
+     * Without any campaign (network), the Christmas offer.
+     */
+    fun simulate(pro: ProStore) {
+        scope.launch {
+            val campaign = campaigns.firstOrNull { it.androidProductId != null } ?: PromoCampaign(
+                id = "xmas_2026", platforms = listOf("android"), androidProductId = "artura_yearly_1499_notrial",
+                triggers = emptyList(), scrollCards = 5, openDelaySeconds = 20, rolloutPercent = 100,
+                maxShows = 1, hoursBetweenShows = 24,
+            )
+            val productId = campaign.androidProductId ?: return@launch
+            if (pro.product(productId) == null) {
+                pro.include(setOf(productId))
+                // Already asked for before without an answer: asks Google Play again.
+                if (pro.product(productId) == null) pro.loadProducts()
+                withTimeoutOrNull(8_000) { snapshotFlow { pro.product(productId) != null }.first { it } }
+            }
+            val product = pro.product(productId) ?: return@launch
+            pending?.cancel()
+            pending = null
+            presented = PromoPresentation(campaign, PromoTrigger.Test, product)
+        }
+    }
+
+    /** Forgets that the offers were shown on this phone, and the paintings seen in the feed (test builds). */
+    fun resetShows() {
+        prefs?.edit()?.remove(SHOWS_KEY)?.apply()
+        feedCards = 0
+    }
+
+    /** The offer screen was closed (bought, restored or declined). */
+    fun dismiss() {
+        presented = null
+    }
+
+    // MARK: Who sees it
+
+    private fun eligible(trigger: PromoTrigger): Pair<PromoCampaign, ProStore.Product>? {
+        val pro = pro ?: return null
+        if (pro.isPro) return null
+        val now = Instant.now()
+        for (campaign in campaigns.sortedByDescending { it.priority }) {
+            if (trigger.raw !in campaign.triggers || "android" !in campaign.platforms) continue
+            val product = campaign.androidProductId?.let { pro.product(it) } ?: continue
+            if (!campaign.hasValidDates) continue
+            val start = campaign.start
+            if (start != null && now.isBefore(start)) continue
+            val end = campaign.end
+            if (end != null && !now.isBefore(end)) continue
+            if (trigger == PromoTrigger.FeedScroll && feedCards < campaign.scrollCards) continue
+            val languages = campaign.languages
+            if (!languages.isNullOrEmpty() &&
+                languages.none { AppLanguage.code.lowercase(Locale.ROOT).startsWith(it.lowercase(Locale.ROOT)) }) continue
+            val countries = campaign.countries
+            if (!countries.isNullOrEmpty()) {
+                val country = Locale.getDefault().country.uppercase(Locale.ROOT)
+                if (countries.none { it.uppercase(Locale.ROOT) == country }) continue
+            }
+            val offerings = campaign.offerings
+            if (!offerings.isNullOrEmpty() && pro.plans.offering !in offerings) continue
+            val minimum = campaign.minAppVersion
+            if (minimum != null && isBelow(BuildConfig.VERSION_NAME, minimum)) continue
+            if (bucket(campaign.id) >= campaign.rolloutPercent) continue
+            val shows = shows(campaign.id)
+            if (shows.size >= campaign.maxShows) continue
+            val last = shows.maxOrNull()
+            if (last != null && now.epochSecond - last < campaign.hoursBetweenShows * 3600.0) continue
+            return campaign to product
+        }
+        return null
+    }
+
+    /** 0–99, the same for this device and campaign at every launch (FNV-1a, the same formula as on iOS). */
+    fun bucket(campaignId: String): Int {
+        var hash = 2_166_136_261u
+        for (byte in "$campaignId:${Analytics.deviceId.uppercase(Locale.ROOT)}".toByteArray(Charsets.UTF_8)) {
+            hash = hash xor byte.toUByte().toUInt()
+            hash *= 16_777_619u
+        }
+        return (hash % 100u).toInt()
+    }
+
+    /** "2.6.1" is below "2.7"; missing parts count as 0. */
+    private fun isBelow(version: String, minimum: String): Boolean {
+        val a = version.split(".").map { it.trim().toIntOrNull() ?: 0 }
+        val b = minimum.split(".").map { it.trim().toIntOrNull() ?: 0 }
+        for (i in 0 until maxOf(a.size, b.size)) {
+            val x = a.getOrElse(i) { 0 }
+            val y = b.getOrElse(i) { 0 }
+            if (x != y) return x < y
+        }
+        return false
+    }
+
+    /** When the offers were shown on this device, in seconds since 1970, by campaign. */
+    private fun allShows(): Map<String, List<Double>> =
+        prefs?.getString(SHOWS_KEY, null)?.let { runCatching { AppJson.decodeFromString(showsSerializer, it) }.getOrNull() }.orEmpty()
+
+    private fun shows(campaignId: String): List<Double> = allShows()[campaignId].orEmpty()
+
+    private fun recordShow(campaignId: String) {
+        val all = allShows().toMutableMap()
+        all[campaignId] = all[campaignId].orEmpty() + Instant.now().toEpochMilli() / 1000.0
+        prefs?.edit()?.putString(SHOWS_KEY, AppJson.encodeToString(showsSerializer, all))?.apply()
+    }
+}

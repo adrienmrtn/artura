@@ -26,12 +26,14 @@ import androidx.compose.material.icons.rounded.AccountCircle
 import androidx.compose.material.icons.rounded.ArrowOutward
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Campaign
+import androidx.compose.material.icons.rounded.CardGiftcard
 import androidx.compose.material.icons.rounded.Email
 import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.LibraryBooks
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Notifications
+import androidx.compose.material.icons.rounded.RestartAlt
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.Widgets
@@ -74,6 +76,7 @@ import com.vikstudios.artura.feed.AppLinks
 import com.vikstudios.artura.onboarding.PaywallScreen
 import com.vikstudios.artura.onboarding.SignInButtons
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.PromoCenter
 import com.vikstudios.artura.services.Reminder
 import com.vikstudios.artura.widget.WidgetGuideView
 import kotlinx.coroutines.launch
@@ -167,6 +170,22 @@ fun SupportSection() {
                 Haptics.tap()
                 Analytics.track("other_apps_opened")
                 openLink(context, AppLinks.otherApps)
+            }
+        }
+
+        // Test builds only (debug): opens the special offer whatever the rules say.
+        if (PromoCenter.isTestBuild) {
+            Text("Tests", style = AType.heading, color = Palette.ink, modifier = Modifier.padding(top = 4.dp))
+            Card {
+                SettingRow(Icons.Rounded.CardGiftcard, "Simuler l'offre de Noël", "Visible seulement dans les versions de test") {
+                    Haptics.tap()
+                    PromoCenter.simulate(pro)
+                }
+                HorizontalDivider(color = Palette.line)
+                SettingRow(Icons.Rounded.RestartAlt, "Remettre l'offre à zéro", "Elle peut réapparaître comme pour un nouveau visiteur") {
+                    Haptics.tap()
+                    PromoCenter.resetShows()
+                }
             }
         }
     }

@@ -51,6 +51,8 @@ extension EnvironmentValues {
 
 struct RootView: View {
     @EnvironmentObject private var user: UserStore
+    @EnvironmentObject private var pro: ProStore
+    @ObservedObject private var promo = PromoCenter.shared
     @Environment(\.appLanguage) private var language
     @Environment(\.scenePhase) private var scenePhase
     @State private var splash = !OnboardingDebug.flag("noSplash")
@@ -85,6 +87,14 @@ struct RootView: View {
             if OnboardingDebug.flag("holdSplash") { return }
             try? await Task.sleep(nanoseconds: 2_400_000_000)
             withAnimation(.easeInOut(duration: 0.45)) { splash = false }
+        }
+        .task {
+            // Special offers (Christmas…), from the Supabase table promo_campaigns.
+            await PromoCenter.shared.load(pro: pro)
+        }
+        .fullScreenCover(item: $promo.presented) { offer in
+            PromoOfferScreen(offer: offer, onClose: { promo.presented = nil })
+                .environmentObject(pro)
         }
     }
 
