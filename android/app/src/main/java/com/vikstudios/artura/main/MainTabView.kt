@@ -82,6 +82,7 @@ import com.vikstudios.artura.app.FullScreenCover
 import com.vikstudios.artura.review.ReviewView
 import com.vikstudios.artura.services.Analytics
 import com.vikstudios.artura.services.RatingPrompt
+import com.vikstudios.artura.services.PromoCenter
 
 enum class AppTab {
     Today, Explore, Review, Games, Profile;
