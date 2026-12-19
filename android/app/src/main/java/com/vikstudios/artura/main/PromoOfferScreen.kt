@@ -298,7 +298,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
         AnimatedVisibility(confirming, enter = fadeIn(tween(240)), exit = fadeOut(tween(240))) {
             AreYouSure(
                 price = product.displayPrice,
-                reopenMinutes = offer.campaign.reopenMinutes ?: 60,
+                reopenMinutes = offer.campaign.reopenMinutes ?: 0,
                 onKeep = {
                     Haptics.tap()
                     Analytics.track("promo_kept", properties)

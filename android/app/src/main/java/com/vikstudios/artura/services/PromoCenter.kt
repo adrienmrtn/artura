@@ -56,7 +56,7 @@ data class PromoCampaign(
     @SerialName("min_app_version") val minAppVersion: String? = null,
     @SerialName("max_shows") val maxShows: Int = 1,
     @SerialName("hours_between_shows") val hoursBetweenShows: Int = 24,
-    /** After closing, the offer stays open this many minutes (a pill in the app reopens it). null: 60. */
+    /** After closing, the offer stays open this many minutes (a pill in the app reopens it). null: none (a one-time offer: closed means gone). */
     @SerialName("reopen_minutes") val reopenMinutes: Int? = null,
 ) {
     val start: Instant? get() = startsAt?.let { promoInstant(it) }
@@ -209,11 +209,11 @@ object PromoCenter {
 
     // MARK: The hour after closing
 
-    /** "No thanks" on the offer: it stays open for `reopen_minutes` (60 by default), behind a pill. */
+    /** "No thanks" on the offer: it stays open for `reopen_minutes` (none by default: a one-time offer), behind a pill. */
     fun offerDismissed(offer: PromoPresentation) {
         // Reopened from the pill: the hour is already running.
         if (offer.trigger == PromoTrigger.Reopen) return
-        val minutes = offer.campaign.reopenMinutes ?: 60
+        val minutes = offer.campaign.reopenMinutes ?: 0
         if (minutes <= 0) return
         val until = Instant.now().plusSeconds(minutes * 60L)
         val all = reopenTimes().toMutableMap()

@@ -21,7 +21,7 @@ struct PromoCampaign: Codable, Equatable, Sendable {
     let minAppVersion: String?
     let maxShows: Int
     let hoursBetweenShows: Int
-    /// After closing, the offer stays open this many minutes (a pill in the app reopens it). nil: 60.
+    /// After closing, the offer stays open this many minutes (a pill in the app reopens it). nil: none (a one-time offer: closed means gone).
     var reopenMinutes: Int? = nil
 }
 
@@ -161,11 +161,11 @@ final class PromoCenter: ObservableObject {
 
     // MARK: The hour after closing
 
-    /// "No thanks" on the offer: it stays open for `reopen_minutes` (60 by default), behind a pill.
+    /// "No thanks" on the offer: it stays open for `reopen_minutes` (none by default: a one-time offer), behind a pill.
     func offerDismissed(_ offer: PromoPresentation) {
         // Reopened from the pill: the hour is already running.
         guard offer.trigger != .reopen else { return }
-        let minutes = offer.campaign.reopenMinutes ?? 60
+        let minutes = offer.campaign.reopenMinutes ?? 0
         guard minutes > 0 else { return }
         let until = Date().addingTimeInterval(Double(minutes) * 60)
         var all = UserDefaults.standard.dictionary(forKey: Self.reopenKey) as? [String: Double] ?? [:]

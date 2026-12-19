@@ -221,7 +221,7 @@ struct PromoOfferScreen: View {
         // Until this sentence is translated in a language, that language keeps the previous one.
         let translated = AppLanguage.code == "en"
             || AppLanguage.bundle.localizedString(forKey: hourKey, value: nil, table: nil) != hourKey
-        if (offer.campaign.reopenMinutes ?? 60) == 60, translated {
+        if (offer.campaign.reopenMinutes ?? 0) == 60, translated {
             return L(hourKey, product.displayPrice)
         }
         return L("This is the last time you'll see this price. If you close, **%@ / year** is gone for good.", product.displayPrice)
