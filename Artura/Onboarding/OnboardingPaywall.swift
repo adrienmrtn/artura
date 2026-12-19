@@ -779,7 +779,8 @@ struct TrialScreen: View {
     /// Leaves the paywall without subscribing: a special offer (Christmas…) may follow, see `PromoCenter`.
     private func leave() {
         if !pro.isPro, !PromoCenter.shared.fire(.paywallExit, delay: 0.8) {
-            PromoCenter.shared.fire(.afterPaywall, delay: 0.8)
+            // A few seconds after arriving in the app (`after_onboarding_delay_seconds`): the gift, then the offer.
+            PromoCenter.shared.fire(.afterPaywall, fromOnboarding: true)
         }
         onFinish()
     }

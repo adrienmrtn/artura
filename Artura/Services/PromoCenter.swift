@@ -23,6 +23,10 @@ struct PromoCampaign: Codable, Equatable, Sendable {
     let hoursBetweenShows: Int
     /// After closing, the offer stays open this many minutes (a pill in the app reopens it). nil: none (a one-time offer: closed means gone).
     var reopenMinutes: Int? = nil
+    /// Taps on a gift before the offer opens ("You have a gift!"). nil: 3. 0: no gift, the offer opens directly.
+    var giftTaps: Int? = nil
+    /// Seconds in the app before the gift appears, once the onboarding paywall is closed. nil: 5.
+    var afterOnboardingDelaySeconds: Int? = nil
 }
 
 /// The moments when an offer can appear.
@@ -47,6 +51,13 @@ struct PromoPresentation: Identifiable {
     let trigger: PromoTrigger
     let product: Product
     var id: String { campaign.id }
+
+    /// Taps on the gift before the offer (0: the offer opens directly). Never when reopened from the pill.
+    var giftTaps: Int { trigger == .reopen ? 0 : max(0, campaign.giftTaps ?? 3) }
+
+    var analytics: Analytics.Properties {
+        ["campaign": campaign.id, "trigger": trigger.rawValue, "product": product.id]
+    }
 
     /// "−50 %": how much cheaper than the visitor's regular yearly plan (nil when it isn't).
     func discount(from regular: Product?) -> String? {
@@ -141,11 +152,13 @@ final class PromoCenter: ObservableObject {
     }
 
     /// Shows the offer of this moment, if there is one for this visitor. Returns true if it will appear.
+    /// `fromOnboarding`: the onboarding paywall was just closed, the offer waits `after_onboarding_delay_seconds` in the app.
     @discardableResult
-    func fire(_ trigger: PromoTrigger, delay: Double? = nil) -> Bool {
+    func fire(_ trigger: PromoTrigger, delay: Double? = nil, fromOnboarding: Bool = false) -> Bool {
         guard presented == nil, pending == nil, let found = eligible(for: trigger) else { return false }
         let (campaign, product) = found
-        let wait = delay ?? (trigger == .appOpen ? Double(campaign.openDelaySeconds) : 0.4)
+        let wait = delay ?? (fromOnboarding ? Double(campaign.afterOnboardingDelaySeconds ?? 5)
+                             : trigger == .appOpen ? Double(campaign.openDelaySeconds) : 0.4)
         pending = Task { [weak self] in
             try? await Task.sleep(nanoseconds: UInt64(wait * 1_000_000_000))
             guard let self, !Task.isCancelled else { return }
@@ -153,10 +166,17 @@ final class PromoCenter: ObservableObject {
             // Subscribed in the meantime, or another screen took the place: nothing.
             guard self.pro?.isPro == false, self.presented == nil else { return }
             self.recordShow(campaign.id)
-            Analytics.track("promo_viewed", ["campaign": campaign.id, "trigger": trigger.rawValue, "product": product.id])
-            self.presented = PromoPresentation(campaign: campaign, trigger: trigger, product: product)
+            // "promo_viewed" is sent when the offer itself appears, after the gift (PromoFlowView).
+            self.show(PromoPresentation(campaign: campaign, trigger: trigger, product: product))
         }
         return true
+    }
+
+    /// Without the cover's own slide: the gift fades in over the app, the offer slides up itself (`PromoFlowView`).
+    private func show(_ offer: PromoPresentation) {
+        var transaction = Transaction()
+        transaction.disablesAnimations = true
+        withTransaction(transaction) { presented = offer }
     }
 
     // MARK: The hour after closing
@@ -179,8 +199,8 @@ final class PromoCenter: ObservableObject {
         guard let reminder, presented == nil else { return }
         guard reminder.until > Date() else { self.reminder = nil; return }
         let offer = PromoPresentation(campaign: reminder.offer.campaign, trigger: .reopen, product: reminder.offer.product)
-        Analytics.track("promo_reopened", ["campaign": offer.campaign.id, "trigger": offer.trigger.rawValue, "product": offer.product.id])
-        presented = offer
+        Analytics.track("promo_reopened", offer.analytics)
+        show(offer)
     }
 
     /// Bought, or the hour is over: no more pill.
@@ -240,7 +260,7 @@ final class PromoCenter: ObservableObject {
         guard let product else { return false }
         pending?.cancel()
         pending = nil
-        presented = PromoPresentation(campaign: campaign, trigger: .test, product: product)
+        show(PromoPresentation(campaign: campaign, trigger: .test, product: product))
         return true
     }
 

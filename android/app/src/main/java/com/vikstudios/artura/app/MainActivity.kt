@@ -47,6 +47,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.graphicsLayer
@@ -73,11 +74,14 @@ import com.vikstudios.artura.core.Palette
 import com.vikstudios.artura.core.Appearance
 import com.vikstudios.artura.core.figtree
 import com.vikstudios.artura.main.MainTabView
+import com.vikstudios.artura.main.PromoConfetti
+import com.vikstudios.artura.main.PromoGiftScreen
 import com.vikstudios.artura.main.PromoOfferScreen
 import com.vikstudios.artura.onboarding.OnboardingDebug
 import com.vikstudios.artura.onboarding.OnboardingFlow
 import com.vikstudios.artura.services.Analytics
 import com.vikstudios.artura.services.PromoCenter
+import com.vikstudios.artura.services.PromoPresentation
 import com.vikstudios.artura.services.RevenueCatBridge
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -183,7 +187,22 @@ fun RootView() {
     // Special offers (Christmas…), from the Supabase table promo_campaigns. Once per launch.
     LaunchedEffect(Unit) { PromoCenter.start(context, pro) }
     val offer = PromoCenter.presented
+    val gifting = PromoCenter.gifting
     val shownOffer = rememberLastNonNull(offer)
+    // The gift to tap before the offer (see PromoGiftScreen). Once open, it stays under the offer
+    // until the offer has slid over it.
+    var gift by remember { mutableStateOf<PromoPresentation?>(null) }
+    LaunchedEffect(offer, gifting) {
+        if (offer != null && gifting) {
+            gift = offer
+        } else if (gift != null) {
+            if (offer != null) delay(900)
+            gift = null
+        }
+    }
+    // The confetti of the open gift: where it starts (null: none), and a number per burst.
+    var confettiFrom by remember { mutableStateOf<Offset?>(null) }
+    var confettiBurst by remember { mutableIntStateOf(0) }
 
     CompositionLocalProvider(LocalCoverHost provides host) {
         Box(Modifier.fillMaxSize().background(Palette.bg), contentAlignment = Alignment.TopCenter) {
@@ -201,13 +220,29 @@ fun RootView() {
             AnimatedVisibility(splash, enter = fadeIn(), exit = fadeOut(tween(450, easing = FastOutSlowInEasing))) {
                 SplashView()
             }
+            // The gift before the offer, above the app (dimmed behind it).
+            gift?.let { shownGift ->
+                key(shownGift) {
+                    PromoGiftScreen(shownGift, onBurst = { center ->
+                        confettiFrom = center
+                        confettiBurst += 1
+                    })
+                }
+            }
             // The special offer, full screen above everything (`.fullScreenCover` at the root on iOS).
+            // With a gift, it slides up once the gift is open.
             AnimatedVisibility(
-                offer != null,
+                offer != null && !gifting,
                 enter = slideInVertically(Anim.glide()) { it } + fadeIn(Anim.gentle()),
                 exit = slideOutVertically(Anim.gentle()) { it } + fadeOut(Anim.gentle()),
             ) {
                 shownOffer?.let { PromoOfferScreen(it, onClose = { PromoCenter.dismiss() }) }
+            }
+            // The confetti keeps falling above the offer as it slides up. Never takes a touch.
+            confettiFrom?.let { origin ->
+                key(confettiBurst) {
+                    PromoConfetti(origin, onEnd = { confettiFrom = null })
+                }
             }
         }
     }

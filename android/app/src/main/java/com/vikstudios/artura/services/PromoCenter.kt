@@ -58,6 +58,10 @@ data class PromoCampaign(
     @SerialName("hours_between_shows") val hoursBetweenShows: Int = 24,
     /** After closing, the offer stays open this many minutes (a pill in the app reopens it). null: none (a one-time offer: closed means gone). */
     @SerialName("reopen_minutes") val reopenMinutes: Int? = null,
+    /** Taps on a gift before the offer opens ("You have a gift!"). null: 3. 0: no gift, the offer opens directly. */
+    @SerialName("gift_taps") val giftTaps: Int? = null,
+    /** Seconds in the app before the gift appears, once the onboarding paywall is closed. null: 5. */
+    @SerialName("after_onboarding_delay_seconds") val afterOnboardingDelaySeconds: Int? = null,
 ) {
     val start: Instant? get() = startsAt?.let { promoInstant(it) }
     val end: Instant? get() = endsAt?.let { promoInstant(it) }
@@ -90,6 +94,9 @@ enum class PromoTrigger(val raw: String) {
 data class PromoPresentation(val campaign: PromoCampaign, val trigger: PromoTrigger, val product: ProStore.Product) {
     val id: String get() = campaign.id
 
+    /** Taps on the gift before the offer (0: the offer opens directly). Never when reopened from the pill. */
+    val giftTaps: Int get() = if (trigger == PromoTrigger.Reopen) 0 else maxOf(0, campaign.giftTaps ?: 3)
+
     /** Sent with every event of the offer. */
     val properties: Map<String, Any?> get() = mapOf("campaign" to campaign.id, "trigger" to trigger.raw, "product" to product.id)
 
@@ -113,6 +120,13 @@ data class PromoReminder(val offer: PromoPresentation, val until: Instant)
 object PromoCenter {
     /** The offer to show now (null: none). Observable. */
     var presented by mutableStateOf<PromoPresentation?>(null)
+        private set
+
+    /**
+     * True while the gift is shown before the offer (see `PromoGiftScreen`): the offer itself slides up
+     * once the gift is open ([giftOpened]). Observable.
+     */
+    var gifting by mutableStateOf(false)
         private set
 
     /** The offer closed less than an hour ago (`reopen_minutes`): a pill in the app reopens it. Observable. */
@@ -185,11 +199,19 @@ object PromoCenter {
         fire(PromoTrigger.FeedScroll)
     }
 
-    /** Shows the offer of this moment, if there is one for this visitor. Returns true if it will appear. */
-    fun fire(trigger: PromoTrigger, delaySeconds: Double? = null): Boolean {
+    /**
+     * Shows the offer of this moment, if there is one for this visitor. Returns true if it will appear.
+     * `fromOnboarding`: the onboarding paywall was just closed, the offer waits `after_onboarding_delay_seconds`
+     * in the app (when no delay is given).
+     */
+    fun fire(trigger: PromoTrigger, delaySeconds: Double? = null, fromOnboarding: Boolean = false): Boolean {
         if (presented != null || pending != null) return false
         val (campaign, product) = eligible(trigger) ?: return false
-        val wait = delaySeconds ?: if (trigger == PromoTrigger.AppOpen) campaign.openDelaySeconds.toDouble() else 0.4
+        val wait = delaySeconds ?: when {
+            fromOnboarding -> (campaign.afterOnboardingDelaySeconds ?: 5).toDouble()
+            trigger == PromoTrigger.AppOpen -> campaign.openDelaySeconds.toDouble()
+            else -> 0.4
+        }
         // Dispatchers.Main (not immediate): `pending` is set before the body runs.
         pending = scope.launch {
             try {
@@ -200,11 +222,30 @@ object PromoCenter {
             // Subscribed in the meantime, or another offer took the place: nothing.
             if (pro?.isPro != false || presented != null) return@launch
             recordShow(campaign.id)
-            val offer = PromoPresentation(campaign, trigger, product)
-            Analytics.track("promo_viewed", offer.properties)
-            presented = offer
+            // "promo_viewed" is sent when the offer itself appears, after the gift (see present).
+            present(PromoPresentation(campaign, trigger, product))
         }
         return true
+    }
+
+    /** Puts the offer on screen: first the gift to tap (when the campaign has one), else the offer directly. */
+    private fun present(offer: PromoPresentation) {
+        gifting = offer.giftTaps > 0
+        if (gifting) {
+            Analytics.track("promo_gift_viewed", offer.properties)
+        } else if (offer.trigger != PromoTrigger.Reopen) {
+            // Reopened from the pill: "promo_reopened" was sent instead (as before).
+            Analytics.track("promo_viewed", offer.properties)
+        }
+        presented = offer
+    }
+
+    /** The gift was tapped open: the offer slides up (called by `PromoGiftScreen`). */
+    fun giftOpened() {
+        val offer = presented ?: return
+        if (!gifting) return
+        gifting = false
+        Analytics.track("promo_viewed", offer.properties)
     }
 
     // MARK: The hour after closing
@@ -232,7 +273,7 @@ object PromoCenter {
         }
         val offer = PromoPresentation(reminder.offer.campaign, PromoTrigger.Reopen, reminder.offer.product)
         Analytics.track("promo_reopened", offer.properties)
-        presented = offer
+        present(offer)
     }
 
     /** Bought, or the hour is over: no more pill. */
@@ -294,7 +335,8 @@ object PromoCenter {
         val product = pro.product(productId) ?: return false
         pending?.cancel()
         pending = null
-        presented = PromoPresentation(campaign, PromoTrigger.Test, product)
+        // Same flow as a real offer: the gift first (when the campaign has one), then the offer.
+        present(PromoPresentation(campaign, PromoTrigger.Test, product))
         return true
     }
 
@@ -308,6 +350,7 @@ object PromoCenter {
     /** The offer screen was closed (bought, restored or declined). */
     fun dismiss() {
         presented = null
+        gifting = false
     }
 
     // MARK: Who sees it

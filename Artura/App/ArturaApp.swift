@@ -94,8 +94,10 @@ struct RootView: View {
             await PromoCenter.shared.load(pro: pro)
         }
         .fullScreenCover(item: $promo.presented) { offer in
-            PromoOfferScreen(offer: offer, onClose: { promo.presented = nil })
+            PromoFlowView(offer: offer, onClose: { promo.presented = nil })
                 .environmentObject(pro)
+                // See-through: the gift appears over the app, dimmed.
+                .presentationBackground(.clear)
         }
     }
 

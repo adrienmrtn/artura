@@ -630,7 +630,8 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
     /** Leaves the paywall without subscribing: a special offer (Christmas…) may follow, see PromoCenter. */
     fun leave() {
         if (!pro.isPro && !PromoCenter.fire(PromoTrigger.PaywallExit, delaySeconds = 0.8)) {
-            PromoCenter.fire(PromoTrigger.AfterPaywall, delaySeconds = 0.8)
+            // The gift appears after a few seconds in the app (`after_onboarding_delay_seconds`, 5 by default).
+            PromoCenter.fire(PromoTrigger.AfterPaywall, fromOnboarding = true)
         }
         onFinish()
     }
