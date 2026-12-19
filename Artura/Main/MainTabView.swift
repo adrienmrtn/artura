@@ -87,7 +87,11 @@ struct MainTabView: View {
             .overlay(alignment: .top) { Rectangle().fill(Color(light: 0xEFE9E5, dark: 0x2E2B29)).frame(height: 1) }
         }
         .background(Palette.bg)
-        .onAppear { content.activateCatalog() }
+        .onAppear {
+            content.activateCatalog()
+            // A special offer may appear a few seconds after arriving (see `PromoCenter`).
+            PromoCenter.shared.enteredApp()
+        }
     }
 }
 

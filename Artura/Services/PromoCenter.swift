@@ -91,6 +91,8 @@ final class PromoCenter: ObservableObject {
     private weak var pro: ProStore?
     /// Paintings seen in the Today feed since the app was opened.
     private var feedCards = 0
+    /// The main app is on screen (not the onboarding): an "app_open" offer can start counting.
+    private var inApp = false
     private var pending: Task<Void, Never>?
 
     private static let campaignsKey = "promo.campaigns"
@@ -145,6 +147,13 @@ final class PromoCenter: ObservableObject {
     }
 
     // MARK: Moments
+
+    /// The main app appeared (after the splash, or at the end of the onboarding).
+    func enteredApp() {
+        guard !inApp else { return }
+        inApp = true
+        fire(.appOpen)
+    }
 
     /// A painting of the Today feed came up.
     func feedCardViewed() {
@@ -278,6 +287,8 @@ final class PromoCenter: ObservableObject {
 
     private func eligible(for trigger: PromoTrigger) -> (PromoCampaign, Product)? {
         guard let pro, !pro.isPro else { return nil }
+        // Never during the onboarding: the seconds count from the arrival in the app.
+        if trigger == .appOpen, !inApp { return nil }
         let now = Date()
         for campaign in campaigns.sorted(by: { $0.priority > $1.priority }) {
             guard campaign.triggers.contains(trigger.rawValue),

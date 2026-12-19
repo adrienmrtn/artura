@@ -122,7 +122,11 @@ fun MainTabView() {
     val content = LocalContent.current
     var tab by rememberSaveable { mutableStateOf(AppTab.debugInitial ?: AppTab.Today) }
 
-    LaunchedEffect(Unit) { content.activateCatalog() }
+    LaunchedEffect(Unit) {
+        content.activateCatalog()
+        // A special offer may appear a few seconds after arriving (see PromoCenter).
+        PromoCenter.enteredApp()
+    }
 
     Column(Modifier.fillMaxSize().background(Palette.bg)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {

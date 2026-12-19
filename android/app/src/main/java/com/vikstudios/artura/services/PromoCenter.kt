@@ -144,6 +144,8 @@ object PromoCenter {
     private var started = false
     /** Paintings seen in the Today feed since the app was opened. */
     private var feedCards = 0
+    /** The main app is on screen (not the onboarding): an "app_open" offer can start counting. */
+    private var inApp = false
     private var pending: Job? = null
 
     // An offer must never close the app: an error is logged, and the app goes on without the offer.
@@ -192,6 +194,13 @@ object PromoCenter {
     }
 
     // MARK: Moments
+
+    /** The main app appeared (after the splash, or at the end of the onboarding). */
+    fun enteredApp() {
+        if (inApp) return
+        inApp = true
+        fire(PromoTrigger.AppOpen)
+    }
 
     /** A painting of the Today feed came up. */
     fun feedCardViewed() {
@@ -358,6 +367,8 @@ object PromoCenter {
     private fun eligible(trigger: PromoTrigger): Pair<PromoCampaign, ProStore.Product>? {
         val pro = pro ?: return null
         if (pro.isPro) return null
+        // Never during the onboarding: the seconds count from the arrival in the app.
+        if (trigger == PromoTrigger.AppOpen && !inApp) return null
         val now = Instant.now()
         for (campaign in campaigns.sortedByDescending { it.priority }) {
             if (trigger.raw !in campaign.triggers || "android" !in campaign.platforms) continue
