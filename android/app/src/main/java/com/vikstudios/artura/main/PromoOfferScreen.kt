@@ -14,6 +14,8 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -41,6 +43,7 @@ import androidx.compose.foundation.text.InlineTextContent
 import androidx.compose.foundation.text.appendInlineContent
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.CardGiftcard
 import androidx.compose.material.icons.rounded.VerifiedUser
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -71,6 +74,7 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.Placeholder
@@ -86,9 +90,11 @@ import androidx.compose.ui.unit.sp
 import androidx.core.view.WindowCompat
 import com.vikstudios.artura.R
 import com.vikstudios.artura.app.LocalPro
+import com.vikstudios.artura.app.rememberLastNonNull
 import com.vikstudios.artura.core.AppLanguage
 import com.vikstudios.artura.core.Haptics
 import com.vikstudios.artura.core.L
+import com.vikstudios.artura.core.Palette
 import com.vikstudios.artura.core.PillButton
 import com.vikstudios.artura.core.drawableId
 import com.vikstudios.artura.core.figtree
@@ -96,12 +102,16 @@ import com.vikstudios.artura.core.hexColor
 import com.vikstudios.artura.core.pressable
 import com.vikstudios.artura.onboarding.Legal
 import com.vikstudios.artura.services.Analytics
+import com.vikstudios.artura.services.PromoCenter
 import com.vikstudios.artura.services.PromoPresentation
+import com.vikstudios.artura.services.PromoTrigger
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.math.BigDecimal
 import java.math.RoundingMode
-import java.text.NumberFormat
+import java.time.Duration
+import java.time.Instant
+import java.util.Locale
 
 /**
  * The light values of [com.vikstudios.artura.core.Palette]: the offer is a white page in both
@@ -141,11 +151,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
 
     // The visitor's regular yearly plan, struck through (null when it isn't dearer).
     val regular = pro.yearly?.takeIf { it.id != product.id && it.priceMicros > product.priceMicros }
-    val discount = regular?.let {
-        val ratio = BigDecimal.ONE - product.price.divide(it.price, 6, RoundingMode.HALF_UP)
-        val percent = ratio.setScale(2, RoundingMode.HALF_UP).toDouble()
-        "−" + NumberFormat.getPercentInstance(AppLanguage.locale).apply { maximumFractionDigits = 0 }.format(percent)
-    }
+    val discount = offer.discount(regular)
     val monthly = product.format(product.price.divide(BigDecimal(12), 2, RoundingMode.HALF_UP))
 
     LaunchedEffect(Unit) {
@@ -171,7 +177,13 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
     fun askToClose() {
         Haptics.tap()
         Analytics.track("promo_close_tapped", properties)
-        confirming = true
+        if (offer.trigger == PromoTrigger.Reopen) {
+            // Reopened from the pill: the hour is running, no need to ask again.
+            Analytics.track("promo_dismissed", properties)
+            onClose()
+        } else {
+            confirming = true
+        }
     }
 
     fun buy() {
@@ -180,6 +192,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
         scope.launch {
             if (pro.purchase(activity, product)) {
                 Analytics.track("promo_purchased", properties)
+                PromoCenter.endReminder()
                 Haptics.success()
                 onClose()
             }
@@ -191,6 +204,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
             pro.restore()
             if (pro.isPro) {
                 Haptics.success()
+                PromoCenter.endReminder()
                 onClose()
             }
         }
@@ -284,6 +298,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
         AnimatedVisibility(confirming, enter = fadeIn(tween(240)), exit = fadeOut(tween(240))) {
             AreYouSure(
                 price = product.displayPrice,
+                reopenMinutes = offer.campaign.reopenMinutes ?: 60,
                 onKeep = {
                     Haptics.tap()
                     Analytics.track("promo_kept", properties)
@@ -291,6 +306,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
                 },
                 onLeave = {
                     Analytics.track("promo_dismissed", properties)
+                    PromoCenter.offerDismissed(offer)
                     onClose()
                 },
             )
@@ -399,7 +415,13 @@ private fun LegalLink(title: String, modifier: Modifier, onClick: () -> Unit) {
 // MARK: - "Are you sure?"
 
 @Composable
-private fun AreYouSure(price: String, onKeep: () -> Unit, onLeave: () -> Unit) {
+private fun AreYouSure(price: String, reopenMinutes: Int, onKeep: () -> Unit, onLeave: () -> Unit) {
+    // With the hour that follows closing (the default), the text says so; without it, the price is gone at once.
+    val text = if (reopenMinutes == 60) {
+        L("If you close, you have one hour left to get **%@ / year**. After that, it's gone for good.", price)
+    } else {
+        L("This is the last time you'll see this price. If you close, **%@ / year** is gone for good.", price)
+    }
     Box(
         Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.45f))
             // Touches outside the card do nothing.
@@ -417,7 +439,7 @@ private fun AreYouSure(price: String, onKeep: () -> Unit, onLeave: () -> Unit) {
             Text(L("Are you sure?"), style = figtree(24, FontWeight.Bold), color = Light.ink, textAlign = TextAlign.Center,
                 modifier = Modifier.padding(top = 6.dp))
             Text(
-                bold(L("This is the last time you'll see this price. If you close, **%@ / year** is gone for good.", price)),
+                bold(text),
                 style = figtree(15), color = Light.muted, textAlign = TextAlign.Center,
                 modifier = Modifier.padding(top = 8.dp),
             )
@@ -446,4 +468,64 @@ private fun bold(text: String): AnnotatedString = buildAnnotatedString {
         if (i % 2 == 1) withStyle(SpanStyle(fontWeight = FontWeight.Bold, color = Light.ink)) { append(part) }
         else append(part)
     }
+}
+
+// MARK: - The hour after closing
+
+/**
+ * The pill shown in the app during the hour after closing the offer: "🎁 −50 % · 59:12". Tapping reopens it.
+ * Placed at the bottom of the tabs' content, above the tab bar (see [MainTabView]).
+ */
+@Composable
+fun PromoReminderPill(modifier: Modifier = Modifier) {
+    val pro = LocalPro.current
+    val reminder = PromoCenter.reminder
+    val shown = rememberLastNonNull(reminder)
+    var now by remember { mutableStateOf(Instant.now()) }
+    // Ticks on each second of the countdown, until it ends.
+    LaunchedEffect(reminder) {
+        val until = reminder?.until ?: return@LaunchedEffect
+        while (true) {
+            now = Instant.now()
+            val left = Duration.between(now, until).toMillis()
+            if (left <= 0) break
+            delay((left % 1000).takeIf { it > 0 } ?: 1000L)
+        }
+    }
+    val left = reminder?.let { (Duration.between(now, it.until).toMillis() + 999) / 1000 } ?: 0L
+    AnimatedVisibility(
+        reminder != null && !pro.isPro && left > 0, modifier,
+        enter = scaleIn(tween(240)) + fadeIn(tween(240)), exit = scaleOut(tween(240)) + fadeOut(tween(240)),
+    ) {
+        val offer = shown?.offer ?: return@AnimatedVisibility
+        val clock = promoClock(maxOf(left, 0L))
+        val label = L("One-time Christmas offer") + ", " + clock
+        Row(
+            Modifier
+                .pressable { PromoCenter.reopen() }
+                .clearAndSetSemantics { contentDescription = label }
+                .height(40.dp)
+                .shadow(10.dp, CircleShape, ambientColor = Palette.red.copy(alpha = 0.35f), spotColor = Palette.red.copy(alpha = 0.35f))
+                .clip(CircleShape)
+                .background(Palette.red)
+                .padding(horizontal = 16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            Icon(Icons.Rounded.CardGiftcard, null, tint = Color.White, modifier = Modifier.size(17.dp))
+            offer.discount(pro.yearly)?.let { discount ->
+                Text(discount, style = figtree(15, FontWeight.Bold), color = Color.White)
+                Text("·", style = figtree(15, FontWeight.Bold), color = Color.White.copy(alpha = 0.7f))
+            }
+            Text(clock, style = figtree(15, FontWeight.Bold).copy(fontFeatureSettings = "tnum"), color = Color.White)
+        }
+    }
+}
+
+/** "59:12", or "1:02:05" over an hour. */
+private fun promoClock(seconds: Long): String {
+    val h = seconds / 3600
+    val m = seconds % 3600 / 60
+    val s = seconds % 60
+    return if (h > 0) String.format(Locale.US, "%d:%02d:%02d", h, m, s) else String.format(Locale.US, "%d:%02d", m, s)
 }

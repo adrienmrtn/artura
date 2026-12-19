@@ -97,6 +97,8 @@ fun SupportSection() {
     var showLanguages by remember { mutableStateOf(false) }
     var confirmDelete by remember { mutableStateOf(false) }
     var accountError by remember { mutableStateOf<String?>(null) }
+    /** Test builds: why "Simulate the offer" opened nothing. */
+    var promoTestError by remember { mutableStateOf<String?>(null) }
     var showWidget by remember { mutableStateOf(AppDebug.string("profileSheet") == "widget") }
 
     val accountDetail = when (user.accountProvider) {
@@ -181,7 +183,11 @@ fun SupportSection() {
             Card {
                 SettingRow(Icons.Rounded.CardGiftcard, "Simuler l'offre de Noël", "Visible seulement dans les versions de test") {
                     Haptics.tap()
-                    PromoCenter.simulate(pro)
+                    scope.launch {
+                        if (!PromoCenter.simulate(pro)) {
+                            promoTestError = "Google Play n'a pas donné le produit de l'offre. Vérifie qu'il est actif dans la Play Console."
+                        }
+                    }
                 }
                 HorizontalDivider(color = Palette.line)
                 SettingRow(Icons.Rounded.RestartAlt, "Remettre l'offre à zéro", "Elle peut réapparaître comme pour un nouveau visiteur") {
@@ -248,6 +254,15 @@ fun SupportSection() {
                 }) { Text(L("Delete"), style = AType.bodyStrong, color = Palette.red) }
             },
             dismissButton = { TextButton({ confirmDelete = false }) { Text(L("Cancel"), style = AType.bodyStrong, color = Palette.blueText) } },
+        )
+    }
+    promoTestError?.let { message ->
+        AlertDialog(
+            onDismissRequest = { promoTestError = null },
+            containerColor = Palette.bg,
+            title = { Text("Offre introuvable", style = AType.cardTitle, color = Palette.ink) },
+            text = { Text(message, style = AType.body, color = Palette.muted) },
+            confirmButton = { TextButton({ promoTestError = null }) { Text(L("OK"), style = AType.bodyStrong, color = Palette.blueText) } },
         )
     }
     accountError?.let { message ->

@@ -26,6 +26,9 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.builtins.MapSerializer
 import kotlinx.serialization.builtins.serializer
+import java.math.BigDecimal
+import java.math.RoundingMode
+import java.text.NumberFormat
 import java.time.Instant
 import java.time.OffsetDateTime
 import java.util.Locale
@@ -53,6 +56,8 @@ data class PromoCampaign(
     @SerialName("min_app_version") val minAppVersion: String? = null,
     @SerialName("max_shows") val maxShows: Int = 1,
     @SerialName("hours_between_shows") val hoursBetweenShows: Int = 24,
+    /** After closing, the offer stays open this many minutes (a pill in the app reopens it). null: 60. */
+    @SerialName("reopen_minutes") val reopenMinutes: Int? = null,
 ) {
     val start: Instant? get() = startsAt?.let { promoInstant(it) }
     val end: Instant? get() = endsAt?.let { promoInstant(it) }
@@ -77,6 +82,8 @@ enum class PromoTrigger(val raw: String) {
     AppOpen("app_open"),
     /** Opened from the profile's "Tests" section (test builds only), whatever the rules. */
     Test("test"),
+    /** Reopened from the pill, during the hour that follows closing it. */
+    Reopen("reopen"),
 }
 
 /** An offer on screen. */
@@ -85,7 +92,18 @@ data class PromoPresentation(val campaign: PromoCampaign, val trigger: PromoTrig
 
     /** Sent with every event of the offer. */
     val properties: Map<String, Any?> get() = mapOf("campaign" to campaign.id, "trigger" to trigger.raw, "product" to product.id)
+
+    /** "−50 %": how much cheaper than the visitor's regular yearly plan (null when it isn't). */
+    fun discount(regular: ProStore.Product?): String? {
+        if (regular == null || regular.id == product.id || regular.priceMicros <= product.priceMicros) return null
+        val ratio = BigDecimal.ONE - product.price.divide(regular.price, 6, RoundingMode.HALF_UP)
+        val percent = ratio.setScale(2, RoundingMode.HALF_UP).toDouble()
+        return "−" + NumberFormat.getPercentInstance(AppLanguage.locale).apply { maximumFractionDigits = 0 }.format(percent)
+    }
 }
+
+/** An offer closed a moment ago, still open until `until`. */
+data class PromoReminder(val offer: PromoPresentation, val until: Instant)
 
 /**
  * Reads the campaigns at launch and shows the right one at the right moment (see [PromoTrigger]).
@@ -97,9 +115,14 @@ object PromoCenter {
     var presented by mutableStateOf<PromoPresentation?>(null)
         private set
 
+    /** The offer closed less than an hour ago (`reopen_minutes`): a pill in the app reopens it. Observable. */
+    var reminder by mutableStateOf<PromoReminder?>(null)
+        private set
+
     private const val PREFS = "promo"
     private const val CAMPAIGNS_KEY = "campaigns"
     private const val SHOWS_KEY = "shows"
+    private const val REOPEN_KEY = "reopen_until"
 
     private var prefs: SharedPreferences? = null
     private var campaigns: List<PromoCampaign> = emptyList()
@@ -116,6 +139,7 @@ object PromoCenter {
 
     private val campaignsSerializer = ListSerializer(PromoCampaign.serializer())
     private val showsSerializer = MapSerializer(String.serializer(), ListSerializer(Double.serializer()))
+    private val reopenSerializer = MapSerializer(String.serializer(), Double.serializer())
 
     // MARK: Loading
 
@@ -139,6 +163,7 @@ object PromoCenter {
             pro.include(ids)
             // Google Play may still be connecting: the products come with the plans.
             withTimeoutOrNull(60_000) { snapshotFlow { pro.products.any { it.id in ids } }.first { it } } ?: return@launch
+            restoreReminder()
             // An "app_open" offer starts counting once everything is ready.
             fire(PromoTrigger.AppOpen)
         }
@@ -182,6 +207,64 @@ object PromoCenter {
         return true
     }
 
+    // MARK: The hour after closing
+
+    /** "No thanks" on the offer: it stays open for `reopen_minutes` (60 by default), behind a pill. */
+    fun offerDismissed(offer: PromoPresentation) {
+        // Reopened from the pill: the hour is already running.
+        if (offer.trigger == PromoTrigger.Reopen) return
+        val minutes = offer.campaign.reopenMinutes ?: 60
+        if (minutes <= 0) return
+        val until = Instant.now().plusSeconds(minutes * 60L)
+        val all = reopenTimes().toMutableMap()
+        all[offer.campaign.id] = until.toEpochMilli() / 1000.0
+        saveReopenTimes(all)
+        reminder = PromoReminder(offer, until)
+    }
+
+    /** The pill was tapped: the offer again, while the hour lasts. */
+    fun reopen() {
+        val reminder = reminder ?: return
+        if (presented != null) return
+        if (!Instant.now().isBefore(reminder.until)) {
+            this.reminder = null
+            return
+        }
+        val offer = PromoPresentation(reminder.offer.campaign, PromoTrigger.Reopen, reminder.offer.product)
+        Analytics.track("promo_reopened", offer.properties)
+        presented = offer
+    }
+
+    /** Bought, or the hour is over: no more pill. */
+    fun endReminder() {
+        reminder?.let { saveReopenTimes(reopenTimes() - it.offer.campaign.id) }
+        reminder = null
+    }
+
+    /** At launch: an offer closed less than an hour ago keeps its pill. */
+    private fun restoreReminder() {
+        val pro = pro ?: return
+        val now = Instant.now()
+        for ((id, time) in reopenTimes()) {
+            val until = Instant.ofEpochMilli((time * 1000).toLong())
+            if (!now.isBefore(until)) continue
+            val campaign = campaigns.firstOrNull { it.id == id } ?: continue
+            val end = campaign.end
+            if (end != null && !now.isBefore(end)) continue
+            val product = campaign.androidProductId?.let { pro.product(it) } ?: continue
+            reminder = PromoReminder(PromoPresentation(campaign, PromoTrigger.Reopen, product), until)
+            return
+        }
+    }
+
+    /** Until when each closed offer stays open, in seconds since 1970, by campaign. */
+    private fun reopenTimes(): Map<String, Double> =
+        prefs?.getString(REOPEN_KEY, null)?.let { runCatching { AppJson.decodeFromString(reopenSerializer, it) }.getOrNull() }.orEmpty()
+
+    private fun saveReopenTimes(all: Map<String, Double>) {
+        prefs?.edit()?.putString(REOPEN_KEY, AppJson.encodeToString(reopenSerializer, all))?.apply()
+    }
+
     /** True if the onboarding paywall should leave its exit offer to a campaign. */
     fun replacesExitOffer(): Boolean = eligible(PromoTrigger.PaywallExit) != null
 
@@ -192,32 +275,33 @@ object PromoCenter {
 
     /**
      * Opens the first campaign's offer now, whatever its rules (dates, groups, shows, subscription).
-     * Without any campaign (network), the Christmas offer.
+     * Without any campaign (network), the Christmas offer. Returns false when Google Play didn't give
+     * the product. Call it from the main thread.
      */
-    fun simulate(pro: ProStore) {
-        scope.launch {
-            val campaign = campaigns.firstOrNull { it.androidProductId != null } ?: PromoCampaign(
-                id = "xmas_2026", platforms = listOf("android"), androidProductId = "artura_yearly_1499_notrial",
-                triggers = emptyList(), scrollCards = 5, openDelaySeconds = 20, rolloutPercent = 100,
-                maxShows = 1, hoursBetweenShows = 24,
-            )
-            val productId = campaign.androidProductId ?: return@launch
-            if (pro.product(productId) == null) {
-                pro.include(setOf(productId))
-                // Already asked for before without an answer: asks Google Play again.
-                if (pro.product(productId) == null) pro.loadProducts()
-                withTimeoutOrNull(8_000) { snapshotFlow { pro.product(productId) != null }.first { it } }
-            }
-            val product = pro.product(productId) ?: return@launch
-            pending?.cancel()
-            pending = null
-            presented = PromoPresentation(campaign, PromoTrigger.Test, product)
+    suspend fun simulate(pro: ProStore): Boolean {
+        val campaign = campaigns.firstOrNull { it.androidProductId != null } ?: PromoCampaign(
+            id = "xmas_2026", platforms = listOf("android"), androidProductId = "artura_yearly_1499_notrial",
+            triggers = emptyList(), scrollCards = 5, openDelaySeconds = 20, rolloutPercent = 100,
+            maxShows = 1, hoursBetweenShows = 24,
+        )
+        val productId = campaign.androidProductId ?: return false
+        if (pro.product(productId) == null) {
+            pro.include(setOf(productId))
+            // Already asked for before without an answer: asks Google Play again.
+            if (pro.product(productId) == null) pro.loadProducts()
+            withTimeoutOrNull(8_000) { snapshotFlow { pro.product(productId) != null }.first { it } }
         }
+        val product = pro.product(productId) ?: return false
+        pending?.cancel()
+        pending = null
+        presented = PromoPresentation(campaign, PromoTrigger.Test, product)
+        return true
     }
 
     /** Forgets that the offers were shown on this phone, and the paintings seen in the feed (test builds). */
     fun resetShows() {
-        prefs?.edit()?.remove(SHOWS_KEY)?.apply()
+        prefs?.edit()?.remove(SHOWS_KEY)?.remove(REOPEN_KEY)?.apply()
+        reminder = null
         feedCards = 0
     }
 

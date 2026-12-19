@@ -125,21 +125,25 @@ fun MainTabView() {
     LaunchedEffect(Unit) { content.activateCatalog() }
 
     Column(Modifier.fillMaxSize().background(Palette.bg)) {
-        AnimatedContent(
-            targetState = tab,
-            transitionSpec = { fadeIn(Anim.snappy()) togetherWith fadeOut(Anim.snappy()) },
-            modifier = Modifier.weight(1f).fillMaxWidth(),
-            label = "tabs",
-        ) { current ->
-            Box(Modifier.fillMaxSize()) {
-                when (current) {
-                    AppTab.Today -> HomeFeedView(onExplore = { tab = AppTab.Explore }, onReview = { tab = AppTab.Review })
-                    AppTab.Explore -> ExploreView()
-                    AppTab.Review -> ReviewView()
-                    AppTab.Games -> GamesView()
-                    AppTab.Profile -> ProfileView()
+        Box(Modifier.weight(1f).fillMaxWidth()) {
+            AnimatedContent(
+                targetState = tab,
+                transitionSpec = { fadeIn(Anim.snappy()) togetherWith fadeOut(Anim.snappy()) },
+                modifier = Modifier.fillMaxSize(),
+                label = "tabs",
+            ) { current ->
+                Box(Modifier.fillMaxSize()) {
+                    when (current) {
+                        AppTab.Today -> HomeFeedView(onExplore = { tab = AppTab.Explore }, onReview = { tab = AppTab.Review })
+                        AppTab.Explore -> ExploreView()
+                        AppTab.Review -> ReviewView()
+                        AppTab.Games -> GamesView()
+                        AppTab.Profile -> ProfileView()
+                    }
                 }
             }
+            // The special offer closed a moment ago, still open for a while (see PromoCenter).
+            PromoReminderPill(Modifier.align(Alignment.BottomCenter).padding(bottom = 12.dp))
         }
 
         Column(Modifier.fillMaxWidth().background(Palette.bg)) {
