@@ -1,6 +1,7 @@
 import Foundation
 import StoreKit
 import SwiftUI
+import UIKit
 
 /// A special offer (the Christmas offer…), as stored in the Supabase table `promo_campaigns`.
 /// The table says who sees it and when; this file applies it on the phone. See the migration
@@ -172,6 +173,17 @@ final class PromoCenter: ObservableObject {
         pending = Task { [weak self] in
             try? await Task.sleep(nanoseconds: UInt64(wait * 1_000_000_000))
             guard let self, !Task.isCancelled else { return }
+            // A lesson, a paywall, a sheet… is open: SwiftUI can't show a second cover over it
+            // (the gift would be lost). It waits until the person is back in the app.
+            while Self.somethingPresented {
+                try? await Task.sleep(nanoseconds: 1_000_000_000)
+                if Task.isCancelled { return }
+                if !Self.somethingPresented {
+                    // Let the closing screen finish sliding away.
+                    try? await Task.sleep(nanoseconds: 1_200_000_000)
+                    if Task.isCancelled { return }
+                }
+            }
             self.pending = nil
             // Subscribed in the meantime, or another screen took the place: nothing.
             guard self.pro?.isPro == false, self.presented == nil else { return }
@@ -180,6 +192,14 @@ final class PromoCenter: ObservableObject {
             self.show(PromoPresentation(campaign: campaign, trigger: trigger, product: product))
         }
         return true
+    }
+
+    /// A screen is presented over the app (lesson, paywall, sheet…).
+    private static var somethingPresented: Bool {
+        UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .flatMap(\.windows)
+            .contains { $0.isKeyWindow && $0.rootViewController?.presentedViewController != nil }
     }
 
     /// Without the cover's own slide: the gift fades in over the app, the offer slides up itself (`PromoFlowView`).
