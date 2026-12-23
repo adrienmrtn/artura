@@ -104,6 +104,15 @@ struct SupportSection: View {
                 Divider()
                 Button {
                     Haptics.tap()
+                    Analytics.track("gift_opened")
+                    openURL(AppLinks.gift)
+                } label: {
+                    row("gift.fill", L("Give Artura"), detail: L("A year of Artura Pro, as a gift"), trailing: "arrow.up.right")
+                }
+                .buttonStyle(.pressable)
+                Divider()
+                Button {
+                    Haptics.tap()
                     requestReview()
                 } label: {
                     row("star.fill", L("Rate the app"), detail: L("It really helps"))

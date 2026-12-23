@@ -45,6 +45,8 @@ object AppLinks {
     const val otherApps = "https://taap.it/vikstudios"
     /** Ambassador programme. */
     const val ambassador = "https://join.vikstudios.com"
+    /** A year of Artura Pro bought once on the site, given as a code (the friend uses it on artura-app.com/redeem). */
+    const val gift = "https://artura-app.com/gift/"
 }
 
 /** Text that goes with a shared artwork. */

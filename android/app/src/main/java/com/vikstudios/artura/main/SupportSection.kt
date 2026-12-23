@@ -154,6 +154,12 @@ fun SupportSection() {
                 context.startActivity(Intent.createChooser(send, null))
             }
             HorizontalDivider(color = Palette.line)
+            SettingRow(Icons.Rounded.CardGiftcard, L("Give Artura"), L("A year of Artura Pro, as a gift"), trailing = Icons.Rounded.ArrowOutward) {
+                Haptics.tap()
+                Analytics.track("gift_opened")
+                openLink(context, AppLinks.gift)
+            }
+            HorizontalDivider(color = Palette.line)
             SettingRow(Icons.Rounded.Star, L("Rate the app"), L("It really helps")) { Haptics.tap(); openStorePage(context) }
             if (AppLinks.supportEmail.isNotEmpty()) {
                 HorizontalDivider(color = Palette.line)

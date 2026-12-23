@@ -10,6 +10,8 @@ enum AppLinks {
     static let otherApps = URL(string: "https://taap.it/vikstudios")!
     /// Ambassador programme.
     static let ambassador = URL(string: "https://join.vikstudios.com")!
+    /// A year of Artura Pro bought once on the site, given as a code (the friend uses it on artura-app.com/redeem).
+    static let gift = URL(string: "https://artura-app.com/gift/")!
 }
 
 extension Artwork {
