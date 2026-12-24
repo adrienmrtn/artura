@@ -1,0 +1,35 @@
+{
+  "teaser": "Fuglen i titlen fylder mindre end en tusindedel af lærredet.",
+  "lesson": [
+    {"type": "text", "text": "Lærken, fuglen, som maleriet er opkaldt efter, får mindre end en tusindedel af lærredet. Resten går til en mark, en himmel og en barfodet pige, der er standset op."},
+    {"type": "find", "text": "Lærken er med på billedet, og den synger. Kan du få øje på den?", "spots": [
+      {"title": "Lærken", "text": "En mørk plet med to vinger, højt oppe på den blege himmel. Sanglærker synger, mens de stiger til vejrs, ofte så højt, at man hører dem længe før, man ser dem. Breton får dig til at lede, ligesom pigen gør."}
+    ]},
+    {"type": "text", "text": "Det egentlige motiv er altså at lytte. Jules Breton stod med et problem, ingen maler kan løse direkte: en lyd. Løsningen var at male en kvinde, der hører den, og gøre hendes reaktion så tydelig, at du selv sætter sangen til."},
+    {"type": "tour", "title": "Sådan maler man lyd", "text": "Tre steder, hvor Breton viser sangens virkning i stedet for selve sangen.", "spots": [
+      {"title": "Ansigtet", "text": "Løftet hage, let åbne læber, øjnene vendt opad og til siden. Det ser ud, som om hun holder vejret for at kunne høre."},
+      {"title": "Seglen", "text": "Den krumme klinge hænger glemt i hendes højre hånd. Den fortæller, hvor hun var på vej hen: ud at skære korn i hånden, foroverbøjet hele dagen."},
+      {"title": "Bare fødder", "text": "Plantet på markstien, den ene foran den anden, fanget midt i et skridt. Lærker synger ved daggry, så det er vejen til arbejde, ikke vejen hjem."}
+    ]},
+    {"type": "text", "text": "Det ændrer, hvordan man ser den røde skive i horisonten: Det er solen, der står op. Lyset kommer bagfra, og derfor ligger ansigtet og blusen i skygge, mens himlen gløder orange. Malere kalder den virkning contre-jour, fransk for »mod dagslyset«."},
+    {"type": "fact", "text": "Breton skrev også digte. Han udgav flere digtsamlinger og senere i livet en erindringsbog om sin opvækst på det land, han aldrig holdt op med at male."},
+    {"type": "text", "text": "Breton voksede op i Courrières, en bondelandsby i Nordfrankrig, og malede i årtier dens beboere. Men sammenlign ham med barskere skildrere af livet på landet: Hos Breton er arbejderne ikke knækket af slidet. Denne pige er stærk og rank, næsten en statue. Beundrere fandt det ædelt, kritikere fandt det for kønt til at være sandt."},
+    {"type": "fact", "text": "I 1880 vandrede en ung, ukendt Vincent van Gogh i dagevis gennem Nordfrankrig for at se det sted, hvor Breton, som han beundrede, boede og arbejdede. Han nåede frem til landsbyen, så murstensmuren om malerens fine, nye atelier, tabte modet og gik hjem igen."},
+    {"type": "key", "text": "Breton hører til realismen på grund af sit motiv, helt almindelige landarbejdere. Men han maler dem med den værdighed, som ældre kunst gemte til helgener og gudinder."},
+    {"type": "text", "text": "Billedet forlod hurtigt Frankrig og havnede hos en samler i Chicago, og Amerika tog det til sig. I 1915 lånte forfatteren Willa Cather titlen til en roman om en pige fra en lille by, der bliver operasangerinde. I 1934 blev maleriet i en aviskonkurrence kåret til landets mest elskede, og førstedame Eleanor Roosevelt præsenterede det på verdensudstillingen i Chicago."},
+    {"type": "fact", "text": "På det tidspunkt havde smagen på museerne flyttet sig. Den moderne kunst var kommet, og i mange eksperters øjne virkede en bondepige i daggryet sentimental og gammeldags. Publikum stemte alligevel på hende."},
+    {"type": "text", "text": "Skuespilleren Bill Murray har fortalt, hvordan han som ung i Chicago forvildede sig ind på museet efter en katastrofal aften på scenen, med en følelse af ikke at have noget tilbage. Han stod foran pigen og tænkte, at hun heller ikke havde de store udsigter, men at solen var ved at stå op, og at hun fik en chance til. Så gik han ud og kæmpede videre."}
+  ],
+  "quiz": [
+    {"question": "Hvordan maler Breton lærkens sang?", "options": ["Med noder på himlen", "Ved at vise et menneske, der standser for at lytte", "Ved at male fuglen meget stor"], "explanation": "Han maler lytterens reaktion og lader dig forestille dig sangen."},
+    {"question": "Hvilket tidspunkt på dagen er det?", "options": ["Solopgang", "Middag", "Solnedgang efter arbejde"], "explanation": "Lærker synger ved daggry, og hun er på vej til arbejde."},
+    {"question": "Hvad har pigen i hånden?", "options": ["En kurv med hvede", "En vandkrukke", "En segl"], "explanation": "En krum klinge, som man skærer korn med i hånden."},
+    {"question": "Hvilken berømt maler vandrede i dagevis til Bretons landsby og vendte så om?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Van Gogh nåede til muren om Bretons atelier i 1880 og tabte modet."},
+    {"question": "Hvad skete der med maleriet i 1934?", "options": ["Det blev kåret til Amerikas mest elskede maleri", "Det blev stjålet fra museet", "Det blev solgt til en fransk samler"], "explanation": "Det vandt en aviskonkurrence, og Eleanor Roosevelt præsenterede det for publikum."}
+  ],
+  "facts": [
+    {"text": "Solen lyser forfra på pigens ansigt.", "explanation": "Solen står bag hende, så ansigtet ligger i skygge mod en glødende himmel."},
+    {"text": "Jules Breton var også digter og fik sine digte udgivet.", "explanation": "Han udgav flere digtsamlinger ved siden af maleriet."},
+    {"text": "Willa Cathers roman Lærkens sang har givet maleriet dets titel.", "explanation": "Det var omvendt: Cather tog titlen til sin bog fra 1915 fra Bretons maleri fra 1884."}
+  ]
+}
