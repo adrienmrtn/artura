@@ -1,0 +1,42 @@
+{
+  "teaser": "Zähl die Augen auf diesem Bild: Es sind drei, und das dritte gehört einem Toten.",
+  "lesson": [
+    {"type": "text", "text": "Drei Augen gibt es hier. Zwei davon, halb geschlossen, gehören der Frau, die auf dich herabblickt. Das dritte ist für immer zu. Es klemmt ganz am rechten Rand, wo kaum jemand zuerst hinsieht. Und es gehört dem Mann, dessen Kopf sie in den Händen hält."},
+    {"type": "text", "text": "Die Geschichte steht im Buch Judith. Ein assyrisches Heer belagert eine jüdische Stadt. Da geht Judith, eine Witwe, ins feindliche Lager, bezaubert den Feldherrn Holofernes, wartet, bis er betrunken ist, und schlägt ihm mit seinem eigenen Schwert den Kopf ab. Ihre Stadt ist gerettet. Jahrhundertelang stand Judith für Mut und Tugend."},
+    {"type": "find", "text": "Das Bild ist nach zwei Personen benannt. Aber wo ist Holofernes?", "spots": [
+      {"title": "Ein halber Kopf", "text": "Dunkles Haar, ein geschlossenes Lid, eine bärtige Wange, vom Rahmen mitten durchgeschnitten. Judiths Finger ruhen so sanft in seinem Haar, als würde sie ein Haustier streicheln."}
+    ]},
+    {"type": "text", "text": "Die Maler vor Klimt liebten dieses Thema, weil darin so viel passiert: das Schwert, der Kampf, das Blut, die Magd, die mit einem Sack wartet. Klimt streicht das alles. Keine Waffe, keine Wunde, nur das Danach. Und der berühmte Feldherr passt kaum noch in sein eigenes Bild."},
+    {"type": "key", "text": "Klimt lenkt den Blick von der Tat auf die Frau. Was du siehst, ist keine Enthauptung, sondern das, was Judith dabei empfindet."},
+    {"type": "text", "text": "Und was empfindet sie? Die Antwort steht in ihrem Gesicht, das so weich gemalt ist wie sonst nichts auf diesem Bild. Ringsherum: flaches Gold und Muster. Nur das Gesicht wirkt so, als könntest du ihm 1901 in einem Wiener Café begegnen."},
+    {"type": "tour", "title": "Ihr Gesicht lesen", "text": "Wandere von ihren Augen hinunter zum Hals.", "spots": [
+      {"title": "Die Augen", "text": "Ein Lid hängt tiefer als das andere. Mit erhobenem Kinn blickt sie auf dich herab, als würdest du vor ihr knien."},
+      {"title": "Der Mund", "text": "Die Lippen geöffnet, die Zähne zu sehen. Kein Lächeln, kein Zähnefletschen. Das Publikum von 1901 sah darin Lust, und genau das war der Skandal."},
+      {"title": "Das Halsband", "text": "Ein breites, eng anliegendes Goldband mit Steinen, in Klimts Wien der letzte Schrei. Außerdem schneidet es optisch quer durch ihren Hals, sodass ihr eigener Kopf losgelöst vom Körper zu schweben scheint."}
+    ]},
+    {"type": "fact", "text": "Ihr Gesicht ist so unverwechselbar, dass man schon lange rätselt, wer dafür Modell saß. Am häufigsten fällt ein Name: Adele Bloch-Bauer, eine Wiener Salondame, die Klimt später in Gold malte und die juwelenbesetzte Halsbänder wie dieses trug. Doch kein Dokument beweist es."},
+    {"type": "text", "text": "Eine biblische Heldin mit modernem Gesicht, halb offenem Gewand und zufriedener Miene: Das war vielen zu viel. Also tauften sie die Frau um. Jahrelang nannten Kataloge und Zeitschriften das Bild „Salome“, nach der Tänzerin, die den Kopf eines Propheten verlangte. Eine böse Frau leuchtete ihnen eher ein als eine fromme, die sichtlich genießt."},
+    {"type": "text", "text": "Klimt hatte das kommen sehen, oder er ließ zumindest keinen Zweifel zu. Der Beweis ist gar nicht auf der Leinwand zu finden. Er sitzt darüber, und er klärt, wer sie ist."},
+    {"type": "lines", "text": "Drei Schnitte gliedern das Bild, und einer davon ist aus Metall.", "lines": [
+      {"label": "Der Name", "text": "JUDITH UND HOLOFERNES steht in erhabenen Buchstaben oben auf dem Rahmen. Wer die Frau „Salome“ nannte, musste einen in Metall gearbeiteten Titel übersehen."},
+      {"label": "Ihr Hals", "text": "Das Halsband zieht eine harte Waagrechte über Judiths Kehle: an der Lebenden ein Echo dessen, was sie dem Mann angetan hat."},
+      {"label": "Sein Kopf", "text": "Die Innenkante des Rahmens fährt mitten durch das Gesicht des Holofernes. Mit dem Bildrand enthauptet Klimt ihn ein zweites Mal."}
+    ]},
+    {"type": "fact", "text": "Der Rahmen ist Familienarbeit: Gustav hat ihn entworfen, sein jüngerer Bruder Georg, der sich auf Metallarbeiten verstand, hat ihn angefertigt. Klimt sah ihn als Teil des Werks, und das Gemälde trägt ihn bis heute."},
+    {"type": "text", "text": "Das Gold hinter Judith ist nicht bloß Glitzer. Die Feigenbäume, die Weinreben und die Berge aus kleinen Schuppen sind alten assyrischen Steinreliefs abgeschaut, der Kunst von Holofernes’ eigenem Volk. Und dies ist eines der ersten Ölbilder, auf denen Klimt echtes Blattgold auflegte: der Schritt, mit dem seine goldenen Jahre begannen."},
+    {"type": "fact", "text": "1909 kehrte Klimt zu ihr zurück und malte eine zweite Judith, heute in Venedig: größer, schlanker, mit krallenartigen Händen und dem Kopf in einem Sack. Auch diese bekam prompt den Spitznamen „Salome“."},
+    {"type": "text", "text": "Das Bild ist klein, 84 mal 42 Zentimeter, schmal wie eine Schranktür. Tritt zurück vom Gold und zähl noch einmal nach. Zwei Augen sehen dich an, und sie haben seit 1901 nicht ein einziges Mal geblinzelt."}
+  ],
+  "quiz": [
+    {"question": "Wo ist Holofernes auf dem Bild?", "options": ["Er liegt zu Judiths Füßen", "Halb verborgen am rechten Rand, vom Rahmen angeschnitten", "Er kommt gar nicht vor"], "explanation": "Nur sein halber Kopf ist zu sehen, rechts unten."},
+    {"question": "Was haben frühere Maler gezeigt, das Klimt weglässt?", "options": ["Das Schwert und die Tat selbst", "Judiths Schmuck", "Den goldenen Hintergrund"], "explanation": "Keine Waffe, kein Blut und kein Kampf."},
+    {"question": "Warum nannte man das Bild „Salome“?", "options": ["Klimt hatte es zuerst so genannt", "Auf dem Rahmen steht „Salome“", "Eine sinnliche, zufriedene Judith passte nicht zur tugendhaften Heldin"], "explanation": "Sie zur Bösen zu erklären war leichter, als diese Judith zu akzeptieren."},
+    {"question": "Wer hat den Rahmen aus Metall angefertigt?", "options": ["Klimts Bruder Georg", "Das Museum Belvedere", "Der Mann von Adele Bloch-Bauer"], "explanation": "Gustav hat ihn entworfen, sein Bruder Georg hat ihn angefertigt."},
+    {"question": "Woher stammen die Bäume und Schuppenberge im Hintergrund?", "options": ["Aus japanischen Drucken", "Aus assyrischen Steinreliefs", "Aus Wiener Tapeten"], "explanation": "Sie greifen die alte Kunst von Holofernes’ eigenem Volk auf."}
+  ],
+  "facts": [
+    {"text": "Der Titel des Bildes steht auf seinem Rahmen.", "explanation": "JUDITH UND HOLOFERNES läuft in erhabenen Buchstaben oben entlang."},
+    {"text": "Judith hält in der rechten Hand ein blutiges Schwert.", "explanation": "Klimt zeigt überhaupt keine Waffe."},
+    {"text": "Es ist bewiesen, dass Adele Bloch-Bauer für die Judith Modell saß.", "explanation": "Ihr Name fällt am häufigsten, aber kein Dokument beweist es."}
+  ]
+}
