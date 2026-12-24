@@ -1,0 +1,42 @@
+{
+ "teaser": "Chłopiec w czerwieni, oswojona sroka na sznurku i trzy koty, które nie mrugnęły od 1788 roku.",
+ "lesson": [
+  {"type": "text", "text": "Cztery: mniej więcej tyle lat ma chłopiec w czerwonym stroju. Osiem: w tym wieku umarł. Wiele z tego, co ludzie czują przed tym portretem, bierze się stąd, że patrzą na pierwszą liczbę, a znają już drugą."},
+  {"type": "text", "text": "Jego imię i nazwisko widnieją wielkimi literami u dołu płótna: Manuel Osorio Manrique de Zúñiga, urodzony w kwietniu 1784 roku. Ojciec, hrabia de Altamira, należał do najbogatszych arystokratów Hiszpanii i był jednym z dyrektorów banku narodowego. Około 1787 roku zaczął zamawiać u Goi portrety swojej rodziny, jeden po drugim."},
+  {"type": "text", "text": "Goya miał czterdzieści parę lat, szybko piął się na dworze i świetnie radził sobie z dziećmi. Namalował Manuela w jaskrawoczerwonym stroju, z atłasową szarfą i koronkowym kołnierzem, samego w pustym, zielonkawym pokoju. Chłopiec trzyma sznurek. Na drugim końcu jest jego ulubienica, sroka."},
+  {"type": "text", "text": "Na dziecięcych portretach z tamtych czasów często pojawia się oswojony ptak. Był dobrze znaną zabawką, a dla chrześcijan mógł też oznaczać duszę. Goya dał jednak temu ptakowi widownię. I część tej widowni łatwo przeoczyć."},
+  {"type": "find", "text": "Dwa koty obok sroki widać od razu. Trzeci się chowa. Gdzie?", "spots": [
+   {"title": "Czarny kot", "text": "Z mroku za pozostałymi wyłaniają się tylko bursztynowe oczy i czubki uszu. Goya namalował czarnego kota na prawie czarnym tle, więc dostrzega się go dopiero po tamtych, jak coś zauważonego zbyt późno."}
+  ]},
+  {"type": "text", "text": "Gdy widać już całą trójkę, nastrój obrazu od razu się zmienia. Te koty wcale się nie bawią. Czekają z cierpliwością prawdziwych łowców, a od posiłku dzieli je tylko dziecko, które patrzy zupełnie gdzie indziej."},
+  {"type": "lines", "text": "Śledź, kto gdzie patrzy.", "lines": [
+   {"label": "Wzrok trójkolorowego kota", "text": "Szeroko otwarte oczy wbite w srokę, ciało przyczajone nisko."},
+   {"label": "Wzrok pręgowanego kota", "text": "Szary kot tuż za ptakiem ma okrągłe, nieruchome oczy. Razem z czarnym wyżej daje to trzy pary oczu czuwające wokół sroki."},
+   {"label": "Sznurek", "text": "Cienka linka biegnie od ręki Manuela do nogi sroki. Tylko ona trzyma ptaka przy chłopcu i tylko ona nie pozwala mu odlecieć poza zasięg kotów."},
+   {"label": "Oczy chłopca", "text": "Spokojne i szeroko otwarte, patrzą z obrazu prosto na nas. Manuel nie widzi nic z tego, co dzieje się u jego stóp."}
+  ]},
+  {"type": "key", "text": "Wielu widzów dostrzega tu obraz samego dzieciństwa: niewinność, która stoi spokojnie, niczego nieświadoma, o krok od niebezpieczeństwa. Goya tego nie wyjaśnił i sprawa pozostaje otwarta."},
+  {"type": "fact", "text": "Podpis Goi na tym portrecie przynosi ptak. Sroka trzyma w dziobie karteczkę. Widnieje na niej nazwisko malarza i maleńki rysunek jego narzędzi, palety i pędzli."},
+  {"type": "text", "text": "Jeszcze dwa szczegóły nagradzają cierpliwych: jeden przy dziobie ptaka, drugi na podłodze po prawej. Razem pokazują, jak starannie Goya wyreżyserował tę z pozoru prostą scenę."},
+  {"type": "tour", "text": "Podpis, inni ulubieńcy i pewna twarz.", "spots": [
+   {"title": "Bilet wizytowy Goi", "text": "Karteczka w dziobie sroki działa jak bilet, który gość zostawiał w arystokratycznym domu. Malarz jest tu gościem i pilnuje, żeby nie było wątpliwości, kto wpadł z wizytą."},
+   {"title": "Zielona klatka", "text": "Na podłodze stoi klatka pełna drobnych ptaków z rodziny zięb. Te ptaki są bezpieczne za prętami. Sroka, na wolnej przestrzeni, ma tylko sznurek i dziecko."},
+   {"title": "Twarz", "text": "Duże ciemne oczy, blade czoło, zamknięte usta. Skórę Goya malował cienko i miękko, a koronkę niżej gąszczem szybkich, jasnych pociągnięć."}
+  ]},
+  {"type": "text", "text": "Manuel zmarł w 1792 roku. Gdy powstawał portret, chłopiec żył, więc obraz wcale nie miał być pamiątką po zmarłym. Uczyniły go nią dopiero późniejsze losy. Ten bezruch i czyhające koty wyglądają dziś jak ostrzeżenie, którego nikt w tamtym pokoju nie mógł odczytać."},
+  {"type": "fact", "text": "Amerykański bankier Jules Bache kupił obraz w latach 20. XX wieku, a w 1949 roku trafił on wraz z jego kolekcją do Metropolitan Museum. Córka bankiera tak kochała ten portret, że muzeum pozwalało jej co roku trzymać go przez jakiś czas w mieszkaniu, aż do jej śmierci w 1979 roku."},
+  {"type": "key", "text": "Goya potrafił namalować uroczy portret salonowy, a mimo to ukryć w cieniu trzy pary niemrugających oczu. Ta mieszanka słodyczy i niepokoju przewija się przez całą jego twórczość."}
+ ],
+ "quiz": [
+  {"question": "Ile lat miał Manuel, gdy zmarł?", "options": ["Cztery", "Osiem", "Szesnaście"], "explanation": "Urodził się w 1784 roku, a zmarł w 1792, mając osiem lat."},
+  {"question": "Jak Goya podpisał ten obraz?", "options": ["Na karteczce w dziobie sroki", "Na szarfie chłopca", "Na drzwiczkach klatki"], "explanation": "Na karteczce widnieje jego nazwisko i mała paleta z pędzlami."},
+  {"question": "Ile kotów jest na obrazie?", "options": ["Jeden", "Dwa", "Trzy"], "explanation": "Dwa widać od razu, a czarny kryje się w cieniu za nimi."},
+  {"question": "Dokąd patrzy Manuel?", "options": ["Na srokę", "Na koty", "Prosto na widza"], "explanation": "Patrzy ku nam i nie widzi nic z dramatu u swoich stóp."},
+  {"question": "Kto zamówił ten portret?", "options": ["Ojciec chłopca, hrabia de Altamira", "Król Karol IV", "Metropolitan Museum"], "explanation": "Hrabia zlecił Goi portrety kilku członków swojej rodziny."}
+ ],
+ "facts": [
+  {"text": "Portret powstał po śmierci Manuela, ku jego pamięci.", "explanation": "Namalowano go około 1787–1788, za życia chłopca, który zmarł w 1792 roku."},
+  {"text": "Sroka jest uwiązana na sznurku, który trzyma chłopiec.", "explanation": "Cienka linka biegnie od jego ręki do nogi ptaka."},
+  {"text": "Małe ptaki z rodziny zięb latają swobodnie po pokoju.", "explanation": "Siedzą bezpiecznie zamknięte w zielonej klatce na podłodze."}
+ ]
+}
