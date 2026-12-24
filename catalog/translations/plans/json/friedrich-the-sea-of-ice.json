@@ -1,0 +1,475 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Sea of Ice, Caspar David Friedrich, year_label 1824, Hamburger Kunsthalle, Hamburg (follow the glossary).",
+  "Thread: \"where is the story?\" The public missed the ship. End on the story being the small thing they did not notice.",
+  "Two different paintings: this one, and the lost \"Wreck of the Hope\". Hope = the name of a ship, and the word hope: the pun must work or be explained.",
+  "The ship: only its stern shows, on the right. Ice slabs, floes, shards: vary naturally.",
+  "Doubts: \"perhaps 30 metres\", \"there may be a private memory\". Left/right = as we look at the picture."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "nobody wanted this painting of ice"
+  ],
+  "ends_on": "and few noticed the ship in it",
+  "chars": 67
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, the first public",
+    "points": [
+     "the first people who saw it did not know what to do with it",
+     "shown in 1824, the picture struck visitors as cold in every sense: no people, no shore, no story they could follow, only broken ice in a strange light",
+     "it was exhibited several times, and no one bought it"
+    ],
+    "ends_on": "it was still unsold when Friedrich died sixteen years later",
+    "chars": 333
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "why they were puzzled",
+    "points": [
+     "you can understand them",
+     "a landscape in the 1820s was supposed to offer a place you might like to visit: a valley, a harbour, a ruin at sunset",
+     "Friedrich offers a place that would kill you within hours"
+    ],
+    "ends_on": "and if you look at it quickly, there seems to be nothing in it but ice",
+    "chars": 275
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "something made by people is caught in the ice",
+     "where is it?"
+    ],
+    "chars": 59
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The wreck"
+     },
+     "text": {
+      "points": [
+       "the stern of a sailing ship, tipped on its side and half swallowed",
+       "you can make out its curved planks"
+      ],
+      "ends_on": "against the pile of ice it looks like a toy",
+      "chars": 148
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the scale",
+    "points": [
+     "that small wooden hull changes the scale of everything",
+     "a ship like this was perhaps 30 metres long",
+     "the slabs next to it are now the size of buildings"
+    ],
+    "ends_on": "and the peak in the middle becomes a mountain, raised by nothing but the pressure of the ice",
+    "chars": 256
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, polar news",
+    "points": [
+     "Europe was following polar news closely",
+     "in 1819 and 1820 the British officer William Edward Parry had sailed into the Arctic looking for the Northwest Passage, a sea route over the top of North America"
+    ],
+    "ends_on": "his published account was widely read",
+    "chars": 246
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the river",
+    "points": [
+     "Friedrich never went anywhere near the Arctic",
+     "he spent most of his life between Dresden and the Baltic coast",
+     "his polar sea came from a hard winter at home, when the river Elbe froze and then broke up"
+    ],
+    "ends_on": "he studied the drifting floes and painted them in oil, slab by slab",
+    "chars": 278
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "from river to continent",
+    "points": [
+     "then he enlarged those river fragments into a continent"
+    ],
+    "ends_on": "once you know this, you can see how the picture is built: like a pile of plates pushed from one side",
+    "chars": 193
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "trace the push"
+    ],
+    "chars": 15
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The thrust"
+     },
+     "text": {
+      "points": [
+       "the biggest slabs lean the same way, driven up and to the left until they end in a sharp point"
+      ],
+      "ends_on": "the ship lies at the low end of this ramp, already overrun",
+      "chars": 159
+     }
+    },
+    {
+     "label": {
+      "means": "The pyramid"
+     },
+     "text": {
+      "points": [
+       "seen as a whole, the heap forms a triangle in the middle of the canvas, as stable as a monument"
+      ],
+      "ends_on": "or a tomb",
+      "chars": 107
+     }
+    },
+    {
+     "label": {
+      "means": "The steps"
+     },
+     "text": {
+      "points": [
+       "in front, flat brownish sheets are stacked like broken stairs",
+       "they rise toward the pile and stop"
+      ],
+      "ends_on": "no path leads you in",
+      "chars": 120
+     }
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Friedrich paints a disaster with no drama left in it",
+     "the crushing is over"
+    ],
+    "ends_on": "what remains is silence, and the slow patience of ice",
+    "chars": 130
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the wrong title",
+    "points": [
+     "for decades the painting carried the wrong name, \"The Wreck of the Hope\""
+    ],
+    "ends_on": "that title belonged to another Friedrich picture of a ship in the ice, now lost, and the two were mixed up",
+    "chars": 181
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "two readings",
+    "points": [
+     "the mix-up lasted because it sounded right",
+     "many viewers have read the scene as hope itself going under",
+     "others see the opposite: human ambition is tiny, but the sky is clearing"
+    ],
+    "ends_on": "travel through the picture with both readings in mind",
+    "chars": 232
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Cold details"
+   },
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "four places where the paint tells you something"
+    ],
+    "ends_on": "that the first glance misses",
+    "chars": 72
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "An echo"
+     },
+     "text": {
+      "points": [
+       "far off on the left, a second jagged heap in pale blue repeats the first",
+       "the destruction is not one accident"
+      ],
+      "ends_on": "it goes on to the horizon",
+      "chars": 137
+     }
+    },
+    {
+     "title": {
+      "means": "Splinters"
+     },
+     "text": {
+      "points": [
+       "thin brown poles stick out between the slabs: pieces of mast or of the ship's timber"
+      ],
+      "ends_on": "they are easy to mistake for twigs",
+      "chars": 158
+     }
+    },
+    {
+     "title": {
+      "means": "The yellow slab"
+     },
+     "text": {
+      "points": [
+       "one upright shard glows a warm yellow",
+       "Friedrich's ice is never simply white"
+      ],
+      "ends_on": "it runs from ochre and brown in front to blue and grey behind",
+      "chars": 158
+     }
+    },
+    {
+     "title": {
+      "means": "The opening sky"
+     },
+     "text": {
+      "points": [
+       "high above the peak the clouds thin out and a small patch of clear blue shows"
+      ],
+      "ends_on": "the tip of the ice seems to reach for it",
+      "chars": 115
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "warm and cold",
+    "points": [
+     "that shift of colour, warm near you and cold far away, is an old painter's method for creating depth",
+     "here it has a second effect: the ice in front looks like earth or rock"
+    ],
+    "ends_on": "as if the frozen sea had been there forever and would never thaw",
+    "chars": 244
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "a private memory",
+    "points": [
+     "there may be a private memory under all this",
+     "when Friedrich was thirteen, one of his brothers drowned in icy water",
+     "the story goes that the brother was trying to save him after the ice had broken under him"
+    ],
+    "ends_on": "ice was not a neutral subject for this painter",
+    "chars": 266
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the sale",
+    "points": [
+     "after Friedrich's death the unsold canvas went to a fellow painter and neighbour, the Norwegian Johan Christian Dahl"
+    ],
+    "ends_on": "a museum only acquired it in 1905, more than eighty years after it was made",
+    "chars": 193
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "by then, taste had caught up",
+     "viewers who had seen photographs of real polar expeditions, and later artists who built pictures out of sharp, colliding planes, found the painting strangely modern",
+     "the public of 1824 had asked where the story was"
+    ],
+    "ends_on": "the story was the thing they found too small to notice",
+    "chars": 301
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "how the public reacted when the painting was first shown"
+   },
+   "options": [
+    {
+     "says": "it sold on the first day"
+    },
+    {
+     "says": "it was banned"
+    },
+    {
+     "says": "it puzzled people and found no buyer"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it was still unsold when Friedrich died"
+    ],
+    "chars": 53
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "where Friedrich studied the ice he painted"
+   },
+   "options": [
+    {
+     "says": "on the frozen river Elbe, near his home"
+    },
+    {
+     "says": "on an Arctic expedition"
+    },
+    {
+     "says": "in the Alps"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he painted floes on the Elbe during a hard winter"
+    ],
+    "chars": 50
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what the small ship does to the picture"
+   },
+   "options": [
+    {
+     "says": "it adds a note of comedy"
+    },
+    {
+     "says": "it reveals how enormous the ice slabs are"
+    },
+    {
+     "says": "it shows the rescue arriving"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "next to the wreck, the slabs become the size of buildings"
+    ],
+    "chars": 58
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "why the painting was long called \"The Wreck of the Hope\""
+   },
+   "options": [
+    {
+     "says": "Friedrich wrote that name on the hull"
+    },
+    {
+     "says": "it was the name of Parry's ship"
+    },
+    {
+     "says": "it was confused with another, lost painting by Friedrich"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the title belonged to a different picture that has disappeared"
+    ],
+    "chars": 63
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "how the colours of the ice change from front to back"
+   },
+   "options": [
+    {
+     "says": "from warm browns and ochres to cold blues"
+    },
+    {
+     "says": "from blue to red"
+    },
+    {
+     "says": "they stay pure white throughout"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "warm tones sit near the viewer and cool tones recede"
+    ],
+    "chars": 53
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Friedrich sailed to the Arctic to prepare this painting"
+   },
+   "explanation": {
+    "points": [
+     "he never went there; he studied river ice near Dresden"
+    ],
+    "chars": 55
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the biggest slabs of ice lean in the same direction"
+   },
+   "explanation": {
+    "points": [
+     "they are driven up and to the left, ending in a sharp peak"
+    ],
+    "chars": 59
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "a museum bought the painting during Friedrich's lifetime"
+   },
+   "explanation": {
+    "points": [
+     "it went unsold; a museum acquired it only in 1905"
+    ],
+    "chars": 50
+   },
+   "truth": false
+  }
+ ]
+}
