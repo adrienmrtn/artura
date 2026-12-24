@@ -1,0 +1,39 @@
+{
+ "teaser": "En bitte liten mann, en enorm himmel og nesten ingenting annet: I 1810 var det sjokkerende.",
+ "lesson": [
+  {"type": "text", "text": "En mann på tur langs stranden har akkurat stanset. Han står på en lav sanddyne, barhodet, med en hånd løftet mot haken. Det blåser friskt, og hvite skumtopper lyser på det svarte vannet. Ingen skip går forbi, ingen storm bryter løs, ingen sol går ned. Bildet fryser et øyeblikk der ingenting skjer."},
+  {"type": "text", "text": "Dette ingentinget brukte Caspar David Friedrich omtrent to år på, i Dresden, fra 1808 til 1810. Lerretet er bredt, 110 ganger 171,5 cm. Står du foran det, møter du en vegg av luft før du i det hele tatt oppdager at det er noen der."},
+  {"type": "find", "text": "Finn mannen. Han er det eneste som står oppreist i hele maleriet.", "spots": [
+   {"title": "Munken", "text": "En tynn, mørk skikkelse i lang kjortel, til venstre for midten, med det bleke hodet like under horisontlinjen. Noen mener at Friedrich ga ham sine egne trekk."}
+  ]},
+  {"type": "text", "text": "Han er så liten at en fingertupp kan dekke ham. Friedrich kunne ha gjort ham større eller satt ham midt i bildet. Han gjorde ingen av delene. Vil du merke hva han gjorde med all plassen som ble til overs, kan du dele lerretet inn i lag."},
+  {"type": "lines", "text": "Tre felt, stablet oppå hverandre.", "lines": [
+   {"label": "Sanden", "text": "En blek stripe med sanddyne, bare rundt en tidel av høyden. Den stiger slakt, og munken står nær det høyeste punktet."},
+   {"label": "Havet", "text": "Horisonten er snorrett og ligger svært lavt. Under den er havet et smalt, nesten svart bånd. Ingen båt krysser det."},
+   {"label": "Himmelen", "text": "Alt det andre, omtrent fire femdeler av lerretet. Nederst mørk tåke, så grå skyer og øverst klar, blå himmel."}
+  ]},
+  {"type": "key", "text": "Friedrich fjernet alt et landskap pleide å trenge: trær på sidene, en sti inn i det fjerne, en historie. Igjen står et menneske målt mot rommet."},
+  {"type": "fact", "text": "Han fjernet også ting helt bokstavelig. Infrarøde opptak, som lar forskerne se tegningen og tidligere maling under overflaten, viser at han først malte seilskip på vannet. Så malte han over dem."},
+  {"type": "text", "text": "De som så bildet mens det ble til, ble urolige. En kvinne som besøkte atelieret, klaget over at det ikke fantes noe å hvile øynene på: ingen båt, ikke engang et sjøuhyre. Da det ble stilt ut i Berlin i 1810, brukte forfatteren Heinrich von Kleist et enda hardere språkbilde. Med ingenting annet enn rammen i forgrunnen, skrev han, føltes det som om øyelokkene var skåret bort."},
+  {"type": "text", "text": "Kleist mente det både som ros og som en advarsel. Eldre landskap ga betrakteren noe i forgrunnen å søke ly bak. Her står du like ubeskyttet som munken. Ber han, tviler han, eller føler han seg bare liten? Friedrich, en from protestant, gir ingen hint, og ingen trøst heller."},
+  {"type": "fact", "text": "Kjøperen var kongen av Preussen. Det sies at han kjøpte bildet fordi sønnen hans, den femten år gamle kronprinsen, insisterte."},
+  {"type": "text", "text": "Himmelen er likevel ikke tom. Ha de tre feltene i tankene, og bruk litt tid i det største."},
+  {"type": "tour", "title": "Inne i himmelen", "text": "To steder der det grå får liv.", "spots": [
+   {"title": "Åpningen", "text": "Over munken, litt til høyre, åpner skydekket seg og blir hvitt. Det er det lyseste stedet i bildet, og det ligger høyt over hodet hans."},
+   {"title": "Hvite prikker", "text": "Ørsmå, bleke flekker nær horisonten: måker i lufta, skum på bølgene. De er det eneste selskapet hans og det eneste tegnet til vind."}
+  ]},
+  {"type": "text", "text": "Halvannet hundre år senere fylte malere som Mark Rothko lerreter med myke, vannrette fargebånd, uten en eneste figur. Kunsthistorikere på jakt etter en forløper har stadig vendt tilbake til denne stranden. Legg en finger over munken, og bildet er nesten abstrakt. Ta den bort, og øyeblikket er der igjen: en mann som har stanset, vendt mot hele himmelen."}
+ ],
+ "quiz": [
+  {"question": "Hva skjer i øyeblikket maleriet viser?", "options": ["Et skip går ned i en storm", "En mann har bare stanset på en sanddyne", "Solen står opp over havet"], "explanation": "Bildet fryser et øyeblikk der ingenting dramatisk skjer."},
+  {"question": "Hva avslørte de infrarøde opptakene under malingen?", "options": ["Seilskip som Friedrich malte over", "En munk til", "Et fyrtårn"], "explanation": "Han malte først skip på havet, og så dekket han dem til."},
+  {"question": "Hvor mye av lerretet er himmel?", "options": ["En tredel", "Halvparten", "Omtrent fire femdeler"], "explanation": "Havet og sanden er klemt sammen i to smale bånd helt nederst."},
+  {"question": "Hvordan føltes det å se på bildet, ifølge forfatteren Heinrich von Kleist?", "options": ["Som å sovne", "Som om øyelokkene var skåret bort", "Som å høre på et orgel"], "explanation": "Uten noen forgrunn å gjemme seg bak føler betrakteren seg helt utsatt."},
+  {"question": "Hvilken senere maler blir ofte sammenlignet med dette verket?", "options": ["Mark Rothko", "Claude Monet", "Pablo Picasso"], "explanation": "Rothkos myke, vannrette fargebånd minner om de tre feltene her."}
+ ],
+ "facts": [
+  {"text": "Munken står nøyaktig midt i maleriet.", "explanation": "Han står til venstre for midten, på sanddynen."},
+  {"text": "En som besøkte atelieret, klaget over at det ikke var noe å se på i bildet.", "explanation": "Hun savnet en båt, eller bare et sjøuhyre, å hvile øynene på."},
+  {"text": "Horisonten ligger høyt, nær toppen av lerretet.", "explanation": "Den går svært lavt og overlater det meste av flaten til himmelen."}
+ ]
+}
