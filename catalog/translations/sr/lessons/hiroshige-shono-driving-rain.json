@@ -1,0 +1,43 @@
+{
+ "teaser": "Pet putnika, jedno brdo i oluja odštampana u nijansama sive.",
+ "lesson": [
+  {"type": "text", "text": "Godina je 1833. Utagava Hirošige ima trideset šest godina i upravo je sve stavio na jednu kartu: na svoje slike. Rođen je u skromnoj samurajskoj porodici koja je po nasledstvu čuvala zamak Edo od požara. Ostao je siroče s dvanaest godina i još kao dete preuzeo tu službu. Sada ju je prepustio drugome u porodici i živi samo od svoje četkice."},
+  {"type": "text", "text": "Godinama je, kao i svi u tom poslu, crtao glumce i lepotice, a da ga gotovo niko nije primećivao. Pejzaži su bili novije tržište, a Hokusai, stariji od njega za čitavu generaciju, upravo ga je prodrmao svojim prizorima planine Fudži."},
+  {"type": "text", "text": "Tada mala izdavačka kuća Hoeido poverava Hirošigeu veliki posao: ceo Tokaido, primorski drum od Eda, gde je vladao šogun, do Kjota, gde je živeo car. Duž puta nizale su se pedeset tri stanice. Kad se dodaju polazište i cilj, ispadne pedeset pet grafika."},
+  {"type": "fact", "text": "Po predanju, Hirošige je 1832. godine prošao tim drumom sa zvaničnom povorkom koja je caru vodila konje. Mnogi istoričari danas u to sumnjaju i misle da se za stanice koje nikada nije video oslanjao na ilustrovane vodiče."},
+  {"type": "text", "text": "Šono je četrdeset peta stanica, neugledna varošica bez ijedne znamenitosti vredne crtanja. Zato joj je Hirošige podario nevreme. Letnji pljusak obruši se na padinu i petoro ljudi, koji su se maločas samo mimoilazili, odjednom radi isto: trči."},
+  {"type": "tour", "title": "Uzbrdo, nizbrdo", "text": "Putnici se dele na dve grupe koje beže u suprotnim smerovima.", "spots": [
+   {"title": "Nosiljka", "text": "Dva nosača golih nogu nose uz padinu kago, sedište okačeno o motku. Žuti pokrivač od kiše skriva gotovo celog putnika. Neko je platio da ostane suv."},
+   {"title": "Slamena kabanica", "text": "Ispred njih se sam penje čovek, povijen pod kabanicom od slojeva slame, sa šeširom isturenim napred. Voda se niz nju sliva kao niz slamnati krov."},
+   {"title": "Silazak", "text": "Dvojica jure na suprotnu stranu. Jedan se poluotvorenim kišobranom brani od vetra, a drugi, u slamenoj kabanici, toliko se sagnuo da mu šešir skriva lice."}
+  ]},
+  {"type": "text", "text": "Ovde niko nema lice koje bi moglo da se prepozna. Šeširi, kabanice i kišobran pretvorili su svih pet prilika u zavežljaje s nogama. Hirošige ne govori ko su ti ljudi. On pokazuje šta kiša radi telu: savija ga unapred."},
+  {"type": "fact", "text": "Kišobran služi i kao reklama. Na mnogim otiscima na njemu pišu ime izdavača, Takenouči, i reči „pedeset tri stanice“. Tako se serija reklamira usred same slike."},
+  {"type": "text", "text": "Odmakni se od ljudi i prizor postaje gotovo dijagram. List seku tri kose sile, i nijedna se ne slaže s drugom."},
+  {"type": "lines", "text": "Tri kosine koje se nikada ne poklapaju.", "lines": [
+   {"label": "Put", "text": "Brdo se spušta od gornjeg levog ka donjem desnom uglu, plavi klin pod nogama putnika. Jedni se s njim bore, druge nosi nizbrdo."},
+   {"label": "Kiša", "text": "Bledosive pruge padaju na suprotnu stranu, od gornjeg desnog ka donjem levom uglu, gonjene vetrom. One koji se penju šibaju po leđima, a ostale u lice."},
+   {"label": "Krošnje", "text": "Vrhovi bambusovog gaja penju se u nazubljenim stepenicama ka gornjem desnom uglu. Nalet vetra povio ih je sve na istu stranu."}
+  ]},
+  {"type": "key", "text": "Dijagonale oko čita kao kretanje. Padina, kosa kiša i povijeno drveće vuku svako na svoju stranu, pa slika deluje nestabilno i pre nego što uočiš ljude."},
+  {"type": "text", "text": "U gaju iza njih krije se najdovitljivija zamisao ove grafike. Udaljeno drveće nema konturu. To su siluete naslagane jedna iza druge, u tamnijim i svetlijim sivim tonovima, odštampane s rezbarenih ploča. Onome što se gleda kroz jak pljusak najpre nestanu ivice, i Hirošige štampa upravo to."},
+  {"type": "find", "text": "Putnici trče da se negde sklone. Možeš li da pronađeš gde je selo?", "spots": [
+   {"title": "Krovovi", "text": "Uz desnu ivicu kroz bambus se naziru niski slamnati krovovi, upola zatrpani lišćem. To je sve što se od samog Šona ikada vidi. Prava tema je oluja."}
+  ]},
+  {"type": "text", "text": "Rizik se isplatio. Serija o Tokaidu prodavala se bolje od gotovo svih pejzaža pre nje, a ploče su korišćene toliko da su linije otupele. Hirošige je isti drum potom crtao za druge izdavače, iznova i iznova, dvadesetak puta."},
+  {"type": "fact", "text": "Slava mu nije donela bogatstvo. Crtači grafika obično su po crtežu dobijali utvrđen iznos, a zarada od novih tiraža išla je izdavaču."},
+  {"type": "text", "text": "Za dvadeset pet godina, koliko mu je još preostalo, nacrtao je hiljade grafika. Ipak, na pomen njegovog imena ljudi često pred očima vide baš ovu padinu, nacrtanu kad se tek bio odrekao svoje jedine sigurnosti."}
+ ],
+ "quiz": [
+  {"question": "Koju je službu Hirošigeova porodica obavljala pre nego što je on počeo da živi od umetnosti?", "options": ["Trgovala je pirinčem", "Čuvala je zamak Edo od požara", "Gradila je hramove od drveta"], "explanation": "Službu je nasledio kao dete, a kasnije ju je prepustio drugome."},
+  {"question": "Šta je bio Tokaido?", "options": ["Drum koji je povezivao Edo i Kjoto", "Reka severno od Eda", "Izdavačka kuća"], "explanation": "Bio je to primorski put između šogunovog i carevog grada."},
+  {"question": "Kako je odštampano udaljeno drveće?", "options": ["S debelim crnim konturama", "Naknadno je ručno naslikano", "Kao ravne siluete u raznim sivim tonovima, bez kontura"], "explanation": "Naslagane sive siluete podražavaju to kako kiša zamućuje daljinu."},
+  {"question": "Šta je kago?", "options": ["Slamena kabanica", "Sedište okačeno o motku, koje nose nosači", "Svratište pored puta"], "explanation": "Dva nosača nose pokriveni kago uzbrdo."},
+  {"question": "Šta na mnogim otiscima piše na kišobranu?", "options": ["Ime izdavača i naziv serije", "Pesma o kiši", "Datum oluje"], "explanation": "Kišobran reklamira izdavača Takenoučija i pedeset tri stanice."}
+ ],
+ "facts": [
+  {"text": "Serija o Tokaidu ima pedeset pet grafika.", "explanation": "To su pedeset tri stanice, polazište i cilj."},
+  {"text": "Istoričari su sigurni da je Hirošige svaku stanicu skicirao na licu mesta.", "explanation": "U putovanje iz 1832. godine sumnja se, a verovatno se služio i vodičima."},
+  {"text": "Hirošige se obogatio od novih tiraža ove serije.", "explanation": "Crtači su dobijali utvrđen iznos, a zarada od novih tiraža ostajala je izdavaču."}
+ ]
+}
