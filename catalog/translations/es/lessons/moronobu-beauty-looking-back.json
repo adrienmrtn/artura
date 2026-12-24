@@ -1,0 +1,39 @@
+{
+ "teaser": "Ya ha pasado de largo. De pronto mira por encima del hombro y el tiempo se detiene durante tres siglos.",
+ "lesson": [
+  {"type": "text", "text": "¿Qué te hace volver la cabeza en plena calle? ¿Una voz conocida, un ruido, la sensación de que alguien te mira? A esta joven, que ya se alejaba, algo la ha detenido. El pintor no da ni una pista de qué fue. Solo se quedó con el giro."},
+  {"type": "text", "text": "Y casi con nada más. No hay suelo, ni pared, ni árbol, ni sombra. Hishikawa Moronobu puso una sola figura sobre la seda desnuda y confió todo a su silueta. Así que sigue la silueta."},
+  {"type": "lines", "text": "Un cuerpo va hacia un lado y una mirada hacia el otro.", "lines": [
+   {"label": "Su camino", "text": "El gran lazo del obi va a la espalda, y la vemos por detrás. Se marcha hacia la izquierda, y hacia allí vuela su larga manga."},
+   {"label": "Su mirada", "text": "La cabeza se vuelve hacia el lado contrario, sobre el hombro derecho. Lo que ha llamado su atención está en algún lugar más allá del borde de la seda."},
+   {"label": "La curva", "text": "La cabeza, los hombros, las caderas y la cola del kimono dibujan una larga S. Esa torsión es toda la acción del cuadro: un paso en suspenso."},
+   {"label": "La nada", "text": "Sobre ella, casi un tercio del rollo está vacío. Ese espacio le deja sitio para moverse y la hace parecer más pequeña, más ligera, sorprendida al pasar."}
+  ]},
+  {"type": "text", "text": "Mostrarla de espaldas era tan práctico como poético. Por detrás, un kimono enseña todo lo que alguien pendiente de la moda en Edo, la actual Tokio, quería examinar: el dibujo de los hombros, la manera de atar el obi, el peinado. En cierto modo, este rollo es un figurín, y todo lo que aparece en él era el último grito hacia 1690."},
+  {"type": "fact", "text": "Moronobu creció entre telas de lujo. Su padre bordaba y doraba ricos tejidos en un pueblo de pescadores cerca de la boca de la bahía de Tokio, y el hijo aprendió el oficio familiar antes de hacerse pintor."},
+  {"type": "tour", "title": "A la moda de 1690", "text": "Tres cosas que alguien de la época habría notado al instante, y una escrita a su lado.", "spots": [
+   {"title": "El peinado", "text": "El cabello cae largo por la espalda y termina recogido en una lazada brillante; arriba lleva una peineta y un adorno blanco. Este peinado gustaba mucho a las jóvenes de ciudad."},
+   {"title": "El obi", "text": "Un obi verde con dibujos de flores, atado de modo que las puntas cuelgan. El nudo llevaba el nombre de un actor de kabuki que hacía papeles de mujer y así marcaba la moda."},
+   {"title": "El kimono", "text": "Escarlata, salpicado de crisantemos redondos y flores de cerezo en blanco, azul y oro. Las mangas largas y colgantes indican que es una mujer joven y soltera."},
+   {"title": "La firma", "text": "A lo largo del lado derecho, el pintor firma con su nombre y añade su provincia natal. Estaba orgulloso de su origen."}
+  ]},
+  {"type": "text", "text": "Y esto no es una estampa. A Moronobu se le llama a menudo el fundador del ukiyo-e, las «imágenes del mundo flotante», que celebraban los placeres de la vida urbana. Fue de los primeros en vender estampas sueltas e ilustró muchísimos libros, más de cien según la mayoría de las estimaciones. Pero esto es una obra única, a tinta y color sobre seda, de unos 63 cm de alto, hecha para un cliente con dinero."},
+  {"type": "key", "text": "El ukiyo-e empezó con un cambio de tema: en lugar de sabios, santos o paisajes, un pintor miró a una joven corriente y anónima en la calle. Y decidió que con ella bastaba."},
+  {"type": "text", "text": "¿Y por qué pintarla? Edo llevaba menos de un siglo como sede de los sogunes, los gobernantes militares de Japón, y ya era una de las mayores ciudades del planeta. Sus comerciantes estaban oficialmente en lo más bajo de la sociedad, pero tenían dinero. Lo gastaban en teatro, ropa e imágenes de gente como ellos."},
+  {"type": "text", "text": "Ella no tiene nombre, y ahí está parte de la novedad. No es una diosa, ni una dama de la corte salida de un viejo poema, ni una cortesana famosa. Es un tipo: una muchacha bien vestida, de la clase comerciante de una gran ciudad, que disfruta de que la miren."},
+  {"type": "fact", "text": "En 1948, Japón la reprodujo en un sello de correos, inusualmente grande para la época. Fue uno de los más codiciados por los coleccionistas japoneses, y dio a conocer este rollo a gente que nunca había pisado un museo."},
+  {"type": "text", "text": "Muchas bellezas posteriores del arte japonés, empezando por los primeros planos de Utamaro, le deben algo a este pequeño rollo. Y la pregunta del principio sigue sin respuesta: ¿qué oyó?"}
+ ],
+ "quiz": [
+  {"question": "¿De qué está hecha esta obra?", "options": ["Es una estampa xilográfica sobre papel", "Es tinta y color pintados sobre seda", "Es un bordado sobre algodón"], "explanation": "Es una pintura única en un rollo colgante de seda, no una estampa."},
+  {"question": "¿Cómo sabemos que se está alejando de nosotros?", "options": ["El lazo del obi, que va a la espalda, está hacia nosotros", "Sus pies apuntan a la izquierda", "Proyecta una sombra detrás"], "explanation": "La vemos por detrás, y vuelve la cabeza por encima del hombro."},
+  {"question": "¿Qué significa «ukiyo-e»?", "options": ["Imágenes del mundo flotante", "Imágenes de cabezas grandes", "Imágenes de lugares famosos"], "explanation": "Celebraba los placeres y las modas de la vida urbana."},
+  {"question": "¿Qué indican las mangas largas y colgantes?", "options": ["Que es una dama de la corte", "Que está de luto", "Que es joven y soltera"], "explanation": "Las mangas largas las llevaban las mujeres jóvenes y solteras."},
+  {"question": "¿A qué se dedicaba el padre de Moronobu?", "options": ["Era samurái", "Era editor", "Bordaba tejidos de lujo"], "explanation": "Moronobu se formó primero en el oficio textil de la familia."}
+ ],
+ "facts": [
+  {"text": "El fondo muestra una calle de Edo.", "explanation": "No hay ningún decorado, solo la seda desnuda."},
+  {"text": "La mujer del cuadro es una celebridad histórica con nombre propio.", "explanation": "Es anónima: un tipo de joven a la moda de la clase comerciante."},
+  {"text": "La pintura se reprodujo en un sello de correos japonés en 1948.", "explanation": "El sello hizo famosa la imagen mucho más allá de los museos."}
+ ]
+}
