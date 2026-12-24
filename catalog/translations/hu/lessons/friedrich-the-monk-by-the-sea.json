@@ -1,0 +1,39 @@
+{
+ "teaser": "Egy parányi ember, egy óriási ég, és szinte semmi más: 1810-ben ez megdöbbentő volt.",
+ "lesson": [
+  {"type": "text", "text": "Egy férfi sétál a tengerparton, és egyszer csak megáll. Fedetlen fővel, kezét az állához emelve áll egy alacsony dűnén. Feltámadt a szél, fehér taréjok villannak a fekete vízen. Nem halad el hajó, nem tör ki vihar, nem megy le a nap. A kép olyan pillanatot állít meg, amelyben semmi sem történik."},
+  {"type": "text", "text": "Caspar David Friedrich körülbelül két évig dolgozott ezen a semmin, Drezdában, 1808 és 1810 között. A vászon széles: 110 × 171,5 centiméter. Ha elé állsz, előbb egy levegőből emelt fallal találod szemben magad, és csak aztán veszed észre, hogy van ott valaki."},
+  {"type": "find", "text": "Keresd meg az embert! Az egész festményen csak ő áll függőlegesen.", "spots": [
+   {"title": "A szerzetes", "text": "Vékony, sötét alak hosszú csuhában, a középtől balra. Sápadt feje kicsivel a látóhatár vonala alatt marad. Egyesek szerint Friedrich a saját vonásait adta neki."}
+  ]},
+  {"type": "text", "text": "Olyan kicsi, hogy egy ujjheggyel eltakarhatod. Friedrich festhette volna nagyobbra, vagy állíthatta volna középre. Egyiket sem tette. Ha érezni akarod, mit kezdett a rengeteg megmaradt hellyel, bontsd rétegekre a vásznat."},
+  {"type": "lines", "text": "Három sáv, egymás fölött.", "lines": [
+   {"label": "Homok", "text": "Halvány dűnecsík, a kép magasságának alig tizede. Finoman emelkedik, és a szerzetes a dűne legmagasabb pontja közelében áll."},
+   {"label": "Tenger", "text": "A látóhatár vonalzóegyenes és nagyon alacsony. Alatta a tenger keskeny, majdnem fekete sáv. Egyetlen csónak sem szeli át."},
+   {"label": "Ég", "text": "Minden más, a vászon mintegy négyötöde. Alul sötét pára, följebb szürke felhők, a tetején pedig tiszta kék."}
+  ]},
+  {"type": "key", "text": "Friedrich mindent elvett, amire addig egy tájképnek szüksége volt: a fákat a két szélen, a messzeségbe vezető utat, a történetet. Ami maradt: egy ember, a végtelen térhez mérve."},
+  {"type": "fact", "text": "Szó szerint is eltüntetett ezt-azt. Az infravörös felvételeken a kutatók látják a felszín alatti rajzot és a korábbi festékrétegeket. Ezekből kiderült, hogy Friedrich eredetileg vitorlás hajókat festett a vízre, aztán lefedte őket."},
+  {"type": "text", "text": "Akik még készülés közben látták a képet, feszengtek. Egy hölgy a műteremben arra panaszkodott, hogy nincs min megpihennie a szemnek: se csónak, de még egy tengeri szörny sem. Amikor 1810-ben Berlinben kiállították a képet, Heinrich von Kleist író még keményebb hasonlatot talált rá. Mivel elöl nincs semmi, csak a keret, szerinte olyan érzés ránézni, mintha levágták volna az ember szemhéját."},
+  {"type": "text", "text": "Kleist ezt dicséretnek és figyelmeztetésnek is szánta. A régebbi tájképek előterében akadt valami, ami mögé a néző behúzódhatott. Itt ugyanolyan védtelen vagy, mint a szerzetes. Imádkozik? Kételkedik? Vagy csak kicsinek érzi magát? A mélyen hívő protestáns Friedrich nem ad támpontot, és vigaszt sem."},
+  {"type": "fact", "text": "A képet a porosz király vette meg. Állítólag azért, mert tizenöt éves fia, a trónörökös, ragaszkodott hozzá."},
+  {"type": "text", "text": "Az ég mégsem üres. Tartsd észben a három sávot, és időzz egy kicsit a legnagyobbikban."},
+  {"type": "tour", "title": "Az ég belsejében", "text": "Két hely, ahol megelevenedik a szürkeség.", "spots": [
+   {"title": "A szakadás", "text": "A szerzetes fölött, kicsit jobbra felszakad a felhő, és kifehéredik. Ez a kép legvilágosabb foltja, messze a férfi feje fölött."},
+   {"title": "Fehér pettyek", "text": "Apró, halvány pettyek a látóhatár közelében: sirályok a levegőben, tajték a hullámokon. Ők a szerzetes egyetlen társasága, és a szelet is csak ők jelzik."}
+  ]},
+  {"type": "text", "text": "Másfél évszázaddal később olyan festők, mint Mark Rothko, olyan vásznakat festettek, amelyeken nincs alak, csak lágy, vízszintes színsávok. A művészettörténészek, ha ősöket kerestek, újra meg újra ehhez a parthoz tértek vissza. Takard el ujjaddal a szerzetest, és a kép szinte absztrakt festmény. Vedd el az ujjad, és visszatér a pillanat: egy ember megállt, szemben az egész éggel."}
+ ],
+ "quiz": [
+  {"question": "Mi történik a festményen ábrázolt pillanatban?", "options": ["Egy hajó süllyed el a viharban", "Egy ember egyszerűen megállt egy dűnén", "Felkel a nap a tenger fölött"], "explanation": "A kép olyan pillanatot állít meg, amelyben semmi drámai nem történik."},
+  {"question": "Mit mutattak ki az infravörös felvételek a festék alatt?", "options": ["Vitorlás hajókat, amelyeket Friedrich lefestett", "Egy második szerzetest", "Egy világítótornyot"], "explanation": "Friedrich először hajókat festett a tengerre, aztán eltakarta őket."},
+  {"question": "A vászon mekkora része ég?", "options": ["Az egyharmada", "A fele", "Mintegy a négyötöde"], "explanation": "A tenger és a homok alul keskeny sávokba szorul."},
+  {"question": "Milyen érzés volt ránézni a képre Heinrich von Kleist író szerint?", "options": ["Mintha elaludna az ember", "Mintha levágták volna az ember szemhéját", "Mintha orgonaszót hallgatna"], "explanation": "Nincs előtér, ami mögé elbújhatnál, ezért teljesen védtelennek érzed magad."},
+  {"question": "Melyik későbbi festőt szokták kapcsolatba hozni ezzel a művel?", "options": ["Mark Rothkót", "Claude Monet-t", "Pablo Picassót"], "explanation": "Rothko lágy, vízszintes színsávjai a kép három rétegét idézik."}
+ ],
+ "facts": [
+  {"text": "A szerzetes pontosan a festmény közepén áll.", "explanation": "A középtől balra áll, a dűnén."},
+  {"text": "A műterem egyik látogatója arra panaszkodott, hogy a képen nincs mit nézni.", "explanation": "A hölgy hiányolt egy csónakot vagy akár egy tengeri szörnyet, amelyen megpihenhetett volna a szem."},
+  {"text": "A látóhatár magasan, a vászon teteje közelében húzódik.", "explanation": "Nagyon alacsonyan fut, így a felület nagy része az égé."}
+ ]
+}

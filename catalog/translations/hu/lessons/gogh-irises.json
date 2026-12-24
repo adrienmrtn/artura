@@ -1,0 +1,37 @@
+{
+ "teaser": "53,9 millió dollár egy virágágyásért: 1987-ben ez minden korábbi festményárat felülmúlt.",
+ "lesson": [
+  {"type": "text", "text": "53,9 millió dollár. 1987 novemberében ennyit adtak egy árverésen ezért a kis kertrészletért, annyit, amennyit addig egyetlen festményért sem. Pedig Vincent van Gogh egyszerű tanulmánynak, afféle gyakorlóképnek tekintette. Még előrajzot sem készített hozzá."},
+  {"type": "text", "text": "1889 májusában festette, a legelső héten, amelyet egy dél-franciaországi elmegyógyintézetben, Saint-Rémyben töltött. Egy összeomlás után ő maga kérte a felvételét. Eleinte nem léphetett a falakon kívülre. Így hát az elvadult kertben dolgozott, és azt festette, ami épp a lába előtt virágzott."},
+  {"type": "text", "text": "Ezért olyan szokatlan a nézőpont: nincs ég, nincs látóhatár, nincs fal. Mintha mélyen leguggolnál, szinte a levelek közé, ahogyan Van Gogh is guggolhatott. És a sok kék virág között van egy, amelyik kilóg a sorból."},
+  {"type": "find", "text": "Az egyik írisz nem olyan, mint a többi. Koppints rá!", "spots": [
+   {"title": "A fehér írisz", "text": "Egyetlen tisztán fehér virág áll külön a bal oldalon, magasabbra nyúlva a szomszédainál. Sokan önarcképet látnak benne: egy olyan ember képét, aki másnak érezte magát, mint a körülötte élők. Van Gogh ezt sosem mondta."}
+  ]},
+  {"type": "text", "text": "Bármit jelentsen is a fehér virág, jól mutatja, hogyan dolgozott a festő. Nem íriszek tömegét festette, hanem előbb ezt az egyet, aztán azt a másikat. Mindegyik a maga módján csavarodik, nyílik vagy konyul le. Nincs két egyforma."},
+  {"type": "key", "text": "Van Gogh úgy nézte a virágokat, ahogy a portréfestő az arcokat: egyenként, mindegyiket a saját jellemével."},
+  {"type": "fact", "text": "Van Gogh a festést a betegsége villámhárítójának nevezte: a munka segített neki megőrizni az egyensúlyát. Az intézetben töltött egy év alatt közel 130 képet festett, vagyis hetente több mint kettőt."},
+  {"type": "text", "text": "A kép látványvilága sokat köszönhet Japánnak. Van Gogh japán fametszeteket gyűjtött, és kitűzte őket a falára. Három fogást lesett el tőlük: a sötét körvonalakat, az erős színű, sima foltokat és a kép szélével elvágott motívumot."},
+  {"type": "tour", "text": "Három lecke a japán metszetekből, egy pedig a kertből.", "spots": [
+   {"title": "Festékkel rajzolva", "text": "Minden levelet sötétkék vonal keretez, a belsejét pedig zöld tölti ki: Van Gogh ecsettel rajzol. A levelek pengeként hajolnak és keresztezik egymást, ők adják a kép ritmusát."},
+   {"title": "Levágva a szélen", "text": "A jobb alsó sarok virágcsomója kiszalad a képből, a vászon széle félbevágja a virágot. A kert nyilván folytatódik a képen túl is. A japán fametszők imádták az ilyen kivágást."},
+   {"title": "Vörös föld", "text": "A talaj rózsaszín, rozsdaszín és téglavörös, rövid, szaggatott vonásokkal. Mellette a zöld levelek még zöldebbnek hatnak: a vörös és a zöld ellentétes színek, amelyek felerősítik egymást."},
+   {"title": "Narancs a kék mellett", "text": "Az íriszek mögött narancsszínű körömvirágok ágyása húzódik. A narancs a kék ellentéte, ezért a hátsó virágoktól szinte világítanak az elöl állók."}
+  ]},
+  {"type": "text", "text": "Kék és narancs, zöld és vörös: a kép ellentétes színpárokra épül. Ettől tűnik úgy, hogy vibrál, pedig semmi sem mozdul rajta."},
+  {"type": "text", "text": "Van Gogh öccse, Theo, aki Párizsban műkereskedő volt, azonnal felfigyelt a képre. Még abban az évben, szeptemberben elküldte a vásznat a Függetlenek nagy kiállítására. Azt írta Vincentnek, hogy a kép már messziről megragadja a szemet: szép tanulmány, tele levegővel és élettel."},
+  {"type": "fact", "text": "Az 1987-es eladás nem végződött jól. A vevő, Alan Bond ausztrál üzletember, nem tudta kifizetni a teljes árat. A képet csendben újra eladták, és 1990-ben a Los Angeles-i Getty Múzeumba került."},
+  {"type": "text", "text": "A festéket vizsgáló tudósok szerint ezek a virágok valaha lilábbak voltak. A vörös pigment, amelyet Van Gogh a kékbe kevert, elhalványult a fényben, így ma kékebb íriszeket látunk, mint amilyeneket Van Gogh látott. Bánná vajon? Vagy azt felelné, hogy egy kert sosem őrzi sokáig ugyanazt a színt?"}
+ ],
+ "quiz": [
+  {"question": "Hol festette Van Gogh az Íriszeket?", "options": ["Egy párizsi virágpiacon", "Egy Saint-Rémy-i elmegyógyintézet kertjében", "Az öccse lakásában"], "explanation": "Az intézet kertjében festette, az ott töltött első héten."},
+  {"question": "Mi a különleges a bal oldali halvány virágban?", "options": ["Ez az egyetlen tisztán fehér írisz", "Csak ennek van szára", "Egy másik festő tette hozzá"], "explanation": "Magányosan áll a kékek között."},
+  {"question": "Melyik fogást vette át Van Gogh a japán metszetekről?", "options": ["A kizárólag éjszakai festést", "Az aranyfüst használatát", "A sötét körvonalakat és a szélen levágott témákat"], "explanation": "A körvonalakat, a sima színfoltokat és a képkivágást a gyűjtött metszetekről leste el."},
+  {"question": "Miért fontosak a narancsszínű körömvirágok?", "options": ["Eltakarnak egy hibát", "A narancs a kék ellentéte, és ragyogóvá teszi az íriszeket", "Ezek voltak Van Gogh kedvenc virágai"], "explanation": "Az egymás mellé tett ellentétes színek felerősítik egymást."},
+  {"question": "Mi történt az 1987-es rekordárú eladás után?", "options": ["A vevő nem tudta kifizetni a teljes árat", "A festményt ellopták", "Kiderült, hogy másolat"], "explanation": "Alan Bond nem tudott fizetni, a képet pedig 1990-ben a Getty Múzeum szerezte meg."}
+ ],
+ "facts": [
+  {"text": "Van Gogh sok gondos vázlatrajzot készített, mielőtt megfestette az Íriszeket.", "explanation": "Tanulmánynak szánta, és előrajzot sem készített hozzá."},
+  {"text": "1987-ben az Íriszek lett az addig eladott legdrágább festmény.", "explanation": "53,9 millió dollárért kelt el."},
+  {"text": "Az íriszek ma valószínűleg lilábbak, mint amikor megfestették őket.", "explanation": "Épp fordítva: egy vörös pigment elhalványult, ezért ma kékebbnek látszanak."}
+ ]
+}
