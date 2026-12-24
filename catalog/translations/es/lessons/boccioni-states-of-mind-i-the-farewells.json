@@ -1,0 +1,48 @@
+{
+ "teaser": "Una estación de tren pintada como un sentimiento, con un número frío en pleno centro.",
+ "lesson": [
+  {"type": "text", "text": "Todo en este cuadro parece derretirse. El humo se enrosca, los cuerpos se diluyen en olas verdes, el hierro se disuelve en vapor. Y cerca del centro hay algo que se niega a derretirse: el número 6943, en nítidas cifras de un amarillo anaranjado, tan plano y exacto como el rótulo de un cajón de embalaje."},
+  {"type": "text", "text": "Ese choque es el tema. Umberto Boccioni pinta una estación de ferrocarril en el momento en que sale un tren, y quiere dos cosas en un mismo lienzo: la máquina, dura y numerada, y la emoción de las personas a las que está a punto de separar, una emoción que no tiene contornos."},
+  {"type": "find", "text": "El número es de una locomotora. Su chimenea y su caldera redonda están medio escondidas en el vapor, más arriba. ¿Las encuentras?", "spots": [
+   {"title": "La locomotora", "text": "Unos aros oscuros apilados: son la chimenea y la caldera redonda, vistas de frente. A ambos lados se hinchan nubes de vapor pálido con bordes anaranjados."}
+  ]},
+  {"type": "text", "text": "Cuando ya tienes la locomotora, lo demás encaja. Las cifras son su número de matrícula, pintado sobre el metal. Boccioni la muestra de frente, de lado y en pedazos, todo a la vez, como si varias miradas se hubieran superpuesto."},
+  {"type": "fact", "text": "En 1911, meter en un cuadro letras y números pintados o estarcidos era un recurso recién estrenado. Georges Braque y Pablo Picasso acababan de empezar a incluirlos en sus cuadros cubistas en París. Boccioni adoptó la idea en cuestión de meses."},
+  {"type": "text", "text": "Esos cuadros los había visto en persona. En el otoño de 1911 viajó a París, donde su amigo Gino Severini lo llevó por los talleres. De vuelta en Milán, rehízo sus cuadros de la estación con los planos afilados y astillados que acababa de descubrir."},
+  {"type": "text", "text": "Pero el cubismo era frío y analítico, una forma de estudiar una guitarra o una botella. Boccioni quería que transmitiera sentimientos. Por eso, alrededor de la locomotora lanza largas corrientes hinchadas de verde oscuro, y dentro de ellas esconde personas."},
+  {"type": "tour", "title": "Dentro de las olas", "text": "Las franjas verdes de los lados no son humo. Síguelas despacio.", "spots": [
+   {"title": "Un abrazo", "text": "Dos figuras se aprietan una contra otra, rodeándose con los brazos. Sus cuerpos están tallados en facetas, como piedra, y teñidos del verde de la corriente que los arrastra."},
+   {"title": "Otra vez la pareja", "text": "A la derecha, otras dos figuras aferradas la una a la otra. Muchos ven aquí la misma despedida, repetida por el lienzo como la repite la memoria."},
+   {"title": "La corriente", "text": "Más abajo, los abrazos se amontonan y ruedan por un cauce inclinado. Ya no se puede contar a la gente. La separación se ha vuelto un solo movimiento que fluye."}
+  ]},
+  {"type": "key", "text": "Boccioni llamó a estos cuadros Estados de ánimo: quería pintar cómo se siente un lugar desde dentro, con las cosas deformadas por la emoción."},
+  {"type": "text", "text": "Las despedidas es el primero de tres. El segundo, Los que se van, muestra a los pasajeros arrastrados en ráfagas oblicuas. El tercero, Los que se quedan, muestra a quienes vuelven a casa a pie bajo pesadas líneas verticales, como una lluvia. Cada estado de ánimo tiene su línea, y aquí es la ola."},
+  {"type": "lines", "text": "Las curvas organizan toda la superficie, y una cosa se les resiste.", "lines": [
+   {"label": "La marejada", "text": "Una ancha ola se comba en la mitad inferior y se lleva consigo las figuras abrazadas. Boccioni quería que estas líneas oscilantes transmitieran la confusión de un adiós."},
+   {"label": "La cinta naranja", "text": "Una franja roja y amarilla serpentea desde la locomotora hacia arriba y a la derecha, como el fuego reflejado en el vapor. Es el trazo más cálido de un cuadro oscuro."},
+   {"label": "La línea recta", "text": "El 6943 se mantiene perfectamente horizontal. Frente a tantas curvas, el número se lee como un hecho que no admite discusión: el tren va a salir."}
+  ]},
+  {"type": "fact", "text": "Los tres Estados de ánimo se expusieron juntos en París en febrero de 1912, en la primera gran exposición futurista fuera de Italia. Nelson Rockefeller, exvicepresidente de Estados Unidos, donó el conjunto al Museo de Arte Moderno en 1979."},
+  {"type": "text", "text": "Entre la niebla hay repartidas también pequeñas señales de la estación. Son tan corrientes que es fácil pasarlas por alto: una torre metálica, unas luces de señalización. Cada una pertenece al mismo sistema frío que el número."},
+  {"type": "explore", "spots": [
+   {"title": "La torre metálica", "text": "Arriba a la izquierda se alza un mástil de celosía con travesaños, dibujado con finas líneas negras. La electricidad y el ferrocarril llegan juntos."},
+   {"title": "Disco rojo", "text": "Una luz roja y redonda brilla justo bajo el número, como un semáforo ferroviario o un farol de cola entre el vapor."},
+   {"title": "Farol amarillo", "text": "Abajo a la izquierda luce un disco amarillo con un cerco negro, uno de los puntos más vivos entre tanto verde oscuro."},
+   {"title": "6943", "text": "Cifras planas, sin sombra ni perspectiva. Se quedan en la superficie del lienzo mientras todo a su alrededor se hunde en la profundidad."},
+   {"title": "Cuña oscura", "text": "Una masa negra de bordes afilados bajo la caldera: es el pesado frente de la locomotora."}
+  ]},
+  {"type": "text", "text": "El lienzo no es grande: unos 70 por 96 cm. Boccioni metió en él una idea que más tarde el cine y el cómic darían por sentada: una sola imagen puede contener varios momentos. Y un número en una máquina puede romperte el corazón."}
+ ],
+ "quiz": [
+  {"question": "¿Qué es el número 6943?", "options": ["El precio del cuadro", "El número de matrícula de la locomotora", "Un número de andén inventado por los críticos"], "explanation": "Las cifras son el número de la locomotora, pintado sobre su metal."},
+  {"question": "¿Qué se esconde en las olas verdes de ambos lados?", "options": ["Parejas abrazadas", "Caballos", "Árboles"], "explanation": "Las corrientes verdes arrastran a gente que se abraza al despedirse."},
+  {"question": "¿Qué se trajo Boccioni de su viaje a París en 1911?", "options": ["El gusto por los paisajes", "Un nuevo tipo de pintura", "Los planos astillados y las letras del cubismo"], "explanation": "Rehízo sus cuadros de la estación tras ver allí obras cubistas."},
+  {"question": "Las despedidas es el primero de los Estados de ánimo. ¿Cuántos cuadros forman la serie?", "options": ["Dos", "Tres", "Cinco"], "explanation": "Le siguen Los que se van y Los que se quedan."},
+  {"question": "¿Qué tipo de línea domina Las despedidas?", "options": ["Olas que se mecen", "Verticales estrictas", "Una cuadrícula de ajedrez"], "explanation": "Boccioni dio al adiós su propia línea: la ola."}
+ ],
+ "facts": [
+  {"text": "Los tres cuadros de Estados de ánimo están repartidos entre tres museos distintos.", "explanation": "El conjunto completo se donó al Museo de Arte Moderno en 1979."},
+  {"text": "Boccioni tomó de los cubistas la idea de los números pintados.", "explanation": "Braque y Picasso acababan de empezar a poner números y letras en sus cuadros."},
+  {"text": "Las despedidas es un lienzo enorme, de más de 3 m de ancho.", "explanation": "Solo mide unos 70 por 96 cm."}
+ ]
+}

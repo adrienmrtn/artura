@@ -1,0 +1,35 @@
+{
+ "teaser": "El pájaro del título ocupa menos de una milésima parte del lienzo.",
+ "lesson": [
+  {"type": "text", "text": "Menos de una milésima parte: esa es la porción de este lienzo que le toca a la alondra, el ave que da nombre al cuadro. Todo lo demás es para un campo, un cielo y una muchacha descalza que se ha detenido."},
+  {"type": "find", "text": "La alondra está en el cuadro, cantando. ¿La ves?", "spots": [
+   {"title": "La alondra", "text": "Una motita oscura con dos alas, en lo alto del cielo pálido. Las alondras cantan mientras suben, a menudo tan alto que las oyes mucho antes de verlas. Breton te hace buscarla como la busca la muchacha."}
+  ]},
+  {"type": "text", "text": "Así que el verdadero tema es escuchar. Jules Breton tenía un problema que ningún pintor puede resolver de frente: un sonido. Su solución fue pintar a alguien que lo oye, y hacer tan clara su reacción que el canto lo pones tú."},
+  {"type": "tour", "title": "Cómo pintar un sonido", "text": "Tres detalles en los que Breton muestra el efecto del canto en vez del canto.", "spots": [
+   {"title": "Su cara", "text": "La barbilla alzada, los labios entreabiertos, los ojos vueltos hacia arriba y a un lado. Parece contener la respiración para oír."},
+   {"title": "La hoz", "text": "La hoja curva cuelga olvidada en su mano derecha. Te dice adónde iba: a segar a mano, con la espalda doblada todo el día."},
+   {"title": "Los pies descalzos", "text": "Plantados en el camino de tierra, uno delante del otro, en mitad de un paso. Las alondras cantan al rayar el alba: la muchacha va al trabajo, no vuelve de él."}
+  ]},
+  {"type": "text", "text": "Eso cambia cómo lees el disco rojo del horizonte: es un amanecer. La luz llega desde detrás de la muchacha, y por eso la cara y la blusa quedan en sombra mientras el cielo arde en naranja. Los pintores lo llaman «contre-jour», que en francés es «contra la luz del día»: nuestro contraluz."},
+  {"type": "fact", "text": "Breton no solo pintaba: también escribía poesía. Publicó varios libros de versos y, ya mayor, unas memorias sobre su infancia en el campo que nunca dejó de pintar."},
+  {"type": "text", "text": "Creció en Courrières, un pueblo agrícola del norte de Francia, y pintó a su gente durante décadas. Compáralo con quienes pintaron la vida rural con más crudeza: a los trabajadores de Breton la faena no los destroza. Esta muchacha es fuerte, va erguida, casi como una estatua. A sus admiradores eso les parecía noble; los críticos lo veían demasiado bonito para ser verdad."},
+  {"type": "fact", "text": "En 1880, un Vincent van Gogh joven y desconocido caminó durante días por el norte de Francia para ver dónde vivía y trabajaba Breton, a quien admiraba. Llegó al pueblo, vio el muro de ladrillo del flamante estudio del pintor, perdió el valor y se volvió."},
+  {"type": "key", "text": "Breton pertenece al realismo por su tema, la gente corriente del campo, pero la pinta con la dignidad que el arte antiguo reservaba a santos y diosas."},
+  {"type": "text", "text": "El cuadro pronto pasó de Francia a manos de un coleccionista de Chicago, y Estados Unidos lo adoptó. En 1915, la novelista Willa Cather tomó su título para un libro sobre una chica de pueblo que llega a ser cantante de ópera. En 1934, un concurso de un periódico lo declaró el cuadro más querido del país, y la primera dama Eleanor Roosevelt lo presentó en la Exposición Universal de Chicago."},
+  {"type": "fact", "text": "Para entonces, el gusto de los museos había cambiado. Había llegado el arte moderno, y a muchos expertos una campesina al amanecer les parecía sentimental y anticuada. Aun así, el público votó por ella."},
+  {"type": "text", "text": "El actor Bill Murray ha contado que, de joven, en Chicago, entró sin rumbo en el museo tras una noche desastrosa sobre el escenario, con la sensación de que no le quedaba nada. Se paró ante esta muchacha y pensó: ella tampoco tiene grandes perspectivas, pero sale el sol y tiene otra oportunidad. Salió de allí y siguió adelante."}
+ ],
+ "quiz": [
+  {"question": "¿Cómo pinta Breton el canto de la alondra?", "options": ["Con notas musicales en el cielo", "Mostrando a alguien que se detiene a escuchar", "Pintando el pájaro muy grande"], "explanation": "Pinta la reacción de quien escucha y deja que imagines el canto."},
+  {"question": "¿Qué momento del día es?", "options": ["El amanecer", "El mediodía", "El atardecer, después del trabajo"], "explanation": "Las alondras cantan al rayar el alba, y ella va camino del trabajo."},
+  {"question": "¿Qué lleva la muchacha en la mano?", "options": ["Una cesta de trigo", "Un cántaro de agua", "Una hoz"], "explanation": "Una hoja curva que sirve para segar a mano."},
+  {"question": "¿Qué pintor famoso caminó durante días hasta el pueblo de Breton y luego se volvió?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "En 1880, Van Gogh llegó al muro del estudio de Breton y perdió el valor."},
+  {"question": "¿Qué le pasó al cuadro en 1934?", "options": ["Fue elegido el cuadro más querido de Estados Unidos", "Lo robaron del museo", "Se vendió a un coleccionista francés"], "explanation": "Ganó el concurso de un periódico, y Eleanor Roosevelt lo presentó al público."}
+ ],
+ "facts": [
+  {"text": "El sol ilumina de frente la cara de la muchacha.", "explanation": "El sol está detrás de ella, así que su cara queda en sombra ante un cielo encendido."},
+  {"text": "Jules Breton fue además un poeta con obra publicada.", "explanation": "Publicó varios libros de versos además de pintar."},
+  {"text": "La novela de Willa Cather El canto de la alondra dio título al cuadro.", "explanation": "Fue al revés: Cather tomó el título de su libro de 1915 del cuadro de Breton de 1884."}
+ ]
+}
