@@ -1,0 +1,37 @@
+{
+  "teaser": "Il gatto più famoso del mondo faceva pubblicità a un cabaret a cui restava un solo anno di vita.",
+  "lesson": [
+    {"type": "text", "text": "Sedici: tanti sono gli anni di vita del cabaret Chat Noir, dal 1881 al 1897. Il manifesto è del 1896, dunque il gatto annunciava il futuro di un locale a cui restava circa un anno di vita. Oggi il cabaret non c'è più da un pezzo, e il gatto sta sulle calamite da frigo in ogni negozio di souvenir di Parigi."},
+    {"type": "text", "text": "Le Chat Noir, «Il Gatto Nero», era un locale chiassoso e affollato di Montmartre, il quartiere parigino sulla collina, dove gli affitti erano bassi e si riversavano pittori, poeti e musicisti. Ci si andava per bere, per sentire canzoni che sfottevano il governo e per farsi vedere tra gli artisti. Spesso lo si definisce il primo cabaret moderno."},
+    {"type": "fact", "text": "Si dice che il padrone, Rodolphe Salis, accogliesse i clienti a insulti e vestisse i camerieri con la divisa verde ricamata dell'Académie française, una delle istituzioni più solenni del paese. E la gente pagava di più per avere quel privilegio."},
+    {"type": "text", "text": "Nel 1896 Salis portò il suo spettacolo in giro e gli serviva un manifesto: «Tournée» vuol dire proprio questo. Ma comincia dalla parolina in alto a destra, «Prochainement», cioè prossimamente. Il foglio portava quella promessa perché ogni città potesse aggiungere le proprie date."},
+    {"type": "text", "text": "L'autore è Théophile Steinlen, illustratore nato in Svizzera e trasferitosi a Montmartre nel 1881, proprio l'anno in cui apriva il cabaret, di cui diventò un frequentatore abituale. Al gatto di Salis riservò il trattamento che i pittori di solito riservano ai santi. E dentro l'aureola scrisse qualcosa."},
+    {"type": "find", "text": "In questo manifesto ci sono parole che quasi nessuno legge mai. Dove sono?", "spots": [
+      {"title": "L'aureola", "text": "Attorno al disco rosso corre la scritta «Montjoye Montmartre», che rifà il verso al grido di guerra dei re francesi del Medioevo, «Montjoie Saint-Denis!». Il gatto è incoronato patrono del quartiere."}
+    ]},
+    {"type": "text", "text": "Un gattaccio di strada fatto santo, con un grido di battaglia da re: in una sola immagine c'è tutto lo spirito del Chat Noir. Niente era sacro, e tutto si faceva restando serissimi. Ora guarda con quanto poco Steinlen ci è riuscito, perché questa economia è la vera lezione del manifesto."},
+    {"type": "tour", "title": "Quasi niente", "text": "Nero, rosso e il colore della carta: la ricetta è quasi tutta qui.", "spots": [
+      {"title": "Lo sguardo", "text": "Due occhi chiari con le pupille a fessura, puntati dritti su di te, in una maschera nera e piatta con pochi tratti sottili. I baffi schizzano oltre l'aureola come antenne."},
+      {"title": "Una sagoma cucita", "text": "Il corpo è un'unica forma nera. Solo un filo chiaro, frastagliato dove il pelo si rizza, separa petto, coscia e coda. Per rendere il pelo scarmigliato, Steinlen disegna a zig zag."},
+      {"title": "Le zampe", "text": "Le zampe davanti poggiano sul bordo del blocco rosso come su un muretto. Il riquadro con le scritte diventa un posto dove il gatto può sedersi."},
+      {"title": "Coda e lettera", "text": "La coda scende nel riquadro rosso e si arriccia sul nome «Rodolphe», coprendo parte della d. Animale e alfabeto escono dalla stessa mano e si aggrovigliano."}
+    ]},
+    {"type": "text", "text": "Anche le lettere meritano una seconda occhiata. Qui non c'è nulla di tipografico: Steinlen ha tracciato ogni carattere a mano, un po' tremolante, passando dal nero al rosso nel mezzo di una parola. Un manifesto doveva farsi leggere dall'altro lato della strada, da chi camminava. Grandi forme piatte e pochi colori squillanti ci riuscivano meglio di qualsiasi quadro minuzioso."},
+    {"type": "fact", "text": "Per i gatti Steinlen aveva una vera fissazione: si aggirano in centinaia di suoi disegni. E pare che la sua casa di Montmartre fosse nota come «Cat's Cottage», per i randagi che andavano e venivano."},
+    {"type": "text", "text": "La versione più grande del manifesto è alta circa 136 centimetri, quasi quanto un bambino. Appeso a un muro, il gatto ti guardava dall'alto. Steinlen disegnava anche per giornali da pochi soldi e passò la vita a ritrarre i poveri di Parigi: lavandaie, minatori, scioperanti. Questo gatto di strada altero, un po' minaccioso, appartiene a quel mondo, non a un cuscino."},
+    {"type": "fact", "text": "Tra i musicisti che si guadagnavano da vivere al Chat Noir c'era un giovane pianista di nome Erik Satie, poi diventato uno dei compositori più originali di Francia."},
+    {"type": "key", "text": "Salis morì nel 1897 e il suo cabaret chiuse con lui. La pubblicità è sopravvissuta a ciò che pubblicizzava, perché una sagoma forte si ricorda più facilmente di qualsiasi serata."}
+  ],
+  "quiz": [
+    {"question": "Che cosa significa «Prochainement», in alto sul manifesto?", "options": ["Tutto esaurito", "Prossimamente", "Ingresso libero"], "explanation": "Il manifesto annunciava l'arrivo imminente della tournée in città."},
+    {"question": "Che cos'era Le Chat Noir?", "options": ["Un cabaret di Montmartre", "Una marca di inchiostro", "Un giornale parigino per chi aveva gatti"], "explanation": "Era un cabaret di Montmartre, aperto dal 1881 al 1897."},
+    {"question": "Che cosa c'è scritto dentro l'aureola del gatto?", "options": ["Il nome dell'artista", "Il prezzo del biglietto", "«Montjoye Montmartre»"], "explanation": "La frase trasforma un grido di guerra dei re in un saluto a Montmartre."},
+    {"question": "Come ha realizzato le scritte Steinlen?", "options": ["Con caratteri di metallo", "Tracciando ogni lettera a mano", "Con mascherine comprate dallo stampatore"], "explanation": "Sono tutte disegnate a mano e cambiano colore nel mezzo di una parola."},
+    {"question": "Chi era Rodolphe Salis?", "options": ["Il padrone del cabaret", "Lo stampatore", "Il vero nome del gatto"], "explanation": "Salis dirigeva il Chat Noir e ne portò lo spettacolo in tournée."}
+  ],
+  "facts": [
+    {"text": "Il pelo del gatto è dipinto un ciuffo dopo l'altro.", "explanation": "Il corpo è una sola forma nera e piatta, con un sottile contorno chiaro."},
+    {"text": "Il cabaret Chat Noir chiuse circa un anno dopo la creazione di questo manifesto.", "explanation": "Il manifesto è del 1896, e il cabaret chiuse nel 1897, alla morte di Salis."},
+    {"text": "Steinlen era nato in Svizzera.", "explanation": "Nato in Svizzera, si trasferì a Montmartre nel 1881."}
+  ]
+}
