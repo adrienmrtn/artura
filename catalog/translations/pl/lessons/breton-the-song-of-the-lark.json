@@ -1,0 +1,35 @@
+{
+ "teaser": "Ptak z tytułu zajmuje mniej niż jedną tysięczną płótna.",
+ "lesson": [
+  {"type": "text", "text": "Niecała jedna tysięczna: tyle mniej więcej płótna przypada skowronkowi, od którego obraz wziął tytuł. Cała reszta to pole, niebo i bosa dziewczyna, która przystanęła w drodze."},
+  {"type": "find", "text": "Skowronek jest na obrazie i śpiewa. Potrafisz go wypatrzyć?", "spots": [
+   {"title": "Skowronek", "text": "Ciemna kruszyna z dwoma skrzydłami, wysoko na bladym niebie. Skowronki śpiewają, wzbijając się w górę, często tak wysoko, że słychać je na długo, nim się je zobaczy. U Bretona trzeba go wypatrywać tak samo, jak robi to dziewczyna."}
+  ]},
+  {"type": "text", "text": "Prawdziwym tematem jest więc słuchanie. Jules Breton miał kłopot, którego żaden malarz nie rozwiąże wprost: dźwięk. Znalazł takie wyjście: namalować kogoś, kto go słyszy, i pokazać tę reakcję tak wyraźnie, żeby pieśń dało się usłyszeć w wyobraźni."},
+  {"type": "tour", "title": "Jak namalować dźwięk", "text": "W tych trzech miejscach Breton zamiast samej pieśni pokazuje jej działanie.", "spots": [
+   {"title": "Twarz", "text": "Uniesiony podbródek, rozchylone usta, oczy zwrócone w górę i w bok. Wygląda, jakby wstrzymywała oddech, żeby lepiej słyszeć."},
+   {"title": "Sierp", "text": "Zakrzywione ostrze zwisa zapomniane w jej prawej dłoni. Zdradza, dokąd szła: ścinać ręcznie zboże, przez cały dzień w pochyleniu."},
+   {"title": "Bose stopy", "text": "Stoją na polnej ścieżce, jedna przed drugą, zatrzymane w pół kroku. Skowronki śpiewają o brzasku, więc to droga do pracy, a nie powrót do domu."}
+  ]},
+  {"type": "text", "text": "To zmienia sposób, w jaki odczytujemy czerwoną tarczę na horyzoncie: słońce wschodzi. Światło pada zza pleców dziewczyny, dlatego twarz i bluzka zostają w cieniu, a niebo płonie pomarańczem. Malarze nazywają ten efekt contre-jour, po francusku „pod światło”."},
+  {"type": "fact", "text": "Breton nie tylko malował, pisał też wiersze. Wydał kilka tomów poezji, a w późniejszych latach wspomnienia o dorastaniu na wsi, której nigdy nie przestał malować."},
+  {"type": "text", "text": "Wychował się w Courrières, rolniczej wsi na północy Francji, i przez dziesiątki lat malował jej mieszkańców. Na tle surowszych malarzy wiejskiego życia widać jednak różnicę: ludzi z jego obrazów praca nie łamie. Ta dziewczyna jest silna, wyprostowana, niemal posągowa. Wielbiciele uznawali to za szlachetne, a krytycy za zbyt ładne, by mogło być prawdziwe."},
+  {"type": "fact", "text": "W 1880 roku młody, nieznany nikomu Vincent van Gogh przez wiele dni szedł przez północną Francję, by zobaczyć miejsce, gdzie żył i tworzył podziwiany przez niego Breton. Dotarł do wsi, ujrzał ceglany mur eleganckiej nowej pracowni malarza, stracił śmiałość i zawrócił."},
+  {"type": "key", "text": "Breton należy do realizmu ze względu na temat, czyli zwykłych robotników rolnych. Maluje ich jednak z godnością, którą dawna sztuka rezerwowała dla świętych i bogiń."},
+  {"type": "text", "text": "Obraz szybko opuścił Francję, trafił do kolekcjonera z Chicago, a Ameryka go przygarnęła. W 1915 roku powieściopisarka Willa Cather dała jego tytuł książce o dziewczynie z małego miasta, która zostaje śpiewaczką operową. W 1934 roku w gazetowym konkursie uznano go za najukochańszy obraz w kraju, a pierwsza dama Eleanor Roosevelt zaprezentowała go na Wystawie Światowej w Chicago."},
+  {"type": "fact", "text": "Gust muzeów poszedł już wtedy w inną stronę. Nadeszła sztuka nowoczesna i wielu znawcom wiejska dziewczyna o świcie wydawała się sentymentalna i przestarzała. Publiczność i tak zagłosowała właśnie na nią."},
+  {"type": "text", "text": "Aktor Bill Murray opowiadał, jak za młodu w Chicago, po fatalnym wieczorze na scenie, zawędrował do muzeum z poczuciem, że nic mu już nie zostało. Stanął przed tą dziewczyną i pomyślał: ona też nie ma wielkich perspektyw, a jednak słońce wschodzi i daje jej kolejną szansę. Wyszedł z muzeum i się nie poddał."}
+ ],
+ "quiz": [
+  {"question": "Jak Breton maluje śpiew skowronka?", "options": ["Rysując nuty na niebie", "Pokazując kogoś, kto przystaje, by słuchać", "Malując bardzo dużego ptaka"], "explanation": "Maluje reakcję dziewczyny, a pieśń zostawia wyobraźni."},
+  {"question": "Jaka to pora dnia?", "options": ["Wschód słońca", "Południe", "Zachód słońca, po pracy"], "explanation": "Skowronki śpiewają o brzasku, a dziewczyna idzie do pracy."},
+  {"question": "Co dziewczyna trzyma w dłoni?", "options": ["Kosz pszenicy", "Dzban z wodą", "Sierp"], "explanation": "To zakrzywione ostrze do ręcznego ścinania zboża."},
+  {"question": "Który słynny malarz przez wiele dni szedł do wsi Bretona, po czym zawrócił?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "W 1880 roku van Gogh dotarł pod mur pracowni Bretona i stracił śmiałość."},
+  {"question": "Co spotkało obraz w 1934 roku?", "options": ["Uznano go w głosowaniu za najukochańszy obraz Ameryki", "Skradziono go z muzeum", "Sprzedano go francuskiemu kolekcjonerowi"], "explanation": "Wygrał konkurs gazety, a publiczności zaprezentowała go Eleanor Roosevelt."}
+ ],
+ "facts": [
+  {"text": "Słońce oświetla twarz dziewczyny od przodu.", "explanation": "Słońce jest za nią, więc twarz pozostaje w cieniu na tle rozjarzonego nieba."},
+  {"text": "Jules Breton był także poetą, który wydawał swoje wiersze.", "explanation": "Poza malowaniem wydał też kilka tomów własnej poezji."},
+  {"text": "Obraz wziął tytuł od powieści Willi Cather.", "explanation": "Było odwrotnie: w 1915 roku Cather wzięła tytuł z obrazu Bretona z 1884 roku."}
+ ]
+}
