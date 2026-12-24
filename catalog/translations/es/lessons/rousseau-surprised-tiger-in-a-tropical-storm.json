@@ -1,0 +1,41 @@
+{
+ "teaser": "Un solo relámpago, un tigre que se agazapa. Pero ¿quién es exactamente el sorprendido?",
+ "lesson": [
+  {"type": "text", "text": "¡Crac! Un trueno. Durante una fracción de segundo la selva entera se vuelve blanca, y en ese fogonazo pillas a un tigre entre la hierba alta: lomo arqueado, ojos desorbitados, dientes al aire. Después volverá la oscuridad. Henri Rousseau pinta esa fracción de segundo y nada más."},
+  {"type": "text", "text": "La tormenta está en su punto más fuerte: el viento arrastra las ramas hacia un lado y la lluvia cae a cántaros. Antes de examinar al animal, mira el cielo. La causa del fogonazo sigue ahí arriba, aunque Rousseau la trazó tan fina que mucha gente pasa de largo."},
+  {"type": "find", "text": "¿Dónde está el rayo?", "spots": [
+   {"title": "El rayo", "text": "Una línea blanca, fina como un cabello, baja en zigzag tras las hojas oscuras, arriba a la derecha. Un segundo ramal corre más abajo, hacia el centro. El rayo fija el instante: todo está ocurriendo ahora."}
+  ]},
+  {"type": "text", "text": "Ahora el título se entiende mejor. Rousseau expuso el cuadro en París en 1891 como «Surpris !», con su signo de exclamación. Pero ¿a quién se refiere? ¿Al tigre, sobresaltado por el trueno? ¿O a algo que está más allá del borde derecho y a lo que el tigre va a sorprender? En francés, «surpris» puede ser «sorprendido» o «sorprendidos»: caben las dos lecturas."},
+  {"type": "fact", "text": "Años después, Rousseau zanjó la cuestión a su manera: dijo que el tigre estaba a punto de abalanzarse sobre un grupo de exploradores. No los busques en el lienzo. Dejó a las víctimas fuera del marco."},
+  {"type": "text", "text": "Para que sintieras el temporal, Rousseau probó algo poco habitual en él. Con la selva ya terminada, la cubrió de largas rayas inclinadas de pintura gris, fina y transparente, lo que los pintores llaman una veladura. Así, toda la escena se ve a través de la lluvia."},
+  {"type": "lines", "text": "En este cuadro se cruzan varias fuerzas.", "lines": [
+   {"label": "La lluvia", "text": "Las rayas pálidas caen en diagonal. En cuanto las descubres, las ves correr por todas partes, sobre las hojas, los troncos y el cielo."},
+   {"label": "El viento", "text": "Las grandes ramas salen de los troncos y se vencen hacia el borde derecho. El viento y la lluvia se entrecruzan."},
+   {"label": "El tigre", "text": "El lomo se encorva y luego el cuerpo baja hacia la cabeza. Avanza con el viento, hacia la derecha, hacia lo que espera fuera del lienzo."}
+  ]},
+  {"type": "text", "text": "Esta fue la primera selva de Rousseau. Tenía 47 años y seguía trabajando como aduanero, así que pintaba en sus ratos libres. Dejaba que la gente creyera que había visto bosques así en México, cuando era soldado. No era cierto. Nunca salió de Francia: sus trópicos venían de los invernaderos del jardín botánico de París."},
+  {"type": "text", "text": "Una vez que lo sabes, ese origen salta a la vista: hojas de jardín y plantas de maceta agrandadas hasta el tamaño de árboles. Y el tigre tiene la rigidez de un animal copiado de una estampa o de un ejemplar disecado, no de un felino vivo."},
+  {"type": "tour", "title": "El animal de cerca", "text": "Tres detalles que a los críticos de 1891 les parecieron ridículos y que a pintores posteriores les entusiasmaron.", "spots": [
+   {"title": "La cara", "text": "Un ojo redondo, las orejas aplastadas, los bigotes dibujados uno a uno, una boca roja llena de dientes. Mitad rugido y mitad susto: por eso el título funciona en los dos sentidos."},
+   {"title": "La cola", "text": "Con sus franjas oscuras y claras, asoma entre la hierba muy a la izquierda, como una serpiente rayada. Te dice lo largo que debe de ser ese cuerpo medio escondido."},
+   {"title": "El árbol rojo", "text": "Un estallido de hojas escarlata en un mundo de verdes y ocres. Está justo hacia donde va el tigre: una bengala de aviso en plena tormenta."}
+  ]},
+  {"type": "text", "text": "La mayoría de las reseñas se burlaron del cuadro por infantil. Un joven pintor suizo, Félix Vallotton, escribió justo lo contrario: no había que perderse ese tigre que sorprende a su presa, pues era «el alfa y omega de la pintura». Para Rousseau, un elogio serio en la prensa era algo muy raro."},
+  {"type": "fact", "text": "Aquel aplauso no dio paso a una serie de selvas, al menos no enseguida. Rousseau tardó unos trece años en pintar su siguiente bosque tropical. Casi todas sus selvas famosas son de los últimos seis años de su vida."},
+  {"type": "text", "text": "El lienzo, de unos 130 por 162 cm, pasó décadas en manos privadas, hasta que la National Gallery de Londres lo compró en 1972."},
+  {"type": "key", "text": "Rousseau inventó su selva con plantas de invernadero e imaginación, y la congeló en el instante exacto de un relámpago. Quién se lleva el susto lo decides tú."}
+ ],
+ "quiz": [
+  {"question": "¿Qué momento capta el cuadro?", "options": ["Un tigre que duerme tras la tormenta", "El instante de un relámpago", "El amanecer sobre la selva"], "explanation": "El fino rayo blanco del cielo indica que un relámpago ilumina la escena en ese preciso segundo."},
+  {"question": "Según Rousseau, ¿sobre qué va a lanzarse el tigre?", "options": ["Sobre un grupo de exploradores fuera del marco", "Sobre una serpiente escondida en la hierba", "Sobre un pájaro rojo"], "explanation": "Contó más tarde que iba a atacar a unos exploradores, que no aparecen."},
+  {"question": "¿Cómo pintó Rousseau la lluvia?", "options": ["Con gruesos puntos blancos", "Arañando el lienzo con un cuchillo", "Con rayas inclinadas de gris fino y transparente"], "explanation": "Cubrió toda la escena con una veladura de rayas grises transparentes."},
+  {"question": "¿Dónde estudió Rousseau las plantas tropicales?", "options": ["En México, cuando era soldado", "En los invernaderos del jardín botánico de París", "En la India"], "explanation": "Nunca salió de Francia: trabajó con plantas de invernadero en París."},
+  {"question": "¿Quién escribió que el cuadro era «el alfa y omega de la pintura»?", "options": ["Pablo Picasso", "El director de la National Gallery", "Félix Vallotton"], "explanation": "El joven pintor suizo lo escribió en una reseña de 1891."}
+ ],
+ "facts": [
+  {"text": "Este fue el primer cuadro de una selva que pintó Rousseau.", "explanation": "Lo pintó en 1891 y tardó unos trece años en volver a pintar una selva."},
+  {"text": "Rousseau se basó en sus recuerdos del servicio militar en México.", "explanation": "Dejó que la gente lo creyera, pero nunca salió de Francia."},
+  {"text": "Los exploradores que el tigre acecha se ven en el borde derecho.", "explanation": "No están en el lienzo: Rousseau los dejó fuera del marco."}
+ ]
+}
