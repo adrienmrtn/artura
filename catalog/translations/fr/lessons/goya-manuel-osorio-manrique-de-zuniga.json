@@ -1,0 +1,42 @@
+{
+ "teaser": "Un garçon en rouge, une pie au bout d'une ficelle, et trois chats qui n'ont pas cligné des yeux depuis 1788.",
+ "lesson": [
+  {"type": "text", "text": "Quatre : c'est à peu près l'âge du petit garçon en costume rouge. Huit : c'est l'âge auquel il est mort. Devant ce portrait, une bonne part de l'émotion vient de là : on regarde le premier chiffre en connaissant le second."},
+  {"type": "text", "text": "Son nom court au bas de la toile, en majuscules : Manuel Osorio Manrique de Zúñiga, né en avril 1784. Son père, le comte d'Altamira, est l'un des nobles les plus riches d'Espagne et l'un des directeurs de la banque nationale. Vers 1787, le comte commence à faire peindre sa famille par Goya, un portrait après l'autre."},
+  {"type": "text", "text": "Goya a alors un peu plus de quarante ans. Il monte vite à la cour et sait très bien s'y prendre avec les enfants. Il peint Manuel en habit rouge vif, ceinture de satin et col de dentelle, seul dans une pièce vide et verdâtre. L'enfant tient une ficelle. À l'autre bout : son animal de compagnie, une pie."},
+  {"type": "text", "text": "Les portraits d'enfants de l'époque montrent souvent un oiseau apprivoisé. C'était un jouet familier et, pour les chrétiens, l'oiseau pouvait aussi figurer l'âme. Mais Goya a donné à celui-ci un public, dont une partie échappe facilement au regard."},
+  {"type": "find", "text": "Près de la pie, deux chats se voient sans peine. Un troisième se cache. Où ?", "spots": [
+    {"title": "Le chat noir", "text": "Derrière les autres, seuls deux yeux ambrés et deux pointes d'oreilles sortent de l'obscurité. Goya l'a peint noir sur presque noir : on ne le découvre qu'après coup, comme ce qu'on remarque trop tard."}
+  ]},
+  {"type": "text", "text": "Une fois les trois repérés, le tableau change d'humeur. Ces chats ne jouent pas. Ils attendent avec la patience des chasseurs. Et entre eux et leur repas, il n'y a qu'un enfant qui regarde tout à fait ailleurs."},
+  {"type": "lines", "text": "Vois qui regarde où.", "lines": [
+    {"label": "Le chat tricolore", "text": "Les yeux grands ouverts, braqués sur la pie, et le corps tapi."},
+    {"label": "Le chat tigré", "text": "Le chat gris, derrière l'oiseau, a l'œil rond et fixe. Avec le noir au-dessus, trois paires d'yeux cernent la pie."},
+    {"label": "La ficelle", "text": "Un fil ténu descend de la main de Manuel à la patte de la pie. Lui seul retient l'oiseau près de l'enfant, et lui seul l'empêche de s'envoler hors de portée des chats."},
+    {"label": "Les yeux du garçon", "text": "Bien droits, grands ouverts, ils regardent hors du tableau, vers nous. Il ne voit rien de ce qui se trame à ses pieds."}
+  ]},
+  {"type": "key", "text": "Beaucoup voient dans cette scène une image de l'enfance elle-même : l'innocence, calme et sans méfiance, à un pas du danger. Goya ne s'en est jamais expliqué, et la question reste ouverte."},
+  {"type": "fact", "text": "C'est à l'oiseau que Goya a confié sa signature : la pie tient dans son bec une petite carte. On y lit le nom du peintre, avec un minuscule dessin de ses outils, une palette et des pinceaux."},
+  {"type": "text", "text": "Deux autres détails méritent qu'on s'attarde, l'un au bec de l'oiseau, l'autre sur le sol, à droite. Ensemble, ils montrent avec quel soin Goya a mis en scène ce tableau si simple en apparence."},
+  {"type": "tour", "text": "Une signature, d'autres animaux de compagnie et un visage.", "spots": [
+    {"title": "La carte de Goya", "text": "La carte dans le bec de la pie joue le rôle de la carte de visite qu'on laissait chez les nobles. Ici, le visiteur, c'est le peintre, et il tient à ce qu'on sache qui est passé."},
+    {"title": "La cage verte", "text": "Sur le sol, une cage pleine de petits pinsons. Ceux-là sont protégés par des barreaux. La pie, elle, à découvert, n'a qu'une ficelle et un enfant."},
+    {"title": "Le visage", "text": "De grands yeux sombres, un front pâle, des lèvres closes. Goya a peint la peau en couches fines et douces, tandis que la dentelle, dessous, n'est qu'un frisson de touches claires et rapides."}
+  ]},
+  {"type": "text", "text": "Manuel est mort en 1792. Comme il était bien vivant quand Goya l'a peint, ce portrait n'a jamais été pensé comme un hommage funèbre. L'histoire en a fait un. Ce calme et ces chats à l'affût ressemblent aujourd'hui à un avertissement que personne, dans la pièce, ne pouvait lire."},
+  {"type": "fact", "text": "Le banquier américain Jules Bache achète le tableau dans les années 1920, et celui-ci entre au Metropolitan Museum avec sa collection en 1949. La fille de Bache l'aimait tant que le musée le lui a laissé dans son appartement une partie de chaque année, jusqu'à la mort de celle-ci, en 1979."},
+  {"type": "key", "text": "Goya pouvait peindre un charmant portrait mondain et glisser malgré tout dans l'ombre trois paires d'yeux qui ne cillent pas. Ce mélange de douceur et d'inquiétude traverse toute sa carrière."}
+ ],
+ "quiz": [
+  {"question": "Quel âge avait Manuel à sa mort ?", "options": ["Quatre ans", "Huit ans", "Seize ans"], "explanation": "Né en 1784, il est mort en 1792, à huit ans."},
+  {"question": "Comment Goya a-t-il signé le tableau ?", "options": ["Sur une carte que la pie tient dans son bec", "Sur la ceinture du garçon", "Sur la porte de la cage"], "explanation": "La carte porte son nom, une petite palette et des pinceaux."},
+  {"question": "Combien de chats y a-t-il dans le tableau ?", "options": ["Un", "Deux", "Trois"], "explanation": "Deux sautent aux yeux, et un noir se cache dans l'ombre derrière."},
+  {"question": "Où regarde Manuel ?", "options": ["Vers la pie", "Vers les chats", "Hors du tableau, vers nous"], "explanation": "Il nous fait face et ne voit rien du drame à ses pieds."},
+  {"question": "Qui a commandé ce portrait ?", "options": ["Le père du garçon, le comte d'Altamira", "Le roi Charles IV", "Le Metropolitan Museum"], "explanation": "Le comte a fait peindre par Goya plusieurs membres de sa famille."}
+ ],
+ "facts": [
+  {"text": "Le portrait a été peint après la mort de Manuel, pour honorer sa mémoire.", "explanation": "Il date de 1787-1788, de son vivant ; il est mort en 1792."},
+  {"text": "La pie est attachée à une ficelle que le garçon tient.", "explanation": "Un fil ténu va de sa main à la patte de l'oiseau."},
+  {"text": "Les petits pinsons du tableau volent librement dans la pièce.", "explanation": "Ils sont enfermés dans une cage verte posée sur le sol."}
+ ]
+}
