@@ -1,0 +1,535 @@
+{
+ "notes": [
+  "Entry for plans/meta: Melencolia I, Albrecht Dürer, year_label 1514, Metropolitan Museum of Art, New York (follow the glossary; the Latin title with its odd spelling stays as it is).",
+  "Thread: a mind surrounded by tools that cannot finish its thought.",
+  "\"Compass\" = the drawing tool with two legs, not the magnetic compass. \"Humours\" = the four body fluids of old medicine. \"Plane\" = the carpenter's tool.",
+  "The figure is a winged woman, a personification; do not call her an angel.",
+  "The Agrippa reading of the \"I\", the link with his mother's death, the \"4 and 1\" as D and A: guesses, not facts.",
+  "Magic square: 34 in every row, column and diagonal; bottom row 4, 15, 14, 1. It hangs on the wall under the bell."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "a winged genius sits surrounded by tools and does nothing"
+  ],
+  "ends_on": "Dürer hid the date in plain sight",
+  "chars": 95
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, for a table",
+    "points": [
+     "this picture was never meant for a wall",
+     "no church ordered it, no prince, no chapel",
+     "it was made for a table: for a pair of hands, good daylight, and a person willing to sit with it for an hour"
+    ],
+    "ends_on": "the sheet is about 24 by 19 cm, smaller than a page of printer paper",
+    "chars": 264
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "how it was made",
+    "points": [
+     "it is an engraving",
+     "Albrecht Dürer cut every line into a copper plate with a burin, a small steel blade pushed with the palm",
+     "ink was rubbed into the grooves, damp paper was laid on top, and a press squeezed the two together"
+    ],
+    "ends_on": "one plate could give hundreds of sheets, each light enough to travel across Europe in a merchant's bag",
+    "chars": 331
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, how it was sold",
+    "points": [
+     "Dürer had no gallery",
+     "his wife Agnes sold his prints from a stall at markets and fairs, and he carried stacks of them on his travels to trade or give away"
+    ],
+    "ends_on": "in his travel diary he notes giving this print together with another one, his Saint Jerome, as a pair",
+    "chars": 263
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "what the buyer found",
+    "points": [
+     "so what did the buyer find on the table? a strongly built, winged woman sitting on a step",
+     "around her lies enough equipment to build a house or measure the sky"
+    ],
+    "ends_on": "none of it is in use ; start with her, and with the two companions who share her corner",
+    "chars": 262
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Sitting still"
+   },
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "everyone in this picture is seated or lying down",
+     "follow them one by one"
+    ],
+    "chars": 73
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The stare"
+     },
+     "text": {
+      "points": [
+       "her cheek rests on her fist, an old sign of gloom",
+       "the face is in deep shadow, but the eyes are bright and wide open",
+       "she is neither asleep nor bored"
+      ],
+      "ends_on": "she is thinking hard about something she cannot reach",
+      "chars": 200
+     }
+    },
+    {
+     "title": {
+      "means": "The idle compass"
+     },
+     "text": {
+      "points": [
+       "her other hand holds a compass, the tool for drawing circles and taking measurements",
+       "she grips it loosely, pointing at nothing",
+       "a closed book lies under her arm"
+      ],
+      "chars": 162
+     }
+    },
+    {
+     "title": {
+      "means": "The busy child"
+     },
+     "text": {
+      "points": [
+       "a small winged boy sits on a millstone and scribbles on a tablet",
+       "he is the only one working, and he does it without wondering"
+      ],
+      "ends_on": "doing is easy when you do not ask why",
+      "chars": 169
+     }
+    },
+    {
+     "title": {
+      "means": "The dog"
+     },
+     "text": {
+      "points": [
+       "a thin dog is curled up tight, its ribs showing",
+       "dogs were thought to share their master's mood"
+      ],
+      "ends_on": "so this one lies there, hungry and worn out",
+      "chars": 151
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the diagnosis",
+    "points": [
+     "the title gives the diagnosis",
+     "in Dürer's day doctors believed that the body held four fluids, called humours, and that your character depended on which one ruled"
+    ],
+    "ends_on": "too much black bile made you melancholic: slow, sad, lonely, the unluckiest of the four types",
+    "chars": 252
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "the new idea",
+    "points": [
+     "in the decades before 1500, scholars in Italy had turned the old idea upside down: the gloomy temperament was also the temperament of thinkers and artists"
+    ],
+    "ends_on": "Dürer's figure has wings and a wreath because her sadness is the price of a brilliant mind",
+    "chars": 228
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the tools and their limit",
+    "points": [
+     "that explains the mess on the floor: a plane, a saw, nails, a ruler, a ball, a huge cut stone, the tools of carpenters, builders and geometers",
+     "for Dürer, measuring was the root of all art",
+     "yet measuring only goes so far, and she seems to have reached the limit"
+    ],
+    "ends_on": "on the wall behind her hangs a square of numbers, and it hides a message",
+    "chars": 339
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "Dürer wrote the year of this print inside the picture, as two numbers side by side in a grid",
+     "can you spot them?"
+    ],
+    "chars": 117
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "15 and 14"
+     },
+     "text": {
+      "points": [
+       "the two middle boxes of the bottom row read 15 and 14: the year 1514",
+       "Dürer arranged the whole square so that this pair would fall there"
+      ],
+      "chars": 163
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "key idea or game, the magic square",
+    "points": [
+     "the grid is a magic square: add the four numbers in any row, any column or either diagonal and you get 34",
+     "the four corners give 34 too, and so do the four boxes in the middle"
+    ],
+    "ends_on": "people have also noticed that the 4 and the 1 on either side of the date match D and A, the fourth and the first letter of the alphabet: Dürer, Albrecht",
+    "chars": 316
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, a hard year",
+    "points": [
+     "1514 was a hard year for him",
+     "his mother, Barbara, died that May after a long illness",
+     "he had drawn her in charcoal two months earlier, gaunt and wide-eyed, and he wrote an account of her last hours",
+     "some people read this print as mourning"
+    ],
+    "ends_on": "he never said so",
+    "chars": 263
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the stone",
+    "points": [
+     "then there is the stone, a block with corners sliced off",
+     "nobody is sure what to call it or why it is there, and mathematicians still argue over its exact angles",
+     "some viewers see a faint face or skull in the stains on its front"
+    ],
+    "ends_on": "it may simply be a very hard shape to draw in perspective, the art of making flat things look deep",
+    "chars": 365
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the sky and the \"I\"",
+    "points": [
+     "the sky is no calmer: a comet or star blazes over the sea under a rainbow, and a bat-like creature carries the title",
+     "as for the \"I\" after the word, one proposal points to the German scholar Agrippa, who described three kinds of melancholy in those years"
+    ],
+    "ends_on": "the first belonged to people ruled by imagination: artists",
+    "chars": 306
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The title bearer"
+     },
+     "text": {
+      "points": [
+       "a small beast with a bat's wings and a snake's tail holds up the word MELENCOLIA and the mysterious I",
+       "bats fly at dusk, the hour linked to this mood"
+      ],
+      "chars": 150
+     }
+    },
+    {
+     "title": {
+      "means": "The blazing star"
+     },
+     "text": {
+      "points": [
+       "rays shoot out in every direction, each one cut straight into the copper",
+       "a rainbow curves above it",
+       "comets were read as warnings, rainbows as promises"
+      ],
+      "ends_on": "the sky gives both at once",
+      "chars": 187
+     }
+    },
+    {
+     "title": {
+      "means": "The puzzle stone"
+     },
+     "text": {
+      "points": [
+       "flat faces, sharp edges, eight sides in all",
+       "the shading is built from countless tiny dots and dashes",
+       "search the large front face for the pale ghost of a head"
+      ],
+      "chars": 165
+     }
+    },
+    {
+     "title": {
+      "means": "The hourglass"
+     },
+     "text": {
+      "points": [
+       "the sand has run about halfway",
+       "a small sundial sits on top of the frame"
+      ],
+      "ends_on": "time is passing while she sits",
+      "chars": 105
+     }
+    },
+    {
+     "title": {
+      "means": "The scales"
+     },
+     "text": {
+      "points": [
+       "a balance hangs from the wall, level and empty",
+       "like the bell above the number square, it is ready and unused"
+      ],
+      "chars": 131
+     }
+    },
+    {
+     "title": {
+      "means": "Keys at her belt"
+     },
+     "text": {
+      "points": [
+       "a bunch of keys hangs from her belt, and a purse lies crumpled near her feet",
+       "on a sketch for the print Dürer wrote his own short note: the key means power, the purse means wealth"
+      ],
+      "chars": 183
+     }
+    },
+    {
+     "title": {
+      "means": "Tools on the floor"
+     },
+     "text": {
+      "points": [
+       "a carpenter's plane, a saw, a ruler and a few nails lie where they were dropped"
+      ],
+      "ends_on": "tools for making real things, set aside",
+      "chars": 131
+     }
+    },
+    {
+     "title": {
+      "means": "The signature"
+     },
+     "text": {
+      "points": [
+       "on the side of the step: 1514 and the monogram, a D tucked under the legs of a large A",
+       "Dürer's mark was so valuable that other printmakers forged it"
+      ],
+      "chars": 150
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "three large engravings",
+    "points": [
+     "this sheet is one of three large engravings Dürer made in 1513 and 1514, all nearly the same size, which collectors later nicknamed his \"master engravings\"",
+     "the other two show a knight on horseback and a saint writing in a sunny study"
+    ],
+    "ends_on": "Dürer never called them a set",
+    "chars": 265
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing, no answer",
+    "points": [
+     "five centuries of scholars have written about this small piece of paper, more than about almost any other print, and no reading has won",
+     "perhaps that is the design: a picture about a mind that cannot finish its thought, built so that yours cannot finish either"
+    ],
+    "ends_on": "what do you think she is waiting for?",
+    "chars": 295
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "how this picture was made"
+   },
+   "options": [
+    {
+     "says": "painted in oil on a wooden panel"
+    },
+    {
+     "says": "cut into a copper plate, inked and printed on paper"
+    },
+    {
+     "says": "drawn in charcoal on paper"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it is an engraving: lines cut in copper with a burin, then printed"
+    ],
+    "chars": 67
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what the rows, columns and diagonals of the number square add up to"
+   },
+   "options": [
+    {
+     "says": "34"
+    },
+    {
+     "says": "15"
+    },
+    {
+     "says": "1514"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "every row, column and diagonal of the magic square gives 34"
+    ],
+    "chars": 60
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "who is the only figure actually working"
+   },
+   "options": [
+    {
+     "says": "the winged woman"
+    },
+    {
+     "says": "the dog"
+    },
+    {
+     "says": "the small winged boy on the millstone"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the child scribbles on his tablet while the woman sits idle"
+    ],
+    "chars": 60
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what new idea about melancholy the print reflects"
+   },
+   "options": [
+    {
+     "says": "that it could be cured by music"
+    },
+    {
+     "says": "that it was the temperament of thinkers and artists"
+    },
+    {
+     "says": "that it only affected old people"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Italian scholars of the late fifteenth century had linked the gloomy temperament to genius"
+    ],
+    "chars": 70
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where Dürer hid the year 1514"
+   },
+   "options": [
+    {
+     "says": "in the bottom row of the number square"
+    },
+    {
+     "says": "on the bell"
+    },
+    {
+     "says": "on the dog's collar"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the two middle boxes of the bottom row read 15 and 14"
+    ],
+    "chars": 54
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Melencolia I was ordered by a church for its altar"
+   },
+   "explanation": {
+    "points": [
+     "nobody commissioned it: it was a print, sold and given away as loose sheets"
+    ],
+    "chars": 75
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the winged woman holds a compass but is not using it"
+   },
+   "explanation": {
+    "points": [
+     "she grips it loosely, pointing at nothing"
+    ],
+    "chars": 53
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "scholars agree on what the cut stone block means"
+   },
+   "explanation": {
+    "points": [
+     "its shape and its meaning are still debated"
+    ],
+    "chars": 40
+   },
+   "truth": false
+  }
+ ]
+}
