@@ -1,0 +1,35 @@
+{
+ "teaser": "Sie dreht sich um, der Hund schaut auf, und ein halb lesbarer Zettel verrät nichts.",
+ "lesson": [
+  {"type": "text", "text": "Vor einer halben Sekunde saß sie noch über den Schreibtisch gebeugt. Dann ging eine Tür auf, oder eine Diele knarrte, und ihr Kopf fuhr herum. Der Körper ist noch zum Fenster gewandt, die Hände halten noch die Blumen, nur das Gesicht hatte Zeit, sich zu drehen. Fragonard malt diese halbe Sekunde und nichts danach."},
+  {"type": "text", "text": "Wir sind in der Ecke eines wohlhabenden französischen Hauses um 1770: ein Schreibtisch am Fenster, lose Blätter, ein Vorhang, ein gepolsterter Hocker. Darauf sitzt sie, leicht vorgebeugt. In den Händen hält sie einen Strauß in einer Papiertüte, und zwischen den Blumen steckt ein Kärtchen."},
+  {"type": "tour", "title": "Ertappt", "text": "Zwei Gesichter sind dir zugewandt. Beginne mit ihrem.", "spots": [
+   {"title": "Der Blick", "text": "Ein Blick aus den Augenwinkeln, ein Lächeln mit geschlossenen Lippen, ein Hauch Rosa auf der Wange. Erschrocken ist sie nicht. So schaut jemand, der Besuch erwartet hat."},
+   {"title": "Das Häubchen", "text": "Das gepuderte Haar türmt sich unter einer Spitzenhaube mit rosa Band, ganz nach der Mode der Zeit. Im Nacken ist ein schmales dunkles Band gebunden."},
+   {"title": "Der Hund", "text": "Ein lockiges weißes Schoßhündchen liegt hinter ihr auf dem Hocker, eine Pfote nah am Rand. Auch seine dunklen Augen ruhen auf dir: ein zweiter Zeuge deiner Ankunft."}
+  ]},
+  {"type": "text", "text": "Beide schauen aus dem Bild heraus. Wer in dieser Szene fehlt, bist also du. Fragonard stellt dich in die Tür. Hast du die Blumen geschickt und willst nun sehen, wie sie ankommen? Oder solltest du sie eigentlich gar nicht zu Gesicht bekommen?"},
+  {"type": "text", "text": "Das Gemälde liefert einen einzigen Hinweis, und zwar schriftlich. Fragonard, der oft alles mit ein paar raschen Strichen andeutet, hat sich hier die Mühe gemacht, richtige Wörter zu schreiben."},
+  {"type": "find", "text": "Irgendwo im Bild steht etwas Handgeschriebenes. Tippe darauf.", "spots": [
+   {"title": "Das Kärtchen", "text": "Aus dem Strauß ragt ein helles Stück Papier mit zwei Zeilen in dunkler Schrift. Es ist zu uns geneigt, als ließe sie uns über ihre Schulter mitlesen."}
+  ]},
+  {"type": "text", "text": "Nur ist man sich nicht einig, was dort steht. Die eine Lesart lautet „Monsieur mon Cavalier“, auf Deutsch etwa „Mein Herr Kavalier“. Gemeint wäre ihr Verehrer: Dann schickt sie selbst die Blumen, und dieser Liebesgruß macht sich gleich auf den Weg. Die andere Lesart ist ein Name, Cuvillier. So hieß der Mann der Tochter von François Boucher, Fragonards Lehrer. Dann wäre dies das Porträt einer wirklichen jungen Ehefrau."},
+  {"type": "fact", "text": "Fragonard war für sein Tempo berühmt. Alte Zettel auf der Rückseite einiger seiner Porträts aus der Zeit um 1769 behaupten, sie seien „in einer Stunde“ gemalt worden. Selbst wenn das geprahlt ist: Der Pinselstrich zeigt, dass er schnell arbeitete und selten nachbesserte."},
+  {"type": "text", "text": "Dieses Tempo sieht man auch hier. Der größte Teil der Leinwand ist braun: Vorhang, Schreibtisch und Boden sind in dünnem, durchscheinendem Braun hingestrichen, wie in einer lavierten Zeichnung. Nur die blaue Seide des Kleides, das Rosa der Blumen und Bänder und das Weiß des Hundes bekommen dickere Farbe."},
+  {"type": "key", "text": "Genau wird Fragonard dort, wo die Geschichte spielt: beim Gesicht, beim Kärtchen, beim Hund. Den Rest lässt er warm verschwimmen, und das Zimmer scheint weniger ausgemalt als vom Fenster beleuchtet."},
+  {"type": "text", "text": "Briefe waren im Frankreich des 18. Jahrhunderts ein beliebtes Thema. Ganze Romane bestanden aus Briefwechseln, und auf der Bühne brachte so manches heimliche Zettelchen die Handlung in Schwung. Wem so ein Bild gehörte, der konnte mitspielen und raten: Wer schreibt, wer empfängt, und was passiert als Nächstes?"},
+  {"type": "fact", "text": "Im 20. Jahrhundert überquerte das Gemälde den Atlantik. Es gehörte Jules Bache, einem New Yorker Bankier, der sein Haus an der Fifth Avenue mit alten europäischen Bildern füllte. 1949 kam es mit seiner Sammlung ins Metropolitan Museum."},
+  {"type": "text", "text": "Ist sie nun eine Kokette, die eine Botschaft verschickt, oder eine frisch Verheiratete, die mit dem eigenen Namen auf dem Kärtchen posiert? Die Handschrift wird seit Langem untersucht, ein Urteil gibt es nicht. Sie schaut noch immer zur Tür und hat kein Wort gesagt."}
+ ],
+ "quiz": [
+  {"question": "Welchen Augenblick zeigt das Gemälde?", "options": ["Die Frau schläft an ihrem Schreibtisch", "Sie dreht gerade den Kopf zu jemandem, der hereinkommt", "Die Frau liest einer Freundin einen Brief vor"], "explanation": "Ihr Körper ist noch zum Fenster gewandt, nur der Kopf hat sich gedreht."},
+  {"question": "Wer blickt außer der Frau aus dem Bild heraus?", "options": ["Ein Dienstmädchen in der Tür", "Ein Porträt an der Wand", "Der weiße Hund auf dem Hocker"], "explanation": "Das Schoßhündchen hinter ihr schaut uns direkt an."},
+  {"question": "Warum wird über das Kärtchen im Strauß so viel diskutiert?", "options": ["Die Schrift lässt sich auf zwei Arten lesen, und das ändert die Geschichte", "Darauf steht Fragonards Signatur", "Ein späterer Maler hat es hinzugefügt"], "explanation": "Dort könnte „mein Kavalier“ stehen oder der Name Cuvillier."},
+  {"question": "Welche Farbe beherrscht den größten Teil der Leinwand?", "options": ["Blau", "Grün", "Braun"], "explanation": "Dünnes Braun bedeckt das Zimmer, nur wenige Stellen sind kräftig gefärbt."}
+ ],
+ "facts": [
+  {"text": "Die Fachleute sind sich einig, was genau auf dem Kärtchen im Strauß steht.", "explanation": "Zwei Lesarten stehen gegeneinander, die Frage ist noch offen."},
+  {"text": "Fragonard war ein Schüler von François Boucher.", "explanation": "Boucher war der Maler, bei dem er lernte."},
+  {"text": "Die ganze Leinwand ist von Rand zu Rand dick und detailliert gemalt.", "explanation": "Das meiste ist dünnes Braun. Dickere Farbe bekommen nur Kleid, Blumen und Hund."}
+ ]
+}
