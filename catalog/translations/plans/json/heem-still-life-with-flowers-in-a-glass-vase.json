@@ -1,0 +1,635 @@
+{
+ "notes": [
+  "Entry for plans/meta: Still Life with Flowers in a Glass Vase, Jan Davidsz. de Heem, year_label 1665, Rijksmuseum, Amsterdam (follow the glossary).",
+  "Thread: a caught second that never happened: many months folded into one picture.",
+  "Animals: red admiral butterfly (wings half open) by the big poppy; orange-and-black caterpillar just under it; ants on the roses; snail at the bottom right corner of the ledge.",
+  "Plants: use the ordinary names of your language: poppy, tulip, narcissus, rose, fritillary (checkered bell flower), snowball (viburnum), morning glory, honeysuckle, pea, wheat.",
+  "Religious readings: \"could\", \"for a Christian viewer\". House price: \"it is often told\".",
+  "\"Glaze\" = thin transparent layer of paint. Support: a copper plate."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "a bouquet that could never have existed"
+  ],
+  "ends_on": "caught in a second that never happened",
+  "chars": 80
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, hold your breath",
+    "points": [
+     "a butterfly has just settled beside a poppy",
+     "a caterpillar is halfway along a stem",
+     "a snail has reached the corner of the stone ledge and stretched out its horns"
+    ],
+    "ends_on": "hold your breath: in one more second all three will have moved",
+    "chars": 231
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the trick",
+    "points": [
+     "that second is what Jan Davidsz. de Heem pretends to have caught",
+     "the feeling is so strong that it takes a while to notice the trick"
+    ],
+    "ends_on": "this instant never happened: it could not have",
+    "chars": 185
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "start with the smallest traveller: a caterpillar is crossing the bouquet near the top",
+     "where?"
+    ],
+    "chars": 92
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Mid-crawl"
+     },
+     "text": {
+      "points": [
+       "an orange and black caterpillar arches its back by the stalk just under the great red poppy",
+       "de Heem paints it in the middle of a step"
+      ],
+      "ends_on": "that is why the whole picture seems to be happening right now",
+      "chars": 199
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "four seasons apart",
+    "points": [
+     "here is the trick: tulips and narcissi bloom in spring",
+     "roses and poppies come in summer",
+     "wheat ripens at the end of it, and morning glories open in the warm months too",
+     "in the 1600s there were no flower farms under glass and no air freight"
+    ],
+    "ends_on": "no vase in Europe ever held these stems together",
+    "chars": 292
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "the bouquet is a montage: de Heem put it together in the studio from separate studies"
+    ],
+    "ends_on": "so the \"frozen instant\" is really many months of looking, folded into one picture",
+    "chars": 166
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "why bother?",
+    "points": [
+     "why go to the trouble? partly because buyers wanted the best of every season, and wanted it to last",
+     "a real bouquet wilts within a week, a painted one keeps a tulip open for centuries"
+    ],
+    "ends_on": "and some of these flowers were treasures in their own right",
+    "chars": 235
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "The expensive ones"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "at the top right, two tulips lean out of the bouquet",
+     "a third rarity hangs lower down"
+    ],
+    "chars": 53
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The flamed tulip"
+     },
+     "text": {
+      "points": [
+       "red streaks on white, like brushed flames",
+       "tulips with this pattern were the most wanted flowers in Holland"
+      ],
+      "ends_on": "de Heem gives it the light and the space of a portrait",
+      "chars": 155
+     }
+    },
+    {
+     "title": {
+      "means": "Its dark twin"
+     },
+     "text": {
+      "points": [
+       "a second tulip, deep purple and white, opens wide just behind",
+       "its petals have started to curl outward"
+      ],
+      "ends_on": "this bloom is already past its best",
+      "chars": 140
+     }
+    },
+    {
+     "title": {
+      "means": "A checkered bell"
+     },
+     "text": {
+      "points": [
+       "lower down hangs a fritillary, a nodding spring flower with a chequerboard pattern on its petals"
+      ],
+      "ends_on": "collectors prized such oddities of nature",
+      "chars": 140
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the tulip craze",
+    "points": [
+     "during the tulip craze that peaked in early 1637, a single bulb of a rare flamed variety could, it is often told, cost more than a house on an Amsterdam canal"
+    ],
+    "ends_on": "a painting of one, even by a famous master, was the bargain",
+    "chars": 226
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, a sick flower",
+    "points": [
+     "nobody then knew what made a tulip break into flames",
+     "the cause was found only in the 1920s: a virus, carried from plant to plant by aphids"
+    ],
+    "ends_on": "the most admired flowers of the Dutch Republic were, in fact, sick",
+    "chars": 210
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "an inhabited bouquet",
+    "points": [
+     "so there is illness inside the beauty, and de Heem seems to enjoy that thought",
+     "the longer you stay, the more inhabited the bouquet turns out to be"
+    ],
+    "ends_on": "something is eating it",
+    "chars": 172
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "The small appetites"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three places where the perfect bouquet is under attack"
+    ],
+    "chars": 55
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Ants on the roses"
+     },
+     "text": {
+      "points": [
+       "tiny black ants walk over the white rose and across the pale pink bloom below it"
+      ],
+      "ends_on": "drawn by the sweetness, like everyone else",
+      "chars": 134
+     }
+    },
+    {
+     "title": {
+      "means": "A spoiled leaf"
+     },
+     "text": {
+      "points": [
+       "at the far left a leaf has turned orange and brown, spotted with decay",
+       "de Heem could have left it out"
+      ],
+      "ends_on": "he put it where the eye wanders after the big blooms",
+      "chars": 157
+     }
+    },
+    {
+     "title": {
+      "means": "The snail"
+     },
+     "text": {
+      "points": [
+       "a yellow snail with a dark spiral band slides across the corner of the ledge, horns out"
+      ],
+      "ends_on": "slow, but on its way",
+      "chars": 118
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "more than nature",
+    "points": [
+     "for a 17th-century viewer this was more than natural history",
+     "flowers that fade stood for human life: lovely and short",
+     "the creatures could carry meaning too: a butterfly, which comes out of a pupa that looks dead, was a common image of the soul or of resurrection"
+    ],
+    "ends_on": "caterpillars and snails stayed down on the earth",
+    "chars": 314
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the wheat",
+    "points": [
+     "one more element could point the same way: ears of wheat hang among the stems and lie on the ledge",
+     "wheat makes bread, and for a Christian viewer bread could mean communion and the promise of life after death"
+    ],
+    "ends_on": "in Catholic Antwerp, where de Heem spent much of his career, such hints were common",
+    "chars": 290
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "the painter left a trace of the room he worked in, somewhere on the glass vase",
+     "can you see it?"
+    ],
+    "chars": 101
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The window"
+     },
+     "text": {
+      "points": [
+       "on the curve of the vase, a bright patch crossed by dark bars: the reflection of a studio window",
+       "it tells you that the light comes from the left"
+      ],
+      "ends_on": "and some viewers read its bars as a cross",
+      "chars": 197
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the glow",
+    "points": [
+     "that reflection is the only sign of a world outside",
+     "everything else stands against near-black, so that each colour can burn at full strength",
+     "de Heem lays the paint on in thin, clear layers called glazes, one over another, which is why the reds seem lit from inside"
+    ],
+    "ends_on": "the support helps too: this picture is painted on a sheet of copper, far smoother than canvas",
+    "chars": 374
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, why Antwerp",
+    "points": [
+     "de Heem was born in Utrecht in 1606 and moved to Antwerp at about thirty",
+     "a fellow painter later explained why"
+    ],
+    "ends_on": "in Antwerp you could get rare fruit of every kind, large plums, peaches, grapes and more, in better condition to paint from life",
+    "chars": 241
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "north and south",
+    "points": [
+     "the move changed him",
+     "in the Dutch north, still lifes were sober and exact",
+     "in Flemish Antwerp they were lavish, overflowing, full of colour",
+     "de Heem joined the two, northern precision with southern abundance"
+    ],
+    "ends_on": "and many flower painters of the next century learned from him",
+    "chars": 275
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The butterfly"
+     },
+     "text": {
+      "points": [
+       "a red admiral, wings half open, shows its mottled brown underside and a flash of red"
+      ],
+      "ends_on": "it sits at the very top of the picture, above everything that crawls",
+      "chars": 156
+     }
+    },
+    {
+     "title": {
+      "means": "The great poppy"
+     },
+     "text": {
+      "points": [
+       "a shaggy scarlet double poppy, the largest bloom in the bouquet",
+       "poppies were linked with sleep"
+      ],
+      "ends_on": "and through sleep, with death",
+      "chars": 128
+     }
+    },
+    {
+     "title": {
+      "means": "Pea pods"
+     },
+     "text": {
+      "points": [
+       "two fat green pods dangle from a curling tendril",
+       "a vegetable has climbed into the bouquet"
+      ],
+      "ends_on": "this feels like a garden, not a florist's arrangement",
+      "chars": 138
+     }
+    },
+    {
+     "title": {
+      "means": "Snowball"
+     },
+     "text": {
+      "points": [
+       "a cluster of small white blossoms, with an orange insect resting on it"
+      ],
+      "ends_on": "the white is built from soft greys and only a few bright touches",
+      "chars": 137
+     }
+    },
+    {
+     "title": {
+      "means": "Morning glory"
+     },
+     "text": {
+      "points": [
+       "blue trumpet flowers with a white star inside",
+       "a morning glory opens at dawn and closes the same day"
+      ],
+      "ends_on": "a short life even for a flower",
+      "chars": 146
+     }
+    },
+    {
+     "title": {
+      "means": "Fallen wheat"
+     },
+     "text": {
+      "points": [
+       "a golden ear of wheat lies on the stone ledge"
+      ],
+      "ends_on": "each grain and each bristle is painted separately",
+      "chars": 89
+     }
+    },
+    {
+     "title": {
+      "means": "The red flower on the ledge"
+     },
+     "text": {
+      "points": [
+       "a red bloom hangs down over the stone and faces us"
+      ],
+      "ends_on": "with its partner on the right it frames the dark foot of the vase",
+      "chars": 120
+     }
+    },
+    {
+     "title": {
+      "means": "Honeysuckle"
+     },
+     "text": {
+      "points": [
+       "red and cream tubes fan out like fingers",
+       "de Heem lets it stray from the bunch"
+      ],
+      "ends_on": "so that its outline reads clearly against the dark",
+      "chars": 128
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "go back to the butterfly, the caterpillar and the snail",
+     "they made the picture feel like one caught second",
+     "now you know it is closer to the opposite: spring, summer and harvest, bloom and rot, all held on a copper plate about 54 cm high"
+    ],
+    "ends_on": "the instant is the one thing here that was invented",
+    "chars": 291
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "why this bouquet could never have stood in a real vase in the 1600s"
+   },
+   "options": [
+    {
+     "says": "the vase was too small"
+    },
+    {
+     "says": "the flowers bloom in different seasons"
+    },
+    {
+     "says": "tulips were banned in Antwerp"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "spring tulips, summer roses and ripe wheat could not be gathered at the same time"
+    ],
+    "chars": 82
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what causes the flamed pattern on the tulips"
+   },
+   "options": [
+    {
+     "says": "a virus spread by aphids"
+    },
+    {
+     "says": "a special fertiliser"
+    },
+    {
+     "says": "paint added by the growers"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the cause was identified in the 1920s: a virus carried by aphids"
+    ],
+    "chars": 67
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what you can see reflected on the glass vase"
+   },
+   "options": [
+    {
+     "says": "the painter's face"
+    },
+    {
+     "says": "a candle"
+    },
+    {
+     "says": "a studio window"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "a bright patch with dark bars shows the window that lit the studio"
+    ],
+    "chars": 67
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what a butterfly commonly stood for in such paintings"
+   },
+   "options": [
+    {
+     "says": "greed"
+    },
+    {
+     "says": "the soul or resurrection"
+    },
+    {
+     "says": "the arrival of winter"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "because it comes out of a pupa, it was an image of the soul and of new life"
+    ],
+    "chars": 78
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "why de Heem moved to Antwerp, according to a fellow painter"
+   },
+   "options": [
+    {
+     "says": "to escape his debts"
+    },
+    {
+     "says": "to become court painter"
+    },
+    {
+     "says": "to paint from rarer and finer fruit"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Antwerp offered rare fruit in better condition to paint from life"
+    ],
+    "chars": 66
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what this picture is painted on"
+   },
+   "options": [
+    {
+     "says": "a sheet of copper"
+    },
+    {
+     "says": "a block of marble"
+    },
+    {
+     "says": "a pane of glass"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the smooth copper plate helps the thin layers of colour glow"
+    ],
+    "chars": 60
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "in the 1600s nobody knew what gave the tulips their flames"
+   },
+   "explanation": {
+    "points": [
+     "the virus behind the pattern was identified only in the 1920s"
+    ],
+    "chars": 68
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "de Heem painted the whole bouquet in one go from a real arrangement"
+   },
+   "explanation": {
+    "points": [
+     "he combined separate studies of flowers that bloom months apart"
+    ],
+    "chars": 64
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "every leaf and every petal in the picture is in perfect condition"
+   },
+   "explanation": {
+    "points": [
+     "ants crawl on the roses, and one leaf is spotted with decay"
+    ],
+    "chars": 59
+   },
+   "truth": false
+  }
+ ]
+}
