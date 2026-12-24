@@ -1,72 +1,452 @@
 {
- "riace-bronzes": {"title": "リアーチェのブロンズ像", "artist": "作者不詳（ギリシア）", "year_label": "紀元前460年", "museum": "国立考古学博物館、レッジョ・ディ・カラブリア"},
- "michelangelo-the-last-judgment": {"title": "最後の審判", "artist": "ミケランジェロ", "year_label": "1541年", "museum": "システィーナ礼拝堂、ヴァチカン市国"},
- "manet-a-bar-at-the-folies-bergere": {"title": "フォリー・ベルジェールのバー", "artist": "エドゥアール・マネ", "year_label": "1882年", "museum": "コートールド美術館、ロンドン"},
- "millet-the-angelus": {"title": "晩鐘", "artist": "ジャン＝フランソワ・ミレー", "year_label": "1859年", "museum": "オルセー美術館、パリ"},
- "gogh-self-portrait-with-bandaged-ear": {"title": "耳に包帯をした自画像", "artist": "フィンセント・ファン・ゴッホ", "year_label": "1889年", "museum": "コートールド美術館、ロンドン"},
- "marc-the-yellow-cow": {"title": "黄色い牛", "artist": "フランツ・マルク", "year_label": "1911年", "museum": "ソロモン・R・グッゲンハイム美術館、ニューヨーク"},
- "younger-portrait-of-henry-viii": {"title": "ヘンリー8世の肖像", "artist": "小ハンス・ホルバイン", "year_label": "1537年", "museum": "ティッセン＝ボルネミッサ美術館、マドリード"},
- "heda-still-life-with-a-gilt-cup": {"title": "金メッキの杯のある静物", "artist": "ウィレム・クラースゾーン・ヘダ", "year_label": "1635年", "museum": "アムステルダム国立美術館、アムステルダム"},
- "boucher-madame-de-pompadour": {"title": "ポンパドゥール夫人", "artist": "フランソワ・ブーシェ", "year_label": "1756年", "museum": "アルテ・ピナコテーク、ミュンヘン"},
- "gan-night-shining-white": {"title": "照夜白図", "artist": "韓幹", "year_label": "750年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "stella-brooklyn-bridge": {"title": "ブルックリン橋", "artist": "ジョゼフ・ステラ", "year_label": "1920年", "museum": "イェール大学美術館、ニューヘイブン"},
- "vermeer-young-woman-with-a-water-pitcher": {"title": "水差しを持つ女", "artist": "ヨハネス・フェルメール", "year_label": "1662年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "equestrian-statue-of-marcus-aurelius": {"title": "マルクス・アウレリウス騎馬像", "artist": "作者不詳（ローマ）", "year_label": "175年", "museum": "カピトリーニ美術館、ローマ"},
- "wilton-diptych": {"title": "ウィルトンの二連祭壇画", "artist": "作者不詳", "year_label": "1397年", "museum": "ナショナル・ギャラリー、ロンドン"},
- "goes-portinari-altarpiece": {"title": "ポルティナーリ祭壇画", "artist": "フーゴー・ファン・デル・グース", "year_label": "1475年", "museum": "ウフィツィ美術館、フィレンツェ"},
- "hiroshige-naruto-whirlpool-awa-province": {"title": "阿波　鳴門の風波", "artist": "歌川広重", "year_label": "1855年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "ingres-the-turkish-bath": {"title": "トルコ風呂", "artist": "ジャン＝オーギュスト＝ドミニク・アングル", "year_label": "1862年", "museum": "ルーヴル美術館、パリ"},
- "monet-bridge-over-a-pond-of-water-lilies": {"title": "睡蓮の池に架かる橋", "artist": "クロード・モネ", "year_label": "1899年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "delacroix-women-of-algiers-in-their-apartment": {"title": "アルジェの女たち", "artist": "ウジェーヌ・ドラクロワ", "year_label": "1834年", "museum": "ルーヴル美術館、パリ"},
- "turner-the-slave-ship": {"title": "奴隷船", "artist": "J・M・W・ターナー", "year_label": "1840年", "museum": "ボストン美術館"},
- "angelico-the-annunciation": {"title": "受胎告知", "artist": "フラ・アンジェリコ", "year_label": "1443年", "museum": "サン・マルコ美術館、フィレンツェ"},
- "delaroche-the-execution-of-lady-jane-grey": {"title": "レディ・ジェーン・グレイの処刑", "artist": "ポール・ドラローシュ", "year_label": "1833年", "museum": "ナショナル・ギャラリー、ロンドン"},
- "malevich-suprematist-composition-white-on-white": {"title": "シュプレマティスム・コンポジション：白の上の白", "artist": "カジミール・マレーヴィチ", "year_label": "1918年", "museum": "ニューヨーク近代美術館、ニューヨーク"},
- "xi-old-trees-level-distance": {"title": "樹色平遠図", "artist": "郭熙", "year_label": "1080年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "cezanne-boy-in-a-red-waistcoat": {"title": "赤いチョッキの少年", "artist": "ポール・セザンヌ", "year_label": "1890年", "museum": "ナショナル・ギャラリー・オブ・アート、ワシントン"},
- "duccio-madonna-and-child": {"title": "聖母子", "artist": "ドゥッチョ・ディ・ブオニンセーニャ", "year_label": "1300年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "mondrian-the-gray-tree": {"title": "灰色の木", "artist": "ピート・モンドリアン", "year_label": "1911年", "museum": "ハーグ美術館、ハーグ"},
- "asselijn-the-threatened-swan": {"title": "威嚇する白鳥", "artist": "ヤン・アセリン", "year_label": "1650年", "museum": "アムステルダム国立美術館、アムステルダム"},
- "bastien-lepage-joan-of-arc": {"title": "ジャンヌ・ダルク", "artist": "ジュール・バスティアン＝ルパージュ", "year_label": "1879年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "blake-newton": {"title": "ニュートン", "artist": "ウィリアム・ブレイク", "year_label": "1795年", "museum": "テート・ブリテン、ロンドン"},
- "klimt-judith-and-the-head-of-holofernes": {"title": "ホロフェルネスの首を持つユディト", "artist": "グスタフ・クリムト", "year_label": "1901年", "museum": "ベルヴェデーレ宮殿、ウィーン"},
- "raphael-the-transfiguration": {"title": "キリストの変容", "artist": "ラファエロ", "year_label": "1520年", "museum": "ヴァチカン美術館、ヴァチカン市国"},
- "rodin-the-kiss": {"title": "接吻", "artist": "オーギュスト・ロダン", "year_label": "1889年", "museum": "ロダン美術館、パリ"},
- "botticelli-primavera": {"title": "プリマヴェーラ（春）", "artist": "サンドロ・ボッティチェリ", "year_label": "1482年", "museum": "ウフィツィ美術館、フィレンツェ"},
- "courbet-sleep": {"title": "眠り", "artist": "ギュスターヴ・クールベ", "year_label": "1866年", "museum": "プティ・パレ美術館、パリ"},
- "courbet-young-ladies-on-the-banks-of-the-seine": {"title": "セーヌ河畔のお嬢さんたち", "artist": "ギュスターヴ・クールベ", "year_label": "1857年", "museum": "プティ・パレ美術館、パリ"},
- "david-the-death-of-socrates": {"title": "ソクラテスの死", "artist": "ジャック＝ルイ・ダヴィッド", "year_label": "1787年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "gogh-almond-blossom": {"title": "花咲くアーモンドの木の枝", "artist": "フィンセント・ファン・ゴッホ", "year_label": "1890年", "museum": "ファン・ゴッホ美術館、アムステルダム"},
- "monet-poppy-field": {"title": "ひなげし", "artist": "クロード・モネ", "year_label": "1873年", "museum": "オルセー美術館、パリ"},
- "pissarro-boulevard-montmartre-at-night": {"title": "モンマルトル大通り、夜", "artist": "カミーユ・ピサロ", "year_label": "1897年", "museum": "ナショナル・ギャラリー、ロンドン"},
- "schiele-seated-woman-with-bent-knee": {"title": "膝を曲げて座る女", "artist": "エゴン・シーレ", "year_label": "1917年", "museum": "プラハ国立美術館、プラハ"},
- "veronese-the-wedding-at-cana": {"title": "カナの婚礼", "artist": "パオロ・ヴェロネーゼ", "year_label": "1563年", "museum": "ルーヴル美術館、パリ"},
- "aivazovsky-the-ninth-wave": {"title": "第九の波", "artist": "イヴァン・アイヴァゾフスキー", "year_label": "1850年", "museum": "ロシア美術館、サンクトペテルブルク"},
- "alma-tadema-the-roses-of-heliogabalus": {"title": "ヘリオガバルスの薔薇", "artist": "ローレンス・アルマ＝タデマ", "year_label": "1888年", "museum": "ペレス・シモン・コレクション、メキシコ"},
- "altdorfer-the-battle-of-alexander-at-issus": {"title": "アレクサンドロス大王の戦い", "artist": "アルブレヒト・アルトドルファー", "year_label": "1529年", "museum": "アルテ・ピナコテーク、ミュンヘン"},
- "athenodoros-laocoon-and-his-sons": {"title": "ラオコーン像", "artist": "アゲサンドロス、アテノドロス、ポリュドロス", "year_label": "紀元前30年", "museum": "ヴァチカン美術館、ヴァチカン市国"},
- "bosch-ship-of-fools": {"title": "愚者の船", "artist": "ヒエロニムス・ボス", "year_label": "1500年", "museum": "ルーヴル美術館、パリ"},
- "bronzino-portrait-of-a-young-man": {"title": "青年の肖像", "artist": "ブロンズィーノ", "year_label": "1535年", "museum": "メトロポリタン美術館、ニューヨーク"},
- "bronzino-venus-cupid-folly-and-time": {"title": "愛の寓意", "artist": "ブロンズィーノ", "year_label": "1545年", "museum": "ナショナル・ギャラリー、ロンドン"},
- "cot-springtime": {"title": "春", "artist": "ピエール＝オーギュスト・コット", "year_label": "1873年", "museum": "メトロポリタン美術館、ニューヨーク"},
-  "elder-landscape-with-the-fall-of-icarus": {"title": "イカロスの墜落のある風景", "artist": "大ピーテル・ブリューゲル（帰属）", "year_label": "1560年", "museum": "ベルギー王立美術館、ブリュッセル"},
-  "friedrich-the-monk-by-the-sea": {"title": "海辺の修道士", "artist": "カスパー・ダーヴィト・フリードリヒ", "year_label": "1810年", "museum": "旧国立美術館、ベルリン"},
-  "gogh-irises": {"title": "アイリス", "artist": "フィンセント・ファン・ゴッホ", "year_label": "1889年", "museum": "J・ポール・ゲティ美術館、ロサンゼルス"},
-  "gogh-self-portrait-1887": {"title": "自画像（1887年）", "artist": "フィンセント・ファン・ゴッホ", "year_label": "1887年", "museum": "アムステルダム国立美術館、アムステルダム"},
-  "goya-saturn-devouring-his-son": {"title": "我が子を食らうサトゥルヌス", "artist": "フランシスコ・デ・ゴヤ", "year_label": "1823年", "museum": "プラド美術館、マドリード"},
-  "hiroshige-night-snow-at-kambara": {"title": "蒲原　夜之雪", "artist": "歌川広重", "year_label": "1833年", "museum": "メトロポリタン美術館、ニューヨーク"},
-  "klimt-mada-primavesi": {"title": "メーダ・プリマヴェージの肖像", "artist": "グスタフ・クリムト", "year_label": "1912年", "museum": "メトロポリタン美術館、ニューヨーク"},
-  "leochares-apollo-belvedere": {"title": "ベルヴェデーレのアポロ", "artist": "レオカレス（原作に基づく）", "year_label": "130年", "museum": "ヴァチカン美術館、ヴァチカン市国"},
-  "modigliani-jeanne-hebuterne": {"title": "ジャンヌ・エビュテルヌ", "artist": "アメデオ・モディリアーニ", "year_label": "1919年", "museum": "メトロポリタン美術館、ニューヨーク"},
-  "monet-the-japanese-footbridge": {"title": "日本の橋", "artist": "クロード・モネ", "year_label": "1899年", "museum": "ナショナル・ギャラリー・オブ・アート、ワシントン"},
-  "monet-the-magpie": {"title": "かささぎ", "artist": "クロード・モネ", "year_label": "1869年", "museum": "オルセー美術館、パリ"},
-  "monet-water-lilies-agapanthus": {"title": "睡蓮（アガパンサス）", "artist": "クロード・モネ", "year_label": "1920年", "museum": "クリーヴランド美術館"},
-  "redon-the-cyclops": {"title": "キュクロプス", "artist": "オディロン・ルドン", "year_label": "1914年", "museum": "クレラー＝ミュラー美術館、オッテルロー"},
-  "rembrandt-the-storm-on-the-sea-of-galilee": {"title": "ガリラヤの海の嵐", "artist": "レンブラント", "year_label": "1633年", "museum": "イザベラ・スチュワート・ガードナー美術館、ボストン"},
-  "whistler-nocturne-in-black-and-gold-the-falling-rocket": {"title": "黒と金色のノクターン：落下する花火", "artist": "ジェームズ・マクニール・ホイッスラー", "year_label": "1875年", "museum": "デトロイト美術館"},
-  "arcimboldo-summer": {"title": "夏", "artist": "ジュゼッペ・アルチンボルド", "year_label": "1563年", "museum": "ウィーン美術史美術館、ウィーン"},
-  "bamberg-horseman": {"title": "バンベルクの騎士", "artist": "作者不詳", "year_label": "1235年", "museum": "バンベルク大聖堂、バンベルク"},
-  "bernini-david": {"title": "ダヴィデ像", "artist": "ジャン・ロレンツォ・ベルニーニ", "year_label": "1624年", "museum": "ボルゲーゼ美術館、ローマ"},
-  "boccioni-states-of-mind-i-the-farewells": {"title": "心の状態I：別れ", "artist": "ウンベルト・ボッチョーニ", "year_label": "1911年", "museum": "ニューヨーク近代美術館、ニューヨーク"},
-  "breton-the-song-of-the-lark": {"title": "ひばりの歌", "artist": "ジュール・ブルトン", "year_label": "1884年", "museum": "シカゴ美術館"}
+ "riace-bronzes": {
+  "title": "リアーチェのブロンズ像",
+  "artist": "作者不詳（ギリシア）",
+  "year_label": "紀元前460年",
+  "museum": "国立考古学博物館、レッジョ・ディ・カラブリア"
+ },
+ "michelangelo-the-last-judgment": {
+  "title": "最後の審判",
+  "artist": "ミケランジェロ",
+  "year_label": "1541年",
+  "museum": "システィーナ礼拝堂、ヴァチカン市国"
+ },
+ "manet-a-bar-at-the-folies-bergere": {
+  "title": "フォリー・ベルジェールのバー",
+  "artist": "エドゥアール・マネ",
+  "year_label": "1882年",
+  "museum": "コートールド美術館、ロンドン"
+ },
+ "millet-the-angelus": {
+  "title": "晩鐘",
+  "artist": "ジャン＝フランソワ・ミレー",
+  "year_label": "1859年",
+  "museum": "オルセー美術館、パリ"
+ },
+ "gogh-self-portrait-with-bandaged-ear": {
+  "title": "耳に包帯をした自画像",
+  "artist": "フィンセント・ファン・ゴッホ",
+  "year_label": "1889年",
+  "museum": "コートールド美術館、ロンドン"
+ },
+ "marc-the-yellow-cow": {
+  "title": "黄色い牛",
+  "artist": "フランツ・マルク",
+  "year_label": "1911年",
+  "museum": "ソロモン・R・グッゲンハイム美術館、ニューヨーク"
+ },
+ "younger-portrait-of-henry-viii": {
+  "title": "ヘンリー8世の肖像",
+  "artist": "小ハンス・ホルバイン",
+  "year_label": "1537年",
+  "museum": "ティッセン＝ボルネミッサ美術館、マドリード"
+ },
+ "heda-still-life-with-a-gilt-cup": {
+  "title": "金メッキの杯のある静物",
+  "artist": "ウィレム・クラースゾーン・ヘダ",
+  "year_label": "1635年",
+  "museum": "アムステルダム国立美術館、アムステルダム"
+ },
+ "boucher-madame-de-pompadour": {
+  "title": "ポンパドゥール夫人",
+  "artist": "フランソワ・ブーシェ",
+  "year_label": "1756年",
+  "museum": "アルテ・ピナコテーク、ミュンヘン"
+ },
+ "gan-night-shining-white": {
+  "title": "照夜白図",
+  "artist": "韓幹",
+  "year_label": "750年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "stella-brooklyn-bridge": {
+  "title": "ブルックリン橋",
+  "artist": "ジョゼフ・ステラ",
+  "year_label": "1920年",
+  "museum": "イェール大学美術館、ニューヘイブン"
+ },
+ "vermeer-young-woman-with-a-water-pitcher": {
+  "title": "水差しを持つ女",
+  "artist": "ヨハネス・フェルメール",
+  "year_label": "1662年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "equestrian-statue-of-marcus-aurelius": {
+  "title": "マルクス・アウレリウス騎馬像",
+  "artist": "作者不詳（ローマ）",
+  "year_label": "175年",
+  "museum": "カピトリーニ美術館、ローマ"
+ },
+ "wilton-diptych": {
+  "title": "ウィルトンの二連祭壇画",
+  "artist": "作者不詳",
+  "year_label": "1397年",
+  "museum": "ナショナル・ギャラリー、ロンドン"
+ },
+ "goes-portinari-altarpiece": {
+  "title": "ポルティナーリ祭壇画",
+  "artist": "フーゴー・ファン・デル・グース",
+  "year_label": "1475年",
+  "museum": "ウフィツィ美術館、フィレンツェ"
+ },
+ "hiroshige-naruto-whirlpool-awa-province": {
+  "title": "阿波　鳴門の風波",
+  "artist": "歌川広重",
+  "year_label": "1855年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "ingres-the-turkish-bath": {
+  "title": "トルコ風呂",
+  "artist": "ジャン＝オーギュスト＝ドミニク・アングル",
+  "year_label": "1862年",
+  "museum": "ルーヴル美術館、パリ"
+ },
+ "monet-bridge-over-a-pond-of-water-lilies": {
+  "title": "睡蓮の池に架かる橋",
+  "artist": "クロード・モネ",
+  "year_label": "1899年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "delacroix-women-of-algiers-in-their-apartment": {
+  "title": "アルジェの女たち",
+  "artist": "ウジェーヌ・ドラクロワ",
+  "year_label": "1834年",
+  "museum": "ルーヴル美術館、パリ"
+ },
+ "turner-the-slave-ship": {
+  "title": "奴隷船",
+  "artist": "J・M・W・ターナー",
+  "year_label": "1840年",
+  "museum": "ボストン美術館"
+ },
+ "angelico-the-annunciation": {
+  "title": "受胎告知",
+  "artist": "フラ・アンジェリコ",
+  "year_label": "1443年",
+  "museum": "サン・マルコ美術館、フィレンツェ"
+ },
+ "delaroche-the-execution-of-lady-jane-grey": {
+  "title": "レディ・ジェーン・グレイの処刑",
+  "artist": "ポール・ドラローシュ",
+  "year_label": "1833年",
+  "museum": "ナショナル・ギャラリー、ロンドン"
+ },
+ "malevich-suprematist-composition-white-on-white": {
+  "title": "シュプレマティスム・コンポジション：白の上の白",
+  "artist": "カジミール・マレーヴィチ",
+  "year_label": "1918年",
+  "museum": "ニューヨーク近代美術館、ニューヨーク"
+ },
+ "xi-old-trees-level-distance": {
+  "title": "樹色平遠図",
+  "artist": "郭熙",
+  "year_label": "1080年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "cezanne-boy-in-a-red-waistcoat": {
+  "title": "赤いチョッキの少年",
+  "artist": "ポール・セザンヌ",
+  "year_label": "1890年",
+  "museum": "ナショナル・ギャラリー・オブ・アート、ワシントン"
+ },
+ "duccio-madonna-and-child": {
+  "title": "聖母子",
+  "artist": "ドゥッチョ・ディ・ブオニンセーニャ",
+  "year_label": "1300年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "mondrian-the-gray-tree": {
+  "title": "灰色の木",
+  "artist": "ピート・モンドリアン",
+  "year_label": "1911年",
+  "museum": "ハーグ美術館、ハーグ"
+ },
+ "asselijn-the-threatened-swan": {
+  "title": "威嚇する白鳥",
+  "artist": "ヤン・アセリン",
+  "year_label": "1650年",
+  "museum": "アムステルダム国立美術館、アムステルダム"
+ },
+ "bastien-lepage-joan-of-arc": {
+  "title": "ジャンヌ・ダルク",
+  "artist": "ジュール・バスティアン＝ルパージュ",
+  "year_label": "1879年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "blake-newton": {
+  "title": "ニュートン",
+  "artist": "ウィリアム・ブレイク",
+  "year_label": "1795年",
+  "museum": "テート・ブリテン、ロンドン"
+ },
+ "klimt-judith-and-the-head-of-holofernes": {
+  "title": "ホロフェルネスの首を持つユディト",
+  "artist": "グスタフ・クリムト",
+  "year_label": "1901年",
+  "museum": "ベルヴェデーレ宮殿、ウィーン"
+ },
+ "raphael-the-transfiguration": {
+  "title": "キリストの変容",
+  "artist": "ラファエロ",
+  "year_label": "1520年",
+  "museum": "ヴァチカン美術館、ヴァチカン市国"
+ },
+ "rodin-the-kiss": {
+  "title": "接吻",
+  "artist": "オーギュスト・ロダン",
+  "year_label": "1889年",
+  "museum": "ロダン美術館、パリ"
+ },
+ "botticelli-primavera": {
+  "title": "プリマヴェーラ（春）",
+  "artist": "サンドロ・ボッティチェリ",
+  "year_label": "1482年",
+  "museum": "ウフィツィ美術館、フィレンツェ"
+ },
+ "courbet-sleep": {
+  "title": "眠り",
+  "artist": "ギュスターヴ・クールベ",
+  "year_label": "1866年",
+  "museum": "プティ・パレ美術館、パリ"
+ },
+ "courbet-young-ladies-on-the-banks-of-the-seine": {
+  "title": "セーヌ河畔のお嬢さんたち",
+  "artist": "ギュスターヴ・クールベ",
+  "year_label": "1857年",
+  "museum": "プティ・パレ美術館、パリ"
+ },
+ "david-the-death-of-socrates": {
+  "title": "ソクラテスの死",
+  "artist": "ジャック＝ルイ・ダヴィッド",
+  "year_label": "1787年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "gogh-almond-blossom": {
+  "title": "花咲くアーモンドの木の枝",
+  "artist": "フィンセント・ファン・ゴッホ",
+  "year_label": "1890年",
+  "museum": "ファン・ゴッホ美術館、アムステルダム"
+ },
+ "monet-poppy-field": {
+  "title": "ひなげし",
+  "artist": "クロード・モネ",
+  "year_label": "1873年",
+  "museum": "オルセー美術館、パリ"
+ },
+ "pissarro-boulevard-montmartre-at-night": {
+  "title": "モンマルトル大通り、夜",
+  "artist": "カミーユ・ピサロ",
+  "year_label": "1897年",
+  "museum": "ナショナル・ギャラリー、ロンドン"
+ },
+ "schiele-seated-woman-with-bent-knee": {
+  "title": "膝を曲げて座る女",
+  "artist": "エゴン・シーレ",
+  "year_label": "1917年",
+  "museum": "プラハ国立美術館、プラハ"
+ },
+ "veronese-the-wedding-at-cana": {
+  "title": "カナの婚礼",
+  "artist": "パオロ・ヴェロネーゼ",
+  "year_label": "1563年",
+  "museum": "ルーヴル美術館、パリ"
+ },
+ "aivazovsky-the-ninth-wave": {
+  "title": "第九の波",
+  "artist": "イヴァン・アイヴァゾフスキー",
+  "year_label": "1850年",
+  "museum": "ロシア美術館、サンクトペテルブルク"
+ },
+ "alma-tadema-the-roses-of-heliogabalus": {
+  "title": "ヘリオガバルスの薔薇",
+  "artist": "ローレンス・アルマ＝タデマ",
+  "year_label": "1888年",
+  "museum": "ペレス・シモン・コレクション、メキシコ"
+ },
+ "altdorfer-the-battle-of-alexander-at-issus": {
+  "title": "アレクサンドロス大王の戦い",
+  "artist": "アルブレヒト・アルトドルファー",
+  "year_label": "1529年",
+  "museum": "アルテ・ピナコテーク、ミュンヘン"
+ },
+ "athenodoros-laocoon-and-his-sons": {
+  "title": "ラオコーン像",
+  "artist": "アゲサンドロス、アテノドロス、ポリュドロス",
+  "year_label": "紀元前30年",
+  "museum": "ヴァチカン美術館、ヴァチカン市国"
+ },
+ "bosch-ship-of-fools": {
+  "title": "愚者の船",
+  "artist": "ヒエロニムス・ボス",
+  "year_label": "1500年",
+  "museum": "ルーヴル美術館、パリ"
+ },
+ "bronzino-portrait-of-a-young-man": {
+  "title": "青年の肖像",
+  "artist": "ブロンズィーノ",
+  "year_label": "1535年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "bronzino-venus-cupid-folly-and-time": {
+  "title": "愛の寓意",
+  "artist": "ブロンズィーノ",
+  "year_label": "1545年",
+  "museum": "ナショナル・ギャラリー、ロンドン"
+ },
+ "cot-springtime": {
+  "title": "春",
+  "artist": "ピエール＝オーギュスト・コット",
+  "year_label": "1873年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "elder-landscape-with-the-fall-of-icarus": {
+  "title": "イカロスの墜落のある風景",
+  "artist": "大ピーテル・ブリューゲル（帰属）",
+  "year_label": "1560年",
+  "museum": "ベルギー王立美術館、ブリュッセル"
+ },
+ "friedrich-the-monk-by-the-sea": {
+  "title": "海辺の修道士",
+  "artist": "カスパー・ダーヴィト・フリードリヒ",
+  "year_label": "1810年",
+  "museum": "旧国立美術館、ベルリン"
+ },
+ "gogh-irises": {
+  "title": "アイリス",
+  "artist": "フィンセント・ファン・ゴッホ",
+  "year_label": "1889年",
+  "museum": "J・ポール・ゲティ美術館、ロサンゼルス"
+ },
+ "gogh-self-portrait-1887": {
+  "title": "自画像（1887年）",
+  "artist": "フィンセント・ファン・ゴッホ",
+  "year_label": "1887年",
+  "museum": "アムステルダム国立美術館、アムステルダム"
+ },
+ "goya-saturn-devouring-his-son": {
+  "title": "我が子を食らうサトゥルヌス",
+  "artist": "フランシスコ・デ・ゴヤ",
+  "year_label": "1823年",
+  "museum": "プラド美術館、マドリード"
+ },
+ "hiroshige-night-snow-at-kambara": {
+  "title": "蒲原　夜之雪",
+  "artist": "歌川広重",
+  "year_label": "1833年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "klimt-mada-primavesi": {
+  "title": "メーダ・プリマヴェージの肖像",
+  "artist": "グスタフ・クリムト",
+  "year_label": "1912年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "leochares-apollo-belvedere": {
+  "title": "ベルヴェデーレのアポロ",
+  "artist": "レオカレス（原作に基づく）",
+  "year_label": "130年",
+  "museum": "ヴァチカン美術館、ヴァチカン市国"
+ },
+ "modigliani-jeanne-hebuterne": {
+  "title": "ジャンヌ・エビュテルヌ",
+  "artist": "アメデオ・モディリアーニ",
+  "year_label": "1919年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "monet-the-japanese-footbridge": {
+  "title": "日本の橋",
+  "artist": "クロード・モネ",
+  "year_label": "1899年",
+  "museum": "ナショナル・ギャラリー・オブ・アート、ワシントン"
+ },
+ "monet-the-magpie": {
+  "title": "かささぎ",
+  "artist": "クロード・モネ",
+  "year_label": "1869年",
+  "museum": "オルセー美術館、パリ"
+ },
+ "monet-water-lilies-agapanthus": {
+  "title": "睡蓮（アガパンサス）",
+  "artist": "クロード・モネ",
+  "year_label": "1920年",
+  "museum": "クリーヴランド美術館"
+ },
+ "redon-the-cyclops": {
+  "title": "キュクロプス",
+  "artist": "オディロン・ルドン",
+  "year_label": "1914年",
+  "museum": "クレラー＝ミュラー美術館、オッテルロー"
+ },
+ "rembrandt-the-storm-on-the-sea-of-galilee": {
+  "title": "ガリラヤの海の嵐",
+  "artist": "レンブラント",
+  "year_label": "1633年",
+  "museum": "イザベラ・スチュワート・ガードナー美術館、ボストン"
+ },
+ "whistler-nocturne-in-black-and-gold-the-falling-rocket": {
+  "title": "黒と金色のノクターン：落下する花火",
+  "artist": "ジェームズ・マクニール・ホイッスラー",
+  "year_label": "1875年",
+  "museum": "デトロイト美術館"
+ },
+ "arcimboldo-summer": {
+  "title": "夏",
+  "artist": "ジュゼッペ・アルチンボルド",
+  "year_label": "1563年",
+  "museum": "ウィーン美術史美術館、ウィーン"
+ },
+ "bamberg-horseman": {
+  "title": "バンベルクの騎士",
+  "artist": "作者不詳",
+  "year_label": "1235年",
+  "museum": "バンベルク大聖堂、バンベルク"
+ },
+ "bernini-david": {
+  "title": "ダヴィデ像",
+  "artist": "ジャン・ロレンツォ・ベルニーニ",
+  "year_label": "1624年",
+  "museum": "ボルゲーゼ美術館、ローマ"
+ },
+ "boccioni-states-of-mind-i-the-farewells": {
+  "title": "心の状態I：別れ",
+  "artist": "ウンベルト・ボッチョーニ",
+  "year_label": "1911年",
+  "museum": "ニューヨーク近代美術館、ニューヨーク"
+ },
+ "breton-the-song-of-the-lark": {
+  "title": "ひばりの歌",
+  "artist": "ジュール・ブルトン",
+  "year_label": "1884年",
+  "museum": "シカゴ美術館"
+ },
+ "caillebotte-the-floor-scrapers": {
+  "title": "床削り",
+  "artist": "ギュスターヴ・カイユボット",
+  "year_label": "1875年",
+  "museum": "オルセー美術館、パリ"
+ },
+ "cassatt-the-child-s-bath": {
+  "title": "子どもの入浴",
+  "artist": "メアリー・カサット",
+  "year_label": "1893年",
+  "museum": "シカゴ美術館"
+ },
+ "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {
+  "title": "サント＝ヴィクトワール山とアルク川渓谷の高架橋",
+  "artist": "ポール・セザンヌ",
+  "year_label": "1885年",
+  "museum": "メトロポリタン美術館、ニューヨーク"
+ },
+ "degas-little-dancer-aged-fourteen": {
+  "title": "14歳の小さな踊り子",
+  "artist": "エドガー・ドガ",
+  "year_label": "1881年",
+  "museum": "ナショナル・ギャラリー・オブ・アート、ワシントン"
+ },
+ "degas-the-star-l-etoile": {
+  "title": "エトワール",
+  "artist": "エドガー・ドガ",
+  "year_label": "1877年",
+  "museum": "オルセー美術館、パリ"
+ }
 }
