@@ -1,0 +1,37 @@
+{
+ "teaser": "Ett fjell, malt og tegnet over seksti ganger. Her står en furu midt i utsikten.",
+ "lesson": [
+  {"type": "text", "text": "Over seksti: Omtrent så mange ganger tok Paul Cézanne for seg dette ene kalksteinsfjellet, i olje og akvarell. Mont Sainte-Victoire er rundt 1000 meter høyt og reiser seg øst for Aix-en-Provence, byen der han ble født og der han døde."},
+  {"type": "text", "text": "Dette er en av de tidlige versjonene, fra første halvdel av 1880-årene. Cézanne satte opp staffeliet på en høyde ved Montbriand, en landeiendom som mannen til søsteren hans nylig hadde kjøpt, og så østover, tvers over dalen der elva Arc renner. Fjellet ligger ennå langt borte til venstre, blekt og rosaaktig, og dominerer ikke ennå. I de sene versjonene tar det over hele lerretet."},
+  {"type": "fact", "text": "Første gang Cézanne skrev om utsikten, hadde han sett den fra et tog. I 1878 fortalte han barndomsvennen, forfatteren Émile Zola, at fjellet dukket opp da toget kjørte forbi her, og at han tenkte: For et vakkert motiv. «Motiv» var ordet hans for noe som var verdt å male."},
+  {"type": "text", "text": "Den jernbanen er med på bildet. Mange ser for seg Cézanne som maleren av den tidløse naturen, men her plasserte han en nesten splitter ny ingeniørkonstruksjon midt i dalen sin. Den er lett å forveksle med noe langt eldre."},
+  {"type": "find", "text": "En lang bro med buer fører toget over dalen. Hvor er den?", "spots": [
+   {"title": "Viadukten", "text": "Et lyst bånd på en rekke små buer, som løper helt ut til høyre bildekant. Broen var bare noen få år gammel, bygd for banen fra Aix til Marseille. Likevel ligger den i dalen som en romersk akvedukt."}
+  ]},
+  {"type": "text", "text": "Den rolige, eldgamle stemningen er ingen tilfeldighet. Cézanne beundret de klassiske landskapene fra 1600-tallet, der hver ås og hvert tempel har sin nøye utvalgte plass. Han ville forene de friske fargene til impresjonistene, som malte ute og raskt, med tyngden i de gamle bildene. Derfor bygde han opp utsikten rundt noen få faste linjer."},
+  {"type": "lines", "text": "En dal satt sammen som et byggverk.", "lines": [
+   {"label": "Furua", "text": "En naken stamme reiser seg gjennom nesten hele lerretet og deler utsikten i to. Mange malere ville ha flyttet seg litt til siden. Cézanne gjorde hinderet til bildets midtsøyle."},
+   {"label": "Viadukten", "text": "En lang, nesten vannrett linje krysser stammen i rett vinkel. Loddrett tre, vannrett bro: Hele bildet henger på dette korset."},
+   {"label": "Veien", "text": "En lys vei skjærer på skrå over jordene og går videre bak stammen. Den tar deg med fra forgrunnen og inn i dalen."},
+   {"label": "Fjellryggen", "text": "Omrisset av fjellet stiger mot toppen og glir så nedover i en lang skråning mot høyre, bak furua."}
+  ]},
+  {"type": "text", "text": "Se nå hva som fyller feltene mellom linjene. Jordene er små flekker av grønt, oker og oransje, lagt på i korte, parallelle strøk som for det meste heller samme vei. Himmelen er malt på lignende vis. Nært og fjernt er vevd av samme stoff, og derfor virker fjellet både langt borte og presset flatt mot overflaten."},
+  {"type": "key", "text": "Cézanne kopierte ikke en utsikt: Han bygde den opp på nytt, strøk for strøk. Derfor holder maleriet både som flatt mønster og som dypt rom."},
+  {"type": "fact", "text": "Lerretet ble kjøpt av familien Havemeyer fra New York. De hadde tjent pengene på å raffinere sukker og var blant de første amerikanerne som samlet på Cézanne. Med deres testamentariske gave kom bildet til Metropolitan Museum i 1929."},
+  {"type": "text", "text": "Rekken av stammer til venstre virker som et sceneteppe som er trukket til side. Bak dem ligger bitte små, terningformede gårdshus strødd utover sletten, hvert av dem et par strøk i kremhvitt og oransje. Rundt tjuefem år senere studerte unge malere i Paris slike hus og drev ideen mye lenger. Stilen deres fikk navnet kubisme."},
+  {"type": "text", "text": "Cézanne vendte tilbake til fjellet i to tiår til. Strøkene ble løsere, og de siste versjonene er nesten mosaikker i blått og grønt. I oktober 1906 ble han overrasket av et uvær mens han malte ute, og på veien hjem falt han om. Omtrent en uke senere døde han."},
+  {"type": "fact", "text": "Navnet betyr «den hellige seierens fjell». Et lokalt sagn knytter det til en romersk hærfører som slo stammer som trengte inn, på sletten nedenfor, rundt hundre år før vår tidsregning."}
+ ],
+ "quiz": [
+  {"question": "Omtrent hvor mange ganger malte eller tegnet Cézanne Mont Sainte-Victoire?", "options": ["Rundt fem", "Over seksti", "Nøyaktig tolv"], "explanation": "Han vendte tilbake til fjellet i over seksti oljemalerier og akvareller."},
+  {"question": "Hva er den lange konstruksjonen med buer i dalen?", "options": ["En jernbaneviadukt, bare noen få år gammel", "En romersk akvedukt", "En bymur fra middelalderen"], "explanation": "Den bar jernbanen mellom Aix og Marseille."},
+  {"question": "Hva gjorde Cézanne med furua midt i utsikten?", "options": ["Han utelot den", "Han flyttet den ut til kanten", "Han gjorde den til midtsøylen i bildet"], "explanation": "Stammen deler lerretet og krysser viadukten i rett vinkel."},
+  {"question": "Hvordan er jordene malt?", "options": ["Med korte, parallelle strøk som for det meste heller samme vei", "Med glatte, usynlige overganger", "Med prikker av ren farge"], "explanation": "Jordene og himmelen får et lignende skrått penselstrøk."},
+  {"question": "Hva mente Cézanne med et «motiv»?", "options": ["En dekorativ kant", "Noe som var verdt å male", "Et musikalsk tema"], "explanation": "Han brukte ordet om en utsikt eller et emne han ville male."}
+ ],
+ "facts": [
+  {"text": "Første gang Cézanne beskrev denne utsikten, hadde han sett den fra et tog.", "explanation": "Han skrev om den til barndomsvennen Zola i 1878."},
+  {"text": "I denne tidlige versjonen fyller fjellet hele lerretet.", "explanation": "Her er det fjernt og blekt. Først i de sene versjonene tar det over."},
+  {"text": "Maleriet kom til Metropolitan Museum gjennom familien Havemeyer.", "explanation": "Det kom med Havemeyers testamentariske gave i 1929."}
+ ]
+}
