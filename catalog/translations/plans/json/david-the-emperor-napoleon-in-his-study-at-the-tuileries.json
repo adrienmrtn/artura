@@ -1,0 +1,525 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Emperor Napoleon in His Study at the Tuileries, Jacques-Louis David, year_label 1812, National Gallery of Art, Washington (follow the glossary).",
+  "Thread: objects as witnesses, and the time on the clock. End on \"later than that\".",
+  "4:13 is in the MORNING: write the time as the language does, without letting the reader think of the afternoon before the lesson explains it. \"Code Napoléon\" = the usual name in the language. COD, LVD, N stay in Latin letters.",
+  "\"It was later than that\" in the closing = the empire was nearer its end than the clock: make the double meaning clear.",
+  "Napoleon's sentence is reported: \"is said to have\". Left/right = as we look at the picture."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "the clock says 4:13"
+  ],
+  "ends_on": "the candles say it is not the afternoon",
+  "chars": 61
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, the reaction",
+    "points": [
+     "when Napoleon was shown this portrait in 1812, he is reported to have said: \"You have understood me, David. By night I work for the welfare of my subjects, and by day for their glory.\"",
+     "he was delighted"
+    ],
+    "ends_on": "he had not posed for it, and he had not paid for it",
+    "chars": 255
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the client",
+    "points": [
+     "the order came from Scotland",
+     "Alexander Douglas, a nobleman who would become Duke of Hamilton, collected art and admired the French emperor"
+    ],
+    "ends_on": "in 1811 he asked David for a full-length portrait, and left the painter free to choose the setting",
+    "chars": 240
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the war",
+    "points": [
+     "Britain and France were at war when the portrait was ordered, and had been for most of twenty years"
+    ],
+    "ends_on": "the likeness of the enemy's ruler crossed the Channel and ended up in Hamilton Palace, near Glasgow",
+    "chars": 207
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the choice",
+    "points": [
+     "with that freedom, David left out the battlefield and the throne",
+     "he chose an office in the Tuileries, the palace in Paris where Napoleon lived",
+     "and he told a story in it, using objects as witnesses"
+    ],
+    "ends_on": "the first witness tells you what time it is",
+    "chars": 244
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "what time is it in this room?",
+     "tap the object that says so"
+    ],
+    "chars": 58
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The clock"
+     },
+     "text": {
+      "points": [
+       "a tall case clock stands behind his shoulder",
+       "the short hand is just past IV, the long hand is close to III"
+      ],
+      "ends_on": "about thirteen minutes past four",
+      "chars": 135
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "which four o'clock",
+    "points": [
+     "four in the afternoon would be an ordinary moment",
+     "but David explained the scene in a letter: the emperor has been writing all night, and it is nearly dawn"
+    ],
+    "ends_on": "to prove it, he planted more evidence on and around the desk",
+    "chars": 217
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "The night shift"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three objects together make a small sentence: he worked, on this, and now he leaves"
+    ],
+    "chars": 101
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The candles"
+     },
+     "text": {
+      "points": [
+       "beside the green lampshade, the candles are burned down to stubs",
+       "one has gone out, another still flickers"
+      ],
+      "ends_on": "hours have passed",
+      "chars": 138
+     }
+    },
+    {
+     "title": {
+      "means": "The rolled paper"
+     },
+     "text": {
+      "points": [
+       "on the desk, a scroll shows the letters COD",
+       "it is the Code Napoléon, the set of civil laws issued in 1804"
+      ],
+      "ends_on": "he counted it among his greatest achievements",
+      "chars": 151
+     }
+    },
+    {
+     "title": {
+      "means": "The sword"
+     },
+     "text": {
+      "points": [
+       "a sword with a gold hilt lies on the arm of the chair, its white belt hanging down"
+      ],
+      "ends_on": "he is about to buckle it on and go out to inspect his troops",
+      "chars": 141
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the story",
+    "points": [
+     "so the story runs: lawmaker until four in the morning, soldier from dawn",
+     "the famous general is presented as a civil servant who never sleeps"
+    ],
+    "ends_on": "it was a clever way to flatter a ruler, through his working hours, and politicians still use it",
+    "chars": 249
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "in the studio",
+    "points": [
+     "the scene was put together in the studio",
+     "David had painted Napoleon before, and he worked from earlier studies and from memory"
+    ],
+    "ends_on": "the clothes are true to life: the blue coat with white front and red cuffs is the uniform of a colonel in the Imperial Guard, which Napoleon often wore",
+    "chars": 306
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the hand",
+    "points": [
+     "the hand tucked into the waistcoat was not a sign of stomach pain",
+     "it was a standard pose in portraits of gentlemen long before Napoleon, a sign of calm good manners"
+    ],
+    "ends_on": "he just made it his own",
+    "chars": 211
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the body",
+    "points": [
+     "now compare this man with the rider David had painted eleven years earlier, smooth and ageless on his rearing horse",
+     "this time the painter allowed the body to show: Napoleon was in his early forties"
+    ],
+    "ends_on": "the hair is thin, the cheeks are heavy, the waistcoat strains a little",
+    "chars": 249
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the style",
+    "points": [
+     "this is still Neoclassicism, a style built on firm outlines and smooth, polished paint",
+     "you can hardly see a brushstroke, and every surface has its own texture",
+     "but the hero has been swapped for a tired man, standing at life size"
+    ],
+    "ends_on": "the canvas is about 2 m tall",
+    "chars": 259
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The face"
+     },
+     "text": {
+      "points": [
+       "slightly puffy, pale, with a patient half smile",
+       "the eyes meet yours directly"
+      ],
+      "ends_on": "nothing in it is hurried, despite the hour",
+      "chars": 122
+     }
+    },
+    {
+     "title": {
+      "means": "Wrinkled stockings"
+     },
+     "text": {
+      "points": [
+       "the white silk creases at the knees and ankles, and the breeches are crumpled"
+      ],
+      "ends_on": "small proof that he has been in these clothes all night",
+      "chars": 139
+     }
+    },
+    {
+     "title": {
+      "means": "The decorations"
+     },
+     "text": {
+      "points": [
+       "the marks of two orders he founded himself: the Legion of Honour, France's award for merit"
+      ],
+      "ends_on": "and the Iron Crown, created for his kingdom of Italy",
+      "chars": 143
+     }
+    },
+    {
+     "title": {
+      "means": "The hidden hand"
+     },
+     "text": {
+      "points": [
+       "slipped between the buttons of the waistcoat"
+      ],
+      "ends_on": "only the red cuff of the sleeve still shows",
+      "chars": 87
+     }
+    },
+    {
+     "title": {
+      "means": "Golden bees"
+     },
+     "text": {
+      "points": [
+       "bees are embroidered on the red velvet of the chair",
+       "Napoleon chose the bee as an emblem: hard work, and a link to the earliest kings of France"
+      ],
+      "ends_on": "there is an N on the frame too",
+      "chars": 177
+     }
+    },
+    {
+     "title": {
+      "means": "A book on the floor"
+     },
+     "text": {
+      "points": [
+       "under the desk lies a thick volume, usually identified as Plutarch's Lives, ancient biographies of great Greeks and Romans"
+      ],
+      "ends_on": "it hints at the company he keeps",
+      "chars": 157
+     }
+    },
+    {
+     "title": {
+      "means": "The signature"
+     },
+     "text": {
+      "points": [
+       "David signed in Latin on a rolled map lying on the carpet"
+      ],
+      "ends_on": "with the date 1812",
+      "chars": 78
+     }
+    },
+    {
+     "title": {
+      "means": "The lion leg"
+     },
+     "text": {
+      "points": [
+       "the desk stands on a gilded lion, head at the top, paw at the bottom"
+      ],
+      "ends_on": "furniture like this, heavy with Roman and Egyptian motifs, is called Empire style",
+      "chars": 152
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "two versions",
+    "points": [
+     "David liked the result enough to paint a second version, in which the coat is green",
+     "the first stayed in Scotland for about seventy years"
+    ],
+    "ends_on": "the Hamilton family sold it in 1882, and it passed through other hands before it crossed the Atlantic",
+    "chars": 247
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Washington",
+    "points": [
+     "the portrait has been in Washington since the middle of the twentieth century, a gift of the Kress Foundation"
+    ],
+    "ends_on": "it was set up by the owner of a chain of cheap stores, who bought European paintings by the hundred for American museums",
+    "chars": 186
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "a portrait can argue a case through objects alone"
+    ],
+    "ends_on": "here a clock, some candle stubs and a sword tell you who this man claims to be, before you even reach his face",
+    "chars": 162
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "one more thing about the date on that rolled map",
+     "in June 1812, Napoleon marched some 600,000 men into Russia",
+     "by December most of them were dead, captured or gone, and within two years he had lost his throne",
+     "the clock in the study says 4:13"
+    ],
+    "ends_on": "for the empire, it was much later than that",
+    "chars": 277
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "who ordered this portrait"
+   },
+   "options": [
+    {
+     "says": "Napoleon himself"
+    },
+    {
+     "says": "a Scottish nobleman"
+    },
+    {
+     "says": "the city of Paris"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Alexander Douglas, later Duke of Hamilton, ordered it in 1811"
+    ],
+    "chars": 62
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what tells you it is early morning and not afternoon"
+   },
+   "options": [
+    {
+     "says": "the candles are burned down"
+    },
+    {
+     "says": "the window shows a sunrise"
+    },
+    {
+     "says": "a servant is bringing breakfast"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the candle stubs show he has worked through the night"
+    ],
+    "chars": 54
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what the rolled paper on the desk is"
+   },
+   "options": [
+    {
+     "says": "a battle plan"
+    },
+    {
+     "says": "a letter to Josephine"
+    },
+    {
+     "says": "the Code Napoléon"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the letters COD refer to his code of civil laws from 1804"
+    ],
+    "chars": 58
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "why the sword is lying on the chair"
+   },
+   "options": [
+    {
+     "says": "he has given up fighting"
+    },
+    {
+     "says": "he is about to put it on and inspect his troops"
+    },
+    {
+     "says": "it is a gift for the painter"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the story is that he moves from night work to his duties as a soldier"
+    ],
+    "chars": 70
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what animals are embroidered on the armchair"
+   },
+   "options": [
+    {
+     "says": "bees"
+    },
+    {
+     "says": "eagles"
+    },
+    {
+     "says": "lions"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the bee was one of Napoleon's chosen emblems"
+    ],
+    "chars": 37
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Napoleon posed in his study for several nights so David could paint this"
+   },
+   "explanation": {
+    "points": [
+     "he did not pose; David worked from earlier studies and from memory"
+    ],
+    "chars": 62
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the hand-in-waistcoat pose existed in portraits before Napoleon"
+   },
+   "explanation": {
+    "points": [
+     "it was a conventional sign of calm good manners"
+    ],
+    "chars": 48
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the portrait was painted for a collector in a country at war with France"
+   },
+   "explanation": {
+    "points": [
+     "it was ordered from Scotland while Britain and France were enemies"
+    ],
+    "chars": 67
+   },
+   "truth": true
+  }
+ ]
+}
