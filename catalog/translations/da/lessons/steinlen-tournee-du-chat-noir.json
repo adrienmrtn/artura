@@ -1,0 +1,37 @@
+{
+  "teaser": "Verdens mest berømte kat reklamerede for en kabaret, der kun havde et år igen.",
+  "lesson": [
+    {"type": "text", "text": "Seksten. Så mange år fandtes kabareten Chat Noir, fra 1881 til 1897. Plakaten er fra 1896, så katten bebudede fremtiden for et sted, der kun havde omkring et år tilbage. Nu er kabareten for længst væk, og katten sidder på køleskabsmagneter i hver eneste souvenirbutik i Paris."},
+    {"type": "text", "text": "Le Chat Noir, »Den sorte kat«, var et larmende, stuvende fuldt sted på Montmartre, bakkekvarteret i Paris, hvor huslejen var lav, og malere, digtere og musikere strømmede til. Man gik derhen for at drikke, høre viser, der gjorde nar af regeringen, og blive set blandt kunstnere. Stedet kaldes ofte den første moderne kabaret."},
+    {"type": "fact", "text": "Ejeren, Rodolphe Salis, skal have budt gæsterne velkommen med fornærmelser og klædt sine tjenere i Det Franske Akademis grønne, broderede uniform, altså dragten fra en af landets mest højtidelige institutioner. Folk betalte ekstra for fornøjelsen."},
+    {"type": "text", "text": "I 1896 drog Salis på landevejen med sit show og fik brug for en plakat. »Tournée« betyder turné. Men begynd med det lille ord øverst til højre, »Prochainement«, som betyder »kommer snart«. Plakaten blev trykt med det løfte, så hver by kunne sætte sine egne datoer på."},
+    {"type": "text", "text": "Kunstneren var Théophile Steinlen, en schweiziskfødt illustrator, der var flyttet til Montmartre i 1881, samme år som kabareten åbnede, og blev en af stamgæsterne. Han gav Salis' kat den behandling, malere normalt forbeholder helgener. Og inde i glorien skrev han noget."},
+    {"type": "find", "text": "Der står ord på plakaten, som de fleste aldrig får læst. Hvor står de?", "spots": [
+      {"title": "Glorien", "text": "Rundt om den røde skive løber ordene »Montjoye Montmartre«, en omskrivning af de franske middelalderkongers kampråb »Montjoie Saint-Denis!«. Katten bliver kronet som kvarterets skytshelgen."}
+    ]},
+    {"type": "text", "text": "En hellig gadekat med et kongeligt kampråb: Dér har du Chat Noirs humor i et enkelt billede. Intet var helligt, og alt blev gjort uden at fortrække en mine. Se nu, hvor lidt Steinlen behøvede for at slippe godt fra det, for den nøjsomhed er plakatens egentlige lektie."},
+    {"type": "tour", "title": "Næsten ingenting", "text": "Sort, rødt og papirets egen farve. Mere er der næsten ikke i opskriften.", "spots": [
+      {"title": "Blikket", "text": "To blege øjne med smalle pupiller, rettet lige mod dig, i en flad, sort maske med nogle få tynde streger. Knurhårene skyder ud forbi glorien som antenner."},
+      {"title": "Silhuet med lys kant", "text": "Kroppen er én sort form. Kun en tynd, lys kontur, takket hvor pelsen stritter, skiller bryst, baglår og hale. Steinlen tegner det pjuskede med siksakstreger."},
+      {"title": "Poterne", "text": "Forpoterne hviler øverst på den røde blok, som var det en mur. Tekstfeltet bliver et sted, katten kan sidde på."},
+      {"title": "Hale og bogstav", "text": "Halen falder ned i det røde felt, krøller sig op over navnet »Rodolphe« og skjuler noget af d'et. Dyr og alfabet er tegnet af samme hånd og filtrer sig ind i hinanden."}
+    ]},
+    {"type": "text", "text": "Bogstaverne fortjener også et ekstra blik. Intet er sat med typer. Steinlen har tegnet hvert tegn i hånden, lidt vaklende, og skifter fra sort til rødt midt i et ord. En plakat skulle kunne læses tværs over gaden af en, der gik forbi. Store flader og få højlydte farver klarede det bedre end et nok så detaljeret maleri."},
+    {"type": "fact", "text": "Steinlen var besat af katte. De lister gennem hundredvis af hans tegninger, og hans hjem på Montmartre skal have gået under navnet »Cat's Cottage« på grund af de herreløse katte, der kom og gik."},
+    {"type": "text", "text": "Plakatens største udgave er cirka 136 cm høj, næsten på størrelse med et barn. På muren så katten ned på dig. Steinlen tegnede også til billige aviser og brugte sit arbejdsliv på at skildre de fattige i Paris: vaskekoner, minearbejdere, strejkende. Den utilnærmelige, lidt truende gadekat hører til i den verden, ikke på en pude."},
+    {"type": "fact", "text": "Blandt de musikere, der tjente til livets ophold på Chat Noir, var en ung pianist ved navn Erik Satie, som senere blev en af Frankrigs mest originale komponister."},
+    {"type": "key", "text": "Salis døde i 1897, og hans kabaret lukkede med ham. Reklamen overlevede det, den reklamerede for: En stærk silhuet er lettere at huske end nogen aften."}
+  ],
+  "quiz": [
+    {"question": "Hvad betyder »Prochainement« øverst på plakaten?", "options": ["Udsolgt", "Kommer snart", "Gratis adgang"], "explanation": "Plakaten bebudede en turné, der snart kom til byen."},
+    {"question": "Hvad var Le Chat Noir?", "options": ["En kabaret på Montmartre", "Et blækmærke", "En pariseravis for katteejere"], "explanation": "Det var en kabaret på Montmartre, åben fra 1881 til 1897."},
+    {"question": "Hvad står der inde i kattens glorie?", "options": ["Kunstnerens navn", "Prisen på en billet", "»Montjoye Montmartre«"], "explanation": "Ordene gør et kongeligt kampråb til en hyldest til Montmartre."},
+    {"question": "Hvordan lavede Steinlen teksten?", "options": ["Med typer af metal", "Han tegnede hvert bogstav i hånden", "Med skabeloner købt hos trykkeren"], "explanation": "Alle bogstaver er håndtegnede og skifter farve midt i ordene."},
+    {"question": "Hvem var Rodolphe Salis?", "options": ["Kabaretens ejer", "Trykkeren", "Kattens rigtige navn"], "explanation": "Salis drev Chat Noir og tog showet med på turné."}
+  ],
+  "facts": [
+    {"text": "Kattens pels er malet hår for hår.", "explanation": "Kroppen er én flad, sort form med en tynd, lys kontur."},
+    {"text": "Kabareten Chat Noir lukkede cirka et år efter, at plakaten blev lavet.", "explanation": "Plakaten er fra 1896, og kabareten lukkede i 1897, da Salis døde."},
+    {"text": "Steinlen blev født i Schweiz.", "explanation": "Han var schweiziskfødt og flyttede til Montmartre i 1881."}
+  ]
+}
