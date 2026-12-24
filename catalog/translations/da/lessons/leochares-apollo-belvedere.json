@@ -1,0 +1,42 @@
+{
+ "teaser": "En gud har lige skudt en pil, uden bue, uden besvær og med hjælp fra en træstamme",
+ "lesson": [
+  {"type": "text", "text": "Her er noget, der ikke stemmer. Vi ser en bueskytte lige efter skuddet: Venstre arm er stadig strakt ud, og øjnene følger pilen. Men der er ingen anstrengelse at spore, ingen spændt skulder, ingen fødder, der stemmer imod. Han ser ud til at være ude at spadsere. Og selve buen er væk, så der kun er en kort stump tilbage i hans hånd."},
+  {"type": "text", "text": "Det er Apollon, grækernes gud for lys, musik og spådomme, og desuden en dødsensfarlig skytte. Hvad han lige har skudt efter, må du selv gætte. Måske slangen Python, som han dræbte for at overtage helligdommen i Delfi. Billedhuggeren går ikke op i drabet. Han går op i en krop, der kan øve vold uden at komme ud af ligevægt."},
+  {"type": "text", "text": "Hvordan hugger man ubesværethed i sten? Mest med benene og hovedets retning. Statuen gør to modsatte ting på én gang."},
+  {"type": "lines", "text": "Tre retninger, der burde støde sammen, men ikke gør det.", "lines": [
+   {"label": "Søjlen", "text": "Næsten hele vægten går ned gennem højre ben, en lige, lodret linje fra hofte til sandal. Det er den, der holder ham oprejst."},
+   {"label": "Det bageste ben", "text": "Venstre ben svinger ud bagved, hælen er løftet, og kun tæerne rører jorden. Det gør en stående figur til et skridt."},
+   {"label": "Hoved og arm", "text": "Ansigtet drejer skarpt mod den udstrakte arm, mens kroppen går en anden vej. Bevægelse fremad, opmærksomhed til siden: Den spaltning får ham til at virke så fjern."}
+  ]},
+  {"type": "text", "text": "Vægten på det ene ben, det andet afslappet: Kunstnere kalder det contrapposto, et italiensk ord for modvægt. Grækerne opfandt stillingen, for at statuer skulle virke levende i stedet for at stå ret. Her er den drevet så vidt, at han næsten svæver."},
+  {"type": "fact", "text": "Marmorstatuen er en romersk kopi fra omkring 120 til 140 e.Kr. Originalen var i bronze, lavet cirka 450 år tidligere, sandsynligvis af Leochares, en billedhugger, der også arbejdede for Alexander den Stores familie. Bronzen er gået tabt."},
+  {"type": "text", "text": "Skiftet af materiale forklarer den anden selvmodsigelse: en vægtløs gud, der har brug for en træstamme. En bronzefigur er hul og stærk, så den kan balancere på tynde ankler. Marmor er tung og knækker. Den romerske kopist måtte tilføje en stamme ved benet og en lille støttestang til kappen, ellers var statuen brudt sammen under sin egen vægt."},
+  {"type": "key", "text": "Mange berømte »græske« statuer er romerske marmorkopier af tabte bronzer. Træstammer og sære støtter afslører dem: De bærer det, som bronzen kunne klare alene."},
+  {"type": "text", "text": "Statuen dukkede op i Italien i slutningen af 1400-tallet og tilhørte snart en kardinal, der blev pave Julius 2. Han stillede den i Belvederegården i Vatikanet, og den har den sit navn fra. Begge underarme var beskadigede, og i 1530'erne huggede Giovanni Montorsoli, en elev af Michelangelo, nye dele. Det var helt normalt dengang."},
+  {"type": "fact", "text": "I 1764 udnævnte den tyske lærde Johann Winckelmann, ofte kaldt kunsthistoriens far, statuen til kunstens højeste ideal blandt alle bevarede værker fra oldtiden. I generationer derefter skulle dannede europæere helst have set den med egne øjne."},
+  {"type": "text", "text": "Så vendte smagen. Da rejsende fik originale græske skulpturer at se, for eksempel marmorværkerne fra Parthenon, der kom til London i begyndelsen af 1800-tallet, begyndte Apollon at virke glat og lidt kold. En kopi, trods alt. Få statuer er faldet så dybt i anseelse uden at forandre sig det mindste. Døm selv."},
+  {"type": "explore", "spots": [
+   {"title": "Buehånden", "text": "Fingrene lukker sig om en kort cylinder, det eneste, man ser af buen. Hånden på dette foto er en af erstatningerne fra renæssancen."},
+   {"title": "Hårknuden", "text": "Lange krøller er samlet og bundet i en sløjfe oven på hovedet, en frisure for unge guder. Læberne er let adskilte, blikket hviler på noget langt borte."},
+   {"title": "Slangen", "text": "En slange snor sig op ad træstammen. Den gør støtten til en del af historien og hentyder måske til Python, Apollons offer."},
+   {"title": "Koggerremmen", "text": "Et bånd går skråt over brystet. Det holder pilekoggeret på ryggen, det bedste tilbageværende bevis på, at han er bevæbnet."},
+   {"title": "Kappen", "text": "Kappen er hæftet ved skulderen og falder i lange folder over den udstrakte arm. Dens masse i den ene side opvejer stammen i den anden."},
+   {"title": "Sandalerne", "text": "Fint forarbejdede sandaler på en ellers nøgen figur. Detaljerne viser, hvor dygtigt kopisten kunne hugge detaljer."}
+  ]},
+  {"type": "fact", "text": "Da NASA skulle designe emblemet til Apollo 17, missionen, der i 1972 satte astronauter på Månen for hidtil sidste gang, brugte man profilen fra netop denne statue."},
+  {"type": "text", "text": "Selvmodsigelsen fra begyndelsen er hele pointen. Renæssancens paver, 1700-tallets lærde og rumalderens ingeniører så alle den samme drøm i ham: magt, der ikke koster noget. Om den stadig rører dig eller lader dig kold, siger noget om dit eget århundrede."}
+ ],
+ "quiz": [
+  {"question": "Hvad har Apollon lige gjort?", "options": ["Kastet et spyd", "Skudt en pil", "Spillet på lyre"], "explanation": "Den udstrakte arm holdt buen, og øjnene følger pilen."},
+  {"question": "Hvorfor står der en træstamme ved hans ben?", "options": ["Marmor kræver en støtte, som bronzen ikke behøvede", "Apollon var skovenes gud", "Den blev tilføjet af Napoleons restauratorer"], "explanation": "Marmor er tung og skør, så kopisten tilføjede en støtte."},
+  {"question": "Hvad betyder contrapposto?", "options": ["En statue hugget af to blokke", "En stilling med begge fødder fladt og armene langs siden", "En stilling med vægten på ét ben og det andet afslappet"], "explanation": "Den stilling med modvægt får en figur til at virke levende."},
+  {"question": "Hvor kommer navnet »Belvedere« fra?", "options": ["Billedhuggerens fødeby", "Gården i Vatikanet, hvor statuen stod udstillet", "Det græske ord for bueskytte"], "explanation": "Pave Julius 2. stillede den i Belvederegården."},
+  {"question": "Hvorfor dalede statuens ry i 1800-tallet?", "options": ["Den viste sig at være et falskneri", "Den blev slemt skadet ved en brand", "Græske originaler fik den til at ligne en kold kopi"], "explanation": "Ved siden af værker som Parthenons marmorskulpturer virkede den romerske kopi glat og fjern."}
+ ],
+ "facts": [
+  {"text": "Apollon fra Belvedere er en græsk bronzestatue.", "explanation": "Den er en romersk marmorkopi af en tabt græsk bronze."},
+  {"text": "Emblemet til måneekspeditionen Apollo 17 viser denne statues profil.", "explanation": "NASA brugte hovedet af Apollon fra Belvedere i 1972."},
+  {"text": "Statuens arme er aldrig blevet restaureret.", "explanation": "Montorsoli huggede nye dele i 1530'erne."}
+ ]
+}
