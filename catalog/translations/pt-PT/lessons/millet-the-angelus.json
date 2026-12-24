@@ -1,0 +1,44 @@
+{
+ "teaser": "Vendido por 1000 francos. Trinta anos depois, duas nações disputavam-no por 553 000.",
+ "lesson": [
+  {"type": "text", "text": "Em 1860, este quadro valia cerca de 1000 francos. Em 1889, num leilão em Paris, chegou aos 553 000, um recorde para uma pintura moderna. Um ano depois, um comprador francês pagou 800 000 para o trazer de volta da América. A mesma tinta, a mesma tela, com trinta anos de intervalo."},
+  {"type": "text", "text": "E por trás destes números está uma coisa pequena: uns 55 × 66 cm, pouco mais larga do que uma mala de cabine. Dois trabalhadores do campo, num batatal, ao fim do dia. Pararam de cavar e baixaram a cabeça. Não acontece mais nada."},
+  {"type": "text", "text": "O título diz porquê. O Angelus é uma oração católica que se reza três vezes por dia, de manhã, ao meio-dia e ao anoitecer, quando o sino da igreja a anuncia. Este é, portanto, o quadro de um som. Jean-François Millet dizia querer que se ouvissem os sinos, e até mostra onde estão a tocar."},
+  {"type": "find", "text": "Há um sino a tocar algures nesta paisagem. De onde vem o som?",
+   "spots": [
+    {"title": "O campanário", "text": "Uma torre minúscula no horizonte, mesmo atrás do ombro da mulher. Segundo a tradição, é a igreja de Chailly, perto de Barbizon, a aldeia onde Millet vivia."}
+   ]},
+  {"type": "text", "text": "Essa torre só chegou mais tarde. Um colecionador americano encomendou o quadro em 1857 e nunca o foi buscar. Millet voltou então à tela, juntou o campanário e mudou o título, que ao princípio falava de uma oração pela colheita da batata. Um retoque tardio transformou uma cena rural num ícone."},
+  {"type": "fact", "text": "A ideia vinha da infância numa quinta da Normandia. Ao toque da tarde, a avó mandava toda a gente parar o trabalho no campo e rezar o Angelus pelos mortos, de chapéu na mão."},
+  {"type": "text", "text": "O casal recorta-se contra a parte mais clara do céu: a luz vem de trás deles. É a contraluz. Os corpos tornam-se vultos escuros com os contornos a brilhar, e as expressões escondem-se. Como não se conseguem ler os rostos, temos de ler tudo o resto."},
+  {"type": "tour", "title": "O trabalho em pausa", "text": "Com as caras na sombra, são as mãos e as alfaias que contam a história.",
+   "spots": [
+    {"title": "O chapéu", "text": "Ele tirou-o e segura-o contra o peito com as duas mãos, virado de um modo um pouco desajeitado. A cabeça descoberta apanha a última luz."},
+    {"title": "As mãos dela", "text": "Estão unidas e apertadas sob o queixo, e todo o corpo se curva sobre elas. Reza tanto com as costas e os ombros como com as mãos."},
+    {"title": "A forquilha", "text": "A forquilha de cavar ficou espetada na terra, onde ele parou. O cabo comprido, inclinado, parece uma terceira figura. Daqui a um minuto, voltará a pegar-lhe."}
+   ]},
+  {"type": "text", "text": "Uma forquilha espetada, um chapéu na mão: é uma pausa, não um fim. Millet não era homem de ir à missa e não via aqui um quadro religioso. Pintou um hábito, um minuto de quietude encaixado no dia de trabalho, como se fazia há gerações."},
+  {"type": "fact", "text": "O leilão de 1889 virou drama nacional. A França tentou comprar o quadro para o Louvre e perdeu para um grupo americano, que o levou em digressão paga pelos Estados Unidos. Em 1890, Alfred Chauchard, dono de uns grandes armazéns de Paris, recomprou-o e mais tarde deixou-o ao Estado francês."},
+  {"type": "text", "text": "Millet não viu um cêntimo desse dinheiro. Morrera em 1875, e a família vivia na pobreza enquanto os negociantes enriqueciam com as suas telas. O escândalo ajudou a criar uma lei francesa de 1920: os artistas e os herdeiros recebem uma pequena parte em cada revenda."},
+  {"type": "text", "text": "A fama também atraiu atenções mais estranhas. O pintor surrealista Salvador Dalí vivia obcecado com O Angelus e pintou-o vezes sem conta. Estava convencido de que aquilo não era a oração da tarde, mas um luto. E a prova, dizia ele, estava no chão, entre os dois."},
+  {"type": "find", "text": "Dalí fixou-se num objeto pousado entre as duas figuras. Qual?",
+   "spots": [
+    {"title": "O cesto", "text": "Aos pés deles, um cesto de verga com batatas, tão escuro que quase se confunde com a terra. Dalí insistia: ali houvera primeiro um caixão de criança, que Millet tapou com tinta."}
+   ]},
+  {"type": "text", "text": "Em 1963, a pedido insistente de Dalí, o Louvre radiografou a tela. Debaixo do cesto apareceu mesmo uma forma anterior, parecida com uma caixa, que Millet cobrira. Um caixão, ou só uma primeira tentativa de cesto? Ninguém sabe dizer. O quadro guarda silêncio, e é em parte isso que nos prende."},
+  {"type": "fact", "text": "Em 1932, um visitante do Louvre atacou o quadro com uma faca e rasgou a tela. Foi restaurado e hoje está no Museu de Orsay."},
+  {"type": "key", "text": "Este quadro não mostra quase nada: duas pessoas, um campo, uma pausa. A sua força está no que não se vê, o som de um sino e os pensamentos de dois rostos na sombra."}
+ ],
+ "quiz": [
+  {"question": "O que é o Angelus?", "options": ["Uma oração rezada ao toque do sino, três vezes por dia", "Uma festa das colheitas", "O nome da aldeia ao fundo"], "explanation": "É uma oração católica da manhã, do meio-dia e do anoitecer."},
+  {"question": "O que juntou Millet depois de o cliente americano não ir buscar o quadro?", "options": ["Um carrinho de mão", "A segunda figura", "O campanário no horizonte"], "explanation": "Juntou o campanário e mudou o título para O Angelus."},
+  {"question": "Porque é tão difícil ler os rostos?", "options": ["A tinta desbotou", "A luz vem de trás das figuras", "Estão tapados por véus"], "explanation": "Em contraluz, o casal torna-se um vulto escuro contra o céu claro."},
+  {"question": "O que acreditava Salvador Dalí que estava escondido debaixo do cesto?", "options": ["Um caixão de criança", "Uma segunda forquilha", "A assinatura do artista"], "explanation": "Estava convencido de que Millet pintara ali primeiro um pequeno caixão."},
+  {"question": "O que ajudaram a criar em França os enormes preços de revenda de O Angelus?", "options": ["Uma proibição de vender arte para o estrangeiro", "A entrada gratuita no Louvre", "Uma lei que dá aos artistas parte das revendas"], "explanation": "A lei de 1920 dá a artistas e herdeiros uma pequena parte em cada revenda."}
+ ],
+ "facts": [
+  {"text": "Millet enriqueceu com a venda recorde de O Angelus.", "explanation": "Morreu em 1875, muito antes do leilão de 1889, e a família continuou pobre."},
+  {"text": "O homem do quadro deixou a forquilha espetada na terra.", "explanation": "Ficou no sítio onde ele parou de cavar."},
+  {"text": "O Angelus é um quadro muito grande, com uns três metros de largura.", "explanation": "Mede apenas uns 55 × 66 cm."}
+ ]
+}
