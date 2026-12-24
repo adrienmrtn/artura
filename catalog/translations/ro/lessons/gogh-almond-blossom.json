@@ -1,0 +1,37 @@
+{
+  "teaser": "Un dar pentru un nou-născut care, ajuns mare, avea să întemeieze un muzeu în jurul acelui cadou.",
+  "lesson": [
+    {"type": "text", "text": "Februarie 1890. Vincent van Gogh avea 36 de ani și trăia de nouă luni într-un azil din sudul Franței. Nu avea niciun venit: fratele lui mai mic, Theo, negustor de artă la Paris, îi plătea camera, vopselele și pânzele. Între crizele bolii, care îl puteau doborî săptămâni întregi, Vincent lucra."},
+    {"type": "text", "text": "Iarna aceea a adus un șir neobișnuit de vești bune. Un critic tocmai publicase primul articol entuziast despre el, iar un tablou al lui își găsise cumpărător la o expoziție din Bruxelles. Apoi a sosit o scrisoare de la Paris: pe 31 ianuarie, Theo și soția lui, Jo, avuseseră un băiat. Și aveau să-i pună numele Vincent."},
+    {"type": "text", "text": "Pictorul a fost mișcat și puțin stânjenit. S-a apucat imediat de un cadou pentru copil: un tablou cu crengi mari de migdal înflorit pe un cer albastru, menit să atârne în dormitorul părinților. În Provence, migdalii înfloresc încă din februarie, înaintea frunzelor. Sunt primul semn că iarna pierde teren."},
+    {"type": "fact", "text": "La alegerea numelui, Vincent a reacționat cu modestie. A scris că ar fi preferat ca băiatul să se numească după tatăl lor, Theodorus, și nu după el."},
+    {"type": "text", "text": "Tabloul n-are nici trunchi, nici pământ, nici orizont, nici umbre. Parcă stai întins sub copac ori ești un copil ridicat în brațe spre flori. Acest decupaj vine din stampele japoneze pe lemn pe care le colecționa Van Gogh, unde o creangă înflorită traversează adesea un fond gol, de culoare uniformă."},
+    {"type": "lines", "text": "Fără pământ sub ele, crengile trebuie să pună singure ordine în tot tabloul.", "lines": [
+      {"label": "Creanga principală", "text": "O creangă groasă și noduroasă intră prin marginea de jos și cotește spre stânga. Nimic din imagine nu e mai greu decât ea, iar marginea o taie înainte să aflăm de unde vine."},
+      {"label": "Urcă spre stânga", "text": "Din ea pleacă ramuri mai mici spre colțul de sus, tot mai subțiri la fiecare bifurcație."},
+      {"label": "Urcă spre dreapta", "text": "Alt braț urcă în zigzag și iese din tablou prin dreapta. E limpede că pomul continuă dincolo de marginile pânzei, în toate direcțiile."}
+    ]},
+    {"type": "text", "text": "Privește crengile: aproape toate au o margine închisă. Van Gogh desenează cu pensula: trage de-a lungul lemnului un contur albastru-negru sau verde-închis, apoi umple interiorul cu dungi de verde pal. Conturul ferm pe culoare uniformă e și el o lecție luată din stampele japoneze."},
+    {"type": "key", "text": "Stampele japoneze l-au învățat pe Van Gogh că un tablou n-are nevoie de orizont și de umbre. Un contur apăsat, un decupaj îndrăzneț și o singură întindere de culoare pot ajunge."},
+    {"type": "text", "text": "Florile sunt pictate altfel. Fiecare petală e o tușă groasă și răsucită de vopsea, pus peste cerul deja terminat. Doar că azi nu le mai vezi chiar în culoarea lăsată de el."},
+    {"type": "tour", "title": "Petale și boboci", "text": "Două flori și cerul dintre ele.", "spots": [
+      {"title": "Cea mai albă floare", "text": "O floare iese în evidență, aproape albă de tot, cu petale țepene. Celelalte bat mai ales în crem sau în verzui. Multe erau cândva mai roz: pigmentul roșu folosit de pictor s-a stins la lumină."},
+      {"title": "Urme de roz", "text": "În jurul acestui mănunchi mai zărești margini trandafirii și mici semne roșii pe boboci. Ele trădează pomul mai cald și mai roz pe care l-a pictat de fapt."},
+      {"title": "Cerul", "text": "Albastrul nu e uniform. Trece de la turcoaz la un albastru mai adânc, în tușe scurte, încrucișate, trasate cu grijă în jurul fiecărei rămurele."}
+    ]},
+    {"type": "text", "text": "Efortul l-a costat scump pe pictor. La puțin timp după ce a terminat pânza, a avut una dintre cele mai grele crize, iar când și-a revenit, după săptămâni, florile se scuturaseră. I-a părut amarnic de rău: sperase să picteze o serie întreagă de pomi înfloriți. A murit în iulie, la nici șase luni de la nașterea copilului."},
+    {"type": "fact", "text": "Copilul, Vincent Willem van Gogh, a moștenit tablourile unchiului său și și-a petrecut anii de mai târziu căutându-le un cămin statornic. Așa s-a născut Muzeul Van Gogh din Amsterdam, deschis în 1973. Acolo atârnă și darul primit la naștere."}
+  ],
+  "quiz": [
+    {"question": "De ce a pictat Van Gogh „Migdal înflorit”?", "options": ["Ca dar pentru nepotul nou-născut", "La comanda unui colecționar japonez", "Ca să împodobească capela azilului"], "explanation": "Tabloul sărbătorea nașterea fiului lui Theo și Jo, numit Vincent după unchiul său."},
+    {"question": "Cine îi plătea lui Van Gogh camera, vopselele și pânzele?", "options": ["Statul francez", "Medicii azilului", "Fratele lui, Theo"], "explanation": "Theo, negustor de artă la Paris, îl întreținea."},
+    {"question": "Ce a împrumutat Van Gogh aici din stampele japoneze?", "options": ["Fundalurile în foiță de aur", "Decupajul, conturul și culoarea uniformă", "Umbrele adânci și lumina lumânărilor"], "explanation": "Creanga tăiată de margine, contururile închise și cerul simplu amintesc de stampele japoneze pe lemn."},
+    {"question": "Cum s-au schimbat florile din 1890 încoace?", "options": ["S-au închis la culoare, până la maro", "Au fost repictate de un restaurator", "Și-au pierdut mult din roz"], "explanation": "Pigmentul roșu s-a stins la lumină și florile au rămas mai albe."},
+    {"question": "Ce a făcut copilul ajuns la maturitate?", "options": ["A ajutat la crearea Muzeului Van Gogh", "A vândut tabloul unui colecționar american", "A devenit pictor de livezi"], "explanation": "Vincent Willem van Gogh a căutat un cămin pentru colecție: muzeul deschis în 1973."}
+  ],
+  "facts": [
+    {"text": "În Provence, migdalii pot înflori încă din februarie, înainte să dea frunzele.", "explanation": "Înflorirea timpurie face din ei un semn de viață nouă la capătul iernii."},
+    {"text": "Tabloul arată tot migdalul, de la rădăcini până la coroană.", "explanation": "Nu există nici trunchi, nici pământ, doar crengi pe cer."},
+    {"text": "După această pânză, Van Gogh a pictat în primăvara aceea o serie lungă de pomi înfloriți.", "explanation": "O criză a bolii l-a oprit, iar când și-a revenit, florile se scuturaseră."}
+  ]
+}
