@@ -1,0 +1,39 @@
+{
+ "teaser": "Um homem minúsculo, um céu imenso e quase mais nada: em 1810, isso era um choque.",
+ "lesson": [
+  {"type": "text", "text": "Um homem que caminhava pela praia acaba de parar. Está de pé sobre uma duna baixa, de cabeça descoberta, a mão erguida até o queixo. Venta forte, e cristas brancas riscam a água negra. Nenhum navio passa, nenhuma tempestade desaba, nenhum sol se põe. O instante que o quadro congela é um instante em que nada acontece."},
+  {"type": "text", "text": "Caspar David Friedrich trabalhou nesse nada por cerca de dois anos, em Dresden, de 1808 a 1810. A tela é larga, com 110 por 171,5 cm. Diante dela, você encara uma muralha de ar antes mesmo de notar que há alguém ali."},
+  {"type": "find", "text": "Procure o homem. Ele é a única coisa em pé no quadro inteiro.", "spots": [
+   {"title": "O monge", "text": "Uma figura escura e fina, de túnica longa, à esquerda do centro, com a cabeça clara logo abaixo da linha do horizonte. Há quem ache que Friedrich lhe deu os próprios traços."}
+  ]},
+  {"type": "text", "text": "Ele é tão pequeno que some sob a ponta de um dedo. Friedrich poderia tê-lo pintado maior ou colocado bem no meio. Não fez nem uma coisa nem outra. Para sentir o que ele fez com todo o espaço que sobrou, divida a tela em camadas."},
+  {"type": "lines", "text": "Três faixas, uma sobre a outra.", "lines": [
+   {"label": "Areia", "text": "Uma tira clara de duna, que ocupa só cerca de um décimo da altura. Ela sobe de leve, e o monge está perto do ponto mais alto."},
+   {"label": "Mar", "text": "O horizonte é reto como uma régua e muito baixo. Abaixo dele, o mar é uma faixa estreita, quase preta. Nenhum barco a cruza."},
+   {"label": "Céu", "text": "Todo o resto, cerca de quatro quintos da tela. Névoa escura embaixo, depois nuvens cinzentas, depois um azul limpo no alto."}
+  ]},
+  {"type": "key", "text": "Friedrich tirou tudo aquilo de que uma paisagem antes precisava: árvores nas laterais, um caminho rumo ao fundo, uma história. O que sobra é uma pessoa medida contra o espaço."},
+  {"type": "fact", "text": "Ele também tirou coisas no sentido literal. Imagens em infravermelho, que mostram aos pesquisadores o desenho e a pintura anterior sob a superfície, revelam que primeiro ele pintou veleiros na água. Depois, cobriu todos."},
+  {"type": "text", "text": "Quem viu a obra ainda em andamento ficou incomodado. Uma visitante do ateliê se queixou de que não havia onde descansar os olhos: nem um barco, nem sequer um monstro marinho. Exposta em Berlim em 1810, a tela inspirou no escritor Heinrich von Kleist uma imagem mais dura. Sem nada à frente além da moldura, era, escreveu ele, como se tivessem cortado as pálpebras de quem olha."},
+  {"type": "text", "text": "Kleist disse isso como elogio e como aviso. As paisagens de antes davam ao observador algo atrás do qual se abrigar. Esta deixa você sem proteção nenhuma, igual ao monge. Ele reza, duvida ou só se sente pequeno? Friedrich, protestante devoto, não dá pista nem consolo."},
+  {"type": "fact", "text": "Quem comprou o quadro foi o rei da Prússia. Diz-se que fez a compra porque o filho de quinze anos, o príncipe herdeiro, insistiu."},
+  {"type": "text", "text": "Mas o céu não está vazio. Com as três faixas em mente, passe um tempinho na maior delas."},
+  {"type": "tour", "title": "Dentro do céu", "text": "Dois lugares onde o cinza ganha vida.", "spots": [
+   {"title": "A abertura", "text": "Acima do monge, um pouco à direita, a nuvem se abre e fica branca. É o ponto mais claro do quadro e está muito acima da cabeça dele."},
+   {"title": "Pontos brancos", "text": "Marquinhas claras perto do horizonte: gaivotas no ar, espuma nas ondas. São a única companhia do monge e o único sinal do vento."}
+  ]},
+  {"type": "text", "text": "Um século e meio depois, pintores como Mark Rothko encheram telas de suaves faixas horizontais de cor, sem figura alguma. Historiadores da arte em busca de um precursor sempre voltavam a esta praia. Cubra o monge com o dedo, e o quadro chega perto de uma pintura abstrata. Tire o dedo, e o instante retorna: um homem, parado, diante do céu inteiro."}
+ ],
+ "quiz": [
+  {"question": "O que acontece no instante que o quadro mostra?", "options": ["Um navio afunda numa tempestade", "Um homem simplesmente parou numa duna", "O sol nasce sobre o mar"], "explanation": "A pintura congela um momento em que nada de dramático acontece."},
+  {"question": "O que as imagens em infravermelho revelaram sob a tinta?", "options": ["Veleiros que Friedrich cobriu", "Um segundo monge", "Um farol"], "explanation": "Primeiro ele pintou navios no mar, depois os escondeu sob a tinta."},
+  {"question": "Quanto da tela é ocupado pelo céu?", "options": ["Um terço", "A metade", "Cerca de quatro quintos"], "explanation": "O mar e a areia ficam espremidos em faixas estreitas na parte de baixo."},
+  {"question": "Segundo o escritor Heinrich von Kleist, qual era a sensação de olhar o quadro?", "options": ["A de cair no sono", "A de ter as pálpebras cortadas", "A de ouvir um órgão"], "explanation": "Sem um primeiro plano onde se abrigar, quem olha se sente totalmente exposto."},
+  {"question": "Que pintor posterior costuma ser comparado a esta obra?", "options": ["Mark Rothko", "Claude Monet", "Pablo Picasso"], "explanation": "As suaves faixas horizontais de cor de Rothko lembram as três camadas daqui."}
+ ],
+ "facts": [
+  {"text": "O monge está bem no centro da pintura.", "explanation": "Ele está à esquerda do centro, sobre a duna."},
+  {"text": "Uma visitante do ateliê se queixou de que não havia nada para ver no quadro.", "explanation": "Ela sentiu falta de um barco, ou até de um monstro marinho, onde pousar os olhos."},
+  {"text": "O horizonte fica no alto, perto do topo da tela.", "explanation": "Ele passa bem baixo e deixa a maior parte da superfície para o céu."}
+ ]
+}
