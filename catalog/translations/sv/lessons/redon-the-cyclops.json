@@ -1,0 +1,36 @@
+{
+ "teaser": "En enögd jätte tittar fram över ett berg, ovanför en sovande nymf. Han verkar mer blyg än farlig.",
+ "lesson": [
+  {"type": "text", "text": "Ingenting rör sig. En jätte har lyft huvudet över en bergskam, och i denna enda sekund tittar han bara. Nedanför, i en sänka full av blommor, sover en naken kvinna med ena armen böjd runt huvudet. Hon har inte sett honom. Han har inte gett ett ljud ifrån sig."},
+  {"type": "text", "text": "Jätten är Polyfemos, en cyklop, ett av de enögda monstren i den grekiska mytologin. Hon som sover är Galatea, en havsnymf. I Ovidius gamla dikt älskar han henne, och hon älskar en herde som heter Akis. När Polyfemos får syn på paret tillsammans krossar han Akis under ett klippblock."},
+  {"type": "text", "text": "Odilon Redon målar inget av det: ingen rival, ingen fallande sten, inget raseri. Han väljer ögonblicket innan något händer, när monstret ännu bara är någon som älskar utan att bli älskad."},
+  {"type": "find", "text": "Galatea är lätt att missa bland all färg. Var ligger hon?", "spots": [
+   {"title": "Galatea", "text": "Hon ligger snett i ett näste av växter, med huvudet uppåt höger och ena armen böjd runt huvudet. Redon ger henne nästan samma toner som blommorna, som om hon hade vuxit fram där."}
+  ]},
+  {"type": "text", "text": "Hon smälter nästan in i sluttningen. Färgen omkring henne är en skorpa av klickar i violett, rost, grönt och rosa, som skulle kunna vara blommor, koraller eller mossa. Redon älskade den osäkerheten. Han ville ha former som antyder flera saker på en gång och som du själv får fullborda."},
+  {"type": "fact", "text": "Som ung i Bordeaux var Redon vän med botanikern Armand Clavaud, som visade honom växter och pyttesmå organismer i mikroskop. Utväxterna i hans bilder, halvt växt och halvt djur, har mycket att tacka de timmarna för."},
+  {"type": "text", "text": "Gå nu tillbaka uppför sluttningen till jätten. En cyklop ska väl vara skräckinjagande? Redon fick avgöra vad ett enda väldigt öga skulle uttrycka."},
+  {"type": "tour", "title": "Jätten", "text": "Tre stopp, från ögat ner till berget han gömmer sig bakom.", "spots": [
+   {"title": "Ögat", "text": "Ett enda stort öga med mörk pupill fyller mitten av ansiktet. Huvudet lutar sig ut över sluttningen där hon sover. Det finns ingen ilska i det. Ögat ser uppspärrat och lite oroligt ut."},
+   {"title": "Munnen", "text": "Under ögat en röd båge. Det kan vara ett försiktigt leende eller en hopknipen mun. Hur som helst är det ansiktet på någon som försöker att inte väcka henne."},
+   {"title": "Axel eller klippa?", "text": "Hans axel och arm sträcker sig längs bergskammen och smälter ihop med den. Brun hud blir brun sten, så att jätten verkar vara en del av själva berget."}
+  ]},
+  {"type": "key", "text": "Redon gör monstret till den milde. Målningen handlar om längtan på avstånd, inte om ett angrepp."},
+  {"type": "text", "text": "Ögon hade förföljt Redon i årtionden. Tills han var omkring femtio arbetade han nästan bara i svart: kolteckningar och litografier, bilder tryckta från sten, som han kallade sina ”noirs”, sina svarta. På en av de mest kända, från 1882, stiger ett jättelikt ögonklot mot himlen som en luftballong."},
+  {"type": "text", "text": "Sedan, på 1890-talet, strömmade färgen in. När han målade den här bilden var han i sjuttioårsåldern och arbetade i pastell och olja med de klaraste toner han kunde hitta. Ögat finns kvar, men mardrömmen omkring det har blivit en trädgård."},
+  {"type": "fact", "text": "År 1913, ungefär ett år innan den här bilden kom till, ställde Redon ut på Armory Show i New York, utställningen som introducerade den moderna konsten i Amerika. Där hade han fler verk än någon annan konstnär, före Cézanne, Picasso och Matisse."},
+  {"type": "text", "text": "Redon sa att han ville låta det synligas logik tjäna det osynliga. Han dog 1916. Några år senare skulle surrealisterna, konstnärer som medvetet målade drömmar, utropa honom till sin föregångare."},
+  {"type": "text", "text": "Gå tillbaka till det stillastående ögonblicket. Ögat är öppet, nymfen sover. Redon berättar aldrig vad Polyfemos ska göra härnäst. Han låter jätten stanna på sin sida av berget, där han tittar och inte vågar."}
+ ],
+ "quiz": [
+  {"question": "Vilket ögonblick i myten väljer Redon?", "options": ["Polyfemos krossar Akis med ett klippblock", "Den tyste jätten ovanför den sovande Galatea", "Galatea flyr ut i havet"], "explanation": "Han målar den stilla stunden innan något händer."},
+  {"question": "Vad var Redons ”noirs”?", "options": ["Hans kolteckningar och litografier i svart", "Hans nattlandskap i olja", "Hans skulpturer i mörk brons"], "explanation": "Tills han var omkring femtio arbetade han nästan bara i svart."},
+  {"question": "Vem visade den unge Redon livet i mikroskopet?", "options": ["Skalden Ovidius", "Målaren Cézanne", "Botanikern Armand Clavaud"], "explanation": "Clavaud var botaniker och vän till Redon i Bordeaux."},
+  {"question": "Hur framställer Redon cyklopen?", "options": ["Som en rasande angripare", "Som en blyg, mild jätte", "Som en sovande jätte"], "explanation": "Ögat och munnen ser försagda ut, inte arga."}
+ ],
+ "facts": [
+  {"text": "Akis, mannen som Galatea älskar, finns med i målningen.", "explanation": "Redon utelämnar både rivalen och våldet helt."},
+  {"text": "Redon hade fler verk på Armory Show 1913 än någon annan konstnär.", "explanation": "Ingen var bättre företrädd på utställningen."},
+  {"text": "Redon använde klara färger genom hela sin karriär.", "explanation": "I flera årtionden arbetade han nästan bara i svart."}
+ ]
+}
