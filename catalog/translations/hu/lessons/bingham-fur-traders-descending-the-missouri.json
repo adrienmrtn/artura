@@ -1,0 +1,38 @@
+{
+ "teaser": "Két kereskedő, egy néma folyó és egy kis fekete állat, amelyet senki sem tud biztosan megnevezni.",
+ "lesson": [
+  {"type": "text", "text": "Ennek a festménynek a címét már az első gazdái megváltoztatták. George Caleb Bingham 1845-ben küldte Missouriból New Yorkba, az American Art-Union nevű művészeti egyesületnek. Bingham címe kereken megmondta, ki ül a csónakban: egy francia kereskedő és a fia, akinek az édesanyja amerikai őslakos volt."},
+  {"type": "text", "text": "Az egyesület vezetőinek ez nem tetszett. A prémkereskedelem folyói mentén a vegyes származású családok mindennaposak voltak, egy New York-i galériában viszont túl kényesnek ítélték a témát. Így a kép egy foglalkozásról és egy folyóról szóló címet kapott: Prémkereskedők lefelé a Missourin."},
+  {"type": "fact", "text": "Az Art-Union sorsjátékként működött. A tagok évi 5 dollárt fizettek, a szervezet élő amerikai művészektől vett képeket, majd minden télen kisorsolta őket a tagok között. Ez a 75 dollárért vett festmény az alabamai Mobile egyik lakójához került."},
+  {"type": "text", "text": "A New York-iak olyan világot láttak rajta, amelyet csak könyvekből ismertek. Egyetlen fatörzsből kivájt csónak siklik lefelé az árral, prémmel megrakva, St. Louis piaca felé. Senki sem siet. És mindhárom utasa észrevett téged."},
+  {"type": "tour", "title": "Három tekintet", "text": "A csónakban mindenki kifelé néz a képből. Vedd őket sorra!", "spots": [
+   {"title": "Az apa", "text": "Hátul evez, csíkos rózsaszín ingben és kötött sapkában, szájában pipa. Tekintete óvatos, szinte gyanakvó: alkuhoz szokott ember arca."},
+   {"title": "A fiú", "text": "A letakart rakományon terpeszkedik, fejét a kezére támasztja, nyílt, álmodozó félmosollyal. Alatta puska hever."},
+   {"title": "Az utas", "text": "Elöl pórázon ül egy hegyes fülű fekete állat. Medvebocs? Macska? Róka? Festők és történészek mindegyik mellett érveltek már. Bingham sosem árulta el."}
+  ]},
+  {"type": "text", "text": "Gyanakvás, ábrándozás, rejtély: háromféleképpen lehet fogadni egy idegent. A legkülönösebb a kis állat. Körvonala lapos és fekete, mint egy papírkivágás, a víz pedig fejjel lefelé ismétli meg."},
+  {"type": "key", "text": "A kép ereje a mozdulatlanságában rejlik: a kemény, veszélyes munka egyetlen visszafojtott lélegzetként jelenik meg, és a víz minden formát megkettőz."},
+  {"type": "text", "text": "Ezt a nyugalmat egyszerű fogás teremti meg. A csónak párhuzamos a vászon alsó szélével, mint egy vonalzóval húzott vonal. Fölötte a sziget fái és a túlsó part rózsaszín és arany párába oldódnak. Lent minden éles, fent minden lágy. A szemed a csónakon állapodik meg, és ott is marad."},
+  {"type": "text", "text": "A reggel mégsem telt teljesen békésen. Bingham elrejtett néhány halk nyomot arról, mi történik egy ilyen úton. Az egyik ott fekszik a rakomány tetején."},
+  {"type": "find", "text": "Úgy tűnik, a fiú ma már használta a puskáját. Vajon mit lőtt?", "spots": [
+   {"title": "Az elejtett kacsa", "text": "Egy kacsa fekszik ernyedten a letakart batyun, egészen közel a fiú könyökéhez: valószínűleg ebből lesz a vacsora. Tollait néhány apró ecsetérintés jelzi."}
+  ]},
+  {"type": "text", "text": "A folyó is rejt veszélyeket. A vízből kiálló ágak elsüllyedt fák, amelyek felhasíthattak egy csónakot. A folyami hajósok tartottak tőlük. Itt alig fodrozzák a vizet: apró figyelmeztetések az aranyló párában."},
+  {"type": "fact", "text": "Bingham „a Missouri művésze” néven vált ismertté. 1811-ben született Virginiában, Missouriban nőtt fel, amikor az még határvidéknek számított, és nagyrészt magától tanult festeni. Később közhivatalt is viselt az államában."},
+  {"type": "text", "text": "Ebben a párában nosztalgia is van. 1845-re a Missourit már a gőzhajók uralták, a fatörzscsónakján egymagában járó kereskedő pedig a múlthoz tartozott. Bingham a gyerekkora világát festette. A Keleten élő nézők az eltűnő Amerika emlékeként fogadták."},
+  {"type": "text", "text": "Aztán maga a kép is eltűnt szem elől. Csaknem kilencven évig a sorsolás nyertesének családjánál maradt, és Bingham neve is elhalványult. A Metropolitan Múzeum 1933-ban vette meg, és hamarosan az egyik legkedveltebb amerikai festmény lett. A témát Bingham 1851-ben még egyszer megfestette: az a változat ma Detroitban van."},
+  {"type": "text", "text": "Egy kérdés marad. Az apa nem mosolyog, a fiú igen, az elöl ülő teremtmény pedig semmit sem árul el. Te melyiküknek hiszel a három közül?"}
+ ],
+ "quiz": [
+  {"question": "Miért változtatta meg az American Art-Union a festmény címét?", "options": ["Mert az eredeti túl hosszú volt a nyomtatáshoz", "Mert az eredeti utalt a fiú vegyes származására, amit kényesnek ítéltek", "Mert Bingham erre kérte őket"], "explanation": "A vezetők semleges címet adtak helyette, amely egy mesterségről és egy folyóról szól."},
+  {"question": "Mi a szokatlan a három utasban?", "options": ["Mindhárman egyenesen rád néznek", "Mindhárman alszanak", "Mindhárman eveznek"], "explanation": "Az apa, a fiú és az állat is kifelé néz a képből."},
+  {"question": "Milyen állat ül a csónak elején?", "options": ["Biztosan macska", "Hód, ahogy Bingham leírta", "Senki sem tudja biztosan"], "explanation": "Medvebocsot, macskát és rókát is javasoltak már, Bingham pedig sosem árulta el."},
+  {"question": "Mik a folyóból kiálló ágak?", "options": ["Elsüllyedt fák, veszélyesek a csónakokra", "Horgászbotok", "Egy komp átkelőhelyének jelzői"], "explanation": "A folyami hajósok tartottak tőlük, mert felhasíthattak egy csónakot."},
+  {"question": "Hogyan talált a festmény első gazdára?", "options": ["Egy prémkereskedő társaság rendelte meg", "Az Art-Union sorsjátékán nyerték meg", "Bingham a testvérének ajándékozta"], "explanation": "Az Art-Union a megvett képeket kisorsolta a tagjai között."}
+ ],
+ "facts": [
+  {"text": "A csónakot egyetlen fatörzsből vájták ki.", "explanation": "Ez fatörzscsónak: ilyet használtak a folyami kereskedők."},
+  {"text": "1845-ben a csónakon magányosan járó kereskedők voltak a legújabb jelenség a Missourin.", "explanation": "A gőzhajók vették át a helyüket, ez az életforma már a múlté volt."},
+  {"text": "A Metropolitan Múzeum 1933-ban vette meg a festményt.", "explanation": "Előtte csaknem kilencven évig a sorsolás nyertesének családjánál volt."}
+ ]
+}
