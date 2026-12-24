@@ -1,0 +1,42 @@
+{
+  "teaser": "Morto il pittore, qualcuno scrisse su questo quadro e trasformò un uccello in un uomo politico.",
+  "lesson": [
+    {"type": "text", "text": "Ti è mai capitato di avvicinarti troppo al nido di un cigno? Allora questa posa la conosci. Il collo che si torce come un serpente, le ali alzate come vele e, da quel bianco uccello così elegante, un soffio che senti fin nello stomaco. Un cigno che difende le uova fa indietreggiare anche un adulto."},
+    {"type": "text", "text": "Jan Asselijn dipinse quell'istante intorno al 1650, su una tela alta 1,44 metri e larga 1,71. L'animale è grande più o meno come uno vero. Con il quadro appeso al muro, ti si avventa contro alla tua altezza. Ma con chi ce l'ha tanto?"},
+    {"type": "find", "text": "Il cigno non sta soffiando contro di te. Il nemico è già nel quadro, e molto vicino: trovalo.", "spots": [
+      {"title": "Il cane", "text": "Un cane scuro e arruffato arriva a nuoto dall'angolo in basso a sinistra, testa alta, occhi sul nido. Ha quasi il colore della riva alle sue spalle: così vedi la furia del cigno prima di vederne la causa."}
+    ]},
+    {"type": "text", "text": "Quel ritardo è il colpo migliore del pittore. Alla causa tocca un angolo buio, all'effetto tutta la tela: all'inizio il quadro ti investe come una pura esplosione di bianco. Poi Asselijn la inchioda con poche linee di forza nette."},
+    {"type": "lines", "text": "Tre linee spiegano perché l'uccello sembra così enorme.", "lines": [
+      {"label": "Da ala ad ala", "text": "Le ali si tendono da un bordo all'altro della tela lungo una diagonale in salita. Il cigno è troppo grande per il quadro, che gli taglia un'ala."},
+      {"label": "La linea d'attacco", "text": "Dal becco spalancato una seconda diagonale piomba dritta sul cane. Le due si incrociano a X, la forma di uno scontro."},
+      {"label": "L'orizzonte basso", "text": "Nel quadro la linea della terra è molto bassa. Ti ritrovi vicino al suolo, più o meno dov'è il cane, a guardare dal basso il cigno stagliato contro il cielo."}
+    ]},
+    {"type": "text", "text": "A completare l'effetto ci sono le piume. Piccole piume bianche fluttuano nell'azzurro a sinistra, un'altra si è posata presso il nido: le ali si sono appena spalancate. E il piumaggio è dipinto con una varietà sorprendente: cremoso e spesso sul petto, sottile e grigio dove la luce attraversa le penne delle ali."},
+    {"type": "fact", "text": "Gli amici lo chiamavano Krabbetje, «granchietto». A Roma, dove visse diversi anni, gli artisti olandesi si davano soprannomi, e il suo veniva da una mano deforme dalla nascita. Rembrandt gli fece un ritratto all'acquaforte e quella mano la nascose alla vista."},
+    {"type": "text", "text": "Asselijn non era un pittore di animali. Era noto per paesaggi italiani pieni di sole, con rovine e pastori, venduti a clienti olandesi che al Sud non erano mai stati. Nient'altro di suo somiglia a questo cigno, e nessuno sa chi gliel'abbia chiesto né perché. Il pittore morì nel 1652, circa due anni dopo averlo dipinto."},
+    {"type": "text", "text": "Poi qualcuno decise che il quadro andava spiegato. Un proprietario di cui si è perso il nome prese il pennello e ci scrisse sopra, in tre punti. Forse le hai già notate, quelle lettere scure su fondo scuro."},
+    {"type": "tour", "title": "Tre etichette", "text": "Le parole sono in olandese. Leggile in quest'ordine.", "spots": [
+      {"title": "Sull'uovo", "text": "HOLLAND. L'uovo nel nido di canne diventa l'Olanda, la provincia più ricca e potente della Repubblica olandese."},
+      {"title": "Sotto il cigno", "text": "DE RAAD-PENSIONARIS: il Gran Pensionario, la massima carica dell'Olanda e in pratica la guida della Repubblica. Il cigno ora è uno statista."},
+      {"title": "Sopra il cane", "text": "DE VIAND VAN DE STAAT: il nemico dello Stato. Il cane che nuota ora rappresenta chiunque minacci il paese."}
+    ]},
+    {"type": "text", "text": "Con quelle parole una scena di natura è diventata un'allegoria: un quadro in cui ogni cosa sta per un'idea. Il Gran Pensionario a cui tutti pensavano era Johan de Witt, che guidò la Repubblica per quasi vent'anni e nel 1672 fu ucciso all'Aia, con il fratello, dalla folla. Nel cigno si vide De Witt a guardia dell'Olanda."},
+    {"type": "fact", "text": "Le date non tornano. De Witt diventò Gran Pensionario nel 1653. Asselijn era morto l'anno prima. Qualunque cosa volesse dire con il suo cigno, non poteva essere l'uomo indicato dalle scritte."},
+    {"type": "key", "text": "Il significato di un quadro non è fissato quando il pittore posa il pennello. Chi lo possiede dopo può riscriverlo, qui proprio alla lettera. E il nuovo significato può diventare il motivo per cui lo si conserva."},
+    {"type": "fact", "text": "La lettura patriottica diede i suoi frutti. Nel 1800 la Nationale Konst-Gallery, il nuovissimo museo nazionale poi diventato il Rijksmuseum, fece il suo primo acquisto in assoluto: questo cigno, considerato un omaggio a De Witt e pagato 100 fiorini."},
+    {"type": "text", "text": "Il museo non ha mai cancellato le scritte: ormai fanno parte della storia dell'oggetto, come una nota in margine a un vecchio libro. Puoi quindi guardare la tela in due modi: come un eroe nazionale con le piume, oppure come ciò che Asselijn con ogni probabilità vide un giorno in riva all'acqua, un uccello furioso e un cane che sta per pentirsi amaramente."}
+  ],
+  "quiz": [
+    {"question": "Da che cosa si sta difendendo il cigno?", "options": ["Da un cacciatore col fucile", "Da un cane che nuota verso il nido", "Da un temporale"], "explanation": "Un cane scuro si avvicina dall'angolo in basso a sinistra."},
+    {"question": "Chi scrisse le parole sul quadro?", "options": ["Un proprietario, dopo la morte del pittore", "Asselijn in persona", "Rembrandt"], "explanation": "Un proprietario ignoto aggiunse le tre scritte per fare della scena un quadro politico."},
+    {"question": "Che cosa c'è scritto sull'uovo?", "options": ["Il nome del pittore", "Amsterdam", "HOLLAND"], "explanation": "L'uovo sta per la provincia dell'Olanda, protetta dal cigno."},
+    {"question": "Perché il cigno non può essere stato dipinto come Johan de Witt?", "options": ["A De Witt non piacevano i cigni", "Asselijn morì prima che De Witt diventasse Gran Pensionario", "Il quadro fu dipinto in Italia"], "explanation": "Asselijn morì nel 1652, De Witt entrò in carica nel 1653."},
+    {"question": "Per quali quadri era noto soprattutto Asselijn?", "options": ["Paesaggi italiani con rovine e pastori", "Ritratti di mercanti", "Nature morte di fiori"], "explanation": "Il cigno è un'eccezione nell'opera di un paesaggista."}
+  ],
+  "facts": [
+    {"text": "Fu il primo dipinto comprato dal museo poi diventato il Rijksmuseum.", "explanation": "La Nationale Konst-Gallery lo comprò nel 1800 come primo acquisto."},
+    {"text": "L'orizzonte è posto in alto, così guardi il cigno dall'alto in basso.", "explanation": "L'orizzonte è basso: ti mette vicino al suolo, a guardare l'uccello dal basso."},
+    {"text": "Un'allegoria è un quadro in cui le cose stanno per delle idee.", "explanation": "Con le scritte, cigno, uovo e cane diventano uno statista, una provincia e un nemico."}
+  ]
+}

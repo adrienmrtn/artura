@@ -1,0 +1,36 @@
+{
+  "teaser": "È più piccola di un foglio di carta e nel 2004 fu l'acquisto più caro fatto fino ad allora dal Metropolitan Museum.",
+  "lesson": [
+    {"type": "text", "text": "Quarantacinque milioni di dollari. È più o meno quanto, secondo la stampa, il Metropolitan Museum pagò per questo dipinto nel 2004. Non aveva mai speso tanto per un solo oggetto. Ora il secondo numero. La tavola, cornice compresa, misura circa 28 centimetri per 21: meno di un foglio da stampante."},
+    {"type": "text", "text": "Parte di quel prezzo si spiega con la rarità. Duccio di Buoninsegna è il padre della pittura di Siena, la città toscana sulle colline che rivaleggiava con Firenze. Di lui resta solo una dozzina di opere, e questa era l'ultima in mani private. Il resto lo spiega ciò che fanno le due figure."},
+    {"type": "text", "text": "Intorno al 1300 le immagini di Maria col figlio seguivano le icone del mondo bizantino, l'impero cristiano d'Oriente di lingua greca. In quelle immagini sacre lei ti guarda di fronte, rigida e solenne, e il Bambino siede come un piccolo imperatore che alza la mano per benedire. Duccio conserva l'oro e il manto scuro. Poi però trasforma il Bambino."},
+    {"type": "find", "text": "Questo Bambino non benedice nessuno. Che cosa combina con la mano destra? Tocca il punto.", "spots": [
+      {"title": "Il velo", "text": "Allunga il braccio e scosta il velo della madre, come fa ogni bebè con quello che pende vicino a un viso. Di colpo, in un'immagine sacra entra un pomeriggio qualunque."}
+    ]},
+    {"type": "text", "text": "Lei non ricambia il sorriso. Piega la testa verso il figlio, ma gli occhi vanno oltre, pesanti e lontani. Per i fedeli di allora era chiaro: sa già come finirà la sua vita. In pochi centimetri quadrati stanno insieme un gioco e l'angoscia di una madre."},
+    {"type": "fact", "text": "La carnagione di Maria tende un po' all'olivastro, e c'è un perché. I pittori medievali stendevano sotto gli incarnati uno strato di terra verde, per renderli più freddi. Quando, col passare dei secoli, i sottili rosa in superficie si consumano, il verde riaffiora."},
+    {"type": "text", "text": "Un quadro così piccolo non era fatto per la parete di una chiesa. Qualcuno lo possedeva, lo teneva accanto, ci pregava davanti in solitudine, così vicino da sfiorarlo col respiro. A quella distanza i dettagli dicono tutto. Tre meritano di essere guardati da vicino."},
+    {"type": "tour", "title": "A portata di mano", "text": "Si parte dal bordo in basso e si sale.", "spots": [
+      {"title": "Il parapetto", "text": "Una balaustra di pietra dipinta, su piccole mensole, ognuna disegnata come vista da un lato un po' diverso. È un davanzale: madre e figlio stanno appena al di là, in uno spazio che continua il tuo."},
+      {"title": "Mani e piedi", "text": "I piedini nudi poggiano sul polso di lei, le lunghe dita lo sostengono da sotto: si capisce che ha un peso. Sottili linee d'oro seguono l'orlo del manto intorno a loro."},
+      {"title": "L'oro lavorato", "text": "Lo sfondo è in vera foglia d'oro. I girali e il grande cerchio dell'aureola furono incisi e impressi con piccoli strumenti, perché tutto scintillasse al lume di candela. Oggi gran parte di quel lavoro è consumata."}
+    ]},
+    {"type": "text", "text": "Quel piccolo parapetto ha un lungo futuro: è uno dei primi del genere nella pittura occidentale. È un espediente che ti dice che il quadro è una finestra su un altro spazio, e poi ti invita ad appoggiarti al davanzale. Un secolo e mezzo dopo, i pittori del Rinascimento metteranno Madonne e ritratti dietro parapetti proprio così."},
+    {"type": "fact", "text": "La cornice è quella originale, ricavata dallo stesso pezzo di legno. Il bordo inferiore è annerito in più punti dalle candele che i proprietari accendevano lì davanti. Settecento anni di preghiere hanno lasciato vere bruciature."},
+    {"type": "text", "text": "La tavola passò poi a un conte russo che viveva a Roma, e quindi al collezionista belga Adolphe Stoclet, che le ha lasciato il nome: Madonna Stoclet. La famiglia la sottrasse per decenni agli occhi del pubblico. Quando nel 2004 arrivò a New York, ben pochi studiosi viventi l'avevano vista dal vero."},
+    {"type": "fact", "text": "Nemmeno Duccio era uno stinco di santo. Negli archivi di Siena risultano multe su multe a suo carico, diverse per debiti non pagati. La città continuò comunque a dargli lavoro."},
+    {"type": "key", "text": "Un'icona guarda te. Nella tavola di Duccio un bambino guarda sua madre, e lei guarda qualcosa che né tu né lui potete vedere. Il sentimento tra le figure entra nella pittura europea con piccoli quadri come questo."}
+  ],
+  "quiz": [
+    {"question": "Che cosa fa il Bambino con la mano?", "options": ["Benedice chi guarda", "Stringe un rotolo", "Scosta il velo della madre"], "explanation": "Allunga il braccio e scosta il velo, come un bebè qualunque."},
+    {"question": "Quanto è grande la tavola, più o meno?", "options": ["Come un foglio di carta", "Alta come una porta", "Larga circa un metro"], "explanation": "La tavola, cornice compresa, misura circa 28 centimetri per 21."},
+    {"question": "Perché la pelle di Maria sembra verdastra?", "options": ["La vernice è diventata verde", "Sotto gli incarnati consumati affiora uno strato verde", "Duccio voleva che sembrasse malata"], "explanation": "Sotto la pelle i pittori medievali mettevano la terra verde, che emerge quando gli strati superiori si assottigliano."},
+    {"question": "Che cosa suggerisce il parapetto dipinto in basso?", "options": ["Che il quadro è incompiuto", "Che Maria è in piedi in una chiesa", "Che le figure sono oltre un davanzale, in uno spazio che continua il nostro"], "explanation": "Il parapetto fa da davanzale tra il mondo di chi guarda e il loro."},
+    {"question": "Che cosa segna il bordo inferiore della cornice originale?", "options": ["Bruciature di candele", "La firma dell'artista", "Lo stemma del compratore"], "explanation": "Le candele accese da chi pregava davanti alla tavola hanno scottato il legno."}
+  ],
+  "facts": [
+    {"text": "Questo dipinto fu fatto per stare in alto, sopra l'altare di una chiesa.", "explanation": "È minuscolo: serviva alla preghiera privata di una persona, che lo guardava da molto vicino."},
+    {"text": "Di Duccio resta solo una dozzina di opere.", "explanation": "Questa rarità è uno dei motivi per cui il Metropolitan l'ha pagato tanto."},
+    {"text": "In questa tavola Maria sorride guardando il figlio.", "explanation": "Guarda oltre lui, triste e lontana, come se ne presagisse la morte."}
+  ]
+}
