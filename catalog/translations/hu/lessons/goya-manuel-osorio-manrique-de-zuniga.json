@@ -1,0 +1,42 @@
+{
+ "teaser": "Egy piros ruhás fiú, zsinóron tartott szarka, és három macska, amely 1788 óta nem pislogott.",
+ "lesson": [
+  {"type": "text", "text": "Négy: nagyjából ennyi idős a piros ruhás kisfiú. Nyolc: ennyi volt, amikor meghalt. Amit az ember e portré előtt érez, annak nagy része abból fakad, hogy az első számot látja, a másodikat pedig tudja."},
+  {"type": "text", "text": "A neve nagybetűkkel fut végig a vászon alján: Manuel Osorio Manrique de Zúñiga, született 1784 áprilisában. Édesapja Altamira grófja volt, Spanyolország egyik leggazdagabb nemese és a nemzeti bank egyik igazgatója. A gróf 1787 táján kezdte sorra megfestetni Goyával a családja tagjait."},
+  {"type": "text", "text": "Goya ekkor a negyvenes évei elején járt, gyorsan emelkedett az udvarnál, és nagyon értett a gyerekekhez. Manuelt élénkpiros ruhában, szaténövvel és csipkegallérral festette meg, egyedül egy üres, zöldes szobában. A fiú zsinórt tart a kezében, a másik végén pedig a kedvence van: egy szarka."},
+  {"type": "text", "text": "A korabeli gyerekportrékon gyakran szerepel egy házi kedvenc madár. Megszokott játszótárs volt, a keresztények számára pedig a madár a lelket is jelképezhette. Goya azonban közönséget is adott ennek a madárnak, és e közönség egy részét könnyű észre sem venni."},
+  {"type": "find", "text": "Két macskát tisztán látni a szarka közelében. A harmadik rejtőzik. Hol van?", "spots": [
+   {"title": "A fekete macska", "text": "Csupán két borostyánszínű szem és két fülhegy bukkan elő a többiek mögötti sötétből. Goya fekete macskát festett szinte fekete háttérre, így ez a többiek után tűnik fel, mint valami, amit túl későn vesz észre az ember."}
+  ]},
+  {"type": "text", "text": "Ha már mindhármat láttad, a kép hangulata megváltozik. Ezek a macskák nem játszanak. A vadász türelmével várnak, és köztük meg a lakoma között csupán egy gyerek áll, akinek a tekintete egészen máshol jár."},
+  {"type": "lines", "text": "Kövesd, ki merre néz!", "lines": [
+   {"label": "A háromszínű pillantása", "text": "A háromszínű macska tágra nyílt szemmel mered a szarkára, a teste mélyen lelapul."},
+   {"label": "A cirmos tekintete", "text": "A szürke cirmos a madár mögött ül, kerek, merev szemmel. A feketével együtt három szempár őrködik a szarka körül."},
+   {"label": "A zsinór", "text": "Manuel kezéből vékony zsinór ereszkedik a szarka lábához. Csak ez tartja a madarat a fiú közelében, és csak ez akadályozza meg, hogy elrepüljön a macskák elől."},
+   {"label": "A fiú szeme", "text": "Tágra nyílt szeme egyenesen kinéz a képből, felénk. Semmit sem lát abból, ami a lábánál történik."}
+  ]},
+  {"type": "key", "text": "Sokan magának a gyermekkornak a képét látják benne: az ártatlanság nyugodtan, mit sem sejtve áll egy lépésre a veszélytől. Goya sosem magyarázta meg, így ez csak egy lehetséges olvasat."},
+  {"type": "fact", "text": "Goya a madár segítségével írta alá a portrét. A szarka apró kártyát tart a csőrében, rajta a festő neve és parányi rajz a szerszámairól, egy paletta és ecsetek."},
+  {"type": "text", "text": "Még két részletnél érdemes elidőzni: az egyik a madár csőrénél, a másik a padló jobb oldalán. Együtt megmutatják, milyen gondosan rendezte meg Goya ezt az egyszerűnek látszó jelenetet."},
+  {"type": "tour", "text": "Egy aláírás, másféle kedvencek és egy arc.", "spots": [
+   {"title": "Goya névjegye", "text": "A szarka csőrében lévő kártya olyan, mint a névjegy, amelyet a látogató egy nemesi házban hagyott. A festő itt vendég, és gondoskodik róla, hogy tudd, ki járt itt."},
+   {"title": "A zöld kalitka", "text": "A padlón apró pintyekkel teli kalitka áll. Ezeket a madarakat rács védi. A szarkának odakint csak egy zsinór és egy gyerek jutott."},
+   {"title": "Az arc", "text": "Nagy, sötét szemek, sápadt homlok, csukott ajkak. Goya vékonyan és lágyan festette a bőrt, lejjebb viszont a csipke könnyed, gyors ecsetvonások kavalkádja."}
+  ]},
+  {"type": "text", "text": "Manuel 1792-ben halt meg. A portré még az életében készült, tehát sosem emlékportrénak szánták. A történelem tette azzá: a mozdulatlanság és a leselkedő macskák ma olyan figyelmeztetésnek tűnnek, amelyet a szobában senki sem tudhatott volna kiolvasni."},
+  {"type": "fact", "text": "A képet az 1920-as években Jules Bache amerikai bankár vette meg, és a festmény 1949-ben Bache gyűjteményével együtt került a Metropolitan Művészeti Múzeumba. Bache lánya annyira szerette a képet, hogy a múzeum megengedte: 1979-ben bekövetkezett haláláig évente egy időre a lakásában tarthatta."},
+  {"type": "key", "text": "Goya képes volt megfesteni egy hibátlanul bájos társasági portrét, és közben három rezzenéstelen szempárt ültetni az árnyékba. Az édesség és a nyugtalanság ilyen keveréke egész pályáján végigvonul."}
+ ],
+ "quiz": [
+  {"question": "Hány éves volt Manuel, amikor meghalt?", "options": ["Négy", "Nyolc", "Tizenhat"], "explanation": "1784-ben született, és 1792-ben, nyolcévesen halt meg."},
+  {"question": "Hogyan írta alá Goya a képet?", "options": ["A szarka csőrében tartott kártyán", "A fiú övén", "A kalitka ajtaján"], "explanation": "A kártyán a neve és egy kis paletta látható ecsetekkel."},
+  {"question": "Hány macska van a képen?", "options": ["Egy", "Kettő", "Három"], "explanation": "Kettő feltűnő, a fekete pedig mögöttük bújik meg az árnyékban."},
+  {"question": "Merre néz Manuel?", "options": ["A szarkára", "A macskákra", "Ki a képből, a néző felé"], "explanation": "Felénk fordul, és semmit sem lát a lábánál zajló drámából."},
+  {"question": "Ki rendelte meg a portrét?", "options": ["A fiú apja, Altamira grófja", "IV. Károly király", "A Metropolitan Művészeti Múzeum"], "explanation": "A gróf a családja több tagját is Goyával festette meg."}
+ ],
+ "facts": [
+  {"text": "A portré Manuel halála után, emlékportréként készült.", "explanation": "1787-1788 körül festették, amikor még élt; 1792-ben halt meg."},
+  {"text": "A szarka zsinórra van kötve, a zsinórt a fiú tartja.", "explanation": "Vékony zsinór fut a kezéből a madár lábához."},
+  {"text": "A képen látható apró pintyek szabadon röpködnek a szobában.", "explanation": "A padlón álló zöld kalitkában vannak biztonságban."}
+ ]
+}
