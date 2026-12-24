@@ -1,0 +1,47 @@
+{
+  "teaser": "Su madre se asoma al balcón y el barrio entero se le mete en casa.",
+  "lesson": [
+    {"type": "text", "text": "¿A qué suena una ciudad cuando abres la ventana? No qué aspecto tiene: a qué suena. Martillazos, gritos, cascos sobre los adoquines, un carro, alguien que llama desde la acera de enfrente, y todo llega en el mismo segundo. En 1911, Boccioni intentó meter ese segundo en un metro cuadrado de lienzo."},
+    {"type": "text", "text": "La situación no puede ser más corriente: una mujer de azul y blanco se apoya en un balcón, de espaldas a ti, y mira hacia abajo, a una obra. Es la madre del pintor, su modelo más paciente, y es muy probable que el balcón sea el de la casa familiar, en Milán."},
+    {"type": "fact", "text": "Boccioni pintó y dibujó a su madre una y otra vez: cosiendo, leyendo, sentada junto a una ventana. Ella se convirtió en el punto fijo de un arte entregado a las cosas que no se quedan quietas."},
+    {"type": "text", "text": "Ahora deja que tus ojos vayan adonde van los suyos. Abajo, un foso hierve de obreros entre postes de madera pelada, y alrededor se levantan bloques de viviendas. Y casi ninguno de esos edificios se mantiene derecho."},
+    {"type": "lines", "text": "Sigue con la mirada las paredes de las casas que rodean la plaza.", "lines": [
+      {"label": "Hacia dentro", "text": "Las fachadas claras de la derecha se vencen hacia el centro, y sus filas de ventanas resbalan cuesta abajo."},
+      {"label": "El muro morado", "text": "La casa más cercana de la derecha se dobla como una ola al romper. Sus ventanas oscuras se convierten en rombos torcidos."},
+      {"label": "El lado izquierdo", "text": "A la izquierda, los muros se inclinan en sentido contrario. Los dos lados juntos forman un embudo."},
+      {"label": "Donde todo desemboca", "text": "Las paredes inclinadas apuntan al mismo sitio: la cabeza y los hombros de la mujer. La ciudad se le viene encima."}
+    ]},
+    {"type": "text", "text": "Ese embudo es el título hecho imagen. Boccioni no quiere que observes la escena desde fuera, como harías con una vista de un maestro antiguo. Quiere que estés en el balcón, en el centro, mientras la calle se te echa encima por todos lados."},
+    {"type": "key", "text": "Los futuristas lo llamaban simultaneidad: mostrar en una sola imagen las muchas cosas que ves, oyes y recuerdas en un mismo instante, en lugar de una vista congelada."},
+    {"type": "text", "text": "El sonido es lo más difícil de pintar, así que Boccioni lo traduce: lo ruidoso se vuelve luminoso. Los colores van a toda potencia, amarillo contra violeta, naranja contra azul, aplicados en pinceladas cortas y separadas, para que la propia superficie parezca vibrar."},
+    {"type": "find", "text": "El ruido no se detiene en la barandilla: algo de la calle atraviesa el balcón justo al lado de la mujer. ¿Qué es y dónde está?", "spots": [
+      {"title": "Un caballo", "text": "Un caballo pardo rojizo irrumpe junto a su cadera derecha, con la cabeza gacha y las patas en movimiento. Abajo, a la izquierda, hay otros. El tráfico de la calle invade sin más su espacio."}
+    ]},
+    {"type": "text", "text": "Es algo que una cámara difícilmente podría registrar y que la mente hace sin parar: oyes cascos, imaginas un caballo y, por un instante, lo tienes contigo en el balcón. Lo que Boccioni pinta es ese acto de imaginar."},
+    {"type": "explore", "spots": [
+      {"title": "Su cabeza", "text": "Un nudo oscuro de pelo azul y verde, visto desde atrás, sin rostro que leer. Estás donde estuvo el pintor y miras más allá de ella, compartiendo su vista."},
+      {"title": "El vestido", "text": "La espalda es una cascada de pinceladas azul pálido, blancas y verdes, la forma más grande y serena del cuadro. La luz de la calle parece atravesarla."},
+      {"title": "Obreros y postes", "text": "Hombrecillos de camisa blanca trepan y cargan bultos entre los postes de los andamios, simples trazos de ocre. Intenta contarlos y perderás la cuenta."},
+      {"title": "Alguien del vecindario", "text": "En el borde izquierdo, una figura de azul se asoma a otro balcón. No eres la única persona pendiente de la obra."},
+      {"title": "Enfrente", "text": "A la derecha, otra figura se apoya en una barandilla. Tres balcones, tres observadores y un mismo ruido."},
+      {"title": "La voluta de hierro", "text": "La barandilla del balcón se enrosca en una espiral verde oscuro de hierro forjado. Es la única parte de la casa que se mantiene firme mientras la calle lo inunda todo."},
+      {"title": "El bloque del fondo", "text": "Justo enfrente, un edificio color crema con ventanas pardo rojizas cierra la plaza. Encima, una franja de cielo azul liso es la única zona en calma."}
+    ]},
+    {"type": "text", "text": "Cuando los futuristas llevaron sus obras a París, a principios de 1912, el catálogo explicó este cuadro con una sola imagen: la sensación que se tiene al abrir una ventana, cuando toda la vida y el ruido de la calle entran de golpe. La exposición viajó después a Londres, Berlín y Bruselas."},
+    {"type": "fact", "text": "El lienzo es casi un cuadrado perfecto, de unos 100 centímetros de lado. Sin un lado largo que sugiera un horizonte o una figura de pie, la mirada puede girar libremente alrededor del centro."}
+,
+    {"type": "text", "text": "Hoy el cuadro está en el Museo Sprengel de Hannover, en Alemania, y el barrio que muestra se terminó de construir hace mucho. La próxima vez que una ventana deje entrar un muro de ruido, fíjate en cuántas cosas estás percibiendo a la vez. Esa es la pregunta que hacía Boccioni."}
+  ],
+  "quiz": [
+    {"question": "¿Quién es la mujer del balcón?", "options": ["Una vecina", "La madre del pintor", "Una modelo contratada en París"], "explanation": "La madre de Boccioni fue su modelo más frecuente."},
+    {"question": "¿Qué hacen los edificios que rodean la plaza?", "options": ["Se mantienen perfectamente rectos", "Arden", "Se inclinan hacia dentro, hacia la mujer"], "explanation": "Las fachadas se vencen y forman un embudo que apunta a ella."},
+    {"question": "¿Qué significa «simultaneidad» para los futuristas?", "options": ["Mostrar en una sola imagen muchas sensaciones de un mismo instante", "Pintar dos lienzos a la vez", "Copiar una fotografía"], "explanation": "Reúne lo que ves, oyes y recuerdas en un solo instante."},
+    {"question": "¿Qué atraviesa el balcón junto a la mujer?", "options": ["Un tranvía", "Una bandada de palomas", "Caballos"], "explanation": "Los caballos de la calle aparecen a sus lados, como si la barandilla no estuviera."},
+    {"question": "¿Cómo sugirió Boccioni el ruido fuerte?", "options": ["Con tonos grises", "Con colores intensos y contrastados en pinceladas cortas", "Escribiendo palabras en el lienzo"], "explanation": "Contrastes vivos, como el amarillo contra el violeta, hacen vibrar la superficie."}
+  ],
+  "facts": [
+    {"text": "La mujer del balcón mira hacia fuera del cuadro, a quien lo contempla.", "explanation": "Se la ve de espaldas, y miramos la calle más allá de ella."},
+    {"text": "El cuadro es casi cuadrado.", "explanation": "Mide unos 100 centímetros de lado."},
+    {"text": "El cuadro está en el Museo de Arte Moderno de Nueva York.", "explanation": "Está en el Museo Sprengel de Hannover."}
+  ]
+}
