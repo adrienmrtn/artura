@@ -1,17 +1,122 @@
 {
- "riace-bronzes": {"title": "برونزيات رياتشي", "artist": "مجهول (اليونان)", "year_label": "460 ق.م", "museum": "المتحف الأثري الوطني، ريدجو كالابريا"},
- "michelangelo-the-last-judgment": {"title": "الدينونة الأخيرة", "artist": "مايكل أنجلو", "year_label": "1541", "museum": "كنيسة سيستينا، مدينة الفاتيكان"},
- "manet-a-bar-at-the-folies-bergere": {"title": "حانة في فولي بيرجير", "artist": "إدوار مانيه", "year_label": "1882", "museum": "معرض كورتولد، لندن"},
- "millet-the-angelus": {"title": "صلاة التبشير", "artist": "جان-فرانسوا ميليه", "year_label": "1859", "museum": "متحف أورسيه، باريس"},
- "gogh-self-portrait-with-bandaged-ear": {"title": "صورة ذاتية بأذن مضمّدة", "artist": "فينسنت فان غوخ", "year_label": "1889", "museum": "معرض كورتولد، لندن"},
- "marc-the-yellow-cow": {"title": "البقرة الصفراء", "artist": "فرانتس مارك", "year_label": "1911", "museum": "متحف سولومون ر. غوغنهايم، نيويورك"},
- "younger-portrait-of-henry-viii": {"title": "بورتريه هنري الثامن", "artist": "هانز هولباين الأصغر", "year_label": "1537", "museum": "متحف تيسين-بورنيميزا، مدريد"},
- "heda-still-life-with-a-gilt-cup": {"title": "طبيعة صامتة مع كأس مذهبة", "artist": "فيلم كلاسزون هيدا", "year_label": "1635", "museum": "متحف ريكس، أمستردام"},
- "boucher-madame-de-pompadour": {"title": "مدام دي بومبادور", "artist": "فرانسوا بوشيه", "year_label": "1756", "museum": "البيناكوتيكا القديمة، ميونخ"},
- "gan-night-shining-white": {"title": "الأبيض المضيء في الليل", "artist": "هان غان", "year_label": "750", "museum": "متحف المتروبوليتان للفنون، نيويورك"},
- "stella-brooklyn-bridge": {"title": "جسر بروكلين", "artist": "جوزيف ستيلا", "year_label": "1920", "museum": "معرض جامعة ييل للفنون، نيو هيفن"},
- "vermeer-young-woman-with-a-water-pitcher": {"title": "امرأة شابة مع إبريق ماء", "artist": "يوهانس فيرمير", "year_label": "1662", "museum": "متحف المتروبوليتان للفنون، نيويورك"},
- "equestrian-statue-of-marcus-aurelius": {"title": "تمثال ماركوس أوريليوس الفروسي", "artist": "مجهول (روما)", "year_label": "175", "museum": "متاحف الكابيتولين، روما"},
- "wilton-diptych": {"title": "لوحة ويلتون المزدوجة", "artist": "مجهول", "year_label": "1397", "museum": "المعرض الوطني، لندن"},
- "goes-portinari-altarpiece": {"title": "ثلاثية بورتيناري", "artist": "هوغو فان دير غوس", "year_label": "1475", "museum": "معرض أوفيزي، فلورنسا"}
+ "riace-bronzes": {
+  "title": "برونزيات رياتشي",
+  "artist": "مجهول (اليونان)",
+  "year_label": "460 ق.م",
+  "museum": "المتحف الأثري الوطني، ريدجو كالابريا"
+ },
+ "michelangelo-the-last-judgment": {
+  "title": "الدينونة الأخيرة",
+  "artist": "مايكل أنجلو",
+  "year_label": "1541",
+  "museum": "كنيسة سيستينا، مدينة الفاتيكان"
+ },
+ "manet-a-bar-at-the-folies-bergere": {
+  "title": "حانة في فولي بيرجير",
+  "artist": "إدوار مانيه",
+  "year_label": "1882",
+  "museum": "معرض كورتولد، لندن"
+ },
+ "millet-the-angelus": {
+  "title": "صلاة التبشير",
+  "artist": "جان-فرانسوا ميليه",
+  "year_label": "1859",
+  "museum": "متحف أورسيه، باريس"
+ },
+ "gogh-self-portrait-with-bandaged-ear": {
+  "title": "صورة ذاتية بأذن مضمّدة",
+  "artist": "فينسنت فان غوخ",
+  "year_label": "1889",
+  "museum": "معرض كورتولد، لندن"
+ },
+ "marc-the-yellow-cow": {
+  "title": "البقرة الصفراء",
+  "artist": "فرانتس مارك",
+  "year_label": "1911",
+  "museum": "متحف سولومون ر. غوغنهايم، نيويورك"
+ },
+ "younger-portrait-of-henry-viii": {
+  "title": "بورتريه هنري الثامن",
+  "artist": "هانز هولباين الأصغر",
+  "year_label": "1537",
+  "museum": "متحف تيسين-بورنيميزا، مدريد"
+ },
+ "heda-still-life-with-a-gilt-cup": {
+  "title": "طبيعة صامتة مع كأس مذهبة",
+  "artist": "فيلم كلاسزون هيدا",
+  "year_label": "1635",
+  "museum": "متحف ريكس، أمستردام"
+ },
+ "boucher-madame-de-pompadour": {
+  "title": "مدام دي بومبادور",
+  "artist": "فرانسوا بوشيه",
+  "year_label": "1756",
+  "museum": "البيناكوتيكا القديمة، ميونخ"
+ },
+ "gan-night-shining-white": {
+  "title": "الأبيض المضيء في الليل",
+  "artist": "هان غان",
+  "year_label": "750",
+  "museum": "متحف المتروبوليتان للفنون، نيويورك"
+ },
+ "stella-brooklyn-bridge": {
+  "title": "جسر بروكلين",
+  "artist": "جوزيف ستيلا",
+  "year_label": "1920",
+  "museum": "معرض جامعة ييل للفنون، نيو هيفن"
+ },
+ "vermeer-young-woman-with-a-water-pitcher": {
+  "title": "امرأة شابة مع إبريق ماء",
+  "artist": "يوهانس فيرمير",
+  "year_label": "1662",
+  "museum": "متحف المتروبوليتان للفنون، نيويورك"
+ },
+ "equestrian-statue-of-marcus-aurelius": {
+  "title": "تمثال ماركوس أوريليوس الفروسي",
+  "artist": "مجهول (روما)",
+  "year_label": "175",
+  "museum": "متاحف الكابيتولين، روما"
+ },
+ "wilton-diptych": {
+  "title": "لوحة ويلتون المزدوجة",
+  "artist": "مجهول",
+  "year_label": "1397",
+  "museum": "المعرض الوطني، لندن"
+ },
+ "goes-portinari-altarpiece": {
+  "title": "ثلاثية بورتيناري",
+  "artist": "هوغو فان دير غوس",
+  "year_label": "1475",
+  "museum": "معرض أوفيزي، فلورنسا"
+ },
+ "hiroshige-naruto-whirlpool-awa-province": {
+  "title": "دوامة ناروتو، مقاطعة أوا",
+  "artist": "أوتاغاوا هيروشيغي",
+  "year_label": "1855",
+  "museum": "متحف المتروبوليتان للفنون، نيويورك"
+ },
+ "ingres-the-turkish-bath": {
+  "title": "الحمّام التركي",
+  "artist": "جان-أوغست-دومينيك أنغر",
+  "year_label": "1862",
+  "museum": "متحف اللوفر، باريس"
+ },
+ "monet-bridge-over-a-pond-of-water-lilies": {
+  "title": "جسر فوق بركة زنابق الماء",
+  "artist": "كلود مونيه",
+  "year_label": "1899",
+  "museum": "متحف المتروبوليتان للفنون، نيويورك"
+ },
+ "delacroix-women-of-algiers-in-their-apartment": {
+  "title": "نساء الجزائر في مخدعهن",
+  "artist": "أوجين ديلاكروا",
+  "year_label": "1834",
+  "museum": "متحف اللوفر، باريس"
+ },
+ "turner-the-slave-ship": {
+  "title": "سفينة العبيد",
+  "artist": "ج. م. و. تيرنر",
+  "year_label": "1840",
+  "museum": "متحف الفنون الجميلة، بوسطن"
+ }
 }
