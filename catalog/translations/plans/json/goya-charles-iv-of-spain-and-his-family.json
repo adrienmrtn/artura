@@ -1,0 +1,542 @@
+{
+ "notes": [
+  "Entry for plans/meta: Charles IV of Spain and His Family, Francisco Goya, year_label 1800, Prado, Madrid (follow the glossary).",
+  "Use the names of Spanish kings usual in your language. Las Meninas, Velázquez, Godoy, First Court Painter: same forms as in your other Goya and Velázquez lessons. Metres only.",
+  "The two attributions stay hedged (\"attributed to Gautier\", \"a rumour never proven\").",
+  "Thread: a man in the shadows; satire or honesty? The order of the line-up tells who mattered."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "thirteen royals, one painter in the shadows, and a question nobody has settled"
+  ],
+  "ends_on": "is he mocking them?",
+  "chars": 99
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "in 1967 the Colombian painter Fernando Botero painted \"The Presidential Family\": a puffed-up president, a general, a bishop, a wife in furs, and the artist himself half hidden at the back with his canvas",
+     "the joke works because it copies a recipe invented 167 years earlier in Madrid"
+    ],
+    "ends_on": "this is the original",
+    "chars": 306
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the test",
+    "points": [
+     "Goya painted it in 1800 and 1801: he had just been named First Court Painter, the highest post an artist could hold in Spain, and this group portrait of King Charles IV with his relatives was the biggest test of the job"
+    ],
+    "ends_on": "the canvas is about 2.8 metres high and 3.4 wide",
+    "chars": 270
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "fourteen",
+    "points": [
+     "fourteen people stand in the room: thirteen are dressed in silk, sashes and diamonds; the fourteenth wears plain dark clothes and has no title at all"
+    ],
+    "ends_on": "he is easy to overlook, which is probably how he wanted it",
+    "chars": 209
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "one person here does not belong to the family: he stands apart, in the dark"
+    ],
+    "ends_on": "can you spot him?",
+    "chars": 94
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Goya himself"
+     },
+     "text": {
+      "points": [
+       "the painter stands behind the others, in shadow, looking out at us; the edge of his tall canvas leans in at the far left"
+      ],
+      "ends_on": "he watches the scene he is paid to flatter",
+      "chars": 163
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Velázquez",
+    "points": [
+     "by slipping himself in, Goya saluted his hero Velázquez, who had done the same in \"Las Meninas\" in 1656",
+     "but Velázquez stands proudly in the light, and Goya stays in the gloom"
+    ],
+    "ends_on": "he shows that he was there and gives away nothing more about himself",
+    "chars": 268
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the sketches",
+    "points": [
+     "Goya did not make thirteen royals pose together for weeks: he travelled to the palace of Aranjuez and painted each face separately in quick oil sketches on reddish-brown grounds"
+    ],
+    "ends_on": "five of them still hang in the Prado",
+    "chars": 215
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the order",
+    "points": [
+     "with the faces in hand, he arranged the family like actors lining up for a curtain call; the order is not random"
+    ],
+    "ends_on": "it tells you who really mattered at court",
+    "chars": 156
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 4 lines",
+    "points": [
+     "see how"
+    ],
+    "ends_on": "the line-up is organised",
+    "chars": 32
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The centre"
+     },
+     "text": {
+      "points": [
+       "the exact middle belongs to Queen María Luisa, not to the king: many at court believed she and her favourite, Godoy, ran the country"
+      ],
+      "ends_on": "Goya's placement agrees",
+      "chars": 157
+     }
+    },
+    {
+     "label": {
+      "means": "The heir's group"
+     },
+     "text": {
+      "points": [
+       "on the left, the crown prince Ferdinand in blue steps forward"
+      ],
+      "ends_on": "with his younger brother, an elderly aunt and a young woman",
+      "chars": 122
+     }
+    },
+    {
+     "label": {
+      "means": "The king's group"
+     },
+     "text": {
+      "points": [
+       "on the right, Charles IV stands with his brother, a daughter, and a young couple with their baby"
+      ],
+      "ends_on": "he is in front, yet pushed off to the side",
+      "chars": 141
+     }
+    },
+    {
+     "label": {
+      "means": "Light from the left"
+     },
+     "text": {
+      "points": [
+       "light enters from somewhere beyond the left edge and rakes across the figures"
+      ],
+      "ends_on": "firing up every jewel and medal while the wall behind stays dim",
+      "chars": 143
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the question",
+    "points": [
+     "now for the question that has followed this painting for two centuries: are these portraits cruel? the king looks vacant, the queen heavy and hard"
+    ],
+    "ends_on": "a line often attributed to the French writer Théophile Gautier says they resemble \"the corner grocer who has just won the lottery\"",
+    "chars": 279
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "honesty",
+    "points": [
+     "most historians today doubt that Goya meant an insult: he needed this job, and the family liked the result; the queen wrote that her sketch was the best of all",
+     "what we read as satire may simply be honesty"
+    ],
+    "ends_on": "Goya painted faces as he saw them, at a court used to being flattered",
+    "chars": 275
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Goya gave the royals all the splendour that paint can give to clothes, and no extra beauty to the people inside them"
+    ],
+    "ends_on": "that gap is why the picture feels so modern",
+    "chars": 161
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the costumes",
+    "points": [
+     "the costumes deserve a slow visit: from across the room they read as embroidery, gauze and precious stones; up close they dissolve into dabs, scratches and blobs of paint"
+    ],
+    "ends_on": "and a few faces hide stories of their own",
+    "chars": 214
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The queen"
+     },
+     "text": {
+      "points": [
+       "María Luisa turns her head with a firm, satisfied look; a diamond arrow glitters in her hair"
+      ],
+      "ends_on": "her arm circles her daughter in a pose that recalls the little princess of \"Las Meninas\"",
+      "chars": 183
+     }
+    },
+    {
+     "title": {
+      "means": "The king"
+     },
+     "text": {
+      "points": [
+       "Charles IV, red-faced and good-natured, covered in the stars and sashes of royal orders"
+      ],
+      "ends_on": "he loved hunting and repairing clocks far more than governing",
+      "chars": 143
+     }
+    },
+    {
+     "title": {
+      "means": "The hidden face"
+     },
+     "text": {
+      "points": [
+       "this young woman looks away, so we see no features: she likely stands for the future wife of the crown prince, who had not been chosen yet"
+      ],
+      "ends_on": "her face stayed blank, and never needed to be added",
+      "chars": 197
+     }
+    },
+    {
+     "title": {
+      "means": "The aunt"
+     },
+     "text": {
+      "points": [
+       "María Josefa, the king's elderly sister, peers out between two shoulders with a dark beauty patch on her temple"
+      ],
+      "ends_on": "she died soon after the portrait was made",
+      "chars": 155
+     }
+    },
+    {
+     "title": {
+      "means": "The crown prince"
+     },
+     "text": {
+      "points": [
+       "Ferdinand, in blue, was about sixteen"
+      ],
+      "ends_on": "eight years later he would push his own father off the throne",
+      "chars": 101
+     }
+    },
+    {
+     "title": {
+      "means": "Painted gold"
+     },
+     "text": {
+      "points": [
+       "the queen's dress is a storm of yellow, white and black dabs: no thread is drawn"
+      ],
+      "ends_on": "the eye assembles the embroidery by itself",
+      "chars": 125
+     }
+    },
+    {
+     "title": {
+      "means": "The baby"
+     },
+     "text": {
+      "points": [
+       "the youngest person in the room is the king's grandson, held by his mother, a daughter of the king"
+      ],
+      "ends_on": "he wears the same blue and white sash as the grown men",
+      "chars": 155
+     }
+    },
+    {
+     "title": {
+      "means": "Pictures on the wall"
+     },
+     "text": {
+      "points": [
+       "two large, murky canvases hang behind the family: they are hard to read"
+      ],
+      "ends_on": "and scholars still argue about what they show",
+      "chars": 119
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the gossip",
+    "points": [
+     "the little boy in red holding the queen's hand, Francisco de Paula, was six"
+    ],
+    "ends_on": "court gossip claimed he looked suspiciously like the queen's favourite, Godoy, a rumour that has never been proven",
+    "chars": 190
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "1808",
+    "points": [
+     "the calm in this room did not last: in 1808 Napoleon's troops entered Spain",
+     "Ferdinand forced his father to abdicate, then both were lured to France and made to hand the crown to Napoleon's brother"
+    ],
+    "ends_on": "the whole glittering line-up was swept off the stage within eight years of posing",
+    "chars": 280
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the last one",
+    "points": [
+     "this was the last group portrait the royal family ever ordered from Goya"
+    ],
+    "ends_on": "he remained court painter, but his great later works were about war, madness and fear, not sashes and diamonds",
+    "chars": 190
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "so think again of Botero's fat president and the painter hiding at the back",
+     "a state portrait can obey every rule of the genre and still leave you wondering what the artist really thought"
+    ],
+    "ends_on": "that idea starts here, with a man in the shadows and a queen standing in the middle",
+    "chars": 276
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "who stands at the centre of the painting"
+   },
+   "options": [
+    {
+     "says": "King Charles IV"
+    },
+    {
+     "says": "Queen María Luisa"
+    },
+    {
+     "says": "Goya"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the queen holds the middle, which matches her real influence at court"
+    ],
+    "chars": 70
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where Goya put himself"
+   },
+   "options": [
+    {
+     "says": "at the back left, in shadow, beside his canvas"
+    },
+    {
+     "says": "in a mirror on the wall"
+    },
+    {
+     "says": "kneeling at the front"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he stands in the dark behind the heir's group"
+    ],
+    "chars": 46
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "which earlier painting Goya was saluting by including himself"
+   },
+   "options": [
+    {
+     "says": "the \"Mona Lisa\""
+    },
+    {
+     "says": "\"The Night Watch\""
+    },
+    {
+     "says": "\"Las Meninas\" by Velázquez"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Velázquez had painted himself among the royal household in 1656"
+    ],
+    "chars": 64
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "how Goya prepared the faces"
+   },
+   "options": [
+    {
+     "says": "from memory alone"
+    },
+    {
+     "says": "with separate oil sketches of each sitter made at Aranjuez"
+    },
+    {
+     "says": "by having everyone pose together for weeks"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he painted individual sketches, five of which are in the Prado"
+    ],
+    "chars": 63
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "why one young woman turns her face away"
+   },
+   "options": [
+    {
+     "says": "she probably stands for a future bride not yet chosen"
+    },
+    {
+     "says": "she was Goya's enemy"
+    },
+    {
+     "says": "the canvas was damaged there"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the crown prince's wife had not been selected, so no face could be given"
+    ],
+    "chars": 73
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what happened to the family in 1808"
+   },
+   "options": [
+    {
+     "says": "they moved to the Prado"
+    },
+    {
+     "says": "they commissioned a second portrait"
+    },
+    {
+     "says": "they lost the throne after Napoleon's troops entered Spain"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "father and son were forced to give up the crown"
+    ],
+    "chars": 48
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "most historians today think Goya meant the portrait as an open insult to the royal family"
+   },
+   "explanation": {
+    "points": [
+     "the family approved of it, and Goya depended on their favour"
+    ],
+    "chars": 60
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "up close, the embroidery on the costumes is made of loose dabs of paint, not drawn threads"
+   },
+   "explanation": {
+    "points": [
+     "Goya suggested the rich fabrics with quick touches the eye completes"
+    ],
+    "chars": 69
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the king occupies the middle of the composition"
+   },
+   "explanation": {
+    "points": [
+     "the queen stands in the centre; the king is to the right"
+    ],
+    "chars": 57
+   },
+   "truth": false
+  }
+ ]
+}
