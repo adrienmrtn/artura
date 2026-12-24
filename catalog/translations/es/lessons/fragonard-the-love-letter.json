@@ -1,0 +1,35 @@
+{
+ "teaser": "Ella se gira, el perro levanta la mirada, y una nota medio legible guarda su secreto.",
+ "lesson": [
+  {"type": "text", "text": "Hace medio segundo estaba inclinada sobre el escritorio. Entonces se abrió una puerta, o crujió una tabla del suelo, y volvió la cabeza. El cuerpo sigue de cara a la ventana, las manos aún sujetan las flores: solo al rostro le ha dado tiempo a girarse. Fragonard pinta ese medio segundo, y nada de lo que viene después."},
+  {"type": "text", "text": "Estamos en un rincón de una casa francesa acomodada, hacia 1770: un escritorio junto a una ventana, papeles sueltos, una cortina y un taburete acolchado. Ella está sentada en él, inclinada hacia delante. En las manos tiene un ramo envuelto en un cucurucho de papel, con una tarjetita metida entre las flores."},
+  {"type": "tour", "title": "Sorprendida", "text": "Dos caras se vuelven hacia ti. Empieza por la de ella.", "spots": [
+   {"title": "La mirada", "text": "Pupilas vueltas hacia un lado, sonrisa de labios cerrados, un toque rosado en la mejilla. No se ha asustado. Es la mirada de quien esperaba visita."},
+   {"title": "La cofia", "text": "El pelo empolvado se alza bajo una cofia de encaje con cinta rosa, a la moda del momento. En la nuca lleva atada una fina cinta oscura."},
+   {"title": "El perro", "text": "Detrás de ella, un perrito blanco y rizado está echado en el taburete, con una pata cerca del borde. También clava en ti sus ojos oscuros: un segundo testigo de tu llegada."}
+  ]},
+  {"type": "text", "text": "Con los dos mirando hacia fuera, quien falta en la escena eres tú. Fragonard te coloca en la puerta. ¿Eres quien envió las flores y viene a ver cómo las han recibido? ¿O alguien que no tenía que haberlas visto?"},
+  {"type": "text", "text": "El cuadro ofrece una pista, y está por escrito. Fragonard, que a menudo lo sugiere todo con unas pocas pinceladas rápidas, se ha tomado la molestia de trazar palabras de verdad."},
+  {"type": "find", "text": "En alguna parte de este cuadro hay palabras escritas a mano. Tócalas.", "spots": [
+   {"title": "La tarjeta", "text": "Un papelito claro asoma del ramo, con dos líneas de letra oscura. Está inclinado hacia nosotros, como si ella nos dejara leer por encima del hombro."}
+  ]},
+  {"type": "text", "text": "El problema es que no hay acuerdo sobre lo que dice. Una lectura es «Monsieur mon Cavalier», algo así como «señor mío, mi galán», o sea, su admirador: entonces es ella quien manda las flores, y esto es una nota de amor a punto de salir. La otra lectura es un apellido, Cuvillier: el del marido de la hija de François Boucher, el pintor que enseñó a Fragonard. En ese caso, sería el retrato de una joven esposa que existió de verdad."},
+  {"type": "fact", "text": "Fragonard tenía fama de rápido. Unas viejas etiquetas en el dorso de algunos retratos suyos de hacia 1769 aseguran que los pintó «en una hora». Aunque sea una fanfarronada, la pincelada muestra que trabajaba deprisa y casi sin retocar."},
+  {"type": "text", "text": "Esa rapidez se ve aquí. Casi todo el lienzo es marrón: un marrón ligero y transparente para la cortina, el escritorio y el suelo, aplicado como la aguada de un dibujo. Solo la seda azul del vestido, el rosa de las flores y las cintas y el blanco del perro reciben pintura más espesa."},
+  {"type": "key", "text": "Fragonard gasta el detalle donde está la historia: una cara, una tarjeta, un perro. El resto lo deja en una bruma cálida, y el cuarto, más que descrito, parece simplemente bañado por la luz de la ventana."},
+  {"type": "text", "text": "Las cartas eran un tema favorito en la Francia del siglo XVIII. Había novelas enteras escritas como intercambios de cartas, y en el teatro muchas intrigas arrancaban con un billete secreto. Un cuadro así permitía a su dueño entrar en el juego y adivinar quién escribe, a quién y qué pasará después."},
+  {"type": "fact", "text": "El cuadro cruzó el Atlántico en el siglo XX. Fue de Jules Bache, un banquero neoyorquino que llenó de pintura antigua europea su casa de la Quinta Avenida. En 1949 llegó con su colección al Museo Metropolitano."},
+  {"type": "text", "text": "Entonces, ¿es una coqueta que envía un mensaje o una recién casada que posa con su propio nombre en la tarjeta? La letra se ha estudiado durante mucho tiempo, sin veredicto. Ella sigue mirando hacia la puerta, y no ha dicho ni una palabra."}
+ ],
+ "quiz": [
+  {"question": "¿Qué momento muestra el cuadro?", "options": ["A la mujer, dormida sobre su escritorio", "El instante en que vuelve la cabeza hacia alguien que llega", "A la mujer leyendo una carta en voz alta a una amiga"], "explanation": "El cuerpo sigue de cara a la ventana; solo ha girado la cabeza."},
+  {"question": "Además de la mujer, ¿quién mira hacia el espectador?", "options": ["Una criada en la puerta", "Un retrato en la pared", "El perro blanco del taburete"], "explanation": "El perrito que está detrás de ella nos mira fijamente."},
+  {"question": "¿Por qué se discute tanto sobre la tarjeta del ramo?", "options": ["Sus palabras admiten dos lecturas que cambian la historia", "Lleva la firma de Fragonard", "La añadió un pintor posterior"], "explanation": "Puede decir «mon Cavalier» o el apellido Cuvillier."},
+  {"question": "¿Qué color domina en casi todo el lienzo?", "options": ["El azul", "El verde", "El marrón"], "explanation": "Una pintura marrón muy ligera cubre el cuarto; solo unas zonas reciben color intenso."}
+ ],
+ "facts": [
+  {"text": "Los expertos están de acuerdo en lo que dice exactamente la nota del ramo.", "explanation": "Hay dos lecturas enfrentadas y la cuestión sigue abierta."},
+  {"text": "Fragonard fue alumno de François Boucher.", "explanation": "Boucher fue el pintor que le enseñó."},
+  {"text": "Todo el lienzo está pintado con pintura espesa y detallada, de borde a borde.", "explanation": "Casi todo es marrón ligero; la pintura espesa queda para el vestido, las flores y el perro."}
+ ]
+}
