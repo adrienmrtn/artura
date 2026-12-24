@@ -1,0 +1,42 @@
+{
+ "teaser": "Conta gli occhi in questo quadro: sono tre, e il terzo è di un uomo morto.",
+ "lesson": [
+  {"type": "text", "text": "Tre occhi. Due, socchiusi, sono della donna che ti guarda dall'alto. Il terzo è chiuso per sempre, schiacciato contro il bordo destro, in un punto che quasi nessuno guarda per primo. È dell'uomo di cui lei tiene la testa."},
+  {"type": "text", "text": "La storia viene dal libro di Giuditta. Un esercito assiro assedia una città ebraica. Giuditta, una vedova, entra nel campo nemico, incanta il generale Oloferne, aspetta che sia ubriaco e gli taglia la testa con la sua stessa spada. La città è salva. Per secoli lei ha rappresentato il coraggio e la virtù."},
+  {"type": "find", "text": "Il quadro porta il nome di due persone. Dov'è Oloferne?", "spots": [
+   {"title": "Mezza testa", "text": "Capelli scuri, una palpebra chiusa, una guancia barbuta: la cornice taglia tutto a metà. Le dita di lei stanno tra i capelli, leggere, come se accarezzassero un animale domestico."}
+  ]},
+  {"type": "text", "text": "I pittori prima di Klimt amavano questo soggetto per l'azione: la spada, la lotta, il sangue, la serva che aspetta con un sacco. Lui toglie tutto. Niente armi, niente ferite, solo il dopo. E il celebre generale entra a fatica nel suo stesso quadro."},
+  {"type": "key", "text": "Klimt sposta il soggetto dal gesto alla donna: a essere mostrata non è una decapitazione, ma quello che Giuditta prova."},
+  {"type": "text", "text": "E che cosa prova? La risposta è nel volto, dipinto con una morbidezza che non trovi in nessun altro punto. Intorno è tutto oro piatto e motivi decorativi. Solo quel viso sembra di qualcuno che potresti incontrare in un caffè di Vienna nel 1901."},
+  {"type": "tour", "title": "Leggere il suo volto", "text": "Scendi dagli occhi fino alla gola.", "spots": [
+   {"title": "Gli occhi", "text": "Una palpebra cala più dell'altra. Con il mento sollevato, lei ti guarda dall'alto, come se in ginocchio ci fossi tu."},
+   {"title": "La bocca", "text": "Labbra dischiuse, denti in vista. Non è un sorriso e non è un ringhio. Nel 1901 il pubblico ci lesse il piacere, e fu questo lo scandalo."},
+   {"title": "Il girocollo", "text": "Un'alta fascia d'oro e pietre, all'ultima moda nella Vienna di Klimt. Ma taglia anche il collo di netto, tanto che la testa di Giuditta sembra galleggiare, staccata dal corpo."}
+  ]},
+  {"type": "fact", "text": "Il volto è così personale che da tempo si cerca di dare un nome alla modella. L'ipotesi più ripetuta è Adele Bloch-Bauer, signora dei salotti viennesi, che Klimt più tardi ritrasse tutta in oro e che portava girocolli preziosi come questo. Nessun documento, però, lo prova."},
+  {"type": "text", "text": "Un'eroina della Bibbia con un viso moderno, la veste semiaperta e l'aria soddisfatta: per molti era troppo. Così le cambiarono nome. Per anni cataloghi e riviste chiamarono il quadro Salomè, come la danzatrice che pretese la testa di un profeta. Una donna malvagia che prova piacere era più facile da capire di una donna pia che fa altrettanto."},
+  {"type": "text", "text": "Klimt l'aveva previsto, o almeno non lasciò spazio ai dubbi. La prova, però, non va cercata sulla tela. Sta più in alto, e dice una volta per tutte chi è questa donna."},
+  {"type": "lines", "text": "Tre tagli organizzano il quadro, e uno è fatto di metallo.", "lines": [
+   {"label": "Il nome", "text": "JUDITH UND HOLOFERNES, cioè «Giuditta e Oloferne» in tedesco, a lettere in rilievo in cima alla cornice. Per chiamarla Salomè bisognava ignorare un titolo lavorato nel metallo."},
+   {"label": "Il collo di lei", "text": "Il girocollo traccia una linea netta e orizzontale sulla gola di Giuditta: un'eco, sulla donna viva, di ciò che lei ha fatto all'uomo."},
+   {"label": "La testa di lui", "text": "Il bordo interno della cornice scende in mezzo alla faccia di Oloferne. Klimt lo decapita una seconda volta, con il margine del quadro."}
+  ]},
+  {"type": "fact", "text": "La cornice è un lavoro di famiglia: Gustav la disegnò e suo fratello minore Georg, che lavorava i metalli, la realizzò. Per Klimt faceva parte dell'opera, e il quadro non se n'è mai separato."},
+  {"type": "text", "text": "Dietro Giuditta l'oro non è solo luccichio. I fichi, le viti e le colline fatte di piccole squame vengono dagli antichi rilievi assiri in pietra, l'arte del popolo di Oloferne. E questo è uno dei primi dipinti a olio in cui Klimt applica vera foglia d'oro: il passo che apre i suoi anni d'oro."},
+  {"type": "fact", "text": "Nel 1909 Klimt tornò su di lei con una seconda Giuditta, oggi a Venezia: più alta, più magra, con mani come artigli e la testa che penzola in un sacco. Anche quella fu subito soprannominata Salomè."},
+  {"type": "text", "text": "È un quadro piccolo, 84 centimetri per 42, stretto come l'anta di un armadio. Allontanati un po' dall'oro e torna al conto iniziale. Due occhi ti stanno guardando, e dal 1901 non hanno mai sbattuto le palpebre."}
+ ],
+ "quiz": [
+  {"question": "Dov'è Oloferne nel quadro?", "options": ["Disteso ai piedi di Giuditta", "Mezzo nascosto sul bordo destro, tagliato dalla cornice", "Non compare da nessuna parte"], "explanation": "Della sua testa si vede solo metà, in basso a destra."},
+  {"question": "Che cosa ha tolto Klimt, rispetto ai pittori precedenti?", "options": ["La spada e l'uccisione", "I gioielli di Giuditta", "Il fondo d'oro"], "explanation": "Niente armi, niente sangue e nessuna lotta."},
+  {"question": "Perché il quadro veniva chiamato Salomè?", "options": ["All'inizio Klimt gli aveva dato quel titolo", "Sulla cornice c'è scritto Salomè", "Una Giuditta sensuale e soddisfatta stonava con l'eroina virtuosa"], "explanation": "Farne una donna malvagia era più facile che accettare questa Giuditta."},
+  {"question": "Chi ha realizzato la cornice di metallo?", "options": ["Georg, il fratello di Klimt", "Il museo del Belvedere", "Il marito di Adele Bloch-Bauer"], "explanation": "Gustav la disegnò e il fratello Georg, che lavorava i metalli, la realizzò."},
+  {"question": "Da dove vengono gli alberi e le colline a squame del fondo?", "options": ["Dalle stampe giapponesi", "Dai rilievi assiri in pietra", "Dalle carte da parati viennesi"], "explanation": "Richiamano l'arte antica del popolo di Oloferne."}
+ ],
+ "facts": [
+  {"text": "Il titolo del quadro è scritto sulla cornice.", "explanation": "In cima corre la scritta JUDITH UND HOLOFERNES, a lettere in rilievo."},
+  {"text": "Giuditta stringe nella mano destra una spada insanguinata.", "explanation": "Klimt non mostra nessuna arma."},
+  {"text": "È dimostrato che Adele Bloch-Bauer posò per Giuditta.", "explanation": "È l'ipotesi più ripetuta, ma nessun documento la prova."}
+ ]
+}
