@@ -1,0 +1,42 @@
+{
+ "teaser": "Un băiat în roșu, o coțofană ținută de sfoară și trei pisici care n-au mai clipit din 1788.",
+ "lesson": [
+  {"type": "text", "text": "Patru: cam atâția ani are băiatul în costum roșu. Opt: atâția avea când a murit. Mare parte din emoția pe care o trezește acest portret vine de aici: îl privești pe primul știindu-l pe al doilea."},
+  {"type": "text", "text": "Numele lui e scris cu majuscule în josul pânzei: Manuel Osorio Manrique de Zúñiga, născut în aprilie 1784. Tatăl său, contele de Altamira, era unul dintre cei mai bogați nobili din Spania și director al băncii naționale. Pe la 1787, contele a început să-i comande lui Goya portretele familiei, unul după altul."},
+  {"type": "text", "text": "Goya avea puțin peste 40 de ani, avansa repede la curte și se pricepea de minune să picteze copii. L-a pictat pe Manuel într-un costum roșu aprins, cu brâu de satin și guler de dantelă, singur într-o încăpere goală și verzuie. Băiatul ține o sfoară. La celălalt capăt e animalul lui de companie: o coțofană."},
+  {"type": "text", "text": "Portretele de copii din acea vreme înfățișează adesea o pasăre îmblânzită. Era o jucărie obișnuită, iar pentru creștini o pasăre putea întruchipa și sufletul. Numai că Goya i-a adăugat acestei păsări niște spectatori. Iar pe unii dintre ei îi poți trece ușor cu vederea."},
+  {"type": "find", "text": "Două pisici se văd limpede lângă coțofană. A treia se ascunde. Unde?", "spots": [
+   {"title": "Pisica neagră", "text": "Din întunericul din spatele celorlalte ies doar doi ochi chihlimbarii și vârfurile a două urechi. Goya a pictat-o negru pe aproape negru, așa că apare ultima, ca un lucru observat prea târziu."}
+  ]},
+  {"type": "text", "text": "După ce le-ai văzut pe toate trei, atmosfera tabloului se schimbă. Pisicile nu se joacă. Așteaptă cu răbdarea unor vânători. Iar între ele și un prânz nu stă decât un copil care se uită în cu totul altă parte."},
+  {"type": "lines", "text": "Urmărește cine unde se uită.", "lines": [
+   {"label": "Pisica tricoloră", "text": "Ochii mari, ațintiți spre coțofană, și trupul lipit de pământ."},
+   {"label": "Pisica tărcată", "text": "Cenușie, stă chiar în spatele păsării, cu ochi rotunzi și ficși. Împreună cu cea neagră, aflată mai sus, trei perechi de ochi pândesc în jurul coțofenei."},
+   {"label": "Sfoara", "text": "Un fir subțire coboară din mâna lui Manuel la piciorul coțofenei. Doar el ține pasărea aproape de băiat. Și tot el o împiedică să zboare departe de gheare."},
+   {"label": "Ochii băiatului", "text": "Liniștiți și larg deschiși, privesc afară din tablou, spre noi. Nu vede nimic din ce se petrece la picioarele lui."}
+  ]},
+  {"type": "key", "text": "Mulți văd în scenă o imagine a copilăriei înseși: nevinovăția stă liniștită, fără să bănuiască nimic, la un pas de primejdie. Goya n-a explicat-o niciodată, iar interpretarea rămâne deschisă."},
+  {"type": "fact", "text": "Goya și-a semnat portretul cu ajutorul păsării. Coțofana ține în cioc un cartonaș, iar pe el sunt numele pictorului și un desen mititel cu uneltele lui, o paletă și pensule."},
+  {"type": "text", "text": "Încă două detalii merită o privire mai atentă: unul la ciocul păsării, altul pe podea, în dreapta. Împreună arată cât de atent a regizat Goya această scenă aparent simplă."},
+  {"type": "tour", "text": "O semnătură, alt fel de animale de companie și un chip.", "spots": [
+   {"title": "Cartea de vizită", "text": "Cartonașul din ciocul coțofenei e ca o carte de vizită lăsată de un musafir într-o casă nobilă. Aici pictorul e musafirul și are grijă să știi cine a trecut pe acolo."},
+   {"title": "Colivia verde", "text": "Pe podea stă o colivie plină de cinteze mici. Ele sunt apărate de gratii. Coțofana, în schimb, n-are să o apere decât o sfoară și un copil."},
+   {"title": "Chipul", "text": "Ochi mari și întunecați, frunte palidă, buze închise. Goya a pictat pielea în straturi subțiri și moi, în timp ce dantela de dedesubt e o învălmășeală de tușe ușoare și iuți."}
+  ]},
+  {"type": "text", "text": "Manuel a murit în 1792. Portretul fusese pictat cât era în viață, așa că n-a fost gândit ca o comemorare. Istoria a făcut din el tocmai asta. Nemișcarea și pisicile la pândă arată acum ca un avertisment pe care nimeni din acea încăpere nu-l putea citi."},
+  {"type": "fact", "text": "Bancherul american Jules Bache a cumpărat tabloul în anii 1920, iar în 1949 acesta a ajuns la Metropolitan Museum odată cu colecția lui. Fiica bancherului îl iubea atât de mult, încât muzeul a lăsat-o să-l țină o parte din fiecare an în apartamentul ei, până la moartea ei, în 1979."},
+  {"type": "key", "text": "Goya putea picta un portret monden fermecător și, totodată, să strecoare în umbră trei perechi de ochi care nu clipesc. Amestecul de dulceață și neliniște îi străbate toată cariera."}
+ ],
+ "quiz": [
+  {"question": "Câți ani avea Manuel când a murit?", "options": ["Patru", "Opt", "Șaisprezece"], "explanation": "S-a născut în 1784 și a murit în 1792, la opt ani."},
+  {"question": "Cum și-a semnat Goya tabloul?", "options": ["Pe un cartonaș din ciocul coțofenei", "Pe brâul băiatului", "Pe ușița coliviei"], "explanation": "Cartonașul poartă numele lui și o mică paletă cu pensule."},
+  {"question": "Câte pisici sunt în tablou?", "options": ["Una", "Două", "Trei"], "explanation": "Două se văd ușor, iar una neagră se ascunde în umbra din spatele lor."},
+  {"question": "Încotro privește Manuel?", "options": ["La coțofană", "La pisici", "Afară din tablou, spre privitor"], "explanation": "Stă cu fața la noi și nu vede drama de la picioarele lui."},
+  {"question": "Cine a comandat portretul?", "options": ["Tatăl băiatului, contele de Altamira", "Regele Carol al IV-lea", "Metropolitan Museum"], "explanation": "Contele i-a cerut lui Goya să picteze mai mulți membri ai familiei."}
+ ],
+ "facts": [
+  {"text": "Portretul a fost pictat după moartea lui Manuel, în amintirea lui.", "explanation": "A fost făcut pe la 1787-1788, cât trăia. A murit în 1792."},
+  {"text": "Coțofana e legată cu o sfoară pe care o ține băiatul.", "explanation": "Un fir subțire merge din mâna lui la piciorul păsării."},
+  {"text": "Cintezele din tablou zboară libere prin cameră.", "explanation": "Sunt închise la adăpost într-o colivie verde, pe podea."}
+ ]
+}
