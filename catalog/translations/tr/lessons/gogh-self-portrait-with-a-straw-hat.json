@@ -1,0 +1,35 @@
+{
+ "teaser": "Model tutacak parası yoktu; o da bir ayna ile eski bir tuvalin arkasını kullandı.",
+ "lesson": [
+  {"type": "text", "text": "Sana poz versin diye kimseye para ödeyemiyorsan yüz resmetmeyi nasıl öğrenirsin? Vincent van Gogh 1887'de Paris'te bunun en ucuz yolunu buldu: bir ayna ve kendisi."},
+  {"type": "text", "text": "34 yaşındaydı, bir yılı aşkın süredir bu şehirde, kardeşi Theo'yla birlikte yaşıyordu. Para kıttı. Paris'te geçirdiği iki yılda kendini yirmiden fazla kez resmetti. Bunu kendini beğenmişlikten değil, alıştırma için yaptı; tıpkı bir müzisyenin gam çalışması gibi."},
+  {"type": "fact", "text": "Bu tabloyu ters çevirirsen bir resim daha bulursun. Arkasında “Patates Soyan Kadın” var: ressamın iki yıl önce Hollanda'da yaptığı, koyu tonlu bir köylü kadın çalışması. Tuval pahalıydı, o da iki kez kullandı."},
+  {"type": "text", "text": "Resim küçük, yaklaşık 41'e 32 cm: bir çantaya sığar. Birçok yerde fırça darbelerinin arasından çıplak kahverengi tuval görünüyor. Van Gogh bir portreyi cilalayıp parlatmıyordu. Yeni keşfettiği bir şeyi deniyordu."},
+  {"type": "text", "text": "Paris'te en yeni ressamlarla tanışmıştı. Bu ressamlar renkleri pürüzsüzce karıştırmak yerine, resimlerini ayrı ayrı saf renk noktaları ve çizgicikleriyle kuruyordu. Van Gogh yöntemlerini denedi ve hemen kendine göre eğip büktü. Onun çizgileri uzun ve her küme kendi yönüne akıyor."},
+  {"type": "tour", "text": "Fırça darbelerinin nereye gittiğini izle.", "spots": [
+   {"title": "Şapka", "text": "Aralarında birkaç yeşil de olan uzun, kavisli sarı darbeler, tepede ve kenarlıkta hasırın örgüsünü izliyor. Fırça, hasırı adeta yeniden örüyor."},
+   {"title": "Sakal", "text": "Turuncu, sarı ve kırmızı kısa darbeler ağız ve çeneden dışa doğru yayılıyor, gerçek kıllar gibi diken diken. Yanaktaki sarı ışıklar doğrudan bunların içine karışıyor."},
+   {"title": "Ceket", "text": "Mavi iş ceketinde yeşil ve soluk sarıyla karışan çizgiler, gevşek, eğik sıralar hâlinde aşağı iniyor. Bu bir beyefendinin takımı değil, bir işçinin giydiği ceket."},
+   {"title": "Arka plan", "text": "Arkasında mavimsi gri ve turuncu darbeler, suya atılan bir taşın çevresindeki halkalar gibi başın etrafında dönüyor. Boş bir duvar, enerji dolu bir alana dönüşmüş."}
+  ]},
+  {"type": "text", "text": "Şapka, saç, kumaş, hava: dört ayrı doku, yalnızca fırçanın yönü değiştirilerek yaratılmış. Çok geçmeden buğday tarlalarından gece göklerine kadar her şeyi böyle boyayacaktı. Burada bu yöntemi kendi yüzü üzerinde geliştirdiğini görüyorsun."},
+  {"type": "key", "text": "Van Gogh'un elinde fırça darbesinin yönü, bir şeyin neden yapıldığını söyler. Bu dili önce kendi yüzünde çalıştı."},
+  {"type": "text", "text": "Renkte de aynısını yapıyor. Sarı şapkanın karşısında mor dokunuşlar, turuncu sakalın karşısında mavi ceket: karşıt renkleri yan yana koyuyor ki her biri daha güçlü görünsün. Burada nötr renk yok gibi. Yok gibi, çünkü bir istisna var."},
+  {"type": "find", "text": "Bu portrede bir leke neredeyse saf beyaz. Nerede?", "spots": [
+   {"title": "Yaka", "text": "Sakalın hemen altında kama biçiminde beyaz bir gömlek parçası duruyor. Resmin en sakin noktası, bir es gibi. Yanında sakalın turuncusu daha sıcak, ceketin mavisi daha serin görünüyor."}
+  ]},
+  {"type": "text", "text": "Ya yüzün kendisi? Yeşil gözler tetikte, biraz da yorgun bakıyor. Hasır şapka, güneş altında açık havada resim yaparken taktığı şapkaydı. Demek kendini böyle gösteriyor: iş kıyafetiyle, çalışan bir ressam olarak."},
+  {"type": "fact", "text": "Van Gogh'un yetişkinlikteki yüzü hakkında bildiklerimizin neredeyse tamamı bunun gibi resimlerden geliyor. Bugün yüzünü gösterdiği kabul edilen tek bir fotoğraf var, o da 19 yaşındayken çekilmiş."}
+ ],
+ "quiz": [
+  {"question": "Van Gogh Paris'te neden bu kadar çok otoportre yaptı?", "options": ["Bir galeri sipariş etmişti", "Model tutacak parası yoktu ve alıştırma yapması gerekiyordu", "Kardeşi ondan istemişti"], "explanation": "Bir ayna sayesinde kendisinin bedava modeli oldu."},
+  {"question": "Bu tuvalin arkasında ne var?", "options": ["Patates soyan bir köylü kadının resmi", "Kardeşine yazılmış bir mektup", "Hiçbir şey"], "explanation": "Üzerinde “Patates Soyan Kadın” bulunan bir tuvali yeniden kullandı."},
+  {"question": "Şapkanın, sakalın ve ceketin farklı dokularını en çok ne yaratıyor?", "options": ["Vernik katmanları", "Tuvale yapıştırılmış gerçek hasır", "Fırça darbelerinin değişen yönü"], "explanation": "Her malzemede darbeler kendi yönüne akıyor."},
+  {"question": "Ressam hangi renkleri karşı karşıya getiriyor?", "options": ["Sarı ile mor, turuncu ile mavi gibi karşıt renkleri", "Yalnızca kahverenginin tonlarını", "Siyah ile beyazı"], "explanation": "Karşıt renkleri eşleştiriyor, böylece her biri daha güçlü görünüyor."}
+ ],
+ "facts": [
+  {"text": "Bu otoportre, insan boyunu aşan büyük bir tuval.", "explanation": "Yalnızca 41'e 32 cm kadar."},
+  {"text": "Arka plandaki fırça darbeleri başın çevresinde kıvrılıyor.", "explanation": "Mavimsi gri ve turuncu çizgiler halkalar gibi başı sarıyor."},
+  {"text": "Van Gogh'un yetişkinlik döneminden pek çok fotoğrafı günümüze ulaştı.", "explanation": "Yüzünü gösterdiği kabul edilen tek bir fotoğraf var; çekildiğinde 19 yaşındaydı."}
+ ]
+}
