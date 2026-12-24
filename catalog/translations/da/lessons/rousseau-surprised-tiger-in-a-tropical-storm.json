@@ -1,0 +1,41 @@
+{
+ "teaser": "Ét lynglimt og én tiger klar til spring, men hvem er det egentlig, der bliver overrasket?",
+ "lesson": [
+  {"type": "text", "text": "Et tordenskrald! Et kort øjeblik bliver hele junglen hvid, og i det glimt får du øje på en tiger i det høje græs: ryggen krummet, øjnene opspilede, tænderne blottet. Om lidt er der mørkt igen. Netop det splitsekund maler Henri Rousseau, og intet andet."},
+  {"type": "text", "text": "Uvejret er på sit højeste. Vinden flår grenene til den ene side, og regnen står ned i lange bånd. Men før du studerer dyret nærmere, så kig op på himlen. Det, der lyste det hele op, er der endnu, men Rousseau har malet det så tyndt, at mange overser det."},
+  {"type": "find", "text": "Hvor er lynet?", "spots": [
+   {"title": "Lynet", "text": "En hvid streg, tynd som et hår, zigzagger ned bag de mørke blade øverst til højre, og en sidegren løber lavere, ind mod midten. Lynet tidsfæster scenen: Det her sker lige nu."}
+  ]},
+  {"type": "text", "text": "Nu giver titlen mere mening. Da Rousseau udstillede billedet i Paris i 1891, hed det »Surpris !«, altså »Overrasket!«, med udråbstegn. Men hvem er det? Tigeren, der farer sammen ved tordenen? Eller nogen uden for højre kant, som tigeren om lidt kommer bag på? Det franske ord tillader begge læsninger."},
+  {"type": "fact", "text": "Flere år senere afgjorde Rousseau sagen på sin egen måde: Tigeren, sagde han, var ved at kaste sig over en gruppe opdagelsesrejsende. Du finder dem ingen steder på lærredet. Han lod ofrene blive uden for rammen."},
+  {"type": "text", "text": "For at du skulle kunne mærke vejret, prøvede han noget, der var usædvanligt for ham. Hen over den færdige jungle trak han lange, skrå strøg af tynd, gennemsigtig grå maling, et lag, som malere kalder en lasur. Hele scenen ses gennem regnen."},
+  {"type": "lines", "text": "Flere kræfter krydser hinanden i billedet.", "lines": [
+   {"label": "Regnen", "text": "De blege striber falder på skrå. Har du først fået øje på dem, ser du dem løbe hen over blade, stammer og himmel."},
+   {"label": "Vinden", "text": "De store grene fejer alle sammen fra stammerne og ud mod højre kant af billedet. På den måde krydser vind og regn hinanden."},
+   {"label": "Tigeren", "text": "Ryggen skyder op i en pukkel, og derfra falder kroppen ned mod hovedet. Den bevæger sig med vinden, mod højre, hen mod det, der venter uden for lærredet."}
+  ]},
+  {"type": "text", "text": "Det var Rousseaus første jungle. Han var 47 år og stadig toldbetjent, som malede i sin fritid. Han lod folk tro, at han havde set den slags skove som soldat i Mexico, men det passede ikke. Han kom aldrig uden for Frankrig, og hans troper stammede fra drivhusene i den botaniske have i Paris."},
+  {"type": "text", "text": "Når man ved det, kan man godt se det. Blade fra haven og planter, der normalt står i potter, er blæst op til træstørrelse. Og tigeren har noget stift over sig, som et dyr, der er kopieret efter et tryk eller et udstoppet eksemplar og ikke efter en levende kat."},
+  {"type": "tour", "title": "Dyret tæt på", "text": "Tre detaljer, som kritikerne i 1891 lo ad, og som senere malere var vilde med.", "spots": [
+   {"title": "Ansigtet", "text": "Et rundt øje, flade ører, knurhår tegnet ét for ét og et rødt gab fuldt af tænder. Halvt snerren, halvt skræk, og derfor kan titlen læses begge veje."},
+   {"title": "Halen", "text": "Med mørke og lyse ringe stikker den op gennem græsset langt ude til venstre, som en stribet slange. Den viser, hvor lang den halvt skjulte krop må være."},
+   {"title": "Det røde træ", "text": "En eksplosion af skarlagenrøde blade i en verden af grønt og okker. Træet står præcis dér, hvor tigeren er på vej hen, som et nødblus i stormen."}
+  ]},
+  {"type": "text", "text": "De fleste anmeldere gjorde nar af billedet og kaldte det barnligt. En ung schweizisk maler, Félix Vallotton, skrev det stik modsatte: Tigeren, der overrasker sit bytte, måtte man ikke gå glip af, »det er malerkunstens alfa og omega«. Seriøs ros på tryk var noget, Rousseau sjældent oplevede."},
+  {"type": "fact", "text": "Rosen førte ikke til en serie af junglebilleder, i hvert fald ikke med det samme. Der gik omkring tretten år, før Rousseau malede sin næste tropeskov. Næsten alle hans berømte jungler stammer fra de sidste seks år af hans liv."},
+  {"type": "text", "text": "Lærredet, der måler omkring 130 gange 162 cm, var i privat eje i årtier. I 1972 købte National Gallery i London det."},
+  {"type": "key", "text": "Rousseau opfandt sin jungle ud fra drivhusplanter og fantasi og frøs den fast præcis i det øjeblik, lynet slår ned. Hvem der får forskrækkelsen, lader titlen dig om at afgøre."}
+ ],
+ "quiz": [
+  {"question": "Hvilket øjeblik fanger maleriet?", "options": ["En tiger, der sover efter stormen", "Det splitsekund, hvor lynet lyser op", "Solopgangen over junglen"], "explanation": "Den tynde hvide streg på himlen viser, at lynet oplyser scenen lige nu."},
+  {"question": "Hvad er tigeren ifølge Rousseau ved at angribe?", "options": ["En gruppe opdagelsesrejsende uden for rammen", "En slange i græsset", "En rød fugl"], "explanation": "Han sagde senere, at ofrene var opdagelsesrejsende, som man ikke ser."},
+  {"question": "Hvordan malede Rousseau regnen?", "options": ["Med tykke hvide prikker", "Han ridsede i lærredet med en kniv", "Med skrå strøg af tynd, gennemsigtig grå maling"], "explanation": "Han lagde en lasur af grå striber hen over hele scenen."},
+  {"question": "Hvor studerede Rousseau tropiske planter?", "options": ["I Mexico, som soldat", "I drivhusene i den botaniske have i Paris", "I Indien"], "explanation": "Han kom aldrig uden for Frankrig og brugte planterne i drivhusene."},
+  {"question": "Hvem kaldte billedet »malerkunstens alfa og omega«?", "options": ["Pablo Picasso", "Direktøren for National Gallery", "Félix Vallotton"], "explanation": "Den unge schweiziske maler skrev det i en anmeldelse i 1891."}
+ ],
+ "facts": [
+  {"text": "Det var det første junglebillede, Rousseau nogensinde malede.", "explanation": "Han malede det i 1891 og vendte først tilbage til emnet omkring tretten år senere."},
+  {"text": "Rousseau byggede scenen på minder fra sin tid som soldat i Mexico.", "explanation": "Det lod han folk tro, men han kom aldrig uden for Frankrig."},
+  {"text": "Man kan se de opdagelsesrejsende, som tigeren jager, ved højre kant.", "explanation": "De er slet ikke på lærredet. Rousseau lod dem blive uden for rammen."}
+ ]
+}
