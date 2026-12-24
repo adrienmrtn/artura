@@ -1,0 +1,521 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Red Studio, Henri Matisse, year_label 1911, Museum of Modern Art, New York (follow the glossary).",
+  "Shchukin, Rothko, Armory Show, Collioure: as in your other lessons. \"Le Luxe II\" stays in French. Metric only.",
+  "DELIBERATE CHANGES from the English: the dial is ringed with small dashes; besides his works, \"a few objects\" escape the red (plant, plate, glass, crayons), so quiz and explanation say \"above all his own artworks\"; in 1949 the picture was \"almost forty years old\".",
+  "\"When the painter goes to lunch\": no pronoun needed.",
+  "Thread: a room where time has stopped and one colour rules."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "a clock with no hands, a room with no walls"
+  ],
+  "ends_on": "and a red that was added at the last minute",
+  "chars": 89
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "there is a grandfather clock in the middle of this room, and it tells no time: the face is a white ring, the hands are missing"
+    ],
+    "ends_on": "whatever hour it was in Henri Matisse's studio in the autumn of 1911, the painting has stopped it and thrown away the evidence",
+    "chars": 255
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "start there"
+    ],
+    "ends_on": "find the clock without hands",
+    "chars": 42
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The stopped clock"
+     },
+     "text": {
+      "points": [
+       "a tall case sketched in pale lines, a dial ringed with small dashes, and nothing inside it"
+      ],
+      "ends_on": "it stands almost exactly on the centre line, like the pin the whole room hangs from",
+      "chars": 168
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "nobody",
+    "points": [
+     "a stopped clock suits the place: nobody is here, no painter, no model, no brush in motion, only the things left behind when a painter goes to lunch"
+    ],
+    "ends_on": "and all of them float in a single rust red that covers walls, floor, table and chairs alike",
+    "chars": 246
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the real studio",
+    "points": [
+     "the studio was real: two years earlier Matisse had moved his family to Issy-les-Moulineaux, a suburb southwest of Paris, and had a prefabricated workshop put up in the garden",
+     "it was a big, plain shed about ten metres square"
+    ],
+    "ends_on": "its walls were white",
+    "chars": 247
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the late red",
+    "points": [
+     "the red was a late decision: technical study by conservators at the Museum of Modern Art showed that Matisse first painted the room in other colours, blue walls, a pink floor, ochre furniture"
+    ],
+    "ends_on": "then, with the picture essentially done, he flooded nearly everything with red",
+    "chars": 271
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the outlines",
+    "points": [
+     "that discovery explains the oddest feature of the picture, the outlines: the edges of the table, the chair and the chest of drawers look like yellowish chalk lines drawn on the red"
+    ],
+    "ends_on": "they are not drawn on anything",
+    "chars": 213
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Lines made of nothing"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three places where the red tells you"
+    ],
+    "ends_on": "how it was put on",
+    "chars": 55
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The chair"
+     },
+     "text": {
+      "points": [
+       "every pale line here is a narrow gap where Matisse stopped the red and let the earlier paint show through"
+      ],
+      "ends_on": "he drew the chair by painting around it",
+      "chars": 147
+     }
+    },
+    {
+     "title": {
+      "means": "The chest of drawers"
+     },
+     "text": {
+      "points": [
+       "the furniture has no body of its own: it is the same red as the wall behind it"
+      ],
+      "ends_on": "so the chest is only a diagram of a chest: drawers, knobs, a wavy lower edge",
+      "chars": 152
+     }
+    },
+    {
+     "title": {
+      "means": "The corner"
+     },
+     "text": {
+      "points": [
+       "a faint line slants away at the left, and near the pink canvas the meeting of the two walls is not marked at all"
+      ],
+      "ends_on": "the room's corner has been swallowed",
+      "chars": 151
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the contradiction",
+    "points": [
+     "so the space is a contradiction: the lines of the table and chair recede like a proper perspective drawing, and yet the colour refuses to recede with them"
+    ],
+    "ends_on": "you get a room you can read but could never walk into",
+    "chars": 209
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "in The Red Studio one colour replaces walls, floor and furniture"
+    ],
+    "ends_on": "above all the works of art keep their own colours, so the picture becomes a room made of Matisse's art",
+    "chars": 162
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the retrospective",
+    "points": [
+     "because here is what escapes the red: his own pictures and sculptures, plus a plant, a plate and a few small things",
+     "it is a miniature retrospective, a show of a career so far, hung by the artist himself"
+    ],
+    "ends_on": "most of these works still exist, and you can identify them one by one",
+    "chars": 264
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The lost nude"
+     },
+     "text": {
+      "points": [
+       "a large pink nude on a flowered ground, propped against the wall; Matisse never thought it finished and asked for it to be destroyed after his death"
+      ],
+      "ends_on": "this is its best record",
+      "chars": 174
+     }
+    },
+    {
+     "title": {
+      "means": "Le Luxe II"
+     },
+     "text": {
+      "points": [
+       "three bathers by the sea, from 1907 to 1908"
+      ],
+      "ends_on": "in the red room the figures turn a deep terracotta, as if the studio's colour had soaked into them",
+      "chars": 143
+     }
+    },
+    {
+     "title": {
+      "means": "The young sailor"
+     },
+     "text": {
+      "points": [
+       "a boy in blue and green on a pink ground, painted in Collioure in 1906"
+      ],
+      "ends_on": "shrunk to a few patches, it is still easy to recognise",
+      "chars": 127
+     }
+    },
+    {
+     "title": {
+      "means": "A painted plate"
+     },
+     "text": {
+      "points": [
+       "Matisse decorated ceramics around 1907"
+      ],
+      "ends_on": "this plate with a blue curled-up nude sits at the front edge of the table, close enough to pick up",
+      "chars": 139
+     }
+    },
+    {
+     "title": {
+      "means": "Two sculptures"
+     },
+     "text": {
+      "points": [
+       "a dark bronze and a white plaster stand on tall stools"
+      ],
+      "ends_on": "Matisse modelled figures throughout his life, often to solve problems he had met in a painting",
+      "chars": 150
+     }
+    },
+    {
+     "title": {
+      "means": "Nasturtiums"
+     },
+     "text": {
+      "points": [
+       "green leaves trail from a dark vase and curl around a small figure"
+      ],
+      "ends_on": "the plant is the only living thing in the room",
+      "chars": 115
+     }
+    },
+    {
+     "title": {
+      "means": "Crayons"
+     },
+     "text": {
+      "points": [
+       "an open box of blue pastels or crayons, the nearest hint of work in progress"
+      ],
+      "ends_on": "the hand that uses them is just outside the frame, where you stand",
+      "chars": 145
+     }
+    },
+    {
+     "title": {
+      "means": "Empty frames"
+     },
+     "text": {
+      "points": [
+       "a stack of frames and small canvases leans against the wall"
+      ],
+      "ends_on": "the largest frame holds nothing but red",
+      "chars": 101
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "fact, refused",
+    "points": [
+     "Sergei Shchukin, the Russian collector who bought almost everything Matisse offered him in those years, said no to this one: he preferred pictures with people in them",
+     "the canvas was shown in London in 1912 and at the Armory Show in New York in 1913, where it baffled nearly everyone"
+    ],
+    "ends_on": "and then it went back to the artist's storage",
+    "chars": 331
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the nightclub",
+    "points": [
+     "it finally sold in 1927, to a London socialite who hung it in the Gargoyle Club, a fashionable Soho nightclub with a mirrored ballroom"
+    ],
+    "ends_on": "for years one of the key paintings of the century looked down on people dancing and drinking",
+    "chars": 229
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "New York",
+    "points": [
+     "the Museum of Modern Art in New York bought it in 1949, and its second life began: a generation of American painters was just then trying to make very large canvases out of colour alone"
+    ],
+    "ends_on": "suddenly a Matisse almost forty years old looked like the newest picture in the city",
+    "chars": 263
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Rothko",
+    "points": [
+     "Mark Rothko, later famous for his hovering rectangles of colour, said he spent hours and hours sitting in front of The Red Studio after it arrived at the museum"
+    ],
+    "ends_on": "he credited it as a source of his own mature work, and titled a late painting Homage to Matisse",
+    "chars": 257
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "the canvas measures about 181 by 219 centimetres: wide enough that, at arm's length, the red reaches the corners of your eyes; the clock is still in the middle, still blank"
+    ],
+    "ends_on": "Matisse lived another forty-three years after painting it, but in this room it is always that one afternoon",
+    "chars": 303
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what is missing from the grandfather clock in the painting"
+   },
+   "options": [
+    {
+     "says": "its case"
+    },
+    {
+     "says": "its hands"
+    },
+    {
+     "says": "its dial"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the clock has a dial but no hands, so it tells no time"
+    ],
+    "chars": 55
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what colour the walls of the real studio at Issy-les-Moulineaux were"
+   },
+   "options": [
+    {
+     "says": "white"
+    },
+    {
+     "says": "red"
+    },
+    {
+     "says": "blue"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the actual workshop had white walls; the red is an invention"
+    ],
+    "chars": 61
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "how the pale outlines of the furniture are made"
+   },
+   "options": [
+    {
+     "says": "with yellow chalk over the red"
+    },
+    {
+     "says": "by scratching into wet paint"
+    },
+    {
+     "says": "by leaving narrow gaps in the red so earlier paint shows"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Matisse painted the red around the lines instead of drawing them on top"
+    ],
+    "chars": 72
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what above all keeps its own colours instead of turning red"
+   },
+   "options": [
+    {
+     "says": "the furniture"
+    },
+    {
+     "says": "Matisse's own artworks, plus a plant and a plate"
+    },
+    {
+     "says": "the walls and floor"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "his paintings, sculptures and ceramics stand out against the red"
+    ],
+    "chars": 65
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where the painting hung after it was sold in 1927"
+   },
+   "options": [
+    {
+     "says": "in a London nightclub"
+    },
+    {
+     "says": "in the Louvre"
+    },
+    {
+     "says": "in Shchukin's dining room"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it hung at the Gargoyle Club in Soho; Shchukin had declined it"
+    ],
+    "chars": 63
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "which later painter said he spent hours in front of it at the Museum of Modern Art"
+   },
+   "options": [
+    {
+     "says": "Pablo Picasso"
+    },
+    {
+     "says": "Andy Warhol"
+    },
+    {
+     "says": "Mark Rothko"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Rothko credited the painting as a source for his own colour fields"
+    ],
+    "chars": 66
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "the red was the first thing Matisse painted on the canvas"
+   },
+   "explanation": {
+    "points": [
+     "the room was first painted in blue, pink and ochre, and the red came late"
+    ],
+    "chars": 74
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the large pink nude shown leaning against the wall was later destroyed at Matisse's request"
+   },
+   "explanation": {
+    "points": [
+     "he considered it unfinished and asked for it to be destroyed after his death"
+    ],
+    "chars": 77
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Sergei Shchukin bought The Red Studio as soon as it was finished"
+   },
+   "explanation": {
+    "points": [
+     "he turned it down, and it stayed unsold until 1927"
+    ],
+    "chars": 51
+   },
+   "truth": false
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Dessert: Harmony in Red, Henri Matisse, year_label 1908, Hermitage, Saint Petersburg (follow the glossary; usual title in your language).",
+  "Shchukin, Gauguin: as in your other lessons. Metric only.",
+  "DELIBERATE CHANGES from the English: only the blue of the wall and the tablecloth was covered with red (the pattern stayed blue); the signature is thin letters on the red, under the chair (colour not stated).",
+  "The armchair remark is well known: paraphrase, no quotation marks. ru: natural forms for Shchukin (Щукин) and for the 1917 events, neutral.",
+  "Thread: pattern and one colour take over a room."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "this red room was sold, exhibited and admired as a blue one"
+  ],
+  "ends_on": "then Matisse changed his mind",
+  "chars": 91
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "in 1908 Henri Matisse finished a large picture of a dining room, and he decided it had failed; the awkward part: it was already sold",
+     "the Moscow collector Sergei Shchukin had bought it under the title Harmony in Blue, and it had hung in a Paris exhibition under that name"
+    ],
+    "ends_on": "blue walls, blue tablecloth",
+    "chars": 301
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the repainting",
+    "points": [
+     "Matisse took it back to the studio and covered the blue of the walls and the tablecloth with red: not a corner here and there, the whole room",
+     "he explained to Shchukin that the first version was simply not decorative enough"
+    ],
+    "ends_on": "the collector, to his credit, accepted a painting quite different from the one he had paid for",
+    "chars": 297
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "Matisse left the proof of when he finished, written small on the canvas"
+    ],
+    "ends_on": "where did he sign and date it?",
+    "chars": 103
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Henri Matisse 1908"
+     },
+     "text": {
+      "points": [
+       "bottom left, in thin letters on the red, under the chair"
+      ],
+      "ends_on": "one date for a picture that was, in a sense, painted twice in the same year",
+      "chars": 143
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "what the red did",
+    "points": [
+     "with the signature found, look at what the red did: a normal room has a floor, a table that sticks out toward you, and a wall behind",
+     "here the tablecloth and the wallpaper are the same red with the same blue pattern, so table and wall melt into one sheet"
+    ],
+    "ends_on": "your eye has to hunt for the place where one stops",
+    "chars": 307
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "there are only a few clues left"
+    ],
+    "ends_on": "that this is a room with depth",
+    "chars": 63
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The table edge"
+     },
+     "text": {
+      "points": [
+       "a thin dark line, easy to miss"
+      ],
+      "ends_on": "it is nearly all that separates the horizontal table from the vertical wall",
+      "chars": 108
+     }
+    },
+    {
+     "label": {
+      "means": "Window or picture?"
+     },
+     "text": {
+      "points": [
+       "the orange frame is drawn at an angle, like a window with a thick sill; yet the garden inside is as flat as a painting hung on the wall"
+      ],
+      "ends_on": "Matisse lets you hesitate",
+      "chars": 163
+     }
+    },
+    {
+     "label": {
+      "means": "The chair seat"
+     },
+     "text": {
+      "points": [
+       "the straw seat tilts back in a diagonal"
+      ],
+      "ends_on": "it is the one object that insists on being three-dimensional, pushed to the corner",
+      "chars": 124
+     }
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Harmony in Red treats a painting as a flat, decorated surface first and a view into a room second"
+    ],
+    "ends_on": "colour, spread evenly, can cancel depth",
+    "chars": 138
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the fabric",
+    "points": [
+     "the blue pattern is real: Matisse owned a length of printed cotton with blue baskets and looping branches on a white ground, and he loved it so much that it appears in several of his paintings"
+    ],
+    "ends_on": "here he blew it up to giant size and changed its background colour at will",
+    "chars": 268
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Bohain",
+    "points": [
+     "he came by that taste honestly: Matisse grew up in Bohain, a town in northern France that lived from weaving luxury fabrics, and he collected scraps of cloth all his life; he called them his working library"
+    ],
+    "ends_on": "in this picture the textile is no longer a prop: it runs the show",
+    "chars": 274
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Pattern takes over"
+   },
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "follow how the fabric's flowers and the real ones"
+    ],
+    "ends_on": "get mixed up",
+    "chars": 63
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "A basket on the wall"
+     },
+     "text": {
+      "points": [
+       "part of the wallpaper: a blue basket of flowers held between two curling branches"
+      ],
+      "ends_on": "it is painted as boldly as any object in the room",
+      "chars": 133
+     }
+    },
+    {
+     "title": {
+      "means": "A real bouquet"
+     },
+     "text": {
+      "points": [
+       "yellow sprays and red blooms in a glass vase, standing on a fruit dish"
+      ],
+      "ends_on": "its stems rise into the wallpaper branches, so the real and the printed touch",
+      "chars": 150
+     }
+    },
+    {
+     "title": {
+      "means": "The maid"
+     },
+     "text": {
+      "points": [
+       "she arranges fruit on a stand, head bowed, face reduced to a few lines"
+      ],
+      "ends_on": "her dark top and white apron are flat shapes, and her round bun echoes the fruit",
+      "chars": 151
+     }
+    },
+    {
+     "title": {
+      "means": "Loose fruit"
+     },
+     "text": {
+      "points": [
+       "lemons and an orange lie on the cloth with no shadows at all"
+      ],
+      "ends_on": "they read like extra motifs added to the pattern",
+      "chars": 111
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the garden",
+    "points": [
+     "now the left side makes sense: outside the frame it is early spring, white blossom on the trees, a green lawn, a small pink house under a deep blue sky",
+     "green is the opposite of red on the colour wheel"
+    ],
+    "ends_on": "so that cool rectangle makes the room burn hotter, and the room makes the garden feel fresher",
+    "chars": 296
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Moscow",
+    "points": [
+     "Shchukin hung the canvas in the dining room of his Moscow mansion, where an entire wall was already packed with paintings by Gauguin"
+    ],
+    "ends_on": "he opened his home to the public on Sundays, so young Russian artists saw the newest French painting before most Parisians did",
+    "chars": 261
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the Hermitage",
+    "points": [
+     "after the 1917 revolution the Soviet state seized Shchukin's collection, and he ended his life in exile in Paris"
+    ],
+    "ends_on": "his pictures were later divided between Moscow and what is now Saint Petersburg, which is how this French dining room came to the Hermitage",
+    "chars": 254
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the armchair",
+    "points": [
+     "the canvas is 180 by 220 centimetres, so in front of it the red fills most of what you can see",
+     "Matisse once wrote that he dreamed of an art as restful as a good armchair"
+    ],
+    "ends_on": "this is a strange armchair, loud and hot, and still people sit in front of it for a long time",
+    "chars": 287
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "closing",
+    "points": [
+     "the subject was an old favourite: eleven years earlier, as a cautious young painter, Matisse had shown The Dinner Table, a maid leaning over a laid table, in browns and silvers, with careful reflections in the glassware"
+    ],
+    "ends_on": "Harmony in Red is the same scene after he stopped being cautious",
+    "chars": 285
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "under what title the painting was first sold and exhibited"
+   },
+   "options": [
+    {
+     "says": "Harmony in Green"
+    },
+    {
+     "says": "Harmony in Blue"
+    },
+    {
+     "says": "The Red Room"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it was a blue picture until Matisse repainted it red"
+    ],
+    "chars": 53
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "why the table and the wall seem to merge"
+   },
+   "options": [
+    {
+     "says": "they share the same red and the same blue pattern"
+    },
+    {
+     "says": "the room is shown at night"
+    },
+    {
+     "says": "the table is hidden by the maid"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "one colour and one pattern cover both, so depth almost disappears"
+    ],
+    "chars": 65
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "where the blue pattern of baskets and branches comes from"
+   },
+   "options": [
+    {
+     "says": "Shchukin's dining room wallpaper"
+    },
+    {
+     "says": "a Japanese print"
+    },
+    {
+     "says": "a printed cotton fabric Matisse owned"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he owned the cloth and used it in several paintings"
+    ],
+    "chars": 52
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what the green garden on the left does for the red room"
+   },
+   "options": [
+    {
+     "says": "it makes the red look duller"
+    },
+    {
+     "says": "it makes the red look hotter, as green is its opposite"
+    },
+    {
+     "says": "it shows the time of day"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "opposite colours placed side by side strengthen each other"
+    ],
+    "chars": 58
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "who bought the painting and hung it at home"
+   },
+   "options": [
+    {
+     "says": "Sergei Shchukin"
+    },
+    {
+     "says": "Gertrude Stein"
+    },
+    {
+     "says": "Albert Barnes"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the Moscow collector hung it in his dining room"
+    ],
+    "chars": 48
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Matisse repainted the picture from blue to red after it had already been sold"
+   },
+   "explanation": {
+    "points": [
+     "Shchukin had bought it as Harmony in Blue"
+    ],
+    "chars": 42
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the fruit on the table casts long, realistic shadows"
+   },
+   "explanation": {
+    "points": [
+     "the fruit has no shadows and reads almost as part of the pattern"
+    ],
+    "chars": 65
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "Matisse grew up in a town known for weaving textiles"
+   },
+   "explanation": {
+    "points": [
+     "Bohain, in northern France, lived from luxury fabrics"
+    ],
+    "chars": 54
+   },
+   "truth": true
+  }
+ ]
+}
