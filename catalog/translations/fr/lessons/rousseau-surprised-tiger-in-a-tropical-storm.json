@@ -1,0 +1,41 @@
+{
+ "teaser": "Un éclair, un tigre ramassé sur lui-même. Mais qui est surpris, au juste ?",
+ "lesson": [
+  {"type": "text", "text": "Un coup de tonnerre claque. Une fraction de seconde, toute la jungle devient blanche, et dans cette lueur tu surprends un tigre dans les hautes herbes : dos arqué, yeux exorbités, crocs à l'air. Puis ce sera de nouveau le noir. Henri Rousseau peint cet instant, et rien d'autre."},
+  {"type": "text", "text": "L'orage est à son comble : le vent couche les branches d'un côté et la pluie tombe à torrents. Avant d'étudier l'animal, regarde donc le ciel. La cause de cette lueur s'y trouve encore, mais Rousseau l'a tracée si fine que bien des gens passent à côté."},
+  {"type": "find", "text": "Où est l'éclair ?", "spots": [
+   {"title": "L'éclair", "text": "Un zigzag blanc, fin comme un cheveu, descend derrière le feuillage sombre, en haut à droite. Une seconde branche court plus bas, vers le milieu. C'est lui qui donne l'heure : tout se passe maintenant."}
+  ]},
+  {"type": "text", "text": "Le titre s'éclaire à son tour. En 1891, à Paris, Rousseau expose ce tableau sous le nom « Surpris ! », point d'exclamation compris. Mais surpris, qui ? Le tigre, saisi par le tonnerre ? Ou, au-delà du bord droit, ceux que le tigre va surprendre ? Le mot s'écrit pareil au singulier et au pluriel : le français permet les deux lectures."},
+  {"type": "fact", "text": "Des années plus tard, Rousseau a tranché à sa façon : le tigre, disait-il, allait bondir sur un groupe d'explorateurs. Ne les cherche pas sur la toile : il a laissé les victimes hors du cadre."},
+  {"type": "text", "text": "Pour te faire sentir ce temps de chien, Rousseau a tenté une chose inhabituelle chez lui. Sur la jungle terminée, il a tracé de longues traînées obliques d'un gris mince et transparent, ce que les peintres appellent un glacis. Toute la scène se voit à travers la pluie."},
+  {"type": "lines", "text": "Plusieurs forces se croisent ici.", "lines": [
+   {"label": "La pluie", "text": "Les traînées pâles tombent en biais. Une fois que tu les as repérées, tu les vois filer partout, sur les feuilles, les troncs et le ciel, sans distinction."},
+   {"label": "Le vent", "text": "Les grosses branches partent des troncs et sont balayées vers le bord droit. Le vent et la pluie se croisent."},
+   {"label": "Le tigre", "text": "Son dos se bombe, puis le corps plonge vers la tête. Il va dans le sens du vent, à droite, vers ce qui attend hors de la toile."}
+  ]},
+  {"type": "text", "text": "C'est la première jungle de Rousseau. Il a 47 ans, travaille encore à l'octroi et peint pendant son temps libre. Il laisse croire qu'il a vu de telles forêts comme soldat au Mexique. C'est faux : il n'a jamais quitté la France, et ses tropiques viennent des serres du Jardin des plantes, à Paris."},
+  {"type": "text", "text": "Quand on le sait, cette origine saute aux yeux : des feuillages de jardin et des plantes en pot, agrandis jusqu'à la taille d'arbres. Quant au tigre, il a la raideur d'un animal copié sur une gravure ou sur une bête empaillée, pas sur un fauve vivant."},
+  {"type": "tour", "title": "L'animal de près", "text": "Trois détails ridicules pour les critiques de 1891, enthousiasmants pour des peintres venus ensuite.", "spots": [
+   {"title": "La tête", "text": "Un œil rond, les oreilles aplaties, des moustaches dessinées une à une, une gueule rouge pleine de dents. Moitié rage, moitié frayeur : voilà pourquoi le titre se lit dans les deux sens."},
+   {"title": "La queue", "text": "Cerclée de sombre et de clair, elle se dresse dans l'herbe, loin à gauche, comme un serpent rayé. Elle laisse deviner la longueur de ce corps à demi caché."},
+   {"title": "L'arbre rouge", "text": "Une gerbe de feuilles écarlates dans un monde de verts et d'ocres. L'arbre se dresse pile là où va le tigre : un signal d'alarme en plein orage."}
+  ]},
+  {"type": "text", "text": "La plupart des critiques se moquent d'un tableau qu'ils trouvent enfantin. Un jeune peintre suisse, Félix Vallotton, écrit tout le contraire : ce tigre surprenant sa proie est à voir, « c'est l'alpha et l'oméga de la peinture ». Pour Rousseau, lire un éloge aussi sérieux était chose rare."},
+  {"type": "fact", "text": "Ce compliment n'a pas lancé une série de jungles, du moins pas tout de suite. Rousseau a attendu environ treize ans avant de peindre sa forêt tropicale suivante. Presque toutes ses jungles célèbres datent des six dernières années de sa vie."},
+  {"type": "text", "text": "La toile, environ 130 sur 162 cm, est restée des décennies entre des mains privées. La National Gallery de Londres l'a achetée en 1972."},
+  {"type": "key", "text": "Rousseau a inventé sa jungle avec des plantes de serre et son imagination, puis l'a figée à l'instant précis d'un éclair. Qui a la frayeur ? Le titre te laisse décider."}
+ ],
+ "quiz": [
+  {"question": "Quel moment le tableau saisit-il ?", "options": ["Un tigre qui dort après l'orage", "L'instant précis d'un éclair", "Un lever de soleil sur la jungle"], "explanation": "Un fin éclair blanc dans le ciel montre que la scène s'illumine à cette seconde même."},
+  {"question": "D'après Rousseau, qu'est-ce que le tigre va attaquer ?", "options": ["Un groupe d'explorateurs hors du cadre", "Un serpent dans l'herbe", "Un oiseau rouge"], "explanation": "Il a dit plus tard que le tigre allait bondir sur des explorateurs, qu'on ne voit pas."},
+  {"question": "Comment Rousseau a-t-il peint la pluie ?", "options": ["Avec d'épais points blancs", "En grattant la toile au couteau", "En traînées obliques d'un gris transparent"], "explanation": "Il a posé sur toute la scène un glacis de traînées grises transparentes."},
+  {"question": "Où Rousseau a-t-il étudié les plantes tropicales ?", "options": ["Au Mexique, comme soldat", "Dans les serres du Jardin des plantes à Paris", "En Inde"], "explanation": "Jamais sorti de France, il s'est servi des plantes de serre de Paris."},
+  {"question": "Qui a vu dans ce tableau « l'alpha et l'oméga de la peinture » ?", "options": ["Pablo Picasso", "Le directeur de la National Gallery", "Félix Vallotton"], "explanation": "Le jeune peintre suisse l'a écrit dans un compte rendu de 1891."}
+ ],
+ "facts": [
+  {"text": "C'est le tout premier tableau de jungle peint par Rousseau.", "explanation": "Il le peint en 1891, puis ne revient à ce sujet qu'environ treize ans plus tard."},
+  {"text": "Rousseau s'est inspiré de ses souvenirs de soldat au Mexique.", "explanation": "Il le laissait croire, mais il n'a jamais quitté la France."},
+  {"text": "On aperçoit au bord droit les explorateurs que le tigre chasse.", "explanation": "Ils ne sont nulle part sur la toile : Rousseau les a laissés hors du cadre."}
+ ]
+}
