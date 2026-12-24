@@ -1,0 +1,42 @@
+{
+  "teaser": "Muerto el pintor, alguien escribió palabras en este cuadro y convirtió un ave en un político.",
+  "lesson": [
+    {"type": "text", "text": "¿Alguna vez te has acercado demasiado al nido de un cisne? Entonces ya conoces esta postura. El cuello se repliega como una serpiente, las alas se alzan como las velas de un barco y del elegante animal blanco sale un bufido que notas en el estómago. Un cisne que defiende sus huevos puede hacer retroceder a cualquier adulto."},
+    {"type": "text", "text": "Jan Asselijn pintó ese instante hacia 1650, en un lienzo de 1,44 metros de alto por 1,71 de ancho. El ave es más o menos de tamaño natural y, con el cuadro colgado en la pared, se te echa encima a tu altura. ¿Con quién está tan furiosa?"},
+    {"type": "find", "text": "El cisne no te bufa a ti. Su enemigo ya está en el cuadro, y muy cerca. Búscalo.", "spots": [
+      {"title": "El perro", "text": "Un perro oscuro y peludo llega nadando desde abajo a la izquierda, con la cabeza alta y los ojos puestos en el nido. Es casi del mismo color que la orilla de detrás, así que ves la furia del cisne antes que su causa."}
+    ]},
+    {"type": "text", "text": "Ese retraso es la mejor jugada del pintor. A la causa le da un rincón en sombra y al efecto, todo el lienzo, así que el cuadro te golpea primero como una pura explosión de blanco. Luego sujeta esa explosión con unas pocas direcciones muy firmes."},
+    {"type": "lines", "text": "Tres líneas explican por qué el ave parece tan enorme.", "lines": [
+      {"label": "De ala a ala", "text": "Las alas van de un borde a otro del lienzo en una diagonal ascendente. El cisne no cabe en su marco, que le corta un ala."},
+      {"label": "La línea de ataque", "text": "Desde el pico abierto, otra diagonal cae directa hacia el perro. Las dos se cruzan en forma de X, el dibujo de un choque."},
+      {"label": "Un horizonte bajo", "text": "La tierra queda muy abajo. Te encuentras cerca del suelo, más o menos donde está el perro, mirando desde abajo al cisne recortado contra el cielo."}
+    ]},
+    {"type": "text", "text": "A la izquierda, unas plumitas blancas flotan en el azul y otra ha caído junto al nido: las alas acaban de abrirse de golpe. El plumaje está pintado con una variedad sorprendente: cremoso y espeso en el pecho, fino y gris donde la luz atraviesa las grandes plumas de vuelo."},
+    {"type": "fact", "text": "Sus amigos lo llamaban Krabbetje, «cangrejito». Los artistas holandeses de Roma, donde Asselijn pasó varios años, se ponían apodos entre sí, y el suyo venía de una mano deforme de nacimiento. Rembrandt grabó su retrato al aguafuerte y dejó esa mano fuera de la vista."},
+    {"type": "text", "text": "No era pintor de animales. Se le conocía por sus paisajes italianos llenos de sol, con ruinas y pastores, que compraban holandeses que nunca habían viajado al sur. Nada en su obra se parece a este cisne, y nadie sabe quién lo encargó ni por qué. Asselijn murió en 1652, unos dos años después de pintarlo."},
+    {"type": "text", "text": "Más tarde, alguien decidió que el cuadro necesitaba una explicación. Un propietario cuyo nombre se ha perdido tomó un pincel y escribió encima en tres sitios. Puede que ya hayas visto las letras, oscuras sobre oscuro."},
+    {"type": "tour", "title": "Tres letreros", "text": "Están en neerlandés. Léelos en este orden.", "spots": [
+      {"title": "En el huevo", "text": "HOLLAND, es decir, Holanda. El huevo del nido de cañas es la provincia más rica y poderosa de la República de los Países Bajos."},
+      {"title": "Bajo el cisne", "text": "DE RAAD-PENSIONARIS: el Gran Pensionario, el más alto funcionario de Holanda y, en la práctica, quien dirigía la República. El cisne es un estadista."},
+      {"title": "Sobre el perro", "text": "DE VIAND VAN DE STAAT: el enemigo del Estado. El perro que va nadando representa ahora a cualquiera que amenace al país."}
+    ]},
+    {"type": "text", "text": "Con esas palabras, una escena de la naturaleza pasó a ser una alegoría: una imagen en la que cada cosa representa una idea. El Gran Pensionario en quien todos pensaban era Johan de Witt, que dirigió la República casi veinte años y murió a manos de una turba, junto a su hermano, en La Haya en 1672. En el cisne se vio a De Witt protegiendo Holanda."},
+    {"type": "fact", "text": "De Witt llegó a Gran Pensionario en 1653. Asselijn había muerto el año anterior. Quisiera decir lo que quisiera con su cisne, no podía referirse al hombre al que apuntan los letreros."},
+    {"type": "key", "text": "El sentido de un cuadro no queda fijado cuando el pintor suelta el pincel. Los dueños posteriores pueden reescribirlo, aquí al pie de la letra. Y ese nuevo sentido puede acabar siendo la razón por la que se conserva."},
+    {"type": "fact", "text": "La lectura patriótica dio sus frutos. En 1800, la Nationale Konst-Gallery, un museo nacional recién nacido que con el tiempo sería el Rijksmuseum, hizo su primerísima compra: este cisne, tomado por un homenaje a De Witt, por 100 florines."},
+    {"type": "text", "text": "El museo nunca ha quitado las letras: ya forman parte de la historia del objeto, como una nota al margen en un libro antiguo. Así que puedes mirar el lienzo de dos maneras. Ver un héroe nacional con plumas, o lo que Asselijn seguramente vio un día junto al agua: un ave furiosa y un perro a punto de arrepentirse de todo."}
+  ],
+  "quiz": [
+    {"question": "¿De qué se está defendiendo el cisne?", "options": ["De un cazador con escopeta", "De un perro que nada hacia su nido", "De una tormenta"], "explanation": "Un perro oscuro se acerca desde abajo a la izquierda."},
+    {"question": "¿Quién escribió las palabras sobre el cuadro?", "options": ["Un propietario posterior, ya muerto el pintor", "El propio Asselijn", "Rembrandt"], "explanation": "Un dueño desconocido añadió los tres letreros y convirtió la escena en un cuadro político."},
+    {"question": "¿Qué está escrito en el huevo?", "options": ["El nombre del pintor", "Ámsterdam", "Holanda"], "explanation": "El huevo representa la provincia de Holanda, que el cisne protege."},
+    {"question": "¿Por qué el cisne no pudo pintarse pensando en Johan de Witt?", "options": ["Porque a De Witt no le gustaban los cisnes", "Porque Asselijn murió antes de que De Witt fuera Gran Pensionario", "Porque el cuadro se pintó en Italia"], "explanation": "Asselijn murió en 1652 y De Witt ocupó el cargo en 1653."},
+    {"question": "¿Por qué tipo de cuadros se conocía sobre todo a Asselijn?", "options": ["Paisajes italianos con ruinas y pastores", "Retratos de comerciantes", "Bodegones de flores"], "explanation": "El cisne es una excepción en la obra de un paisajista."}
+  ],
+  "facts": [
+    {"text": "Fue el primer cuadro que compró el museo que acabaría siendo el Rijksmuseum.", "explanation": "La Nationale Konst-Gallery lo adquirió en 1800 como su primera compra."},
+    {"text": "El horizonte está muy alto, de modo que miras al cisne desde arriba.", "explanation": "El horizonte es bajo: te sitúa cerca del suelo, mirando al ave desde abajo."},
+    {"text": "Una alegoría es una imagen en la que las cosas representan ideas.", "explanation": "Los letreros convierten al cisne, el huevo y el perro en un estadista, una provincia y un enemigo."}
+  ]
+}

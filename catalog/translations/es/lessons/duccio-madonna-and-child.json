@@ -1,0 +1,36 @@
+{
+  "teaser": "Más pequeña que un folio, y en 2004 era lo más caro que el Met había comprado jamás.",
+  "lesson": [
+    {"type": "text", "text": "Cuarenta y cinco millones de dólares: más o menos lo que, según la prensa, pagó el Museo Metropolitano de Nueva York por esta pintura en 2004. Nunca había gastado tanto en un solo objeto. Ahora, la otra cifra: la tabla, con marco y todo, mide unos 28 por 21 centímetros. Menos que un folio."},
+    {"type": "text", "text": "Parte del precio se explica por la rareza. Duccio di Buoninsegna es el pintor con el que arranca la gran pintura de Siena, la ciudad toscana encaramada en las colinas que rivalizaba con Florencia. Solo se conserva una docena de obras suyas, más o menos, y esta era la última en manos privadas. El resto del precio está en lo que hacen las dos figuras."},
+    {"type": "text", "text": "Hacia 1300, las imágenes de María y su hijo seguían el modelo de los iconos de Bizancio, el imperio cristiano de Oriente, donde se hablaba griego. En esas imágenes, ella te mira de frente, rígida y solemne, y el Niño, como un emperador en miniatura, alza la mano para bendecir. Duccio conserva el oro y el manto oscuro. Lo que cambia es el bebé."},
+    {"type": "find", "text": "Este Niño no bendice a nadie. ¿En qué anda ocupada su mano derecha? Tócala.", "spots": [
+      {"title": "El velo", "text": "Alarga el brazo y aparta el velo de su madre, como cualquier bebé que echa mano a lo que cuelga junto a una cara. De repente, en una imagen sagrada cabe una tarde cualquiera."}
+    ]},
+    {"type": "text", "text": "Ella no sonríe. Inclina la cabeza hacia él, pero su mirada, grave y lejana, pasa de largo. Para un creyente de entonces estaba claro: María ya sabe cómo acabará la vida de su hijo. Un tirón juguetón y la angustia de una madre comparten unos pocos centímetros cuadrados."},
+    {"type": "fact", "text": "La piel de María tiene un leve tono oliváceo, y hay un motivo. Los pintores medievales ponían una capa de tierra verde bajo la piel para enfriar su color. Con los siglos, las finas capas rosadas de encima se van gastando y el verde sale a la superficie."},
+    {"type": "text", "text": "Un cuadro de este tamaño no estaba pensado para el muro de una iglesia. Tenía dueño: alguien que lo guardaba cerca y rezaba ante él a solas, casi rozándolo con el aliento. A esa distancia, lo pequeño es lo que habla. Hay tres detalles por los que merece la pena acercarse."},
+    {"type": "tour", "title": "A un palmo", "text": "Empieza por el borde de abajo y ve subiendo.", "spots": [
+      {"title": "El antepecho", "text": "Un pretil de piedra pintado, sobre pequeñas ménsulas que parecen vistas cada una desde un ángulo algo distinto. Es como el alféizar de una ventana: madre e hijo están justo al otro lado, en un espacio que continúa el tuyo."},
+      {"title": "Manos y pies", "text": "Los pies descalzos del Niño se apoyan en la muñeca de su madre, y los largos dedos de ella lo sostienen por debajo: se nota que pesa. A su alrededor, unas finas líneas doradas siguen el borde del manto."},
+      {"title": "El oro labrado", "text": "El fondo es pan de oro auténtico. Los roleos y el gran círculo de la aureola se grabaron y estamparon en él con pequeñas herramientas, para que titilara a la luz de las velas. Hoy está en buena parte gastado."}
+    ]},
+    {"type": "text", "text": "A ese pequeño antepecho le espera un largo futuro: es uno de los primeros de su especie en la pintura occidental. Con este recurso, el cuadro reconoce que es una vista a otro espacio y después te invita a apoyarte en el alféizar. Siglo y medio más tarde, los pintores del Renacimiento colocaban sus vírgenes y sus retratos detrás de antepechos iguales."},
+    {"type": "fact", "text": "El marco es el original, tallado en la misma pieza de madera. Su borde inferior está chamuscado en algunos puntos por las velas que los dueños encendían delante. Setecientos años de oraciones han dejado quemaduras de verdad."},
+    {"type": "text", "text": "Con el tiempo, la tabla pasó a un conde ruso que vivía en Roma y después al coleccionista belga Adolphe Stoclet, cuyo apellido se le quedó pegado: la Madonna Stoclet. Su familia la mantuvo lejos del público durante décadas. Cuando llegó a Nueva York en 2004, pocos especialistas vivos la habían tenido delante."},
+    {"type": "fact", "text": "Duccio no era precisamente un santo. Los archivos de Siena recogen una ristra de multas a su nombre, varias por deudas sin pagar. La ciudad siguió haciéndole encargos de todos modos."},
+    {"type": "key", "text": "Un icono te mira. En la tabla de Duccio, un niño mira a su madre, y ella mira algo que queda fuera de tu vista y de la del pequeño. El sentimiento entre las figuras entra en la pintura europea por cuadros pequeños como este."}
+  ],
+  "quiz": [
+    {"question": "¿Qué hace el Niño con la mano?", "options": ["Bendecir a quien lo mira", "Sostener un rollo de pergamino", "Apartar el velo de su madre"], "explanation": "Alarga el brazo y aparta el velo, como haría cualquier bebé."},
+    {"question": "¿Qué tamaño tiene la tabla, más o menos?", "options": ["Como el de un folio", "La altura de una puerta", "Un metro de ancho"], "explanation": "Con el marco incluido, mide unos 28 por 21 centímetros."},
+    {"question": "¿Por qué la piel de María se ve verdosa?", "options": ["El barniz se ha vuelto verde", "La tierra verde de debajo asoma por la piel gastada", "Duccio quería que pareciera enferma"], "explanation": "Los pintores medievales ponían tierra verde bajo la piel, y se ve cuando las capas de encima adelgazan."},
+    {"question": "¿Qué sugiere el antepecho pintado en la parte de abajo?", "options": ["Que el cuadro está sin terminar", "Que María está de pie en una iglesia", "Que las figuras están tras un alféizar, en un espacio que continúa el nuestro"], "explanation": "El antepecho funciona como el alféizar de una ventana entre nuestro mundo y el suyo."},
+    {"question": "¿Qué marcas tiene el borde inferior del marco original?", "options": ["Quemaduras de velas", "La firma del artista", "El escudo del comprador"], "explanation": "Las velas de quienes rezaban ante la tabla chamuscaron la madera."}
+  ],
+  "facts": [
+    {"text": "Este cuadro se pintó para colgarlo en lo alto, sobre el altar de una iglesia.", "explanation": "Su tamaño diminuto indica que era para la oración privada de una persona, que lo miraba muy de cerca."},
+    {"text": "Solo se conserva alrededor de una docena de obras de Duccio.", "explanation": "Esa rareza es una de las razones por las que el Met pagó tanto."},
+    {"text": "En esta tabla, María sonríe mirando a su hijo.", "explanation": "Mira más allá de él, triste y lejana, como si previera su muerte."}
+  ]
+}
