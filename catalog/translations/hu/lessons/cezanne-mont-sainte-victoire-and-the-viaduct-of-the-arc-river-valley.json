@@ -1,0 +1,37 @@
+{
+ "teaser": "Egy hegy, több mint hatvanszor megfestve és lerajzolva. Itt éppen egy fenyő áll a látvány kellős közepén.",
+ "lesson": [
+  {"type": "text", "text": "Több mint hatvanszor: Paul Cézanne nagyjából ennyiszer dolgozta fel ugyanazt a mészkőhegyet, olajban és akvarellben. A Sainte-Victoire-hegy körülbelül 1000 méter magas, és Aix-en-Provence-tól keletre emelkedik. Aix az a város, ahol a festő született, és ahol meghalt."},
+  {"type": "text", "text": "Ez az egyik korai változat, az 1880-as évek első feléből. Cézanne a sógora nemrég vett vidéki birtokán, egy montbriand-i dombon állította fel a festőállványát, és kelet felé nézett, át az Arc folyó völgyén. A hegy itt még messze van, halvány és rózsaszínes a bal oldalon, és nem uralkodik a tájon. A kései változatokon viszont birtokba veszi a vásznat."},
+  {"type": "fact", "text": "Cézanne először azután írt erről a látványról, hogy a vonatból meglátta. 1878-ban azt írta ifjúkori barátjának, Émile Zola regényírónak, hogy amikor a vonat erre haladt, felbukkant a hegy, ő pedig arra gondolt: micsoda gyönyörű motívum. „Motívumnak” a megfestésre érdemes témát nevezte."},
+  {"type": "text", "text": "Az a vasút rajta van a képen. Cézanne-t sokan az időtlen természet festőjének képzelik, pedig egy szinte vadonatúj mérnöki alkotást tett bele a völgyébe. Ráadásul könnyű sokkal régebbinek nézni, mint amilyen valójában."},
+  {"type": "find", "text": "Hosszú, boltíves híd viszi át a vonatot a völgyön. Megtalálod?", "spots": [
+   {"title": "A viadukt", "text": "Halvány sáv apró boltívek során, amely a kép jobb széléig fut. Akkor mindössze néhány éves volt, az Aix és Marseille közötti vasútvonalhoz épült. Mégis úgy húzódik a völgyben, mint egy római vízvezeték."}
+  ]},
+  {"type": "text", "text": "Ez a nyugodt, ősi hatás nem véletlen. Cézanne csodálta a XVII. századi klasszikus tájképeket, ahol minden dombnak és templomnak gondosan kijelölt helye van. Olyan friss színeket akart, mint a szabadban, gyorsan dolgozó impresszionistáké, de azoknak a régi képeknek a szilárdságával. Ezért néhány határozott vonal köré rendezte a látványt."},
+  {"type": "lines", "text": "Egy völgy, amelyet úgy szerkesztettek meg, mint egy épületet.", "lines": [
+   {"label": "A fenyő", "text": "Csupasz törzs szökik fel szinte a vászon teljes magasságában, és kettévágja a látványt. Sok festő arrébb lépett volna. Cézanne viszont az akadályt tette meg a kép középső pillérévé."},
+   {"label": "A viadukt", "text": "Hosszú, majdnem vízszintes vonal keresztezi derékszögben a törzset. Álló fa, fekvő híd: erre a keresztre épül az egész kép."},
+   {"label": "Az út", "text": "Egy világos út ferdén szeli át a földeket, és a törzs mögött halad tovább. Ez vezet be téged az előtérből a völgy mélye felé."},
+   {"label": "A hegygerinc", "text": "A hegy körvonala felkúszik a csúcsig, majd hosszú lejtőn siklik le jobbra, és elhalad a fenyő mögött."}
+  ]},
+  {"type": "text", "text": "Most nézd meg, mi tölti ki a vonalak közét. A földek apró zöld, okker és narancs foltok, rövid, párhuzamos ecsetvonásokkal felrakva, amelyek többnyire egy irányba dőlnek. Az eget is hasonlóan festette meg. Közel és távol egyetlen szövetből van, ezért látszik a hegy egyszerre messzinek és a vászon síkjába lapítottnak."},
+  {"type": "key", "text": "Cézanne nem lemásolta a látványt, hanem ecsetvonásról ecsetvonásra újraépítette. Ezért áll össze a festmény egyszerre sík mintává és mély térré."},
+  {"type": "fact", "text": "A vásznat a Havemeyerek vették meg, egy New York-i család, amely cukorfinomításból gazdagodott meg, és Amerikában az elsők között gyűjtött Cézanne-képeket. 1929-ben az ő hagyatékukkal került a Metropolitan Művészeti Múzeumba."},
+  {"type": "text", "text": "A bal oldali fatörzsek sora úgy hat, mint egy félrehúzott színpadi függöny. Mögöttük apró, kocka alakú tanyaházak pettyezik a síkságot, mindegyik egy-két krémszínű és narancsos ecsetvonás. Nagyjából huszonöt évvel később fiatal párizsi festők ilyen házakat nézegettek, és jóval tovább vitték az ötletet. A stílusuk a kubizmus nevet kapta."},
+  {"type": "text", "text": "Cézanne még két évtizeden át visszajárt a hegyhez, egyre lazább ecsetvonásokkal, míg az utolsó változatok már szinte zöld és kék mozaikok. 1906 októberében a szabadban festett, amikor vihar érte, és hazafelé összeesett. Körülbelül egy héttel később meghalt."},
+  {"type": "fact", "text": "A hegy neve annyit jelent: „a Szent Győzelem hegye”. Egy helyi hagyomány egy római hadvezérhez köti, aki a lenti síkságon betörő törzseket győzött le, nagyjából száz évvel időszámításunk kezdete előtt."}
+ ],
+ "quiz": [
+  {"question": "Nagyjából hányszor festette vagy rajzolta meg Cézanne a Sainte-Victoire-hegyet?", "options": ["Körülbelül ötször", "Több mint hatvanszor", "Pontosan tizenkétszer"], "explanation": "Több mint hatvan olajképen és akvarellen tért vissza a hegyhez."},
+  {"question": "Mi az a hosszú, boltíves építmény a völgyben?", "options": ["Alig néhány éves vasúti viadukt", "Római vízvezeték", "Középkori városfal"], "explanation": "Ezen futott az Aix és Marseille közötti vasútvonal."},
+  {"question": "Mit tett Cézanne a látvány közepén álló fenyővel?", "options": ["Kihagyta a képből", "Áthelyezte a kép szélére", "A kép középső pillérévé tette"], "explanation": "A törzs kettévágja a vásznat, és derékszögben keresztezi a viaduktot."},
+  {"question": "Hogyan festette meg a földeket?", "options": ["Rövid, párhuzamos, többnyire egy irányba dőlő vonásokkal", "Sima, észrevehetetlen átmenetekkel", "Tiszta színű pöttyökkel"], "explanation": "A földek és az ég hasonló, ferde ecsetvonásokat kaptak."},
+  {"question": "Mit értett Cézanne „motívumon”?", "options": ["Díszítő szegélyt", "Megfestésre érdemes témát", "Zenei témát"], "explanation": "Így nevezte azt a látványt vagy témát, amelyet meg akart festeni."}
+ ],
+ "facts": [
+  {"text": "Cézanne azután írta le először ezt a látványt, hogy a vonatból meglátta.", "explanation": "1878-ban Zolának írta meg, hogy a vonatról pillantotta meg a hegyet."},
+  {"text": "Ezen a korai változaton a hegy az egész vásznat betölti.", "explanation": "Itt még távoli és halvány; csak a kései változatokon veszi birtokba a vásznat."},
+  {"text": "A festmény a Havemeyer család révén jutott a Metropolitan Művészeti Múzeumba.", "explanation": "A Havemeyer-hagyatékkal érkezett 1929-ben."}
+ ]
+}
