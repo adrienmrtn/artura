@@ -1,0 +1,41 @@
+{
+ "teaser": "Vândut cu 1.000 de franci. După 30 de ani, două națiuni se băteau pe el la 553.000.",
+ "lesson": [
+  {"type": "text", "text": "1.000 de franci: cam atât valora tabloul în 1860. În 1889, la o licitație din Paris, ajunge la 553.000 de franci, record pentru o pictură modernă. Un an mai târziu, un francez plătește 800.000 ca să-l aducă înapoi din America. Aceeași vopsea, aceeași pânză, la treizeci de ani distanță."},
+  {"type": "text", "text": "În spatele acestor cifre e ceva mic: vreo 55 x 66 cm, abia mai lat decât o valiză de cabină. Doi țărani într-un câmp de cartofi, la sfârșitul zilei. S-au oprit din săpat și stau cu capetele plecate. Altceva nu se întâmplă."},
+  {"type": "text", "text": "Titlul explică de ce. Angelus, sau „Îngerul Domnului”, e o rugăciune catolică spusă de trei ori pe zi, dimineața, la prânz și pe înserat, când o vestește clopotul bisericii. Avem deci pictura unui sunet. Jean-François Millet spunea că voia să se audă clopotele. Ba chiar îți arată de unde bat."},
+  {"type": "find", "text": "Undeva în peisajul ăsta bate un clopot. De unde vine sunetul?", "spots": [
+   {"title": "Clopotnița", "text": "O turlă minusculă la orizont, chiar în spatele umărului femeii. După tradiție, e biserica din Chailly, lângă Barbizon, satul în care trăia Millet."}
+  ]},
+  {"type": "text", "text": "Turla a venit mai târziu. Un colecționar american comandase tabloul în 1857 și n-a mai venit să-l ia. Millet a reluat pânza, a adăugat clopotnița și a schimbat titlul, care la început vorbea despre o rugăciune pentru recolta de cartofi. O retușă târzie a făcut dintr-o scenă de la țară o icoană a artei."},
+  {"type": "fact", "text": "Ideea vine din copilăria lui Millet, petrecută la o fermă din Normandia. Când suna clopotul de seară, bunica îi punea pe toți să lase munca și să spună Angelus pentru cei morți, cu pălăria în mână."},
+  {"type": "text", "text": "Cei doi stau în fața părții celei mai luminoase a cerului, așa că lumina vine din spatele lor. Se cheamă contralumină: siluetele se întunecă, marginile strălucesc, expresiile se ascund. Chipurile nu pot fi citite. Trebuie să citești tot restul."},
+  {"type": "tour", "title": "Munca întreruptă", "text": "Fețele sunt în umbră: povestea o spun mâinile și uneltele.", "spots": [
+   {"title": "Pălăria", "text": "Și-a scos-o și o ține la piept cu amândouă mâinile, puțin stângaci. Capul descoperit prinde ultima lumină."},
+   {"title": "Mâinile ei", "text": "Le ține împreunate sub bărbie, cu tot trupul curbat înainte peste ele. Se roagă cu spatele și cu umerii la fel de mult ca și cu mâinile."},
+   {"title": "Furca", "text": "Furca de săpat stă înfiptă drept în pământ, exact unde s-a oprit el. Coada lungă, aplecată, pare un al treilea personaj. Peste un minut o va lua din nou."}
+  ]},
+  {"type": "text", "text": "Furca lăsată în picioare, pălăria scoasă: o pauză, nu un sfârșit. Millet nu era om de biserică și nu vedea aici un tablou religios. A pictat un obicei, un minut de tăcere prins în ziua de muncă, așa cum se făcea de generații."},
+  {"type": "fact", "text": "Licitația din 1889 a devenit o dramă națională. Franța a încercat să cumpere tabloul pentru Luvru, dar a pierdut în fața unui grup de americani, care l-au plimbat contra cost prin Statele Unite. În 1890, Alfred Chauchard, patronul unui mare magazin parizian, l-a răscumpărat și apoi l-a lăsat statului francez."},
+  {"type": "text", "text": "Millet n-a văzut niciun ban din toate acestea. Murise în 1875, iar familia trăia în sărăcie, în timp ce negustorii de artă făceau averi din pânzele lui. Scandalul a ajutat la apariția unei legi franceze din 1920: artiștii și moștenitorii primesc o mică parte la fiecare revânzare."},
+  {"type": "text", "text": "Faima a atras și o atenție mai ciudată. Pictorul suprarealist Salvador Dalí era obsedat de Angelus și l-a pictat iar și iar. Era convins că scena nu arată o rugăciune de seară, ci un doliu. Iar dovada, zicea Dalí, zăcea pe jos, între cei doi."},
+  {"type": "find", "text": "Dalí s-a agățat de un singur obiect aflat între cele două figuri. Care?", "spots": [
+   {"title": "Coșul", "text": "Un coș de nuiele cu cartofi la picioarele lor, atât de întunecat că aproape se topește în pământ. Dalí susținea că aici fusese întâi sicriul unui copil, pe care Millet l-a acoperit."}
+  ]},
+  {"type": "text", "text": "În 1963, la insistențele lui Dalí, Luvrul a radiografiat pânza. Sub coș era într-adevăr o formă mai veche, ca o cutie, peste care Millet pictase. Sicriu sau doar o primă încercare de coș? Nimeni nu poate spune. Tabloul tace mai departe, și de aici vine o parte din vraja lui."},
+  {"type": "fact", "text": "În 1932, un vizitator al Luvrului a atacat tabloul cu un cuțit și a spintecat pânza. A fost reparată, iar astăzi o găsești la Muzeul d'Orsay."},
+  {"type": "key", "text": "Tabloul nu arată aproape nimic: doi oameni, un câmp, o pauză. Forța lui stă în ce nu se vede: sunetul unui clopot și gândurile a două chipuri din umbră."}
+ ],
+ "quiz": [
+  {"question": "Ce este Angelus?", "options": ["O rugăciune spusă de trei ori pe zi, la bătaia clopotului", "O sărbătoare a recoltei", "Numele satului din fundal"], "explanation": "E o rugăciune catolică de dimineață, prânz și înserat."},
+  {"question": "Ce a adăugat Millet după ce clientul american nu a venit să-și ia tabloul?", "options": ["Roaba", "Al doilea personaj", "Clopotnița de la orizont"], "explanation": "A adăugat clopotnița și a schimbat titlul în Angelus."},
+  {"question": "De ce sunt chipurile atât de greu de citit?", "options": ["Vopseaua s-a decolorat", "Lumina vine din spatele figurilor", "Poartă văluri"], "explanation": "Contralumină: cei doi devin siluete întunecate pe cerul luminos."},
+  {"question": "Ce credea Salvador Dalí că se ascunde sub coș?", "options": ["Sicriul unui copil", "O a doua furcă", "Semnătura pictorului"], "explanation": "Era convins că Millet pictase acolo, la început, un mic sicriu."},
+  {"question": "Ce au ajutat prețurile uriașe de la revânzarea tabloului să apară în Franța?", "options": ["O interdicție de a vinde artă în străinătate", "Intrarea gratuită la Luvru", "O lege care dă artiștilor o parte din revânzări"], "explanation": "Legea din 1920: o mică parte pentru artiști și moștenitori la fiecare revânzare."}
+ ],
+ "facts": [
+  {"text": "Millet s-a îmbogățit de pe urma vânzării record a tabloului Angelus.", "explanation": "Murise în 1875, cu mult înainte de licitația din 1889, iar familia a rămas săracă."},
+  {"text": "Bărbatul din tablou și-a înfipt furca drept în pământ.", "explanation": "Furca stă în pământ, acolo unde el s-a oprit din săpat."},
+  {"text": "Angelus este un tablou foarte mare, lat de vreo trei metri.", "explanation": "Măsoară doar vreo 55 x 66 cm."}
+ ]
+}
