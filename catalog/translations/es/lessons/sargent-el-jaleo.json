@@ -1,0 +1,43 @@
+{
+ "teaser": "Una bailaora sorprendida en pleno paso, iluminada desde el suelo, en una sala que casi se oye",
+ "lesson": [
+  {"type": "text", "text": "Un tacón acaba de golpear el suelo. La bailaora se echa tan atrás que debería caerse, con un brazo lanzado hacia fuera y la otra mano estrujando un puñado de falda. Medio segundo después, todo esto estará en otra parte. Sargent para la música justo en ese compás."},
+  {"type": "text", "text": "El título le pone nombre al ruido. En el flamenco, el jaleo es el alboroto que arropa a quien baila: las palmas, los taconazos, los gritos de ánimo. Es un cuadro sobre el sonido, hecho casi solo de negro, blanco y gris."},
+  {"type": "text", "text": "¿Cómo se consigue que un lienzo mudo suene fuerte? Parte de la respuesta está en cómo se construye la escena. El lienzo es muy ancho, unos 3,5 metros, y Sargent usa esa anchura como un escenario."},
+  {"type": "lines", "text": "Tres direcciones ordenan todo el cuadro.", "lines": [
+   {"label": "La fila", "text": "Los músicos están sentados uno junto a otro contra la pared, en una banda oscura, como notas en un pentagrama. Son el compás constante."},
+   {"label": "La inclinación", "text": "La bailaora se vence hacia atrás frente a esa fila firme. Su cuerpo es una línea oblicua que solo el siguiente paso puede sostener."},
+   {"label": "El brazo", "text": "El brazo extendido sale disparado hacia la derecha y lleva tu mirada hasta las mujeres del borde del cuadro."}
+  ]},
+  {"type": "text", "text": "Una fila horizontal y un cuerpo que la cruza cayendo: el ritmo y la ruptura del ritmo. Y luego está la luz, lo más extraño de la sala. No viene de una ventana ni de una lámpara del techo."},
+  {"type": "text", "text": "Llega desde abajo y desde delante, como de unas lámparas en el suelo que no vemos, igual que las candilejas de un teatro. Por eso arde el bajo de la falda, las caras se iluminan por debajo de la barbilla y unas sombras enormes trepan por la pared detrás de todos."},
+  {"type": "fact", "text": "Sargent había visto bailar así unos tres años antes, a los 23, viajando por el sur de España. Pero el lienzo no lo pintó allí. Lo construyó en su taller de París en 1882, a partir de bocetos y recuerdos, con una modelo que mantenía la postura."},
+  {"type": "text", "text": "Tenía 26 años y quería que el cuadro llamara la atención en el Salón de París de ese año, la gigantesca exposición anual. Vaya si la llamó. La gente pensó en Goya y Velázquez, los maestros españoles que él admiraba. De repente, el joven estadounidense se había hecho un nombre."},
+  {"type": "text", "text": "A pesar de tanta velocidad, la escena está llena de cositas quietas que Sargent dejó en medio del ruido. Una de ellas es la mancha de color más viva de todo el lado izquierdo."},
+  {"type": "find", "text": "Alguien se ha dejado una fruta. ¿Dónde está?", "spots": [
+   {"title": "La naranja", "text": "Una sola naranja descansa en una silla vacía, entre los músicos. Un sitio libre, una merienda olvidada: un pedacito de vida corriente en pleno espectáculo."}
+  ]},
+  {"type": "text", "text": "Al otro extremo del lienzo, a la derecha, el mantón rojo anaranjado de una mujer responde a esa naranja. Dos notas cálidas, una diminuta y otra grande, enmarcan un mundo de grises. Ahora que ya tienes el ojo afinado, visita a la gente que arma el ruido."},
+  {"type": "tour", "title": "El jaleo", "text": "¿Quién arma tanto alboroto?", "spots": [
+   {"title": "La cabeza atrás", "text": "Un hombre echa la cabeza hacia atrás contra la pared, con la boca abierta. Canta o grita, perdido en la música. La pechera blanca de su camisa recoge la luz de abajo."},
+   {"title": "Los guitarristas", "text": "Dos guitarras, una junto a otra: su madera clara y las manos de quienes tocan salen de la oscuridad. Arriba, las caras casi desaparecen bajo las alas de los sombreros."},
+   {"title": "Las mujeres", "text": "En el extremo derecho, unas mujeres con mantones vistosos dan palmas, y una lanza el brazo hacia lo alto. Aquí está el único color fuerte y el rincón más ruidoso de la sala."},
+   {"title": "La falda", "text": "Metros de raso blanco, pintados con largas pinceladas cargadas de blanco, crema y gris. Es la forma clara más grande del cuadro, y todavía se está moviendo."}
+  ]},
+  {"type": "fact", "text": "Sobre los músicos, dos guitarras cuelgan de la pared desnuda, esperando su turno. Más abajo, cerca de las cabezas de los hombres, hay unas leves marcas rojizas; una parece la huella de una mano."},
+  {"type": "fact", "text": "El cuadro tiene un espacio propio. En 1914, la coleccionista de Boston Isabella Stewart Gardner creó en su museo un rincón de estilo español, con un arco y luces bajas que recuerdan a las candilejas. Lo hizo antes de ser su dueña. El pariente que lo tenía captó la indirecta y se lo regaló."},
+  {"type": "key", "text": "En una imagen quieta, el movimiento nace del desequilibrio. Sargent eligió el único instante en que la bailaora no puede quedarse como está, y por eso tu mente completa el paso."}
+ ],
+ "quiz": [
+  {"question": "¿Qué significa «jaleo»?", "options": ["La falda blanca de la bailaora", "Los gritos y las palmas en torno a quien baila flamenco", "Un pueblo del sur de España"], "explanation": "Es el alboroto que anima a seguir bailando."},
+  {"question": "¿De dónde viene la luz de la escena?", "options": ["Desde abajo, como las candilejas de un teatro", "De una ventana a la izquierda", "De unas velas en la pared"], "explanation": "La luz sube desde el suelo y proyecta sombras altas en la pared."},
+  {"question": "¿Dónde pintó Sargent en realidad el lienzo?", "options": ["En una taberna de Sevilla", "En Boston", "En su taller de París"], "explanation": "Lo pintó en París en 1882, con bocetos y recuerdos de su viaje por España."},
+  {"question": "¿Qué objeto pequeño hay en la silla vacía?", "options": ["Un sombrero", "Una naranja", "Una pandereta"], "explanation": "Entre los músicos, alguien dejó una naranja en la silla."},
+  {"question": "¿Qué hizo Isabella Stewart Gardner por el cuadro?", "options": ["Creó en su museo un rincón especial para él", "Mandó repintar el fondo", "Lo vendió al Louvre"], "explanation": "Creó un espacio de estilo español con luz baja para mostrarlo."}
+ ],
+ "facts": [
+  {"text": "En el cuadro dominan el negro, el blanco y el gris.", "explanation": "Solo unas pocas notas cálidas, como la naranja y un mantón, rompen los grises."},
+  {"text": "La bailaora está perfectamente erguida y en equilibrio.", "explanation": "Se echa muy atrás, en una postura que no podría mantener."},
+  {"text": "Sargent pintó la escena allí mismo, durante una actuación en España.", "explanation": "La compuso después, en su taller de París."}
+ ]
+}
