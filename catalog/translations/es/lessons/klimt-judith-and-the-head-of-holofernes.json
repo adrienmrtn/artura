@@ -1,0 +1,42 @@
+{
+ "teaser": "Cuenta los ojos de este cuadro: hay tres, y el tercero es de un muerto.",
+ "lesson": [
+  {"type": "text", "text": "Prueba a contar ojos. Dos, entornados, son de la mujer que te mira desde arriba. El tercero se ha cerrado para siempre y está apretado contra el borde derecho, donde casi nadie mira de entrada. Pertenece al hombre cuya cabeza ella sostiene."},
+  {"type": "text", "text": "La historia sale del Libro de Judit. Un ejército asirio asedia una ciudad judía. Judit, que es viuda, entra en el campamento enemigo, seduce al general Holofernes, espera a que se emborrache y le corta la cabeza con su propia espada. La ciudad se salva. Durante siglos, ella representó el valor y la virtud."},
+  {"type": "find", "text": "El título del cuadro nombra a dos personas. ¿Dónde está Holofernes?", "spots": [
+   {"title": "Media cabeza", "text": "Pelo oscuro, un párpado cerrado, una mejilla barbuda: el marco parte la cara en dos. Los dedos de ella rozan ese pelo como quien acaricia a una mascota."}
+  ]},
+  {"type": "text", "text": "A los pintores anteriores a Klimt les encantaba este tema por su acción: la espada, el forcejeo, la sangre, la criada esperando con un saco. Klimt lo borra todo. Ni arma ni herida, solo lo que viene después. Y al famoso general apenas le queda sitio en su propio cuadro."},
+  {"type": "key", "text": "Klimt desplaza el tema de la hazaña a la mujer. Lo que se exhibe no es una decapitación, sino lo que Judit siente ante ella."},
+  {"type": "text", "text": "¿Y qué siente? La respuesta está en un rostro pintado con una delicadeza que no se ve en ninguna otra parte del cuadro. A su alrededor, todo es oro plano y adornos. Solo esa cara parece la de alguien con quien podrías cruzarte en un café de Viena en 1901."},
+  {"type": "tour", "title": "Leer su cara", "text": "Baja de los ojos a la garganta.", "spots": [
+   {"title": "Los ojos", "text": "Un párpado cae más que el otro. Con la barbilla levantada, Judit te mira desde lo alto, como si quien estuviera de rodillas fueras tú."},
+   {"title": "La boca", "text": "Labios separados, dientes a la vista. No es una sonrisa ni una mueca feroz. El público de 1901 vio ahí placer, y ese fue el escándalo."},
+   {"title": "La gargantilla", "text": "Una ancha gargantilla de oro con piedras, el último grito en la Viena de Klimt. Además, le cruza el cuello de lado a lado, de modo que su propia cabeza parece flotar separada del cuerpo."}
+  ]},
+  {"type": "fact", "text": "El rostro es tan personal que desde hace mucho se intenta poner nombre a la modelo. La hipótesis más repetida: Adele Bloch-Bauer, una anfitriona de la buena sociedad vienesa a quien Klimt retrató más tarde en oro y que lucía gargantillas de pedrería como esta. Ningún documento lo demuestra."},
+  {"type": "text", "text": "Una heroína bíblica con cara moderna, la túnica entreabierta y un gesto de satisfacción: para mucha gente era demasiado. Así que le cambiaron el nombre. Durante años, catálogos y revistas llamaron al cuadro «Salomé», como la bailarina que pidió la cabeza de un profeta. Les encajaba mejor una mujer perversa que una mujer piadosa disfrutando."},
+  {"type": "text", "text": "Klimt lo había visto venir, o al menos no dejó ningún margen para la duda. La prueba ni siquiera está en el lienzo: está justo encima, y deja bien claro quién es ella."},
+  {"type": "lines", "text": "Tres cortes ordenan el cuadro, y uno de ellos es de metal.", "lines": [
+   {"label": "El nombre", "text": "En lo alto del marco, en letras en relieve, se lee en alemán JUDITH UND HOLOFERNES, es decir, «Judit y Holofernes». Para llamarla Salomé había que ignorar un título labrado en metal."},
+   {"label": "Su cuello", "text": "La gargantilla traza una horizontal tajante sobre la garganta de Judit: un eco, en la mujer viva, de lo que ella le hizo al hombre."},
+   {"label": "La cabeza cortada", "text": "El borde interior del marco baja por el centro de la cara de Holofernes. Klimt lo decapita por segunda vez, ahora con el límite del cuadro."}
+  ]},
+  {"type": "fact", "text": "El marco fue cosa de familia: Gustav lo diseñó y su hermano menor, Georg, que trabajaba el metal, lo fabricó. El pintor lo consideraba parte de la obra, y el cuadro lo ha conservado desde entonces."},
+  {"type": "text", "text": "Detrás de Judit, el oro no es simple brillo. Las higueras, las vides y los montes hechos de pequeñas escamas están tomados de antiguos relieves asirios en piedra, el arte del propio pueblo de Holofernes. Además, es uno de los primeros óleos en los que Klimt aplicó pan de oro auténtico, el paso que abrió su etapa dorada."},
+  {"type": "fact", "text": "En 1909, Klimt volvió a Judit y pintó una segunda, que hoy está en Venecia: más alta, más delgada, con manos como garras y la cabeza colgando dentro de un saco. A esa también la apodaron enseguida «Salomé»."},
+  {"type": "text", "text": "Es un cuadro pequeño, de 84 por 42 cm, estrecho como la puerta de un armario. Aléjate del oro y vuelve a la cuenta del principio. Hay dos ojos que te están mirando, y no han pestañeado desde 1901."}
+ ],
+ "quiz": [
+  {"question": "¿Dónde está Holofernes en el cuadro?", "options": ["Tendido a los pies de Judit", "Medio oculto en el borde derecho, cortado por el marco", "No aparece por ninguna parte"], "explanation": "Solo se ve media cabeza, abajo a la derecha."},
+  {"question": "¿Qué eliminó Klimt que otros pintores anteriores sí mostraban?", "options": ["La espada y el momento de matar", "Las joyas de Judit", "El fondo dorado"], "explanation": "No hay arma, ni sangre, ni forcejeo."},
+  {"question": "¿Por qué la gente llamaba «Salomé» al cuadro?", "options": ["Porque Klimt le puso primero ese título", "Porque el marco dice Salomé", "Porque una Judit sensual y satisfecha chocaba con la heroína virtuosa"], "explanation": "Era más fácil convertirla en villana que aceptar a esta Judit."},
+  {"question": "¿Quién fabricó el marco de metal?", "options": ["Georg, el hermano de Klimt", "El museo Belvedere", "El marido de Adele Bloch-Bauer"], "explanation": "Gustav lo diseñó y su hermano Georg, que trabajaba el metal, lo fabricó."},
+  {"question": "¿De dónde proceden los árboles y los montes de escamas del fondo?", "options": ["De estampas japonesas", "De relieves asirios en piedra", "De papeles pintados vieneses"], "explanation": "Recuerdan el arte antiguo del pueblo de Holofernes."}
+ ],
+ "facts": [
+  {"text": "El título del cuadro está escrito en su marco.", "explanation": "Arriba se lee, en relieve, JUDITH UND HOLOFERNES."},
+  {"text": "Judit empuña una espada ensangrentada en la mano derecha.", "explanation": "Klimt no muestra ningún arma."},
+  {"text": "Está demostrado que Adele Bloch-Bauer posó como Judit.", "explanation": "Es la hipótesis más repetida, pero ningún documento la demuestra."}
+ ]
+}
