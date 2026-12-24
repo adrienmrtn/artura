@@ -1,0 +1,654 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Roses of Heliogabalus, Lawrence Alma-Tadema, year_label 1888, Pérez Simón Collection, Mexico.",
+  "Thread: beauty as a weapon; those upstairs who watch, those below who begin to understand; the woman who makes you a watcher too.",
+  "Heliogabalus / Elagabalus: the usual form in your language, both once. Violets and roses: the change is a point of the lesson and the quiz.",
+  "Keep the doubts: a tale by hostile Roman writers, historians doubt it; \"reportedly\" for the 1960 auction. \"He may be the first to look for the host.\"",
+  "The English counts six people at the high table. Wrong: seven heads are visible. Say seven.",
+  "The \"marbellous\" pun (marble + marvellous): keep the English word and explain it in a few words.",
+  "\"The ledge\", \"The avalanche\", \"The spectator's view\" are labels on lines drawn over the picture. \"Pit\" = the sunken floor (and a theatre's pit), not a hole or an orchestra.",
+  "Hollywood names and film titles: the usual forms in your language. £ = pounds sterling."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "the prettiest pink in Victorian art"
+  ],
+  "ends_on": "is a murder weapon",
+  "chars": 55
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, a party",
+    "points": [
+     "everything in this picture says party: pink petals drift through warm air, guests lounge on cushions, there is fruit on the table and music from a pipe",
+     "and yet the subject is a mass killing",
+     "the people in the foreground are being smothered"
+    ],
+    "ends_on": "the petals are the weapon",
+    "chars": 268
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the emperor",
+    "points": [
+     "the host is a Roman emperor known as Heliogabalus, or Elagabalus",
+     "he took the throne in the year 218, aged about fourteen, and was murdered by his own guards four years later"
+    ],
+    "ends_on": "Roman writers, who loathed him, filled his biography with tales of insane luxury and casual cruelty",
+    "chars": 276
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the tale",
+    "points": [
+     "one tale says he had a dining room with a false ceiling that could tip open",
+     "during a banquet he released such a mass of flowers on his guests that some, unable to crawl out, suffocated",
+     "historians doubt it ever happened"
+    ],
+    "ends_on": "Lawrence Alma-Tadema, in 1888, painted it as if he had been there",
+    "chars": 288
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "the canvas is split into two worlds",
+     "see how sharply he separates them"
+    ],
+    "chars": 71
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The ledge"
+     },
+     "text": {
+      "points": [
+       "a marble step runs across the middle",
+       "above it: the emperor's raised dining platform, dry and safe",
+       "below it: a sunken floor filling with petals"
+      ],
+      "chars": 145
+     }
+    },
+    {
+     "label": {
+      "means": "The avalanche"
+     },
+     "text": {
+      "points": [
+       "at the top left a cream awning has been let loose",
+       "the petals pour off it in a slope that widens as it falls and covers the whole left half of the picture"
+      ],
+      "chars": 155
+     }
+    },
+    {
+     "label": {
+      "means": "The spectator's view"
+     },
+     "text": {
+      "points": [
+       "from his couch, the man in gold looks down this diagonal onto the heads below",
+       "the scene is arranged for him like a show in a theatre"
+      ],
+      "chars": 134
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "balcony and pit",
+    "points": [
+     "so the picture has a balcony and a pit",
+     "upstairs, people who know what is happening",
+     "downstairs, people who are only starting to find out",
+     "start with the ones upstairs: their faces are the cruellest part of the painting"
+    ],
+    "ends_on": "because of how little is on them",
+    "chars": 253
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "The high table"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "seven people recline around a table of fruit",
+     "move along the row"
+    ],
+    "chars": 63
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The emperor"
+     },
+     "text": {
+      "points": [
+       "the young man in a robe of gold silk, cup in hand, leaning on one elbow",
+       "he watches the floor below with mild interest, as you might watch rain"
+      ],
+      "chars": 144
+     }
+    },
+    {
+     "title": {
+      "means": "The drinker"
+     },
+     "text": {
+      "points": [
+       "a heavy man crowned with leaves lifts a blue bowl of wine toward the falling petals",
+       "he is toasting the spectacle"
+      ],
+      "chars": 119
+     }
+    },
+    {
+     "title": {
+      "means": "Bored guests"
+     },
+     "text": {
+      "points": [
+       "three wreathed heads lean together",
+       "one rests on a neighbour's shoulder, eyes nearly closed",
+       "for them this is a slow afternoon"
+      ],
+      "chars": 138
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "violets into roses",
+    "points": [
+     "the ancient text speaks of \"violets and other flowers\"",
+     "Alma-Tadema switched them to roses"
+    ],
+    "ends_on": "to Victorians the rose stood for love and beauty, which made it a far more disturbing thing to die under",
+    "chars": 197
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "a practical problem",
+    "points": [
+     "he then had a practical problem: thousands of rose petals, in a London winter",
+     "he liked to paint from the real thing, and a petal wilts in a day"
+    ],
+    "ends_on": "the solution was expensive, and typical of a man who never guessed at a detail he could look at",
+    "chars": 242
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the boxes",
+    "points": [
+     "for about four months in the winter of 1887 to 1888, boxes of fresh roses were sent to his London studio every week from the French Riviera"
+    ],
+    "ends_on": "so that he would always have a living petal in front of him",
+    "chars": 201
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "down in the pit",
+    "points": [
+     "now the pit",
+     "nobody down there is screaming",
+     "Alma-Tadema catches the moment just before panic, when a prank has gone on a little too long",
+     "some guests still play along"
+    ],
+    "ends_on": "others have gone quiet",
+    "chars": 192
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "among the victims in the lower half, one woman is not looking at the petals or at her neighbours",
+     "she is looking at you",
+     "find her"
+    ],
+    "chars": 129
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The woman who sees you"
+     },
+     "text": {
+      "points": [
+       "propped on green cushions at the right, flowers in her hair, she stares straight out of the picture",
+       "she holds a pomegranate, a fruit the ancient world tied to death",
+       "she seems to know"
+      ],
+      "chars": 185
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "your position",
+    "points": [
+     "that stare changes your position",
+     "until you meet it, you have been enjoying the pink from the same safe distance as the emperor",
+     "she makes you one of the watchers"
+    ],
+    "ends_on": "the painting's beauty is a trap for the viewer too",
+    "chars": 215
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the painter",
+    "points": [
+     "Alma-Tadema was born in a Dutch village in 1836 and settled in London in 1870",
+     "a visit to the ruins of Pompeii on his honeymoon had fixed his subject for life"
+    ],
+    "ends_on": "the daily existence of rich Romans, rebuilt from museum objects, measured drawings and a huge archive of photographs",
+    "chars": 277
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Props from the museum"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "much of what you see was copied from real antiquities"
+    ],
+    "chars": 54
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Bronze Dionysus"
+     },
+     "text": {
+      "points": [
+       "against the sky stands a dark statue group of the wine god with a small companion and a panther, modelled on an ancient sculpture",
+       "Dionysus is the god of feasts that get out of hand"
+      ],
+      "chars": 181
+     }
+    },
+    {
+     "title": {
+      "means": "The piper"
+     },
+     "text": {
+      "points": [
+       "a woman wrapped in a spotted animal skin plays the double pipes, the usual music of a Roman banquet",
+       "she keeps playing as the petals fall"
+      ],
+      "chars": 138
+     }
+    },
+    {
+     "title": {
+      "means": "Green marble"
+     },
+     "text": {
+      "points": [
+       "the mottled green column is pure Alma-Tadema",
+       "his skill with polished stone was so famous that the magazine Punch nicknamed him the \"marbellous\" painter"
+      ],
+      "chars": 152
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the buyer",
+    "points": [
+     "the buyer was Sir John Aird, an engineer whose firm later built the first dam on the Nile at Aswan",
+     "he paid £4,000, a very large sum in 1888"
+    ],
+    "ends_on": "the picture went on show at London's Royal Academy that summer",
+    "chars": 209
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "out of fashion",
+    "points": [
+     "then the fashion turned",
+     "after Alma-Tadema's death in 1912 his polished Romans looked like everything modern art was against",
+     "by 1960 this canvas reportedly could not find a buyer at auction for around a hundred guineas"
+    ],
+    "ends_on": "in 1993 it sold for about one and a half million pounds",
+    "chars": 277
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "fact, the filmmakers",
+    "points": [
+     "one group never stopped looking at him: filmmakers",
+     "designers of Hollywood's Roman epics, from the silent era of Cecil B. DeMille to Gladiator in 2000, studied his pictures for sets, costumes and lighting"
+    ],
+    "ends_on": "if you can picture a Roman banquet, part of that image is probably his",
+    "chars": 277
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "Going under"
+     },
+     "text": {
+      "points": [
+       "at the far left a blond woman's face is level with the surface of the petals, blue eyes open, one hand still above the drift"
+      ],
+      "chars": 125
+     }
+    },
+    {
+     "title": {
+      "means": "Back to us"
+     },
+     "text": {
+      "points": [
+       "a man in a wreath of leaves, seen from behind, turns his head toward the platform",
+       "he may be the first to look for the host"
+      ],
+      "chars": 124
+     }
+    },
+    {
+     "title": {
+      "means": "The feather fan"
+     },
+     "text": {
+      "points": [
+       "a woman raises her arm and a white feather fan over her head as a shield",
+       "it is the clearest gesture of self-defence in the picture"
+      ],
+      "chars": 128
+     }
+    },
+    {
+     "title": {
+      "means": "Head down"
+     },
+     "text": {
+      "points": [
+       "a guest crowned with orange flowers bends forward under the heaviest part of the fall, face lowered toward the petals"
+      ],
+      "chars": 116
+     }
+    },
+    {
+     "title": {
+      "means": "The man in green"
+     },
+     "text": {
+      "points": [
+       "a bearded man with braided hair stands safely beside the column and looks up toward the emperor, not down at the victims"
+      ],
+      "chars": 121
+     }
+    },
+    {
+     "title": {
+      "means": "Still life"
+     },
+     "text": {
+      "points": [
+       "grapes, figs, pomegranates and pears piled on the table",
+       "a few petals have landed on the fruit: up here they are only decoration"
+      ],
+      "chars": 129
+     }
+    },
+    {
+     "title": {
+      "means": "Bronze mask"
+     },
+     "text": {
+      "points": [
+       "a bearded bronze face is set into the wall between the two levels, staring out over the pit like one more spectator"
+      ],
+      "chars": 116
+     }
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Alma-Tadema makes horror out of charm",
+     "nothing ugly is shown"
+    ],
+    "ends_on": "the cruelty lies in the gap between the calm faces above and the rising petals below",
+    "chars": 147
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "go back to the first impression: a party",
+     "it still looks like one",
+     "that is the unease the painting leaves you with"
+    ],
+    "ends_on": "how much pink would it take before you noticed something was wrong?",
+    "chars": 183
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what is actually happening to the guests in the foreground"
+   },
+   "options": [
+    {
+     "says": "they are being smothered under flowers"
+    },
+    {
+     "says": "they are celebrating a wedding"
+    },
+    {
+     "says": "they are sleeping after the feast"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "according to the tale, the emperor buried his guests in flowers until some suffocated"
+    ],
+    "chars": 86
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "which flowers the ancient text mentions"
+   },
+   "options": [
+    {
+     "says": "roses only"
+    },
+    {
+     "says": "violets and other flowers"
+    },
+    {
+     "says": "lotus blossoms"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Alma-Tadema changed the violets to roses"
+    ],
+    "chars": 41
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "how the painter got fresh rose petals in winter"
+   },
+   "options": [
+    {
+     "says": "he grew them in a greenhouse in his studio"
+    },
+    {
+     "says": "he used silk imitations"
+    },
+    {
+     "says": "they were sent weekly from the French Riviera"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "roses arrived every week for about four months"
+    ],
+    "chars": 47
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what divides the emperor's party from the victims"
+   },
+   "options": [
+    {
+     "says": "a marble ledge between a raised platform and a sunken floor"
+    },
+    {
+     "says": "a locked bronze door"
+    },
+    {
+     "says": "a row of soldiers"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the watchers recline on a raised platform above the pit filling with petals"
+    ],
+    "chars": 76
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "who kept studying Alma-Tadema's pictures when critics had dropped him"
+   },
+   "options": [
+    {
+     "says": "abstract painters"
+    },
+    {
+     "says": "Hollywood set and costume designers"
+    },
+    {
+     "says": "botanists"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "makers of Roman epics, from DeMille to Gladiator, used his paintings as a model"
+    ],
+    "chars": 80
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what the woman who looks out at the viewer is holding"
+   },
+   "options": [
+    {
+     "says": "a wine cup"
+    },
+    {
+     "says": "a feather fan"
+    },
+    {
+     "says": "a pomegranate"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "she holds a pomegranate, a fruit the ancient world linked to death"
+    ],
+    "chars": 67
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "historians are sure this banquet took place exactly as painted"
+   },
+   "explanation": {
+    "points": [
+     "the tale comes from hostile Roman writers and historians doubt it happened"
+    ],
+    "chars": 75
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "Alma-Tadema was born in the Netherlands"
+   },
+   "explanation": {
+    "points": [
+     "he was born in a Dutch village in 1836 and moved to London in 1870"
+    ],
+    "chars": 67
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Heliogabalus became emperor as a teenager"
+   },
+   "explanation": {
+    "points": [
+     "he took the throne at about fourteen and was murdered four years later"
+    ],
+    "chars": 71
+   },
+   "truth": true
+  }
+ ]
+}

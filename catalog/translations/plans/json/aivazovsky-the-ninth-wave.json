@@ -1,0 +1,493 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Ninth Wave, Ivan Aivazovsky, year_label 1850, Russian Museum, Saint Petersburg (follow the glossary for other Russian Museum entries).",
+  "Thread: a countdown of waves; the red cloth; light against water: disaster on the surface, hope underneath.",
+  "Names: the usual form of Aivazovsky in your language. He was born in Feodosia, Crimea, to an Armenian family: state it as here, no comment on borders.",
+  "The English says he painted it far from the sea. Wrong: he lived by the sea. The point is that he did not look at the sea while painting: studio and memory.",
+  "\"The ninth\" = the ninth wave of a series, not a ninth painting. \"Glaze\" = a thin transparent layer of oil paint, not a ceramic glaze and not varnish.",
+  "\"Mast and crosspiece\": the raft is a broken mast, not a boat. How many survivors: \"a handful\", no number.",
+  "\"The wave's slope\", \"The path of light\", \"A low horizon\" are labels on lines drawn over the picture."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "more than three metres of open sea"
+  ],
+  "ends_on": "painted from memory, by a man who would not copy a wave on the spot",
+  "chars": 90
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, in the water",
+    "points": [
+     "this canvas is 3.3 metres wide and 2.2 metres tall",
+     "stand in front of it in Saint Petersburg and the horizon sits near your own eye level",
+     "the water fills your whole field of vision",
+     "you are not looking at the sea from a safe beach"
+    ],
+    "ends_on": "you are in it",
+    "chars": 269
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the title",
+    "points": [
+     "the title comes from an old sailors' belief",
+     "storm waves were said to arrive in series, each one bigger than the last, and the ninth was the killer",
+     "so the painting shows a countdown",
+     "a ship has already gone down during the night",
+     "the people who are left have survived eight waves"
+    ],
+    "ends_on": "the ninth is rising behind them",
+    "chars": 314
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "small humans",
+    "points": [
+     "all that sea makes the humans easy to miss, and that is deliberate",
+     "Ivan Aivazovsky gives them a strip at the very bottom of the picture"
+    ],
+    "ends_on": "one of them is trying to be seen",
+    "chars": 171
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "somebody is signalling with a scrap of red cloth",
+     "can you spot it?"
+    ],
+    "chars": 65
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The red signal"
+     },
+     "text": {
+      "points": [
+       "a man has raised himself above the others and waves a red cloth over his head",
+       "it is the brightest red in the whole picture",
+       "to whom is he waving? no ship is in sight",
+       "perhaps simply to the sun"
+      ],
+      "chars": 182
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the raft",
+    "points": [
+     "the raft is what remains of the ship: a broken mast and its crosspiece, with ropes still trailing in the water",
+     "a handful of men in eastern dress hang on to it",
+     "Aivazovsky never tells us who they are or where they sailed from"
+    ],
+    "ends_on": "the shipwreck itself happened before the picture begins",
+    "chars": 283
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, from memory",
+    "points": [
+     "Aivazovsky did not paint this in front of the sea",
+     "he worked in his studio, from memory, convinced that moving water cannot be copied on the spot because it changes faster than a brush can follow"
+    ],
+    "ends_on": "big canvases often took him only days",
+    "chars": 241
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the painter",
+    "points": [
+     "he was 33 and already famous",
+     "born in 1817 in Feodosia, a port in Crimea, to an Armenian family, he had been named official painter to the Russian navy and had sailed with the fleet",
+     "he knew how ships break and how water behaves"
+    ],
+    "ends_on": "memory, for him, was a tool he had trained like a muscle",
+    "chars": 287
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "why comforting",
+    "points": [
+     "so why does a scene of disaster feel almost comforting?",
+     "the answer is in how the picture is built"
+    ],
+    "ends_on": "two forces are set against each other, and you can trace both",
+    "chars": 161
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "one force pushes down on the survivors",
+     "the other pulls toward them"
+    ],
+    "chars": 68
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The wave's slope"
+     },
+     "text": {
+      "points": [
+       "the big wave slides from its foaming crest on the left down toward the lower right",
+       "it leans over the raft like a wall about to fall"
+      ],
+      "chars": 133
+     }
+    },
+    {
+     "label": {
+      "means": "The path of light"
+     },
+     "text": {
+      "points": [
+       "from the sun, a track of gold drops straight down across the water and lands beside the wreckage",
+       "the light reaches the men before the wave does"
+      ],
+      "chars": 145
+     }
+    },
+    {
+     "label": {
+      "means": "A low horizon"
+     },
+     "text": {
+      "points": [
+       "the horizon is hidden by swells, but it lies low, around here",
+       "more than half the canvas is sky, which is why the picture feels full of air and not of drowning"
+      ],
+      "chars": 160
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the sun",
+    "points": [
+     "that sun is the heart of the painting",
+     "it has just risen after the night of the storm, and it burns through the mist so strongly that the clouds turn from violet to yellow",
+     "in Romantic painting, a movement that loved nature at its most overwhelming, a storm usually means doom"
+    ],
+    "ends_on": "here dawn changes the meaning to: they might make it",
+    "chars": 331
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "The Ninth Wave is a painting about hope, disguised as a painting about disaster"
+    ],
+    "ends_on": "its true subject is the light",
+    "chars": 111
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "glazes",
+    "points": [
+     "how do you paint water that glows from inside?",
+     "Aivazovsky used glazes: very thin, see-through layers of oil paint laid over lighter paint underneath"
+    ],
+    "ends_on": "light passes through the glaze and bounces back, the way it does through real water or a pane of coloured glass",
+    "chars": 261
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The sun"
+     },
+     "text": {
+      "points": [
+       "no hard disc, just a white-hot blur",
+       "the sun is veiled by spray and mist, so its light spreads into everything around it"
+      ],
+      "chars": 121
+     }
+    },
+    {
+     "title": {
+      "means": "Green glass"
+     },
+     "text": {
+      "points": [
+       "where the wave thins out near its top, sunlight shines through it and the water turns emerald",
+       "this transparent green is the effect glazes make possible"
+      ],
+      "chars": 153
+     }
+    },
+    {
+     "title": {
+      "means": "The breaking crest"
+     },
+     "text": {
+      "points": [
+       "wind tears the top of the wave into lilac spray",
+       "the foam is painted thicker and more opaque than the water below it, so it catches the eye"
+      ],
+      "chars": 140
+     }
+    },
+    {
+     "title": {
+      "means": "The survivors"
+     },
+     "text": {
+      "points": [
+       "they huddle where mast and crosspiece meet",
+       "one lies exhausted, one reaches an arm toward the light, one waves the cloth",
+       "three ways of living through the same minute"
+      ],
+      "chars": 167
+     }
+    },
+    {
+     "title": {
+      "means": "Trailing ropes"
+     },
+     "text": {
+      "points": [
+       "the ship's rigging still drags behind the mast, drawn in fine lines across the sunlit water",
+       "it is the last trace of the vessel"
+      ],
+      "chars": 128
+     }
+    },
+    {
+     "title": {
+      "means": "The cold corner"
+     },
+     "text": {
+      "points": [
+       "away from the sun's path the sea turns deep blue-green and almost black",
+       "Aivazovsky keeps the warm colours high and the cold ones low, so the eye keeps climbing back to the light"
+      ],
+      "chars": 178
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, a mistake",
+    "points": [
+     "sailors have long pointed out a mistake",
+     "waves that curl over and break like this one form near a coast, where the seabed slows them down",
+     "far out at sea, storm swells are rounder"
+    ],
+    "ends_on": "Aivazovsky chose drama over accuracy",
+    "chars": 218
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "afterwards",
+    "points": [
+     "Tsar Nicholas I bought the painting, and it later became one of the founding works of the Russian Museum",
+     "Aivazovsky went on to paint for fifty more years, around 6,000 pictures in all, nearly all of them of water"
+    ],
+    "ends_on": "none became as loved as this one",
+    "chars": 248
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, a saying",
+    "points": [
+     "in Russian, the phrase \"worthy of Aivazovsky's brush\" became an everyday way of saying that something is breathtakingly beautiful"
+    ],
+    "ends_on": "the writer Anton Chekhov helped make it popular",
+    "chars": 179
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what the title The Ninth Wave refers to"
+   },
+   "options": [
+    {
+     "says": "the ninth painting in a series"
+    },
+    {
+     "says": "a sailors' belief that the ninth wave of a storm is the deadliest"
+    },
+    {
+     "says": "the number of survivors on the raft"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "sailors believed storm waves came in series and that the ninth was the strongest"
+    ],
+    "chars": 81
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where Aivazovsky painted this picture"
+   },
+   "options": [
+    {
+     "says": "in his studio, from memory"
+    },
+    {
+     "says": "on the deck of a navy ship"
+    },
+    {
+     "says": "on a beach during a storm"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he believed moving water could not be copied on the spot and worked from memory indoors"
+    ],
+    "chars": 88
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what the survivors are clinging to"
+   },
+   "options": [
+    {
+     "says": "a lifeboat"
+    },
+    {
+     "says": "a rock"
+    },
+    {
+     "says": "a broken mast from their ship"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "their raft is the ship's mast and crosspiece, with ropes still trailing from it"
+    ],
+    "chars": 80
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what a glaze is in oil painting"
+   },
+   "options": [
+    {
+     "says": "a thick ridge of paint"
+    },
+    {
+     "says": "a thin, see-through layer of paint"
+    },
+    {
+     "says": "a coat of wax on the frame"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "glazes are transparent layers that let light pass through, which gives the water its glow"
+    ],
+    "chars": 90
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what detail of the wave sailors consider unrealistic"
+   },
+   "options": [
+    {
+     "says": "it curls and breaks like a wave near a shore"
+    },
+    {
+     "says": "it is green"
+    },
+    {
+     "says": "it is too small"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "breaking, curling waves form near coasts, while open-sea storm swells are rounder"
+    ],
+    "chars": 82
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "the sun in The Ninth Wave is setting, which announces a night of danger"
+   },
+   "explanation": {
+    "points": [
+     "it is a sunrise after the night of the storm, and it brings hope"
+    ],
+    "chars": 65
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "Aivazovsky was the official painter of the Russian navy"
+   },
+   "explanation": {
+    "points": [
+     "he held that title and had sailed with the fleet"
+    ],
+    "chars": 49
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the painting is about the size of a sheet of paper"
+   },
+   "explanation": {
+    "points": [
+     "it is about 3.3 metres wide"
+    ],
+    "chars": 45
+   },
+   "truth": false
+  }
+ ]
+}
