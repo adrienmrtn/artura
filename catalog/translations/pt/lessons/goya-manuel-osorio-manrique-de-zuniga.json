@@ -1,0 +1,42 @@
+{
+ "teaser": "Um menino de vermelho, uma pega de estimação num cordão e três gatos que não piscam desde 1788.",
+ "lesson": [
+  {"type": "text", "text": "Quatro: é mais ou menos a idade do menino de roupa vermelha. Oito é a idade com que ele morreu. Muito do que se sente diante deste retrato vem de conhecer o segundo número enquanto se olha para o primeiro."},
+  {"type": "text", "text": "O nome dele aparece em letras maiúsculas ao longo da parte de baixo da tela: Manuel Osorio Manrique de Zúñiga, nascido em abril de 1784. O pai era o conde de Altamira, um dos nobres mais ricos da Espanha e diretor do banco nacional. Por volta de 1787, o conde começou a encomendar a Goya retratos da família, um atrás do outro."},
+  {"type": "text", "text": "Goya tinha pouco mais de quarenta anos, subia depressa na corte e se dava muito bem com crianças. Pintou Manuel de vermelho vivo, com faixa de cetim e gola de renda, sozinho numa sala vazia e esverdeada. O menino segura um cordão. Na outra ponta está seu bicho de estimação, uma pega."},
+  {"type": "text", "text": "Retratos de crianças daquela época muitas vezes trazem um pássaro de estimação. Era um brinquedo comum e, para os cristãos, a ave também podia representar a alma. Mas Goya deu a este pássaro uma plateia. E parte dela passa facilmente despercebida."},
+  {"type": "find", "text": "Dois gatos estão bem à vista, perto da pega. Um terceiro está escondido. Onde?", "spots": [
+   {"title": "O gato preto", "text": "Só dois olhos cor de âmbar e as pontas das orelhas saem da escuridão, atrás dos outros. Goya o pintou preto sobre quase preto, e ele só aparece depois, como algo que se nota tarde demais."}
+  ]},
+  {"type": "text", "text": "Depois de ver os três, o clima do quadro muda. Os gatos não estão brincando: esperam com a paciência de caçadores. E a única coisa entre eles e uma refeição é uma criança cujo olhar está bem longe dali."},
+  {"type": "lines", "text": "Veja quem olha para onde.", "lines": [
+   {"label": "O olhar do gato tricolor", "text": "O gato tricolor tem os olhos arregalados voltados para a pega e o corpo bem agachado."},
+   {"label": "O olhar do gato rajado", "text": "Atrás da ave, o cinzento tem olhos redondos e fixos. Com o preto acima, são três pares à espreita."},
+   {"label": "O cordão", "text": "Um fio fino desce da mão de Manuel até a pata da pega. É só o que mantém a ave perto dele, e só o que a impede de voar para fora do alcance dos gatos."},
+   {"label": "Os olhos do menino", "text": "Serenos e bem abertos, olham para fora do quadro, na nossa direção. Ele não vê nada do que se passa a seus pés."}
+  ]},
+  {"type": "key", "text": "Muita gente lê a cena como um retrato da própria infância: a inocência ali, calma, sem saber de nada, a um passo do perigo. Goya nunca a explicou, e a leitura fica em aberto."},
+  {"type": "fact", "text": "Goya assinou este retrato por meio do pássaro. A pega segura no bico um cartãozinho, com o nome do pintor e um desenho minúsculo de suas ferramentas, uma paleta e pincéis."},
+  {"type": "text", "text": "Mais dois detalhes merecem ser vistos com calma, um no bico da ave e outro no lado direito do chão. Juntos, mostram com que cuidado Goya armou esta cena de aparência tão simples."},
+  {"type": "tour", "text": "Uma assinatura, outro bicho de estimação e um rosto.", "spots": [
+   {"title": "Cartão de visita de Goya", "text": "O cartão no bico da pega funciona como o cartão de visita que se deixava numa casa nobre. O pintor está ali de visita, e faz questão de que você saiba quem passou."},
+   {"title": "A gaiola verde", "text": "Uma gaiola cheia de pintassilgos está no chão. Esses passarinhos têm a proteção das grades. A pega, solta ali fora, só tem um cordão e uma criança."},
+   {"title": "O rosto", "text": "Grandes olhos escuros, testa pálida, lábios fechados. Goya pintou a pele com camadas finas e suaves, enquanto a renda abaixo é um turbilhão de pinceladas rápidas e claras."}
+  ]},
+  {"type": "text", "text": "Manuel morreu em 1792. O retrato foi pintado com ele vivo, portanto não foi feito como homenagem póstuma. Foi a história que o transformou nisso. Hoje, a imobilidade e os gatos à espreita parecem um aviso que ninguém naquela sala poderia ter entendido."},
+  {"type": "fact", "text": "O banqueiro americano Jules Bache comprou o quadro nos anos 1920, e a coleção dele passou para o Metropolitan Museum em 1949. A filha dele amava tanto a pintura que o museu permitiu que a guardasse em seu apartamento durante parte de cada ano, até ela morrer, em 1979."},
+  {"type": "key", "text": "Goya era capaz de pintar um retrato de sociedade encantador e, mesmo assim, plantar nas sombras três pares de olhos que não piscam. Essa mistura de doçura e inquietação atravessa toda a sua carreira."}
+ ],
+ "quiz": [
+  {"question": "Com que idade Manuel morreu?", "options": ["Quatro anos", "Oito anos", "Dezesseis anos"], "explanation": "Ele nasceu em 1784 e morreu em 1792, aos oito."},
+  {"question": "Como Goya assinou o quadro?", "options": ["Num cartão no bico da pega", "Na faixa do menino", "Na portinha da gaiola"], "explanation": "O cartão traz seu nome e uma pequena paleta com pincéis."},
+  {"question": "Quantos gatos há no quadro?", "options": ["Um", "Dois", "Três"], "explanation": "Dois saltam à vista, e um preto se esconde na sombra atrás deles."},
+  {"question": "Para onde Manuel está olhando?", "options": ["Para a pega", "Para os gatos", "Para fora do quadro, na direção de quem vê"], "explanation": "Ele nos encara e não vê nada do drama a seus pés."},
+  {"question": "Quem encomendou o retrato?", "options": ["O pai do menino, o conde de Altamira", "O rei Carlos IV", "O Metropolitan Museum"], "explanation": "O conde pediu a Goya retratos de vários membros da família."}
+ ],
+ "facts": [
+  {"text": "O retrato foi pintado depois da morte de Manuel, como homenagem póstuma.", "explanation": "É de cerca de 1787-1788, com ele vivo; Manuel morreu em 1792."},
+  {"text": "A pega está presa a um cordão que o menino segura.", "explanation": "Um fio fino vai da mão dele até a pata da ave."},
+  {"text": "Os pintassilgos do quadro voam soltos pela sala.", "explanation": "Estão bem trancados numa gaiola verde, no chão."}
+ ]
+}
