@@ -1,0 +1,38 @@
+{
+ "teaser": "A Szalon zsűrije 1869-ben visszadobta a képet, a baj pedig valószínűleg az árnyékok színe volt.",
+ "lesson": [
+  {"type": "text", "text": "1869 tavaszán a párizsi Szalon zsűrije ránézett erre a havas tájra, és nemet mondott. A Szalon volt a hatalmas hivatalos kiállítás, ahol karrierek dőltek el: akit elutasítottak, az kevés vevőre számíthatott. Monet 28 éves volt, apa, és nyakig adósságban. Erre a vászonra pedig nagyon számított."},
+  {"type": "text", "text": "Monet néhány hónappal korábban festette a képet a normandiai partvidéken, Étretat közelében. Louis Gaudibert, egy Le Havre-i pártfogója segített neki, hogy ott télire házat béreljen. Végre volt egy meleg otthona, ahol együtt lehetett a párjával, Camille-jal és csecsemő fiukkal. Odakint pedig vastag hó feküdt az alacsonyan járó nap alatt."},
+  {"type": "text", "text": "Ahhoz képest, hogy alig van rajta valami, ez nagy tájkép. 89-szer 130 centiméteren egy mező, egy kerítés, néhány fa, egy háztető és egyetlen élőlény, amelyről a festmény a nevét kapta."},
+  {"type": "find", "text": "A cím szarkát ígér, de a madár alig foglal helyet. Megtalálod, hol ül?", "spots": [
+   {"title": "A szarka", "text": "Fekete madár egy csipetnyi kékkel, egy durva fakapu legfelső lécén. Mint egyetlen apró, sötét hangjegy az ötvonalas kottán."}
+  ]},
+  {"type": "text", "text": "Minden más e köré a vesszőnyi fekete jel köré rendeződik. Vedd el gondolatban a madarat, és a táj elnémul, ellaposodik. Vele viszont a fehérnek van mitől fehérnek látszania. Szinte érzed annak a reggelnek a dermedt csendjét, amikor még a madár sem mozdul."},
+  {"type": "fact", "text": "Két téllel korábban egy újságíró Honfleurben a hóban festő Monet-ra bukkant. Leírásában lábmelegítő szerepel, festőállvány, és egy három kabátba burkolózó, kesztyűs ember félig megfagyott arccal."},
+  {"type": "text", "text": "És most jöjjenek az árnyékok! A festőknek akkoriban azt tanították, hogy az árnyék nem más, mint a tárgy saját színe barnával, szürkével vagy feketével sötétítve. Monet odaállt a hóba, és mást látott. Kövesd a fényt a képen, és nevezd meg, milyen színeket találsz valójában."},
+  {"type": "tour", "title": "Egyetlen tiszta fehér sincs", "text": "A nap alacsonyan áll a kerítés mögött, így az árnyékok feléd nyúlnak.", "spots": [
+   {"title": "Kék árnyékok", "text": "A kerítés hosszú árnyéka kék és ibolyaszín, nem szürke. Az árnyékos hó a fölötte lévő eget tükrözi, és Monet pontosan ezt festette meg."},
+   {"title": "Napsütötte hó", "text": "Ahol a nap eléri a havat, ott a fehér meleg: krémszín és egy kevés sárga keveredik bele, vastagon felrakva."},
+   {"title": "Sárgás ég", "text": "A látóhatár közelében az ég egyáltalán nem kék, hanem halványsárga és szürke. Ettől a meleg fénytől hatnak olyan kéknek a kék árnyékok."},
+   {"title": "Rózsás fal, piros kémények", "text": "A ház fala rózsaszínes bézs, a két kémény pedig téglavörös pötty. Ezek a kép legerősebb meleg színei."}
+  ]},
+  {"type": "key", "text": "Az árnyéknak színe van. A sárga napfény és a kék árnyék ellentétek, és felerősítik egymást. Monet erre a párosra egy egész fehér tájat épített."},
+  {"type": "text", "text": "A sötét árnyékokhoz szokott szemnek mindez hibásnak, sőt hanyagnak tűnhetett: a kép fakó, krétaszerű, és hiányoznak belőle a sötét tónusok, amelyek egy rendes festménynek mélységet adtak. Az ecsetkezelés sem segített, hiszen Monet mindenütt látható foltokat és vonásokat hagyott. 1869-ben ez vázlatnak hatott, nem kész műnek."},
+  {"type": "text", "text": "Monet mégsem változtatott irányt. Ez és az akkori évek többi elutasítása adta neki és a barátainak azt az ötletet, amely öt évvel később valósult meg: maguk mutatják meg a műveiket, zsűri nélkül. Ez lett az 1874-es első független kiállítás, amelyről az impresszionisták a nevüket kapták."},
+  {"type": "fact", "text": "Monet élete során körülbelül 140 havas képet festett. Ez a korai darab a legnagyobb mind közül."},
+  {"type": "text", "text": "Az elutasított festmény több mint egy évszázadig magánkézben maradt, és csak 1984-ben került a francia állami gyűjteménybe. Ma az Orsay Múzeumban függ, és az épület egyik legkedveltebb festménye."},
+  {"type": "text", "text": "Ha legközelebb ragyogó téli reggelen lépsz ki az utcára, nézd meg jól az árnyékokat a havon. Látni fogod, hogy a zsűri tévedett, és a szarka festőjének volt igaza."}
+ ],
+ "quiz": [
+  {"question": "Mi történt, amikor Monet beadta A szarkát az 1869-es Szalonra?", "options": ["Érmet nyert", "A zsűri elutasította", "Az állam megvásárolta"], "explanation": "A zsűri visszadobta, ami súlyos csapás volt az eladósodott festőnek."},
+  {"question": "Milyen színűek az árnyékok a havon?", "options": ["Kékek és ibolyaszínűek", "Barnák és feketék", "Tiszta szürkék"], "explanation": "Monet kékre festette őket, mert az árnyékos hó az eget tükrözi."},
+  {"question": "Hol ül a szarka?", "options": ["Egy kéményen", "A nagy fa egyik ágán", "Egy fakapu legfelső lécén"], "explanation": "A bal oldali kapun ül: kis sötét folt a hó előtt."},
+  {"question": "Hol festette Monet ezt a tájat?", "options": ["Párizsban", "Étretat közelében, Normandiában", "Az Alpokban"], "explanation": "Egy pártfogója segítségével bérelt házat Étretat közelében az 1868–1869-es télre."},
+  {"question": "Mikor került a festmény a francia állami gyűjteménybe?", "options": ["1869-ben", "1900-ban", "1984-ben"], "explanation": "Több mint egy évszázadig magánkézben volt."}
+ ],
+ "facts": [
+  {"text": "A kép legerősebb meleg színei a házon és annak piros kéményein láthatók.", "explanation": "Szinte minden más fehér, kék, ibolya vagy halványsárga."},
+  {"text": "1869-ben a festőknek általában azt tanították, hogy az árnyékot kékkel fessék.", "explanation": "Azt tanulták, hogy az árnyékot barnával, szürkével vagy feketével kell sötétíteni."},
+  {"text": "A szarka Monet sok havas képe közül a legnagyobb.", "explanation": "Körülbelül 140 ilyet festett, és ez a korai darab a legnagyobb."}
+ ]
+}
