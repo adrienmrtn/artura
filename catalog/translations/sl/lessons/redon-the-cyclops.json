@@ -1,0 +1,36 @@
+{
+ "teaser": "Enooki velikan kuka čez goro nad spečo nimfo in se zdi bolj plašen kot nevaren.",
+ "lesson": [
+  {"type": "text", "text": "Nič se ne premakne. Velikan je dvignil glavo nad gorski greben in ta hip samo gleda. Pod njim, v kotanji, polni cvetja, spi gola ženska, eno roko ima upognjeno okrog glave. Ni ga še videla. On pa ni izdal niti glasu."},
+  {"type": "text", "text": "Velikan je Polifem, Kiklop, eden od enookih orjakov iz grških mitov. Speča je morska nimfa Galateja. V stari pesnitvi rimskega pesnika Ovida jo Polifem ljubi, ona pa ljubi pastirja Akisa. Ko Polifem zaljubljenca najde skupaj, Akisa zmečka pod skalo."},
+  {"type": "text", "text": "Odilon Redon ne naslika ničesar od tega: ne tekmeca, ne padajoče skale, ne besa. Izbere trenutek, preden se karkoli zgodi, ko je pošast še samo nekdo, ki ljubi in ni ljubljen."},
+  {"type": "find", "text": "Galatejo sredi vseh barv hitro spregledaš. Kje leži?", "spots": [
+   {"title": "Galateja", "text": "Leži poševno v gnezdu rastlin, z glavo proti zgornjemu desnemu kotu, eno roko ima upognjeno okrog glave. Redon ji da skoraj enake tone kot cvetju, kot da bi tam zrasla."}
+  ]},
+  {"type": "text", "text": "Galateja se skoraj stopi s pobočjem. Barva okrog nje je skorja vijoličastih, rjastih, zelenih in rožnatih pack. To so lahko cvetovi, korale ali mah. Redon je imel to negotovost zelo rad. Hotel je oblike, ki namigujejo na več stvari hkrati, da jih dokončaš po svoje."},
+  {"type": "fact", "text": "Kot mladenič v Bordeauxu se je Redon spoprijateljil z botanikom Armandom Clavaudom, ki mu je pod mikroskopom kazal rastline in drobcene organizme. Izrastki na njegovih slikah, napol rastline in napol živali, veliko dolgujejo tistim uram."},
+  {"type": "text", "text": "Zdaj se povzpni nazaj po pobočju k velikanu. Kiklop bi moral zbujati grozo. Redon se je moral odločiti, kaj bo izražalo eno samo ogromno oko."},
+  {"type": "tour", "title": "Velikan", "text": "Trije postanki, od očesa navzdol do skale, za katero se skriva.", "spots": [
+   {"title": "Oko", "text": "Sredino obraza zapolnjuje eno ogromno oko s temno zenico. Glava se nagiba čez pobočje, na katerem ona spi. V očesu ni jeze. Široko je odprto in malce zaskrbljeno."},
+   {"title": "Usta", "text": "Pod očesom je rdeč lok. Lahko gre za plah nasmeh ali za stisnjena usta. Tako ali tako je to obraz nekoga, ki se trudi, da je ne bi zbudil."},
+   {"title": "Rama ali skala?", "text": "Njegova rama in roka se vlečeta po grebenu in se zlivata z njim. Rjava koža prehaja v rjav kamen, kot da je velikan del same gore."}
+  ]},
+  {"type": "key", "text": "Pri Redonu je nežna prav pošast. Slika govori o hrepenenju od daleč, ne o napadu."},
+  {"type": "text", "text": "Redona so desetletja obsedale oči. Skoraj do petdesetega leta je delal malone samo v črni: risbe z ogljem in litografije, odtise s kamna. Imenoval jih je „noirs“, po francosko črne. Na eni najslavnejših, iz leta 1882, se velikansko zrklo dviga v nebo kot balon na topel zrak."},
+  {"type": "text", "text": "Nato je v devetdesetih letih 19. stoletja v njegovo delo vdrla barva. Ko je nastala ta slika, je imel že čez sedemdeset let in je s pasteli in oljem iskal najbolj žive tone. Oko je še vedno tu, nočna mora okrog njega pa se je spremenila v vrt."},
+  {"type": "fact", "text": "Leta 1913, približno leto pred to sliko, je Redon razstavljal na Armory Show v New Yorku, razstavi, ki je Ameriki predstavila moderno umetnost. Tam je imel več del kot kateri koli drug umetnik, več kot Cézanne, Picasso ali Matisse."},
+  {"type": "text", "text": "Redon je dejal, da želi logiko vidnega postaviti v službo nevidnega. Umrl je leta 1916. Nekaj let pozneje so ga nadrealisti, umetniki, ki so namenoma slikali sanje, razglasili za svojega predhodnika."},
+  {"type": "text", "text": "Vrni se v tisti zamrznjeni trenutek. Oko je odprto, nimfa spi. Redon nam nikoli ne pove, kaj bo Polifem storil. Velikana pusti na njegovi strani gore, kjer gleda in si ne upa."}
+ ],
+ "quiz": [
+  {"question": "Kateri trenutek mita izbere Redon?", "options": ["Polifem s skalo zmečka Akisa", "Velikan molči nad spečo Galatejo", "Galateja beži v morje"], "explanation": "Naslika tihi trenutek, preden se karkoli zgodi."},
+  {"question": "Kaj so bile Redonove „noirs“?", "options": ["Črne risbe z ogljem in litografije", "Nočne pokrajine v olju", "Kipi iz temnega brona"], "explanation": "Skoraj do petdesetega leta je delal malone samo v črni."},
+  {"question": "Kdo je mlademu Redonu odkril življenje pod mikroskopom?", "options": ["Pesnik Ovid", "Slikar Cézanne", "Botanik Armand Clavaud"], "explanation": "Clavaud je bil Redonov prijatelj, botanik iz Bordeauxa."},
+  {"question": "Kako Redon predstavi Kiklopa?", "options": ["Kot besnega napadalca", "Kot plašnega, nežnega velikana", "Kot spečega velikana"], "explanation": "Oko in usta delujejo plašno, ne jezno."}
+ ],
+ "facts": [
+  {"text": "Na sliki je tudi Akis, mladenič, ki ga Galateja ljubi.", "explanation": "Redon tekmeca in nasilje povsem izpusti."},
+  {"text": "Redon je imel na Armory Show leta 1913 več del kot kateri koli drug umetnik.", "explanation": "Nihče ni bil na razstavi bolje zastopan."},
+  {"text": "Redon je vso svojo slikarsko pot uporabljal žive barve.", "explanation": "Desetletja je delal skoraj samo v črni."}
+ ]
+}
