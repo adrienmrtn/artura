@@ -1,0 +1,45 @@
+{
+ "teaser": "Etter malerens død skrev noen på dette bildet, og dermed ble en fugl til politiker.",
+ "lesson": [
+  {"type": "text", "text": "Har du noen gang kommet for nær et svanereir? Da kjenner du denne posituren. Halsen bukter seg som en slange, vingene reises som seil, og ut av den elegante, hvite fuglen kommer en hvesing du kjenner helt ned i magen. En svane som forsvarer eggene sine, kan få et voksent menneske til å rygge."},
+  {"type": "text", "text": "Jan Asselijn malte dette øyeblikket rundt 1650, på et lerret som er 1,44 meter høyt og 1,71 meter bredt. Fuglen er omtrent så stor som en virkelig svane, og på veggen kommer den mot deg i din egen høyde. Så hvem er den så sint på?"},
+  {"type": "find", "text": "Det er ikke deg svanen hveser mot. Fienden er allerede inne i bildet, og ganske nær. Finn den.",
+   "spots": [
+    {"title": "Hunden", "text": "En mørk, raggete hund svømmer inn nede fra venstre, med hodet høyt og øynene på reiret. Den har nesten samme farge som bredden bak, så du ser svanens raseri før du ser årsaken."}
+   ]},
+  {"type": "text", "text": "Denne forsinkelsen er malerens beste knep. Årsaken får et mørkt hjørne, virkningen får hele lerretet, og derfor treffer bildet deg først som en ren eksplosjon av hvitt. Så holder han eksplosjonen på plass med noen få tydelige retninger."},
+  {"type": "lines", "text": "Tre linjer forklarer hvorfor fuglen virker så enorm.",
+   "lines": [
+    {"label": "Fra vingespiss til vingespiss", "text": "Vingene strekker seg fra den ene kanten av lerretet til den andre i en stigende diagonal. Fuglen er for stor for rammen, som kutter den ene vingen."},
+    {"label": "Angrepslinjen", "text": "Fra det åpne nebbet går en ny diagonal rett ned til hunden. De to krysser hverandre som en X, selve formen på et sammenstøt."},
+    {"label": "Lav horisont", "text": "Landskapet ligger langt nede i bildet. Du befinner deg nær bakken, omtrent der hunden er, og ser opp på svanen mot himmelen."}
+   ]},
+  {"type": "text", "text": "Små, hvite fjær daler gjennom det blå til venstre, og en har landet ved reiret: Vingene har nettopp slått ut. Fjærdrakten er overraskende variert malt, fløteaktig og tykk på brystet, tynn og grå der lyset skinner gjennom svingfjærene."},
+  {"type": "fact", "text": "Vennene kalte ham Krabbetje, «lille krabbe». Nederlandske kunstnere i Roma, der han bodde i flere år, ga hverandre økenavn, og hans kom av en hånd som var misdannet fra fødselen. Rembrandt raderte portrettet hans og holdt den hånden skjult."},
+  {"type": "text", "text": "Asselijn var ingen dyremaler. Han var kjent for solfylte italienske landskap med ruiner og gjetere, solgt til nederlandske kjøpere som aldri hadde vært sørpå. Ingenting annet han malte, ligner denne fuglen, og ingen vet hvem som ba om den eller hvorfor. Han døde i 1652, rundt to år etter at han malte den."},
+  {"type": "text", "text": "Så bestemte noen seg for at bildet trengte en forklaring. En eier med et navn ingen lenger kjenner, tok en pensel og skrev på det tre steder. Kanskje har du allerede lagt merke til bokstavene, mørke mot mørkt."},
+  {"type": "tour", "title": "Tre merkelapper", "text": "Ordene er nederlandske. Les dem i denne rekkefølgen.",
+   "spots": [
+    {"title": "På egget", "text": "HOLLAND. Egget i sivreiret står for den rikeste og mektigste provinsen i Den nederlandske republikken."},
+    {"title": "Under svanen", "text": "DE RAAD-PENSIONARIS: rådspensjonæren, den øverste embetsmannen i Holland og i praksis republikkens leder. Svanen er en statsmann."},
+    {"title": "Over hunden", "text": "DE VIAND VAN DE STAAT: statens fiende. Den svømmende hunden står nå for den som truer landet."}
+   ]},
+  {"type": "text", "text": "Med disse ordene ble et stykke natur til en allegori, et bilde der hver ting står for en idé. Den rådspensjonæren alle tenkte på, var Johan de Witt, som ledet republikken i nesten tjue år og ble drept sammen med broren av en folkemengde i Haag i 1672. Svanen ble tolket som De Witt som vokter Holland."},
+  {"type": "fact", "text": "Årstallene stemmer ikke. De Witt ble rådspensjonær i 1653. Asselijn hadde dødd året før. Hva maleren enn mente med svanen sin, kan det ikke ha vært mannen innskriftene peker på."},
+  {"type": "key", "text": "Meningen i et maleri ligger ikke fast når maleren legger fra seg penselen. Senere eiere kan skrive den om, her helt bokstavelig. Og den nye meningen kan bli grunnen til at bildet blir tatt vare på."},
+  {"type": "fact", "text": "Den patriotiske tolkningen lønte seg. I 1800 gjorde Nationale Konst-Gallery, det splitter nye nasjonalmuseet som senere vokste til Rijksmuseum, sitt aller første innkjøp: denne svanen, som ble oppfattet som en hyllest til De Witt. Prisen var 100 gylden."},
+  {"type": "text", "text": "Museet har aldri fjernet skriften. Den er blitt en del av gjenstandens historie, som et notat i margen på en gammel bok. Du kan altså se lerretet på to måter: som en nasjonalhelt i fjærdrakt, eller som det Asselijn trolig så en dag ved vannet, en rasende fugl og en hund som snart vil angre på alt sammen."}
+ ],
+ "quiz": [
+  {"question": "Hva forsvarer svanen seg mot?", "options": ["En jeger med gevær", "En hund som svømmer mot reiret", "Et uvær"], "explanation": "En mørk hund nærmer seg fra det nedre venstre hjørnet."},
+  {"question": "Hvem skrev ordene på maleriet?", "options": ["En senere eier, etter malerens død", "Asselijn selv", "Rembrandt"], "explanation": "En ukjent eier la til tre innskrifter og gjorde scenen til et politisk bilde."},
+  {"question": "Hva står det på egget?", "options": ["Malerens navn", "Amsterdam", "Holland"], "explanation": "Egget står for provinsen Holland, som svanen vokter."},
+  {"question": "Hvorfor kan ikke svanen være malt som Johan de Witt?", "options": ["De Witt likte ikke svaner", "Asselijn døde før De Witt ble rådspensjonær", "Maleriet ble laget i Italia"], "explanation": "Asselijn døde i 1652, og De Witt tiltrådte i 1653."},
+  {"question": "Hva slags bilder var Asselijn mest kjent for?", "options": ["Italienske landskap med ruiner og gjetere", "Portretter av kjøpmenn", "Stilleben med blomster"], "explanation": "Svanen er et unntak blant verkene til en landskapsmaler."}
+ ],
+ "facts": [
+  {"text": "Dette var det første maleriet som ble kjøpt av museet som senere ble Rijksmuseum.", "explanation": "Nationale Konst-Gallery skaffet det i 1800 som sitt første innkjøp."},
+  {"text": "Horisonten ligger høyt, så du ser ned på svanen.", "explanation": "Horisonten er lav, så du står nær bakken og ser opp på fuglen."},
+  {"text": "En allegori er et bilde der tingene står for ideer.", "explanation": "Innskriftene gjør svanen, egget og hunden til en statsmann, en provins og en fiende."}
+ ]
+}
