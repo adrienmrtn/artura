@@ -1,0 +1,39 @@
+{
+ "teaser": "Un omuleț, un cer imens și aproape nimic altceva: în 1810, așa ceva șoca.",
+ "lesson": [
+  {"type": "text", "text": "Un om care se plimba pe plajă tocmai s-a oprit. Stă pe o dună joasă, cu capul descoperit și cu mâna la bărbie. Bate vântul, iar pe apa neagră se ivesc creste albe. Nu trece nicio corabie, nu izbucnește nicio furtună, niciun soare nu apune. Clipa pe care o oprește în loc tabloul e una în care nu se întâmplă nimic."},
+  {"type": "text", "text": "La acest nimic, Caspar David Friedrich a lucrat cam doi ani, la Dresda, între 1808 și 1810. Pânza e lată: 110 pe 171,5 cm. Când ajungi în fața ei, dai peste un zid de aer înainte să bagi de seamă că e cineva acolo."},
+  {"type": "find", "text": "Caută omul. E singurul lucru vertical din tot tabloul.", "spots": [
+   {"title": "Călugărul", "text": "O siluetă subțire și întunecată, în rasă lungă, la stânga centrului. Capul palid rămâne puțin sub linia orizontului. Unii cred că Friedrich i-a dat propriile trăsături."}
+  ]},
+  {"type": "text", "text": "E atât de mic, că îl poți acoperi cu vârful degetului. Friedrich ar fi putut să-l facă mai mare sau să-l așeze la mijloc. N-a făcut nici una, nici alta. Ca să simți ce a făcut cu tot spațiul rămas, împarte pânza pe straturi."},
+  {"type": "lines", "text": "Trei fâșii suprapuse.", "lines": [
+   {"label": "Nisipul", "text": "O dungă palidă de dună, cam a zecea parte din înălțime. Urcă lin, iar călugărul stă aproape de punctul ei cel mai înalt."},
+   {"label": "Marea", "text": "Orizontul e drept ca tras cu rigla și foarte jos. Sub el, marea e o bandă îngustă, aproape neagră, pe care n-o traversează nicio barcă."},
+   {"label": "Cerul", "text": "Tot restul, vreo patru cincimi din pânză. Jos, o ceață întunecată, apoi nori cenușii, iar în partea de sus, albastru limpede."}
+  ]},
+  {"type": "key", "text": "Friedrich a scos tot ce părea obligatoriu într-un peisaj: copacii de pe margini, drumul care duce în depărtare, povestea. A rămas omul, cu măsura lui, în fața imensității."},
+  {"type": "fact", "text": "Și a mai scos ceva, la propriu. Imaginile în infraroșu, care le arată cercetătorilor desenul și straturile de vopsea de dedesubt, dezvăluie că la început pictase pe apă corăbii cu pânze. Apoi le-a acoperit."},
+  {"type": "text", "text": "Cei care au văzut lucrarea înainte să fie gata s-au simțit stingheriți. O vizitatoare a atelierului s-a plâns că ochiul n-are pe ce să se odihnească: nicio barcă, nici măcar un monstru marin. În 1810, când tabloul a fost expus la Berlin, scriitorul Heinrich von Kleist a găsit o imagine și mai dură. Cum în față nu e nimic în afară de ramă, scria el, parcă ți s-ar fi tăiat pleoapele."},
+  {"type": "text", "text": "Kleist o spunea și ca laudă, și ca avertisment. Peisajele mai vechi îți puneau în prim-plan ceva după care să te adăpostești. Acesta te lasă la fel de descoperit ca pe călugăr. Se roagă? Se îndoiește? Sau doar se simte mic? Friedrich, protestant credincios, nu dă niciun răspuns și nicio mângâiere."},
+  {"type": "fact", "text": "Cumpărătorul a fost regele Prusiei. Se spune că a luat tabloul la insistențele fiului său de cincisprezece ani, prințul moștenitor."},
+  {"type": "text", "text": "Cerul însă nu e gol. Ținând minte cele trei fâșii, mai zăbovește puțin asupra celei mai mari."},
+  {"type": "tour", "title": "În inima cerului", "text": "Două locuri în care cenușiul prinde viață.", "spots": [
+   {"title": "Spărtura", "text": "Deasupra călugărului, puțin spre dreapta, norii se deschid și se albesc. E locul cel mai luminos din tablou și se află mult deasupra capului lui."},
+   {"title": "Punctele albe", "text": "Semne mici și deschise lângă orizont: pescăruși în aer, spumă pe valuri. Sunt singura lui companie și singurul semn că bate vântul."}
+  ]},
+  {"type": "text", "text": "Peste un secol și jumătate, pictori precum Mark Rothko umpleau pânze cu benzi orizontale de culoare, cu margini moi, fără nicio figură. Istoricii de artă care le căutau un strămoș se tot întorceau pe plaja aceasta. Acoperă călugărul cu degetul și ai aproape un tablou abstract. Ia degetul, și clipa revine: un om oprit în loc, față în față cu tot cerul."}
+ ],
+ "quiz": [
+  {"question": "Ce se întâmplă în clipa surprinsă de tablou?", "options": ["O corabie se scufundă în furtună", "Un om pur și simplu s-a oprit pe o dună", "Soarele răsare deasupra mării"], "explanation": "Pictura surprinde o clipă în care nu se petrece nimic dramatic."},
+  {"question": "Ce au scos la iveală, sub vopsea, imaginile în infraroșu?", "options": ["Corăbii cu pânze, acoperite apoi de Friedrich", "Un al doilea călugăr", "Un far"], "explanation": "La început pictase corăbii pe mare, apoi le-a acoperit."},
+  {"question": "Cât din pânză ocupă cerul?", "options": ["O treime", "Jumătate", "Vreo patru cincimi"], "explanation": "Marea și nisipul sunt înghesuite în două fâșii înguste, jos de tot."},
+  {"question": "Cum a descris scriitorul Heinrich von Kleist senzația pe care o dă tabloul?", "options": ["De parcă ai adormi", "De parcă ți s-ar fi tăiat pleoapele", "De parcă ai asculta o orgă"], "explanation": "Fără un prim-plan după care să te adăpostești, te simți cu totul expus."},
+  {"question": "Cu ce pictor de mai târziu e comparată adesea lucrarea?", "options": ["Mark Rothko", "Claude Monet", "Pablo Picasso"], "explanation": "Benzile orizontale și moi ale lui Rothko amintesc de cele trei straturi."}
+ ],
+ "facts": [
+  {"text": "Călugărul stă exact în centrul tabloului.", "explanation": "Stă pe dună, la stânga centrului."},
+  {"text": "O vizitatoare a atelierului s-a plâns că în tablou n-ai la ce să te uiți.", "explanation": "Îi lipsea o barcă sau măcar un monstru marin."},
+  {"text": "Orizontul e așezat sus, aproape de marginea de sus a pânzei.", "explanation": "E foarte jos și lasă cerului cea mai mare parte din suprafață."}
+ ]
+}
