@@ -1,0 +1,35 @@
+{
+  "teaser": "A cotovia que dá nome ao quadro não ocupa sequer um milésimo da tela.",
+  "lesson": [
+    {"type": "text", "text": "Menos de um milésimo: é mais ou menos essa a parte da tela que cabe à cotovia, a ave que dá nome ao quadro. O resto é um campo, um céu e uma rapariga descalça que parou de andar."},
+    {"type": "find", "text": "A cotovia está no quadro, a cantar. Consegues descobri-la?", "spots": [
+      {"title": "A cotovia", "text": "Um pontinho escuro com duas asas, no alto do céu claro. As cotovias cantam enquanto sobem, muitas vezes até tão grande altura que as ouves muito antes de as veres. Breton obriga-te a procurá-la, como faz a rapariga."}
+    ]},
+    {"type": "text", "text": "O verdadeiro tema é, portanto, escutar. Jules Breton tinha um problema que nenhum pintor resolve diretamente: um som. A solução foi pintar alguém a ouvi-lo e tornar a sua reação tão clara que és tu quem acrescenta o canto."},
+    {"type": "tour", "title": "Como pintar um som", "text": "Três pontos em que Breton mostra o efeito do canto em vez do canto.", "spots": [
+      {"title": "O rosto", "text": "Queixo erguido, lábios entreabertos, olhos voltados para cima e para o lado. Parece conter a respiração para ouvir melhor."},
+      {"title": "A foice", "text": "A lâmina curva pende, esquecida, da mão direita. Diz-nos ao que ela ia: ceifar cereal à mão, dobrada o dia inteiro."},
+      {"title": "Pés descalços", "text": "Assentes no caminho de terra, um à frente do outro, apanhados a meio de um passo. As cotovias cantam ao romper do dia: é a ida para o trabalho, não o regresso."}
+    ]},
+    {"type": "text", "text": "Isso muda a maneira de ler o disco vermelho no horizonte: é o nascer do sol. A luz vem de trás dela, e por isso o rosto e a blusa ficam na sombra, enquanto o céu se acende em tons de laranja. Os pintores chamam a este efeito contre-jour, expressão francesa que quer dizer «contra a luz do dia»."},
+    {"type": "fact", "text": "Breton pintava e também escrevia poesia. Publicou vários livros de versos e, já mais tarde na vida, umas memórias sobre a infância no campo que nunca deixou de pintar."},
+    {"type": "text", "text": "Cresceu em Courrières, uma aldeia agrícola do norte de França, e durante décadas pintou as suas gentes. Mas compara-o com pintores que retratam a vida rural com mais dureza: os seus trabalhadores não estão vergados pela labuta. Esta rapariga é forte, direita, quase uma estátua. Os admiradores viam nisso nobreza, os críticos achavam-na demasiado bonita para ser verdade."},
+    {"type": "fact", "text": "Em 1880, um Vincent van Gogh jovem e desconhecido caminhou dias a fio pelo norte de França para ver o lugar onde Breton, que admirava, vivia e trabalhava. Chegou à aldeia, viu o muro de tijolo do elegante ateliê novo do pintor, perdeu a coragem e voltou para trás."},
+    {"type": "key", "text": "Breton pertence ao Realismo pelo tema, a gente comum que trabalha no campo. Mas pinta-a com a dignidade que a arte antiga reservava a santos e deusas."},
+    {"type": "text", "text": "O quadro depressa deixou a França e foi parar às mãos de um colecionador de Chicago, e a América adotou-o. Em 1915, a romancista Willa Cather foi buscar-lhe o título para um livro sobre uma rapariga de uma pequena terra que se torna cantora de ópera. Em 1934, um concurso de um jornal elegeu-o o quadro mais amado do país, e a primeira-dama Eleanor Roosevelt apresentou-o na Feira Mundial de Chicago."},
+    {"type": "fact", "text": "Por essa altura, o gosto nos museus já era outro. A arte moderna tinha chegado, e para muitos especialistas uma camponesa ao amanhecer parecia sentimental e ultrapassada. O público votou nela mesmo assim."},
+    {"type": "text", "text": "O ator Bill Murray contou que, em jovem, em Chicago, foi parar ao museu depois de uma noite desastrosa em palco, com a sensação de que não lhe restava nada. Parou diante desta rapariga e pensou que ela também não tinha grandes perspetivas, mas o sol estava a nascer e havia mais uma oportunidade para ela. Saiu dali e seguiu em frente."}
+  ],
+  "quiz": [
+    {"question": "Como é que Breton pinta o som da cotovia?", "options": ["Com notas musicais no céu", "Mostrando alguém que parou para a escutar", "Pintando a ave muito grande"], "explanation": "Pinta a reação de quem ouve e deixa-te imaginar o canto."},
+    {"question": "Em que altura do dia se passa a cena?", "options": ["Ao nascer do sol", "Ao meio-dia", "Ao pôr do sol, depois do trabalho"], "explanation": "As cotovias cantam ao romper do dia, e ela vai a caminho do trabalho."},
+    {"question": "O que tem a rapariga na mão?", "options": ["Um cesto de trigo", "Um cântaro de água", "Uma foice"], "explanation": "Uma lâmina curva que serve para ceifar cereal à mão."},
+    {"question": "Que pintor famoso caminhou dias até à aldeia de Breton e depois voltou para trás?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Em 1880, Van Gogh chegou ao muro do ateliê de Breton e perdeu a coragem."},
+    {"question": "O que aconteceu ao quadro em 1934?", "options": ["Foi eleito o quadro mais amado da América", "Foi roubado do museu", "Foi vendido a um colecionador francês"], "explanation": "Ganhou um concurso de um jornal, e Eleanor Roosevelt apresentou-o ao público."}
+  ],
+  "facts": [
+    {"text": "O rosto da rapariga está iluminado de frente pelo sol.", "explanation": "O sol está atrás dela, e o rosto fica na sombra contra um céu luminoso."},
+    {"text": "Jules Breton também foi um poeta com livros publicados.", "explanation": "Publicou vários livros de versos, a par da pintura."},
+    {"text": "Foi o romance O Canto da Cotovia, de Willa Cather, que deu o título ao quadro.", "explanation": "Foi o contrário: Cather tirou o título do seu livro de 1915 do quadro que Breton pintou em 1884."}
+  ]
+}
