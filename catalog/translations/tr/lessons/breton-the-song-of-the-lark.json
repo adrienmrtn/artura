@@ -1,0 +1,35 @@
+{
+ "teaser": "Tabloya adını veren kuş, tuvalin binde birinden bile az yer kaplıyor.",
+ "lesson": [
+  {"type": "text", "text": "Binde birden az: resme adını veren tarlakuşuna ayrılan yer kabaca bu kadar. Tuvalin geri kalanı bir tarlaya, bir gökyüzüne ve yürürken durmuş yalınayak bir genç kıza ait."},
+  {"type": "find", "text": "Tarlakuşu resmin içinde, şakıyor. Onu görebiliyor musun?", "spots": [
+   {"title": "Tarlakuşu", "text": "Soluk gökyüzünün yükseklerinde iki kanatlı koyu bir nokta. Tarlakuşları yükselirken öter; çoğu zaman o kadar yüksektedirler ki görmeden çok önce duyarsın. Breton, tıpkı genç kız gibi sana da gökyüzünde onu aratıyor."}
+  ]},
+  {"type": "text", "text": "Demek ki asıl konu dinlemek. Jules Breton'un önünde hiçbir ressamın doğrudan çözemeyeceği bir sorun vardı: ses. Çözümü, sesi duyan birini resmetmek ve tepkisini öyle açık göstermek oldu ki şarkıyı sen kendin tamamlıyorsun."},
+  {"type": "tour", "title": "Ses nasıl resmedilir", "text": "Breton'un şarkıyı değil, şarkının etkisini gösterdiği üç yer.", "spots": [
+   {"title": "Yüzü", "text": "Çenesi kalkık, dudakları aralık, gözleri yukarıya ve yana dönük. Sanki daha iyi duymak için nefesini tutuyor."},
+   {"title": "Orak", "text": "Kıvrık bıçak sağ elinden unutulmuş gibi sarkıyor. Kızın nereye gittiğini de söylüyor: bütün gün iki büklüm, elle ekin biçmeye."},
+   {"title": "Çıplak ayaklar", "text": "Toprak patikaya basmış, biri ötekinin önünde, adımın ortasında kalmış. Tarlakuşları gün ağarırken öter; yani bu işe gidiş, eve dönüş değil."}
+  ]},
+  {"type": "text", "text": "Bu, ufuktaki kırmızı daireye bakışını da değiştiriyor: güneş doğuyor. Işık kızın arkasından geliyor; o yüzden gökyüzü turuncu turuncu parlarken yüzü ve bluzu gölgede kalıyor. Ressamlar bu etkiye contre-jour der; Fransızca “gün ışığına karşı” demektir."},
+  {"type": "fact", "text": "Breton resim yapmanın yanında şiir de yazardı. Birkaç şiir kitabı yayımladı, ileri yaşlarında çıkardığı anı kitabında da resmetmekten hiç vazgeçmediği kırlarda geçen çocukluğunu anlattı."},
+  {"type": "text", "text": "Breton, Fransa'nın kuzeyinde bir çiftçi köyü olan Courrières'de büyüdü ve on yıllar boyunca oranın insanlarını resmetti. Ama onu kır yaşamını daha sert gösteren ressamlarla karşılaştır: Breton'un emekçileri işin altında ezilmiş değil. Bu kız güçlü, dimdik, neredeyse heykel gibi. Hayranları bunu soylu buldu, eleştirmenler ise gerçek olamayacak kadar hoş."},
+  {"type": "fact", "text": "1880'de genç ve henüz tanınmayan Vincent van Gogh, hayran olduğu Breton'un yaşayıp çalıştığı yeri görmek için Fransa'nın kuzeyinde günlerce yürüdü. Köye vardı, ressamın gösterişli yeni atölyesinin tuğla duvarını gördü, cesaretini yitirip geri döndü."},
+  {"type": "key", "text": "Breton, konusu, yani sıradan tarım işçileri yüzünden Realizm akımında sayılır. Ama onları, eski sanatın azizlere ve tanrıçalara ayırdığı bir vakarla resmeder."},
+  {"type": "text", "text": "Tablo kısa süre sonra Fransa'dan ayrılıp Chicago'daki bir koleksiyoncuya gitti ve Amerika onu bağrına bastı. 1915'te romancı Willa Cather, opera şarkıcısı olan kasabalı bir kızı anlatan kitabının adını bu tablodan aldı. 1934'te bir gazete yarışmasında ülkenin en sevilen resmi seçildi; başkanın eşi Eleanor Roosevelt de onu Chicago Dünya Fuarı'nda halka sundu."},
+  {"type": "fact", "text": "O sıralarda müzelerin beğenisi çoktan değişmişti. Modern sanat sahneye çıkmıştı ve pek çok uzmana göre gün doğarken duran bir köylü kızı aşırı duygusal ve modası geçmişti. Halk yine de oyunu ona verdi."},
+  {"type": "text", "text": "Oyuncu Bill Murray'nin anlattığına göre, gençken Chicago'da sahnede felaket geçen bir geceden sonra, elinde hiçbir şey kalmadığını hissederek müzeye girmiş. Bu kızın karşısında durmuş ve kızın da pek parlak bir geleceği olmadığını, ama güneşin doğduğunu, ona bir şans daha verildiğini düşünmüş. Murray müzeden çıkmış ve yoluna devam etmiş."}
+ ],
+ "quiz": [
+  {"question": "Breton tarlakuşunun sesini nasıl resmediyor?", "options": ["Gökyüzüne notalar çizerek", "Durup dinleyen birini göstererek", "Kuşu çok büyük resmederek"], "explanation": "Dinleyenin tepkisini resmediyor, şarkıyı hayal etmek sana kalıyor."},
+  {"question": "Resimde günün hangi vakti?", "options": ["Gün doğumu", "Öğle", "İş dönüşü, gün batımı"], "explanation": "Tarlakuşları gün ağarırken öter ve kız işe gidiyor."},
+  {"question": "Genç kız elinde ne tutuyor?", "options": ["Bir sepet buğday", "Bir su testisi", "Bir orak"], "explanation": "Elle ekin biçmeye yarayan kıvrık bir bıçak."},
+  {"question": "Hangi ünlü ressam Breton'un köyüne günlerce yürüyüp sonra geri döndü?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Van Gogh 1880'de Breton'un atölye duvarına kadar gitti ve cesaretini yitirdi."},
+  {"question": "1934'te tabloya ne oldu?", "options": ["Amerika'nın en sevilen resmi seçildi", "Müzeden çalındı", "Bir Fransız koleksiyoncuya satıldı"], "explanation": "Bir gazete yarışmasını kazandı ve Eleanor Roosevelt onu halka sundu."}
+ ],
+ "facts": [
+  {"text": "Genç kızın yüzünü güneş önden aydınlatıyor.", "explanation": "Güneş arkasında; bu yüzden yüzü, parlayan gökyüzünün önünde gölgede kalıyor."},
+  {"text": "Jules Breton aynı zamanda kitapları yayımlanmış bir şairdi.", "explanation": "Ressamlığının yanı sıra birkaç şiir kitabı yayımladı."},
+  {"text": "Tablonun adı, Willa Cather'ın The Song of the Lark adlı romanından geliyor.", "explanation": "Tam tersi: Cather, 1915 tarihli kitabının adını Breton'un 1884 tarihli tablosundan aldı."}
+ ]
+}

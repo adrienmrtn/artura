@@ -1,0 +1,48 @@
+{
+ "teaser": "Bir duygu gibi resmedilmiş bir tren garı ve tam ortasında soğuk bir sayı.",
+ "lesson": [
+  {"type": "text", "text": "Bu resimde her şey eriyor gibi. Duman kıvrılıyor, bedenler yeşil dalgalara karışıyor, demir buharda çözülüyor. Ama ortaya yakın bir yerde erimeyi reddeden bir şey var: keskin, turuncu-sarı rakamlarla 6943. Bir sandığın üstündeki etiket kadar düz ve net."},
+  {"type": "text", "text": "İşte resmin konusu bu çatışma. Umberto Boccioni, bir trenin kalktığı anda bir garı resmediyor ve tek tuvalde iki şey istiyor: sert, numaralı makine ile makinenin birbirinden ayırmak üzere olduğu insanların hiçbir keskin çizgisi olmayan duygusu."},
+  {"type": "find", "text": "Sayı bir lokomotife ait. Bacasıyla yuvarlak kazanı yukarıda, buharın içinde yarı yarıya gizlenmiş. Onları bulabilir misin?", "spots": [
+   {"title": "Lokomotif", "text": "Üst üste dizilmiş koyu halkalar: önden görülen baca ve yuvarlak kazan. İki yandan, kenarları turuncu, soluk bir buhar fışkırıyor."}
+  ]},
+  {"type": "text", "text": "Lokomotifi bir kez görünce gerisi yerine oturuyor. Rakamlar, makinenin metaline boyayla yazılmış kayıt numarası. Boccioni lokomotifi önden, yandan ve parçalar hâlinde, hepsini aynı anda gösteriyor; sanki birkaç bakış üst üste bindirilmiş."},
+  {"type": "fact", "text": "Resme boyayla ya da şablonla harf ve rakam koymak 1911'de yepyeni bir numaraydı. Georges Braque ile Pablo Picasso, Paris'te bunları Kübist resimlerine daha yeni eklemeye başlamıştı. Boccioni fikri birkaç ay içinde kaptı."},
+  {"type": "text", "text": "Boccioni o resimleri kendi gözleriyle görmüştü. 1911 sonbaharında Paris'e gitti; arkadaşı Gino Severini onu atölye atölye gezdirdi. Milano'ya dönünce gar resimlerini, yeni keşfettiği keskin, kıymık kıymık yüzeylerle baştan işledi."},
+  {"type": "text", "text": "Ama Kübizm serinkanlı ve çözümleyiciydi, bir gitarı ya da şişeyi inceleme yöntemiydi. Boccioni ise Kübizmin duygu taşımasını istiyordu. Bu yüzden lokomotifin çevresine uzun, kabaran koyu yeşil akıntılar salıyor ve o akıntıların içine insanlar saklıyor."},
+  {"type": "tour", "title": "Dalgaların içinde", "text": "İki yandaki yeşil şeritler duman değil. Onları yavaşça takip et.", "spots": [
+   {"title": "Bir kucaklaşma", "text": "İki figür kollarını birbirine dolamış, sımsıkı sarılıyor. Bedenleri yontulmuş taş gibi yüzeylere bölünmüş ve onları taşıyan akıntının yeşiline boyanmış."},
+   {"title": "Yine aynı çift", "text": "Sağda birbirine tutunan bir çift daha. Pek çok izleyici bunu, aynı vedanın tıpkı bir anının zihinde yeniden canlanması gibi tuvalde tekrarlanması olarak okuyor."},
+   {"title": "Akıntı", "text": "Aşağıda kucaklaşmalar üst üste yığılıyor ve eğik bir akıntıyla yuvarlanıp gidiyor. Artık insanları sayamıyorsun. Ayrılık tek bir akışa dönüşmüş."}
+  ]},
+  {"type": "key", "text": "Boccioni bu resimlere Ruh Halleri adını verdi. Amaç, bir yerin insanın içinde uyandırdığı hissi resmetmekti: oradaki her şey duyguyla eğilip bükülmüş."},
+  {"type": "text", "text": "Vedalar üç resmin ilki. İkincisi, Gidenler, yolcuları eğik çizgilerle sürükleyip götürüyor. Üçüncüsü, Kalanlar, geride bırakılanları yağmur gibi ağır dikey çizgiler altında eve yürürken gösteriyor. Her ruh hâlinin kendi çizgisi var; buradaki ise dalga."},
+  {"type": "lines", "text": "Bütün yüzeyi eğriler düzenliyor, tek bir şey onlara direniyor.", "lines": [
+   {"label": "Dip akıntısı", "text": "Geniş bir dalga alt yarı boyunca sarkıyor ve sarılan figürleri de sürüklüyor. Boccioni bu salınan çizgilerin veda anındaki şaşkınlığı hissettirmesini istiyordu."},
+   {"label": "Turuncu şerit", "text": "Kırmızılı sarılı bir bant, buhara vuran ateş ışığı gibi lokomotiften sağa, yukarı doğru kıvrılıyor. Karanlık resmin en sıcak çizgisi bu."},
+   {"label": "Düz çizgi", "text": "6943 hiç sallanmadan, dümdüz ve yatay duruyor. Bütün o eğrilerin karşısında bu sayı, tartışmaya kapalı bir gerçek gibi okunuyor: tren kalkacak."}
+  ]},
+  {"type": "fact", "text": "Üç Ruh Halleri resmi, Şubat 1912'de Paris'te, İtalya dışındaki ilk büyük Fütürist sergide birlikte gösterildi. 1979'da ABD'nin eski başkan yardımcılarından Nelson Rockefeller üçlüyü Modern Sanat Müzesi'ne bağışladı."},
+  {"type": "text", "text": "Garın küçük işaretleri de sisin içine serpiştirilmiş. O kadar sıradanlar ki kolayca gözden kaçıyorlar: bir elektrik direği, birkaç sinyal lambası. Her biri, o sayıyla aynı soğuk düzenin bir parçası."},
+  {"type": "explore", "spots": [
+   {"title": "Elektrik direği", "text": "Sol üstte, ince siyah çizgilerle çizilmiş, kollu bir kafes direk duruyor. Elektrik ve demiryolu birlikte gelir."},
+   {"title": "Kırmızı disk", "text": "Sayının hemen altında, buharın ardından görünen bir sinyal ya da arka lamba gibi yuvarlak, kırmızı bir ışık parlıyor."},
+   {"title": "Sarı lamba", "text": "Sol altta siyah çerçeveli sarı bir disk ışıldıyor: bu koyu yeşilin içindeki en parlak noktalardan biri."},
+   {"title": "6943", "text": "Gölgesiz, perspektifsiz, düz rakamlar. Çevrelerindeki her şey derinliğe gömülürken onlar tuvalin yüzeyinde duruyor."},
+   {"title": "Koyu kama", "text": "Kazanın altında görünen siyah, keskin kenarlı kütle, lokomotifin o ağır ön kısmı."}
+  ]},
+  {"type": "text", "text": "Tuval büyük değil, yaklaşık 70'e 96 cm. Boccioni içine, sonradan sinemanın ve çizgi romanın doğal sayacağı bir fikri sığdırdı: tek bir görüntü birkaç anı birden taşıyabilir. Bir makinenin üstündeki sayı da insanın yüreğini burkabilir."}
+ ],
+ "quiz": [
+  {"question": "6943 sayısı nedir?", "options": ["Tablonun fiyatı", "Lokomotifin kayıt numarası", "Eleştirmenlerin uydurduğu bir peron numarası"], "explanation": "Rakamlar, makinenin metaline boyayla yazılmış numarası."},
+  {"question": "İki yandaki yeşil dalgaların içinde ne saklı?", "options": ["Kucaklaşan çiftler", "Atlar", "Ağaçlar"], "explanation": "Vedalaşırken birbirine sarılan insanları yeşil akıntılar sürüklüyor."},
+  {"question": "Boccioni 1911'deki Paris gezisinden neyle döndü?", "options": ["Manzara merakıyla", "Yeni bir boya türüyle", "Kübizmin kıymıklı yüzeyleri ve harfleriyle"], "explanation": "Orada Kübist eserleri gördükten sonra gar resimlerini baştan işledi."},
+  {"question": "Vedalar, kaç resimlik Ruh Halleri dizisinin ilkidir?", "options": ["İki", "Üç", "Beş"], "explanation": "Ardından Gidenler ve Kalanlar gelir."},
+  {"question": "Vedalar'da hangi tür çizgi ağır basıyor?", "options": ["Salınan dalgalar", "Katı dikeyler", "Dama tahtası gibi bir ızgara"], "explanation": "Boccioni vedaya kendine özgü bir çizgi verdi: dalga."}
+ ],
+ "facts": [
+  {"text": "Üç Ruh Halleri resmi üç ayrı müzeye dağılmış durumda.", "explanation": "Takımın üç resmi de 1979'da aynı yere, Modern Sanat Müzesi'ne bağışlandı."},
+  {"text": "Boccioni, resme sayı koyma fikrini Kübistlerden aldı.", "explanation": "Braque ile Picasso resimlerine rakam ve harf koymaya daha yeni başlamıştı."},
+  {"text": "Vedalar, eni 3 metreyi aşan dev bir tuvaldir.", "explanation": "Yalnızca 70'e 96 cm kadardır."}
+ ]
+}
