@@ -1,0 +1,566 @@
+{
+ "notes": [
+  "Entry for plans/meta: Madame Georges Charpentier and Her Children, Pierre-Auguste Renoir, year_label 1878, Metropolitan Museum of Art, New York (follow the glossary).",
+  "Salon = the official Paris exhibition, not Madame Charpentier's sitting room: keep the two apart. Japonisme, Worth, Zola, Flaubert, Maupassant, Dumas, Porthos, Proust, Pissarro, Titian: usual forms. Metric only.",
+  "The search question gives away nothing: in languages with gendered words, do not reveal which child is the boy before the spot; the quiz option \"Georgette, the elder daughter\" too.",
+  "DELIBERATE CHANGES from the English: Georgette is seen in clear profile, gazing up at her brother (the English says her face almost disappears); the dog's eyes are half closed; the dress takes up \"a good part\" of the picture.",
+  "Pissarro's letter and Proust are paraphrased: no quotation marks.",
+  "Thread: a portrait as a launch pad."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "Renoir was paid 1,000 francs for it"
+  ],
+  "ends_on": "twenty-nine years later it sold for 84,000",
+  "chars": 80
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "84,000 francs: that is what the Metropolitan Museum paid for this family portrait in 1907, a sensational sum for a modern French picture"
+    ],
+    "ends_on": "Renoir, still alive to hear the news, remembered receiving about 1,000 francs for painting it in 1878",
+    "chars": 248
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the hostess",
+    "points": [
+     "the woman who commissioned it could change a painter's life: Marguerite Charpentier was married to Georges Charpentier, the publisher of Zola, Flaubert and Maupassant, and on Fridays her Paris drawing room filled with writers, politicians, actresses and musicians"
+    ],
+    "ends_on": "Renoir, 37 and often unable to pay for his paints, was one of her guests",
+    "chars": 334
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the children",
+    "points": [
+     "she let him paint her at home with her two children, on a canvas about 1.9 metres wide; the children wear identical pale blue dresses with white trim, and have the same long reddish curls"
+    ],
+    "ends_on": "they are not, however, two daughters",
+    "chars": 226
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "one of these two children is a boy"
+    ],
+    "ends_on": "which one?",
+    "chars": 46
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Paul, age three"
+     },
+     "text": {
+      "points": [
+       "the child on the sofa is Paul Charpentier"
+      ],
+      "ends_on": "in the 1870s, small boys of good families wore dresses and long hair until they were about five or six",
+      "chars": 146
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Georgette",
+    "points": [
+     "his sister Georgette, who was six, turns away from us to look at him; she has found a better seat than the sofa"
+    ],
+    "ends_on": "she is perched sideways on the family dog, who lies there with the patience of a very large animal used to very small children",
+    "chars": 244
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the dog",
+    "points": [
+     "the dog was a Newfoundland called Porthos, after the biggest and strongest of the Three Musketeers in the novel by Alexandre Dumas"
+    ],
+    "ends_on": "his black and white coat repeats, at floor level, the black and white of his mistress's gown",
+    "chars": 225
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the ease",
+    "points": [
+     "everyone seems to have dropped down wherever they liked: a dog on the carpet, a girl on the dog, a boy on the cushions, a mother leaning back; that ease is an illusion"
+    ],
+    "ends_on": "Renoir arranged the four of them along lines that an Old Master would have recognised",
+    "chars": 255
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "the hidden order"
+    ],
+    "ends_on": "of a relaxed afternoon",
+    "chars": 40
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The staircase of heads"
+     },
+     "text": {
+      "points": [
+       "from the dog's head up to Georgette, then Paul, then their mother: four heads climb in steps from the bottom of the canvas to the top"
+      ],
+      "ends_on": "your eye reaches Madame Charpentier last",
+      "chars": 176
+     }
+    },
+    {
+     "label": {
+      "means": "The pyramid"
+     },
+     "text": {
+      "points": [
+       "the whole family fits inside one large triangle with the mother at its peak"
+      ],
+      "ends_on": "the oldest formula for a stable, dignified group",
+      "chars": 126
+     }
+    },
+    {
+     "label": {
+      "means": "Her arms"
+     },
+     "text": {
+      "points": [
+       "one arm stretches along the back of the sofa behind the children like a railing, the other rests in her lap"
+      ],
+      "ends_on": "without touching them, she encloses them",
+      "chars": 138
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the black",
+    "points": [
+     "the black dress takes up a good part of the picture; it was a gown from Worth, the most famous fashion house in Paris, and it ends in a train of white lace spread across the floor"
+    ],
+    "ends_on": "Renoir treats black as a colour, not a hole: it is shot through with blues and warm browns",
+    "chars": 274
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the room",
+    "points": [
+     "now leave the family and look at the room, because the room was a statement too: in the 1870s fashionable Paris had fallen for everything Japanese, a craze the French called japonisme"
+    ],
+    "ends_on": "Madame Charpentier's small sitting room was decorated to prove she was up to date",
+    "chars": 268
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "A Japanese room in Paris"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three corners of the room"
+    ],
+    "ends_on": "where the fashion shows",
+    "chars": 50
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The peacocks"
+     },
+     "text": {
+      "points": [
+       "on the gold wall behind Georgette, two peacocks with long trailing tails, in the manner of a Japanese painted screen"
+      ],
+      "ends_on": "Renoir brushes them in loosely, like a memory of the real thing",
+      "chars": 182
+     }
+    },
+    {
+     "title": {
+      "means": "The hanging picture"
+     },
+     "text": {
+      "points": [
+       "high on the red wall, a narrow image of a single standing figure in a robe"
+      ],
+      "ends_on": "a Japanese print or scroll, of the kind Parisian collectors were buying eagerly",
+      "chars": 156
+     }
+    },
+    {
+     "title": {
+      "means": "Bamboo and still life"
+     },
+     "text": {
+      "points": [
+       "a bamboo chair and table carry flowers in a blue and white jug, a dish of grapes and a glass decanter"
+      ],
+      "ends_on": "this corner is a complete small painting inside the big one",
+      "chars": 163
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "fact, the prints",
+    "points": [
+     "Japanese prints had been arriving in France since the country reopened to foreign trade in the 1850s, and painters loved their flat colour and unexpected viewpoints"
+    ],
+    "ends_on": "notice how steeply Renoir tilts the floor here, so the carpet rises like a backdrop",
+    "chars": 245
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "this is a portrait of a way of life as much as of a family"
+    ],
+    "ends_on": "the dress, the dog, the Japanese room all tell the Paris of the 1870s who Madame Charpentier was",
+    "chars": 146
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the Salon",
+    "points": [
+     "in 1879 Renoir made a choice that annoyed his friends: he skipped the Impressionists' own exhibition and sent this canvas to the Salon, the huge official show where a jury decided what the public saw"
+    ],
+    "ends_on": "Madame Charpentier used her connections so that it would hang where nobody could miss it",
+    "chars": 290
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the gamble",
+    "points": [
+     "the gamble worked: the painter Camille Pissarro, who stayed loyal to the independent shows, wrote to a friend that Renoir was having a great success at the Salon"
+    ],
+    "ends_on": "and that he believed him to be launched at last",
+    "chars": 210
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "launched",
+    "points": [
+     "launched is the right word: wealthy families who would never have set foot in an Impressionist exhibition saw the portrait, admired it, and began asking Renoir to paint their wives and children"
+    ],
+    "ends_on": "for the first time in his life, he could count on an income",
+    "chars": 255
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Proust",
+    "points": [
+     "the novelist Marcel Proust knew the picture well: in the last volume of In Search of Lost Time, his narrator speaks of Renoir's portrait of the Charpentier family"
+    ],
+    "ends_on": "and judges it worthy of comparison with the finest works of Titian",
+    "chars": 230
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The hostess"
+     },
+     "text": {
+      "points": [
+       "dark curls, heavy eyelids, a calm half smile"
+      ],
+      "ends_on": "she looks past the children toward something outside the picture, like a woman used to keeping an eye on a room full of guests",
+      "chars": 171
+     }
+    },
+    {
+     "title": {
+      "means": "Hand and bracelet"
+     },
+     "text": {
+      "points": [
+       "her hand rests on the back of the sofa, gold at the wrist"
+      ],
+      "ends_on": "it marks the far end of the protective arm stretched behind the children",
+      "chars": 142
+     }
+    },
+    {
+     "title": {
+      "means": "Porthos"
+     },
+     "text": {
+      "points": [
+       "head flat on the carpet, eyes half closed"
+      ],
+      "ends_on": "his fur is the freest painting in the picture: long white and black strokes dragged wet across the canvas",
+      "chars": 141
+     }
+    },
+    {
+     "title": {
+      "means": "The train"
+     },
+     "text": {
+      "points": [
+       "white lace foams out from under the black skirt and runs along the floor"
+      ],
+      "ends_on": "it balances the white of the children's dresses on the other side",
+      "chars": 140
+     }
+    },
+    {
+     "title": {
+      "means": "Georgette"
+     },
+     "text": {
+      "points": [
+       "seen from the side, chin lifted, eyes on her brother"
+      ],
+      "ends_on": "Renoir shows her attention rather than a posed face turned to us",
+      "chars": 148
+     }
+    },
+    {
+     "title": {
+      "means": "Signature"
+     },
+     "text": {
+      "points": [
+       "\"Renoir. 78.\" in the bottom right corner"
+      ],
+      "ends_on": "small and dark on the pale carpet",
+      "chars": 76
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "when the Charpentier collection was sold in 1907, it was the English painter and critic Roger Fry, then a curator at the Metropolitan, who pushed the museum to buy; few public collections dared to spend that kind of money on an Impressionist"
+    ],
+    "ends_on": "the thousand-franc commission had become a museum's pride in less than thirty years",
+    "chars": 327
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "who the child sitting on the sofa is"
+   },
+   "options": [
+    {
+     "says": "Georgette, the elder daughter"
+    },
+    {
+     "says": "Paul, a three-year-old boy"
+    },
+    {
+     "says": "a cousin visiting for the day"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Paul wears a dress and long curls, as small boys of his class did then"
+    ],
+    "chars": 71
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what Georgette sits on"
+   },
+   "options": [
+    {
+     "says": "a Newfoundland dog"
+    },
+    {
+     "says": "a bamboo stool"
+    },
+    {
+     "says": "her mother's lap"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "she is perched on Porthos, the family's Newfoundland"
+    ],
+    "chars": 53
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what the word japonisme describes"
+   },
+   "options": [
+    {
+     "says": "a technique of painting on silk"
+    },
+    {
+     "says": "a Japanese school of portrait painting"
+    },
+    {
+     "says": "the French craze for Japanese art and objects"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the room's peacock decoration, hanging picture and bamboo furniture all reflect that fashion"
+    ],
+    "chars": 91
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "where the painting was shown in 1879"
+   },
+   "options": [
+    {
+     "says": "at the Impressionist exhibition"
+    },
+    {
+     "says": "at the official Salon"
+    },
+    {
+     "says": "in Charpentier's bookshop"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Renoir skipped the Impressionist show and sent it to the Salon, where it was a success"
+    ],
+    "chars": 87
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what Georges Charpentier's profession was"
+   },
+   "options": [
+    {
+     "says": "publisher"
+    },
+    {
+     "says": "banker"
+    },
+    {
+     "says": "fashion designer"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he published Zola, Flaubert and Maupassant"
+    ],
+    "chars": 43
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "which shape organises the family group"
+   },
+   "options": [
+    {
+     "says": "a circle"
+    },
+    {
+     "says": "a row of parallel verticals"
+    },
+    {
+     "says": "a large triangle with the mother at the top"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "mother, children and dog fit inside one pyramid"
+    ],
+    "chars": 48
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "both children in the portrait are girls"
+   },
+   "explanation": {
+    "points": [
+     "the younger child on the sofa is a boy, Paul, dressed as small boys then were"
+    ],
+    "chars": 78
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the Metropolitan Museum paid 84,000 francs for the painting in 1907"
+   },
+   "explanation": {
+    "points": [
+     "that was far more than the roughly 1,000 francs Renoir had received in 1878"
+    ],
+    "chars": 76
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the portrait was rejected by the Salon jury"
+   },
+   "explanation": {
+    "points": [
+     "it was accepted, hung in a good place and brought Renoir a wave of commissions"
+    ],
+    "chars": 79
+   },
+   "truth": false
+  }
+ ]
+}
