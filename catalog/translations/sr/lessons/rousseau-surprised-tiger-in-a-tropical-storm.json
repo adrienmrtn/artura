@@ -1,0 +1,41 @@
+{
+ "teaser": "Jedan blesak munje, jedan tigar skupljen pred skok. Ali ko je tu zapravo iznenađen?",
+ "lesson": [
+  {"type": "text", "text": "Tresne grom. Na delić sekunde cela džungla pobeli, i u tom blesku ugledaš tigra u visokoj travi: izvijenih leđa, izbuljenih očiju, iskeženih zuba. Onda će opet pasti mrak. Anri Ruso slika baš taj delić sekunde i ništa drugo."},
+  {"type": "text", "text": "Oluja je na vrhuncu: vetar povlači grane na jednu stranu, a kiša lije kao iz kabla. Pre nego što se posvetiš zveri, pogledaj nebo. Uzrok bleska još je tamo gore, samo ga je Ruso nacrtao tako tanko da ga mnogi i ne primete."},
+  {"type": "find", "text": "Gde je munja?", "spots": [
+   {"title": "Munja", "text": "Bela linija tanka kao vlas krivuda iza tamnog lišća gore desno, a drugi njen krak ide niže, ka sredini. Ona otkriva trenutak: sve se ovo dešava upravo sada."}
+  ]},
+  {"type": "text", "text": "Sada naslov ima više smisla. Ruso je 1891. izložio sliku u Parizu pod imenom „Surpris !“, „Iznenađen!“, sa sve uzvičnikom. Ali ko je iznenađen? Tigar, koga je prepao grom? Ili neko iza desne ivice, koga će tigar tek iznenaditi? Francuska reč dopušta oba čitanja."},
+  {"type": "fact", "text": "Godinama kasnije Ruso je sam presekao dilemu: rekao je da se tigar sprema da skoči na grupu istraživača. Na platnu ih nigde nema. Žrtve je ostavio van okvira."},
+  {"type": "text", "text": "Kako bi ti dočarao nevreme, Ruso je pokušao nešto neuobičajeno za sebe. Preko gotove džungle povukao je duge kose pruge razređene, providne sive boje, sloj koji slikari zovu lazura. Tako ceo prizor gledaš kroz kišu."},
+  {"type": "lines", "text": "Na slici se ukršta više sila.", "lines": [
+   {"label": "Kiša", "text": "Blede pruge padaju ukoso. Kad ih jednom uočiš, nalaziš ih posvuda: preko lišća, preko stabala, pa i preko celog neba."},
+   {"label": "Vetar", "text": "Velike grane povijaju se od stabala ka desnoj ivici slike. Tako se vetar i kiša ukrštaju."},
+   {"label": "Tigar", "text": "Leđa mu se izdižu u grbu, pa se telo spušta ka glavi. Kreće se s vetrom, udesno, ka onome što čeka van platna."}
+  ]},
+  {"type": "text", "text": "Ovo je Rusoova prva džungla. Imao je 47 godina i još je bio carinik koji slika u slobodno vreme. Puštao je ljude da veruju kako je takve šume video kao vojnik u Meksiku, a nije. Iz Francuske nikada nije izašao, a tropske krajeve našao je u staklenicima pariske botaničke bašte."},
+  {"type": "text", "text": "Kad to znaš, poreklo se lako vidi: baštensko lišće i biljke iz saksija narasle do veličine drveća. A tigar je ukočen kao životinja precrtana s grafike ili preparirana, a ne kao živa mačka."},
+  {"type": "tour", "title": "Zver izbliza", "text": "Tri detalja koja su kritičarima 1891. bila smešna, a kasnije su oduševljavala slikare.", "spots": [
+   {"title": "Lice", "text": "Okruglo oko, priljubljene uši, brkovi nacrtani jedan po jedan, crvena čeljust puna zuba. Pola režanje, pola strah: zato se naslov može čitati na oba načina."},
+   {"title": "Rep", "text": "Sav u tamnim i svetlim prugama, viri iz trave daleko levo, kao prugasta zmija. Po njemu vidiš koliko dugačko mora biti napola skriveno telo."},
+   {"title": "Crveno drvo", "text": "Skerletno lišće buknulo je usred sveta zelene i oker boje. Stoji tačno tamo kuda tigar ide, kao signalna raketa u oluji."}
+  ]},
+  {"type": "text", "text": "Većina kritičara ismejala je sliku kao detinjastu. Mladi švajcarski slikar Feliks Valoton napisao je suprotno: tigra koji iznenađuje plen ne treba propustiti, „to je alfa i omega slikarstva“. Ruso je retko dobijao ozbiljne pohvale u štampi."},
+  {"type": "fact", "text": "Posle te pohvale džungle ipak nisu odmah usledile. Ruso je sačekao oko trinaest godina pre nego što je naslikao sledeću tropsku šumu. Gotovo sve njegove čuvene džungle potiču iz poslednjih šest godina života."},
+  {"type": "text", "text": "Platno, veliko oko 130 × 162 cm, decenijama je bilo u privatnim rukama. Nacionalna galerija u Londonu kupila ga je 1972."},
+  {"type": "key", "text": "Ruso je svoju džunglu izmislio od biljaka iz staklenika i od mašte, pa ju je zaledio tačno u trenu kad sevne munja. A ko će se tu prepasti, to naslov prepušta tebi."}
+ ],
+ "quiz": [
+  {"question": "Koji trenutak hvata ova slika?", "options": ["Tigra koji spava posle oluje", "Tren kad sevne munja", "Svitanje nad džunglom"], "explanation": "Tanka bela munja na nebu odaje da prizor osvetljava baš njen blesak."},
+  {"question": "Na koga se tigar sprema da skoči, prema Rusou?", "options": ["Na istraživače van okvira slike", "Na zmiju u travi", "Na crvenu pticu"], "explanation": "Kasnije je rekao da tigar vreba istraživače, koji nisu naslikani."},
+  {"question": "Kako je Ruso naslikao kišu?", "options": ["Debelim belim tačkama", "Grebanjem platna nožem", "Kosim prugama razređene, providne sive boje"], "explanation": "Preko celog prizora povukao je lazuru od providnih sivih pruga."},
+  {"question": "Gde je Ruso proučavao tropske biljke?", "options": ["U Meksiku, kao vojnik", "U staklenicima pariske botaničke bašte", "U Indiji"], "explanation": "Iz Francuske nije izlazio, radio je prema biljkama iz staklenika u Parizu."},
+  {"question": "Ko je za ovu sliku napisao da je „alfa i omega slikarstva“?", "options": ["Pablo Pikaso", "Direktor Nacionalne galerije", "Feliks Valoton"], "explanation": "Mladi švajcarski slikar napisao je to u jednom prikazu 1891. godine."}
+ ],
+ "facts": [
+  {"text": "Ovo je prva džungla koju je Ruso naslikao.", "explanation": "Naslikao ju je 1891, a toj temi vratio se tek posle trinaestak godina."},
+  {"text": "Ruso je prizor naslikao po sećanjima na vojnu službu u Meksiku.", "explanation": "Puštao je da se tako misli, ali nikada nije izašao iz Francuske."},
+  {"text": "Istraživači koje tigar lovi vide se uz desnu ivicu slike.", "explanation": "Na platnu ih uopšte nema: Ruso ih je ostavio van okvira."}
+ ]
+}
