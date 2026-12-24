@@ -1,0 +1,43 @@
+{
+ "teaser": "L'original est perdu, et cette copie était si convoitée que Hitler l'a achetée.",
+ "lesson": [
+  {"type": "text", "text": "Rome, vers 140 apr. J.-C. L'homme qui taille ce marbre est presque sûrement un artisan payé à la tâche, peut-être bien un Grec, dans une ville pleine de gens riches qui veulent de l'art grec dans leurs jardins. Il ne signe pas, et personne ne lui demande d'inventer. Son travail : reproduire le plus fidèlement possible un bronze vieux de six siècles."},
+  {"type": "text", "text": "Ce bronze, c'est le Discobole, le « lanceur de disque », créé en Grèce vers 450 av. J.-C. par un sculpteur nommé Myron. Ce fut l'une des statues les plus célèbres de l'Antiquité, et elle n'existe plus. Comme la plupart des bronzes grecs, elle a probablement été fondue un jour, sans qu'on sache quand."},
+  {"type": "key", "text": "Une grande part de ce qu'on sait de la sculpture grecque vient de copies romaines en marbre. Cette statue est la traduction d'un original perdu, et l'une des plus fidèles qui nous restent."},
+  {"type": "text", "text": "Traduire le bronze en marbre a un prix. Creux, léger et solide, le bronze permet à une figure de tenir sur un seul pied. Le marbre, lui, est lourd et casse sous son propre poids. Le copiste a donc dû ajouter une chose que Myron n'avait jamais prévue, et il l'a cachée de son mieux."},
+  {"type": "find", "text": "Un élément ne faisait pas partie de l'athlète de Myron : il est là pour empêcher le marbre de se briser. Où est-il ?", "spots": [
+   {"title": "La souche", "text": "Derrière les jambes monte un tronc rugueux, avec des moignons de branches coupées. Il soutient la cuisse, pour que les chevilles n'aient pas à tout porter."}
+  ]},
+  {"type": "text", "text": "Efface la souche par la pensée et tu retrouves l'idée de Myron : un homme en équilibre sur un pied, tendu comme un ressort. Il a ramené le disque aussi loin en arrière que possible et va, l'instant d'après, se détendre et le lâcher. La statue saisit exactement ce point de bascule, le seul moment où le corps est presque immobile."},
+  {"type": "lines", "text": "Myron a bâti la pose avec des formes simples. Suis leur tracé.", "lines": [
+   {"label": "L'arc", "text": "Une longue courbe part du disque, longe le bras levé, traverse les épaules et redescend par le bras pendant jusqu'à la main près du genou. On dirait un arc bandé."},
+   {"label": "Le zigzag", "text": "De la tête à la hanche, de la hanche au genou, du genou au pied arrière : le corps se plie et se replie en angles vifs. C'est là que l'énergie s'accumule."},
+   {"label": "La base", "text": "Tout repose sur une étroite bande de sol. Un pied est planté, l'autre traîne sur ses orteils. Bien peu d'appui pour un geste aussi ample."}
+  ]},
+  {"type": "text", "text": "Ces deux formes se lisent mieux d'un seul côté. La statue est presque plate, comme une silhouette découpée et posée contre un mur. Tourne autour, et le dessin si clair se défait. Myron composait pour un point de vue unique, celui que le photographe a choisi ici."},
+  {"type": "fact", "text": "Aucun lanceur de disque ne ressemble tout à fait à ça. Athlètes et entraîneurs le font remarquer depuis longtemps : la posture mêle plusieurs instants d'un vrai lancer. Myron cherchait une forme nette, qui reste en tête, pas un instantané."},
+  {"type": "text", "text": "Les Anciens savaient que la pose était étrange. Au Ier siècle apr. J.-C., Quintilien, un professeur romain, cite le Discobole comme exemple d'une œuvre volontairement tourmentée et travaillée. Et il soutient que c'est justement cette difficulté qui mérite les éloges."},
+  {"type": "tour", "title": "L'effort sans la grimace", "text": "Le corps et le visage racontent deux histoires différentes.", "spots": [
+   {"title": "Le torse", "text": "Pendant que le buste pivote, côtes, ventre et poitrine se tassent en blocs serrés et lisibles. Chaque muscle est marqué, mais selon un motif bien ordonné : l'anatomie traitée comme un dessin."},
+   {"title": "Le visage", "text": "Tourné vers le bras qui lance, il reste parfaitement neutre : ni mâchoire crispée ni sourcils froncés. Les artistes grecs de cette génération gardaient les visages calmes, même en plein effort."},
+   {"title": "La prise", "text": "Le disque s'appuie contre l'avant-bras, retenu par les doigts recourbés sur son bord. Avec les tendons sur le dos de la main, le copiste montre son propre savoir-faire."},
+   {"title": "Les orteils qui traînent", "text": "Le pied arrière, replié, racle le sol, les orteils recourbés. C'est la dernière chose qui touche encore la terre derrière lui."}
+  ]},
+  {"type": "text", "text": "Si cette copie compte plus que ses rivales, c'est grâce à sa tête. La statue a été déterrée à Rome en 1781, sur l'Esquilin, dans un terrain de la famille Massimo, la tête encore en place et tournée dans le bon sens. Sur l'exemplaire du British Museum, trouvé une dizaine d'années après, un restaurateur a fixé une tête mal orientée, qui regarde devant elle, vers le sol."},
+  {"type": "fact", "text": "En 1938, malgré les protestations de responsables italiens, Adolf Hitler achète la statue à la famille Lancellotti pour cinq millions de lires. Il la fait exposer à Munich comme une image du corps idéal. Elle est rendue à l'Italie en 1948."},
+  {"type": "text", "text": "Un hommage grec à un athlète est ainsi devenu un ornement romain, puis le trésor d'une famille aristocratique, puis un outil de propagande, et enfin une pièce de musée. Le marbre, lui, est toujours le même. Ce qu'on attendait de lui a changé à chaque fois."},
+  {"type": "text", "text": "Et le copiste anonyme ? Son travail appliqué, sans la moindre invention, est justement ce qui a duré. Sans lui et quelques confrères, Myron ne serait qu'un nom dans de vieux livres."}
+ ],
+ "quiz": [
+  {"question": "Qu'est devenu le Discobole original de Myron ?", "options": ["Il se trouve à Athènes", "C'était un bronze, et il est perdu", "Il était en marbre et s'est brisé en 1781"], "explanation": "Le bronze a disparu, probablement fondu, on ignore quand."},
+  {"question": "Pourquoi y a-t-il une souche derrière les jambes de l'athlète ?", "options": ["Elle soutient le marbre, qui est lourd", "Elle montre que le stade était en forêt", "Myron l'a ajoutée comme symbole de victoire"], "explanation": "Plus lourd que le bronze creux, le marbre a besoin d'un support."},
+  {"question": "Qu'est-ce qui rend la copie Lancellotti si précieuse ?", "options": ["C'est la plus grande", "Elle est signée par Myron", "Elle a gardé sa tête, tournée vers le disque"], "explanation": "Elle a été trouvée en 1781, la tête en place et dans la bonne position."},
+  {"question": "Comment est le visage de l'athlète ?", "options": ["Déformé par l'effort", "Calme et neutre", "Souriant à la foule"], "explanation": "Le visage reste serein alors que le corps est tendu à l'extrême."},
+  {"question": "Qui a acheté la statue en 1938 ?", "options": ["Adolf Hitler", "Le British Museum", "Le pape"], "explanation": "Il l'a payée cinq millions de lires et exposée à Munich ; elle est revenue en Italie en 1948."}
+ ],
+ "facts": [
+  {"text": "La pose montre fidèlement, comme un instantané, la façon dont on lance vraiment un disque.", "explanation": "Elle combine plusieurs instants d'un lancer en une seule forme claire."},
+  {"text": "La statue a été composée pour être vue surtout d'un seul côté.", "explanation": "Ses courbes et ses angles se lisent d'un seul point de vue, comme sur un relief."},
+  {"text": "Le sculpteur romain qui a taillé cette copie a signé de son nom sur le socle.", "explanation": "Le copiste est anonyme."}
+ ]
+}
