@@ -1,0 +1,37 @@
+{
+ "teaser": "Üks mägi, mida maaliti ja joonistati üle kuuekümne korra, ja siin seisab otse keset vaadet mänd.",
+ "lesson": [
+  {"type": "text", "text": "Üle kuuekümne: umbes nii mitu korda võttis Paul Cézanne õlis ja akvarellis ette ühe ja sama lubjakivimäe. Sainte-Victoire'i mägi on umbes 1000 meetrit kõrge ja kerkib ida pool Aix-en-Provence'i. Selles linnas Cézanne sündis ja seal ta ka suri."},
+  {"type": "text", "text": "See on üks varasemaid versioone, 1880. aastate esimesest poolest. Cézanne seadis molberti Montbriandi maavalduse künkale, mille tema õe abikaasa oli hiljuti ostnud, ja vaatas üle Arci jõe oru ida poole. Kahvatu roosakas mägi on siin veel kaugel vasakul ega valitse pilti. Hilistes versioonides võtab see enda alla kogu lõuendi."},
+  {"type": "fact", "text": "Esimest korda kirjutas Cézanne sellest vaatest pärast seda, kui oli näinud seda rongiaknast. 1878. aastal rääkis ta oma poisipõlvesõbrale, kirjanik Émile Zolale, et kui rong sealtkandist möödus, ilmus nähtavale mägi ja ta mõtles: milline ilus motiiv. „Motiiviks“ nimetas ta teemat, mida tasub maalida."},
+  {"type": "text", "text": "Seesama raudtee on pildil olemas. Cézanne'i kujutletakse sageli ajatu looduse maalijana, ometi pani ta oma orgu peaaegu uhiuue inseneriehitise. Seda on lihtne pidada millekski palju vanemaks."},
+  {"type": "find", "text": "Pikk kaartele toetuv sild kannab rongi üle oru. Kas leiad selle üles?", "spots": [
+    {"title": "Viadukt", "text": "Hele riba väikeste kaarte real, mis jookseb pildi parema servani. Viadukt oli siis vaid paar aastat vana, ehitatud Aix'i ja Marseille' vahelisele liinile. Ometi sobitub see orgu nagu Rooma akvedukt."}
+  ]},
+  {"type": "text", "text": "See rahulik ja iidne ilme pole juhus. Cézanne imetles 17. sajandi klassikalisi maastikke, kus igal künkal ja templil on hoolikalt valitud koht. Ta tahtis ühendada impressionistide värske värvi, mis sündis vabas õhus kiiresti maalides, nende vanade piltide tugeva ülesehitusega. Nii seadis ta vaate paari tugeva joone ümber."},
+  {"type": "lines", "text": "Org, mis on üles ehitatud nagu hoone.", "lines": [
+    {"label": "Mänd", "text": "Paljas tüvi kerkib läbi peaaegu kogu lõuendi ja lõikab vaate kaheks. Paljud maalijad oleksid astunud kõrvale. Cézanne tegi takistusest oma keskse samba."},
+    {"label": "Viadukt", "text": "Pikk, peaaegu rõhtne joon lõikub tüvega täisnurga all. Püstine puu ja rõhtne sild: kogu pilt toetub sellele ristile."},
+    {"label": "Tee", "text": "Hele tee lõikab viltu üle põldude ja möödub tüve tagant. See võtab su esiplaanil kaasa ja juhatab orgu."},
+    {"label": "Mäehari", "text": "Jälgi mäe piirjoont: see tõuseb tipuni ja libiseb siis pika nõlvana paremale, kadudes männi taha."}
+  ]},
+  {"type": "text", "text": "Nüüd vaata, mis täidab joontevahelised alad. Põllud koosnevad väikestest rohelistest, ookerkollastest ja oranžidest laikudest, mis on pandud lühikeste rööpsete tõmmetega, enamasti samas suunas kaldu. Ka taevas on maalitud sarnaste tõmmetega. Lähedane ja kauge on kootud samast kangast, nii et mägi näib ühtaegu kauge ja lamedalt vastu pinda surutud."},
+  {"type": "key", "text": "Cézanne ei kopeerinud vaadet, vaid ehitas selle tõmme tõmbe haaval uuesti üles. Nii püsib maal koos korraga lameda mustri ja sügava ruumina."},
+  {"type": "fact", "text": "Lõuendi ostsid Havemeyerid, New Yorgi pere, kes oli rikkaks saanud suhkru rafineerimisega ja kuulus Ameerika esimeste Cézanne'i kogujate hulka. Metropolitan Museum of Art sai maali 1929. aastal nende pärandusena."},
+  {"type": "text", "text": "Vasakul seisev tüvede rida mõjub nagu kõrvale tõmmatud teatrieesriie. Selle taga on tasandikule puistatud pisikesed kuubikujulised talumajad, igaüks paari kreemja ja oranži tõmbega. Umbes kakskümmend viis aastat hiljem vaatasid noored Pariisi maalijad just selliseid maju ja viisid mõtte palju kaugemale. Nende stiil sai nimeks kubism."},
+  {"type": "text", "text": "Cézanne pöördus mäe juurde tagasi veel kaks aastakümmet. Pintslitõmbed muutusid aina vabamaks, kuni viimased versioonid on peaaegu nagu sinise ja rohelise mosaiigid. 1906. aasta oktoobris jäi ta õues maalides tormi kätte ja varises koduteel kokku. Umbes nädal hiljem ta suri."},
+  {"type": "fact", "text": "Mäe nimi tähendab „Püha võidu mäge“. Kohalik pärimus seob seda Rooma väejuhiga, kes lõi all tasandikul sissetunginud hõime umbes sada aastat enne meie ajaarvamist."}
+ ],
+ "quiz": [
+  {"question": "Kui mitu korda Cézanne umbkaudu Sainte-Victoire'i mäge maalis või joonistas?", "options": ["Umbes viis korda", "Üle kuuekümne korra", "Täpselt kaksteist korda"], "explanation": "Ta naasis mäe juurde üle kuuekümnes õlimaalis ja akvarellis."},
+  {"question": "Mis on orus paistev pikk kaartega rajatis?", "options": ["Vaid paar aastat vana raudteeviadukt", "Rooma akvedukt", "Keskaegne linnamüür"], "explanation": "See kandis Aix'i ja Marseille' vahelist raudteed."},
+  {"question": "Mida tegi Cézanne männiga keset vaadet?", "options": ["Jättis selle pildilt välja", "Nihutas selle pildi serva", "Tegi sellest pildi keskse samba"], "explanation": "Tüvi lõikab lõuendi kaheks ja ristub viaduktiga täisnurga all."},
+  {"question": "Kuidas on põllud maalitud?", "options": ["Lühikeste rööpsete tõmmetega, enamasti samas suunas kaldu", "Sujuvalt, ilma nähtavate üleminekuteta", "Puhta värvi täppidega"], "explanation": "Põllud ja taevas on maalitud sarnaste viltuste tõmmetega."},
+  {"question": "Mida mõtles Cézanne sõnaga „motiiv“?", "options": ["Kaunistavat äärist", "Teemat, mida tasub maalida", "Muusikalist teemat"], "explanation": "Nii nimetas ta vaadet või teemat, mida tahtis maalida."}
+ ],
+ "facts": [
+  {"text": "Cézanne kirjeldas seda vaadet esimest korda pärast seda, kui oli näinud seda rongist.", "explanation": "Ta kirjutas sellest vaatest 1878. aastal oma sõbrale Zolale."},
+  {"text": "Selles varases versioonis täidab mägi kogu lõuendi.", "explanation": "Siin on mägi kauge ja kahvatu, lõuendi vallutab see alles hilistes versioonides."},
+  {"text": "Maal jõudis Metropolitani muuseumi Havemeyerite pere kaudu.", "explanation": "See tuli 1929. aastal Havemeyerite pärandusega."}
+ ]
+}
