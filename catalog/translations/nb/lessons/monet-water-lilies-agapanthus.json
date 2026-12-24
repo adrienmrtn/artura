@@ -1,0 +1,37 @@
+{
+ "teaser": "Synet sviktet, kona var død, og det var krig. Monet svarte med å bestille lerreter på over fire meters bredde.",
+ "lesson": [
+  {"type": "text", "text": "Se for deg livet til Claude Monet rundt 1915. Kona Alice døde i 1911, og i 1914 fulgte den eldste sønnen, Jean. Legene hadde funnet grå stær, en uklarhet i linsen, på begge øynene hans. Og bare noen få timer fra hageporten raste en verdenskrig."},
+  {"type": "text", "text": "Han var i midten av 70-årene og rik. Han kunne ha gitt seg. I stedet bygde han et nytt atelier, stort som en låve og med glasstak, og bestilte lerreter som var to meter høye og over fire meter brede. Dette er et av dem."},
+  {"type": "fact", "text": "Lerretene var altfor store til å bæres ned til dammen. Monet fikk dem satt på staffelier med hjul, så han kunne trille dem rundt i atelieret og stille dem opp side om side."},
+  {"type": "text", "text": "Den detaljen er viktig, for dette maleriet er bare en tredel av en idé. Det er venstre del av en triptyk, altså et verk i tre deler. Side om side strakte de tre seg over nesten tretten meter, bredt nok til å fylle hele synsfeltet ditt."},
+  {"type": "text", "text": "I den størrelsen sluttet Monet å beskrive en dam og begynte å bygge et sted man kan være i. Han arbeidet etter hukommelsen og mindre studier, borte fra vannet, med dammen bygd opp på nytt i maling rundt seg."},
+  {"type": "explore", "spots": [
+   {"title": "Liljer i lys", "text": "Øverst driver en klynge vannliljeblader med innslag av rosa, lyseblått og kremhvitt. Vannet rundt er fiolett, så det ser ut som de fanger den siste sola."},
+   {"title": "Bleke ringer", "text": "Til venstre er noen av bladene blitt til løse, bleke ovaler med nesten ingenting inni. Monet tegner dem med én eneste vri på håndleddet."},
+   {"title": "Grønne dyp", "text": "Nedre halvdel blir grønn og stripete. Det kan leses som langt gress på bredden eller som vannplanter sett gjennom vannet. Monet velger ikke for deg."},
+   {"title": "Hvite blomster", "text": "Nede til høyre ligger noen faste, hvite blomster på mørkt vann. De buede strøkene er det mest håndfaste på hele lerretet."}
+  ]},
+  {"type": "text", "text": "Du har kanskje lagt merke til at det ikke er noe sted å stå. Her er ingen bredd, ingen kant og ingen himmel, bare fiolett øverst, grønt nederst og ting som flyter imellom. En generasjon senere skulle malere kalle dette et allover-bilde, et bilde uten noe midtpunkt."},
+  {"type": "fact", "text": "Tittelen er et spøkelse. En agapanthus, en høy plante med blå blomsterhoder, sto en gang nede i venstre hjørne på dette lerretet. Senere malte Monet den bort, men navnet ble hengende ved hele triptyken."},
+  {"type": "text", "text": "Hele denne tiden sviktet synet. Grå stær demper blått og fiolett og gjør verden gulaktig og matt. Monet hadde tubene i fast rekkefølge, så han kunne velge farge etter hvor tuben lå, og utsatte operasjonen til 1923. Hvor i dette kjølige bildet tillater han seg da ordentlig varme?"},
+  {"type": "find", "text": "Nesten alt her er fiolett, blått eller grønt. Finn det lille blaffet av gult og oransje.", "spots": [
+   {"title": "En eneste varm tone", "text": "Noen få klatter gult og oransje ved de hvite liljene nede til høyre. Midt i fire meter med kalde farger virker de som en fyrstikk som tennes."}
+  ]},
+  {"type": "key", "text": "De sene vannliljebildene er ikke utsikter over en dam. De er rom av maling, laget for å omslutte deg så helt at kantene ikke lenger betyr noe."},
+  {"type": "text", "text": "Dagen etter at kampene stanset i november 1918, tilbød Monet Frankrike store bilder av dammen som et monument over freden. Gaven ble til de ovale salene i Orangerie-museet i Paris. Denne triptyken kom ikke med, og den sto fortsatt i atelieret hans da han døde i 1926."},
+  {"type": "fact", "text": "I flere tiår var det ingen som ville ha verket. På 1950-tallet fikk enorme abstrakte lerreter den sene Monet til å virke moderne igjen, og triptyken ble solgt del for del. Nå henger de tre delene i tre amerikanske byer: Cleveland, St. Louis og Kansas City."}
+ ],
+ "quiz": [
+  {"question": "Hva er en triptyk?", "options": ["Et verk i tre deler", "Et maleri på glass", "En slags vannplante"], "explanation": "Dette lerretet er venstre del av tre."},
+  {"question": "Hvorfor heter verket «Agapanthus»?", "options": ["Det ble malt i en by med det navnet", "Planten sto nede til venstre før Monet malte den bort", "Gartneren hans het det"], "explanation": "Planten er borte, men tittelen ble stående."},
+  {"question": "Hvilken øyesykdom hadde Monet da han malte disse lerretene?", "options": ["Medfødt fargeblindhet", "Grønn stær", "Grå stær"], "explanation": "Grå stær gjorde linsene uklare og dempet blått og fiolett."},
+  {"question": "Hvordan kunne Monet flytte så enorme lerreter?", "options": ["De sto på staffelier med hjul", "De ble malt på gulvet", "Hjelpere bar dem til dammen hver dag"], "explanation": "Hjulene gjorde at han kunne stille dem opp side om side i atelieret."},
+  {"question": "Hvor er de tre delene i dag?", "options": ["Alle i Orangerie-museet i Paris", "I tre amerikanske byer", "De gikk tapt i krigen"], "explanation": "Cleveland, St. Louis og Kansas City har hver sin."}
+ ],
+ "facts": [
+  {"text": "Monet malte dette lerretet ute ved kanten av dammen.", "explanation": "Det var for stort til å tas med ut, og han malte det i det store atelieret."},
+  {"text": "Dagen etter våpenhvilen i 1918 tilbød Monet Frankrike store vannliljebilder.", "explanation": "Gaven ble til salene i Orangerie-museet."},
+  {"text": "Denne triptyken ble montert i Orangerie-museet sammen med de andre.", "explanation": "Den ble stående i atelieret og ble solgt flere tiår senere."}
+ ]
+}
