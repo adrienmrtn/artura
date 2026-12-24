@@ -32,5 +32,7 @@ Verified: quiz answers, true/false values and zoom coordinates are identical to 
 
 ## Beyond the first 100: written from a detailed plan (started 2026-12-24)
 - Method: `plans/<slug>.txt` (one detailed plan per lesson, in English notes, used by every language), `plans/BRIEF_WRITE.md` (the author never sees the English lesson), then a comparison of the facts with the English. Tool: `plans/plan.py build | check <lang> <slug>`.
-- Done, in Italian and Hungarian: `riace-bronzes`, `michelangelo-the-last-judgment`, `manet-a-bar-at-the-folies-bergere`, `millet-the-angelus`, `gogh-self-portrait-with-bandaged-ear`. Titles and museums in `plans/meta/<lang>.json`.
+- Batches: `plans/batches/<batch>` (5 lessons each, most opened first). Two passes per language: author (`plans/TASK_WRITE.md`), then a separate reviewer who compares with the English (`plans/TASK_REVIEW.md`). Titles and museums in `plans/meta/<lang>.json`.
+- p01 done in all 31 languages: `riace-bronzes`, `michelangelo-the-last-judgment`, `manet-a-bar-at-the-folies-bergere`, `millet-the-angelus`, `gogh-self-portrait-with-bandaged-ear`.
+- To fix in the English: `riace-bronzes` says "the opposite shoulder drops" (text and quiz); it is the shoulder above the raised hip, as in the plan. To confirm in Latvian: "Siksta kapela" instead of "Sikstas kapela" (glossary and 4 lessons in the app).
 - Not in the app and not in Supabase yet: these slugs are not in `selection.txt`. Not read by a native speaker.
