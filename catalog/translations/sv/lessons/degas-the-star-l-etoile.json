@@ -1,0 +1,37 @@
+{
+  "teaser": "En bankkrasch drev Degas till pastellen. Sedan gömde han en man i svart bakom kulisserna.",
+  "lesson": [
+    {"type": "text", "text": "År 1874 dog Degas far, och familjebanken i Neapel och Paris visade sig vara ett tomt skal med skulder överallt. För att rädda släktens namn sålde Edgar sitt hus och sin konstsamling. För första gången i livet måste han leva på att sälja tavlor. Han var 40 och van att arbeta bara när det behagade honom."},
+    {"type": "text", "text": "Konkursen förändrade hans konst. Stora oljemålningar tog honom månader, medan pasteller, stavar av nästan rent färgpulver, gick snabbt att göra färdiga och snabbt att sälja. Halvt på skämt, halvt bittert kallade han sådana säljbara verk för sina ”artiklar”. Den här lilla dansösen, omkring 58 gånger 42 cm, är en av dem."},
+    {"type": "fact", "text": "Under pastellen finns ett tryck. Degas tecknade först scenen med fet, svart färg på en metallplåt och körde den genom en press tillsammans med ett pappersark. Tekniken, monotypi, ger bara ett enda bra avdrag. Sedan färglade han det för hand."},
+    {"type": "text", "text": "Motivet verkar vara ren charm: en ballerina ensam i ljuset, med en arm lyft, tar emot applåderna. Men Degas kände Parisoperan inifrån, och helt ensam har han inte lämnat henne på scenen."},
+    {"type": "find", "text": "Någon som inte är dansare tittar på från kulisserna. Var är han?", "spots": [
+      {"title": "Mannen i svart", "text": "En svart aftonkostym och inget ansikte: kulissen döljer det. Han står där publiken inte får vara, bredvid en dansös i gul tyllkjol."}
+    ]},
+    {"type": "text", "text": "Rika abonnenter med säsongsplats, les abonnés, hade ett privilegium som låter märkligt i dag: de fick gå bakom scenen. De flesta dansöser kom från fattiga familjer och tjänade lite. En rik ”beskyddare” kunde betala lektioner och hyra, och väntade sig något i gengäld. Alla i publiken visste vad en svart kostym i kulisserna kunde betyda."},
+    {"type": "key", "text": "Degas visar glansen och priset i en och samma bild: stjärnan i ljuset och i skuggan mannen som kanske betalar för hennes karriär."},
+    {"type": "text", "text": "Tillbaka till dansösen. Du ser ner på henne, som från en loge ovanför scenens ena sida. Därifrån ser kroppen hoptryckt och sned ut. Och scenbelysningen kan förändra ett ansikte på märkliga sätt."},
+    {"type": "tour", "title": "En kropp sedd uppifrån", "text": "Tre ställen där den höga synvinkeln och scenljuset förändrar allt.", "spots": [
+      {"title": "Ljus underifrån", "text": "Haka, hals och bröst lyser starkast, medan ögonen ligger i skugga: gaslamporna vid scenkanten kastar ljuset uppåt. Ett svart band fladdrar från halsen när hon rör sig."},
+      {"title": "Bara ett ben", "text": "Hon balanserar på ett enda ben. Det andra är sträckt bakåt och försvinner bakom tyllkjolen, eftersom vi ser henne uppifrån och framifrån."},
+      {"title": "Ett moln av krita", "text": "Kjolen är pastell, gniden tills den glöder och sedan prickad med röda och orange blommor. Ingen kontur håller ihop den. Det ser ut som om den fortfarande snurrade."}
+    ]},
+    {"type": "text", "text": "Lägg märke till hur mycket av arket som är tomt golv. Ungefär halva bilden är en öde, grågrön scen, målad med lösa, svepande drag. Dansösen är skjuten åt höger, som om hon just hade kommit dit och skulle vara borta om en sekund. Kulisserna ovanför flyter ihop i orange och blått, så som för den som följer henne i teaterkikaren."},
+    {"type": "fact", "text": "Degas gjorde omkring 1 500 målningar, pasteller, teckningar och tryck med dansare, ungefär hälften av allt han skapade. Han ska ha förklarat att baletten för honom var en förevändning att få måla rörelse och vackra tyger."},
+    {"type": "text", "text": "Pastellen visades förmodligen på den tredje impressionistutställningen 1877. Den förste ägaren var en målarkollega, Gustave Caillebotte, rik nog att köpa vännernas verk när få andra ville."},
+    {"type": "fact", "text": "När Caillebotte dog 1894 testamenterade han sin samling till franska staten. Tjänstemännen tvistade i två år och tackade nej till en del av den. Degas pasteller togs emot, även den här, och därför kan du se den i Paris i dag."},
+    {"type": "key", "text": "En bild född ur en konkurs och såld som en ”artikel” hamnade på ett statligt museum. Nästa gång du ser en dansös av Degas, titta noga på scenens kanter."}
+  ],
+  "quiz": [
+    {"question": "Vad tvingade Degas att börja göra verk för snabb försäljning?", "options": ["En brand i ateljén", "Att familjebanken kraschade efter faderns död", "En förlorad rättstvist med en konsthandlare"], "explanation": "Bankens skulder kom i dagen 1874, och Degas sålde hus och samling för att hjälpa till att täcka dem."},
+    {"question": "Vad finns under pastellfärgerna?", "options": ["En monotypi, ett tryck i svart med bara ett bra avdrag", "Ett fotografi", "En oljeskiss på duk"], "explanation": "Degas tryckte scenen från en infärgad metallplåt och arbetade sedan över den med pastell."},
+    {"question": "Vem är troligen mannen som skymtar i kulisserna?", "options": ["Dirigenten", "En scenarbetare", "En rik abonnent som fick gå bakom scenen"], "explanation": "Abonnenterna fick gå bakom scenen, och en del var betalande ”beskyddare” åt dansöser."},
+    {"question": "Varför är dansösens haka och hals ljusare än ögonen?", "options": ["Hon har vitt smink bara på halsen", "Lamporna vid scenkanten lyser uppåt", "Papperet har blekts upptill"], "explanation": "Gaslampor längst fram på scenen belyste artisterna underifrån."},
+    {"question": "Vem ägde verket först?", "options": ["Målaren Gustave Caillebotte", "Parisoperan", "Degas bror"], "explanation": "Caillebotte köpte det och testamenterade det till franska staten när han dog 1894."}
+  ],
+  "facts": [
+    {"text": "Vi ser dansösen från parketten, nerifrån och upp.", "explanation": "Synvinkeln är hög, som från en loge ovanför scenens ena sida."},
+    {"text": "Degas kallade verken han gjorde för snabb försäljning för sina ”artiklar”.", "explanation": "Efter familjens konkurs använde han det ordet om det han gjorde för att sälja."},
+    {"text": "Dekoren döljer ansiktet på mannen i kulisserna.", "explanation": "Bara den svarta kostymen syns. Dekoren skymmer huvudet."}
+  ]
+}

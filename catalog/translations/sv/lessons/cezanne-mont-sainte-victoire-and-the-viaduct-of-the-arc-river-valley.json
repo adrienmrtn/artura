@@ -1,0 +1,37 @@
+{
+  "teaser": "Ett berg, målat och tecknat över sextio gånger. Här står en tall mitt i utsikten.",
+  "lesson": [
+    {"type": "text", "text": "Över sextio. Ungefär så många gånger tog sig Paul Cézanne an ett och samma kalkstensberg, i olja och i akvarell. Mont Sainte-Victoire är omkring 1 000 meter högt och reser sig öster om Aix-en-Provence, staden där han föddes och där han dog."},
+    {"type": "text", "text": "Det här är en av de tidiga versionerna, från första halvan av 1880-talet. Cézanne ställde upp staffliet på en kulle vid Montbriand, en lantegendom som hans systers man nyligen hade köpt, och såg österut över dalen kring floden Arc. Berget ligger långt borta, blekt och rosaaktigt till vänster, och dominerar inte än. I de sena versionerna tar det över hela duken."},
+    {"type": "fact", "text": "Första gången Cézanne skrev om utsikten hade han sett den från ett tåg. År 1878 berättade han för sin ungdomsvän, författaren Émile Zola, att berget hade dykt upp när tåget passerade här och att han hade tänkt: vilket vackert motiv. ”Motiv” var hans ord för något som var värt att måla."},
+    {"type": "text", "text": "Järnvägen finns med i bilden. Cézanne ses ofta som den tidlösa naturens målare, men här ställde han ett nästan nytt ingenjörsbygge mitt i sin dal. Det är lätt att ta det för något mycket äldre."},
+    {"type": "find", "text": "En lång valvbro bär tåget tvärs över dalen. Kan du hitta den?", "spots": [
+      {"title": "Viadukten", "text": "En ljus remsa på en rad små valv, som sträcker sig ut till högra kanten. Den var bara några år gammal, byggd för banan mellan Aix och Marseille. Ändå ligger den i dalen som en romersk akvedukt."}
+    ]},
+    {"type": "text", "text": "Det lugna, ålderdomliga intrycket är ingen slump. Cézanne beundrade 1600-talets klassiska landskap, där varje kulle och tempel har sin noga valda plats. Han ville förena den friska färgen hos impressionisterna, som målade snabbt ute i det fria, med stadgan i de gamla tavlorna. Därför ordnade han utsikten kring några få fasta linjer."},
+    {"type": "lines", "text": "En dal, uppbyggd som ett hus.", "lines": [
+      {"label": "Tallen", "text": "En kal stam reser sig genom nästan hela duken och klyver utsikten i två. Många målare hade flyttat sig ett steg åt sidan. Cézanne gjorde hindret till sin mittpelare."},
+      {"label": "Viadukten", "text": "En lång, nästan vågrät linje korsar stammen i rät vinkel. Lodrätt träd, vågrät bro: hela bilden vilar på det korset."},
+      {"label": "Vägen", "text": "En ljus väg skär på snedden över fälten och fortsätter in bakom tallens stam. Den tar dig med från förgrunden och långt in i dalen."},
+      {"label": "Bergskammen", "text": "Bergets kontur klättrar upp till toppen och sjunker sedan i en lång sluttning åt höger, bakom tallen."}
+    ]},
+    {"type": "text", "text": "Titta nu på det som fyller ytorna mellan linjerna. Fälten är små fläckar av grönt, ockra och orange, lagda med korta parallella drag som för det mesta lutar åt samma håll. Himlen är målad på liknande vis. Nära och fjärran är vävda i ett och samma tyg, och därför verkar berget både avlägset och tryckt platt mot ytan."},
+    {"type": "key", "text": "Cézanne kopierade inte utsikten: han byggde upp den på nytt, penseldrag för penseldrag. Därför håller målningen ihop både som platt mönster och som djupt rum."},
+    {"type": "fact", "text": "Duken köptes av familjen Havemeyer från New York, som hade blivit rik på att raffinera socker och hörde till de första amerikanerna som samlade på Cézanne. Den kom till Metropolitan Museum med deras testamentsgåva 1929."},
+    {"type": "text", "text": "Raden av stammar till vänster fungerar som en ridå som dragits åt sidan. Bakom dem ligger pyttesmå, kubformade bondgårdar utströdda på slätten, var och en bara ett par drag i gräddvitt och orange. Omkring tjugofem år senare såg unga målare i Paris på sådana hus och drev idén mycket längre. Deras stil fick namnet kubism."},
+    {"type": "text", "text": "Cézanne återvände till berget i ytterligare två årtionden. Penseldragen blev allt friare, och de sista versionerna är nästan mosaiker i blått och grönt. I oktober 1906 överraskades han av ett oväder när han målade utomhus och föll ihop på vägen hem. Ungefär en vecka senare dog han."},
+    {"type": "fact", "text": "Namnet betyder ”den heliga segerns berg”. En lokal tradition knyter det till en romersk fältherre som besegrade inträngande stammar på slätten nedanför, omkring hundra år före vår tideräkning."}
+  ],
+  "quiz": [
+    {"question": "Ungefär hur många gånger målade eller tecknade Cézanne Mont Sainte-Victoire?", "options": ["Omkring fem", "Över sextio", "Exakt tolv"], "explanation": "Han återvände till berget i över sextio oljemålningar och akvareller."},
+    {"question": "Vad är det långa bygget med valv i dalen?", "options": ["En järnvägsviadukt som bara var några år gammal", "En romersk akvedukt", "En medeltida stadsmur"], "explanation": "Den bar järnvägen mellan Aix och Marseille."},
+    {"question": "Vad gjorde Cézanne med tallen mitt i utsikten?", "options": ["Han utelämnade den", "Han flyttade den till kanten", "Han gjorde den till bildens mittpelare"], "explanation": "Stammen klyver duken och korsar viadukten i rät vinkel."},
+    {"question": "Hur är fälten målade?", "options": ["Med korta parallella drag som mest lutar åt samma håll", "Med mjuka, osynliga övergångar", "Med prickar av ren färg"], "explanation": "Fält och himmel har fått liknande sneda penseldrag."},
+    {"question": "Vad menade Cézanne med ett ”motiv”?", "options": ["En dekorativ bård", "Något som var värt att måla", "Ett musikaliskt tema"], "explanation": "Han använde ordet om en utsikt eller ett ämne som han ville måla."}
+  ],
+  "facts": [
+    {"text": "Första gången Cézanne beskrev utsikten hade han sett den från ett tåg.", "explanation": "Han skrev om den till sin vän Zola i ett brev 1878."},
+    {"text": "I den här tidiga versionen fyller berget hela duken.", "explanation": "Här är berget blekt och avlägset. Det tar över först i de sena versionerna."},
+    {"text": "Målningen kom till Metropolitan Museum genom familjen Havemeyer.", "explanation": "Den kom med familjen Havemeyers testamentsgåva 1929."}
+  ]
+}
