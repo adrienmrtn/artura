@@ -1,0 +1,35 @@
+{
+ "teaser": "Fågeln i titeln tar upp mindre än en tusendel av duken.",
+ "lesson": [
+  {"type": "text", "text": "Mindre än en tusendel. Ungefär så stor del av duken får lärkan, fågeln som har gett målningen dess namn. Resten går till ett fält, en himmel och en barfota flicka som har stannat mitt i steget."},
+  {"type": "find", "text": "Lärkan finns i bilden och sjunger. Kan du få syn på den?", "spots": [
+   {"title": "Lärkan", "text": "En liten mörk prick med två vingar, högt uppe på den bleka himlen. Sånglärkor sjunger medan de stiger, ofta så högt att man hör dem långt innan man ser dem. Breton låter dig leta, precis som flickan gör."}
+  ]},
+  {"type": "text", "text": "Det verkliga motivet är alltså lyssnandet. Jules Breton stod inför ett problem som ingen målare kan lösa direkt: ett ljud. Hans lösning var att måla en människa som hör det, och göra hennes reaktion så tydlig att du själv fyller i sången."},
+  {"type": "tour", "title": "Så målar man ett ljud", "text": "Tre ställen där Breton visar vad sången gör, i stället för själva sången.", "spots": [
+   {"title": "Ansiktet", "text": "Hakan lyft, läpparna isär, blicken vänd uppåt och åt sidan. Hon tycks hålla andan för att höra."},
+   {"title": "Skäran", "text": "Den krökta klingan hänger bortglömd i hennes högra hand. Den berättar vad hon var på väg till: att skörda säd för hand, framåtböjd hela dagen."},
+   {"title": "Bara fötter", "text": "De står på jordstigen, den ena framför den andra, hejdade mitt i ett steg. Lärkor sjunger i gryningen, så det här är vägen till arbetet, inte vägen hem."}
+  ]},
+  {"type": "text", "text": "Då ser man den röda skivan vid horisonten med nya ögon: solen går upp. Ljuset kommer bakifrån, och därför ligger ansiktet och blusen i skugga medan himlen glöder orange. Målare kallar effekten contre-jour, franska för ”mot dagsljuset”, alltså motljus."},
+  {"type": "fact", "text": "Breton skrev poesi vid sidan av måleriet. Han gav ut flera diktsamlingar och, senare i livet, en minnesbok om uppväxten på landsbygden som han aldrig slutade måla."},
+  {"type": "text", "text": "Han växte upp i Courrières, en jordbruksby i norra Frankrike, och målade människorna där i årtionden. Men jämför med hårdare skildrare av livet på landet: Bretons arbetare är inte nedbrutna av slitet. Den här flickan är stark och rak, nästan en staty. Beundrarna tyckte att det var ädelt, kritikerna att det var för vackert för att vara sant."},
+  {"type": "fact", "text": "År 1880 gick den unge och okände Vincent van Gogh i flera dagar genom norra Frankrike för att se platsen där Breton, som han beundrade, bodde och arbetade. Han kom fram till byn, såg tegelväggen till målarens fina nya ateljé, tappade modet och vände tillbaka."},
+  {"type": "key", "text": "Breton räknas till realismen på grund av motivet, vanliga lantarbetare. Men han målar dem med en värdighet som äldre konst förbehöll helgon och gudinnor."},
+  {"type": "text", "text": "Tavlan hamnade snart hos en samlare i Chicago, och Amerika tog den till sitt hjärta. År 1915 lånade författaren Willa Cather titeln till en roman om en småstadsflicka som blir operasångerska. År 1934 utsågs den i en tidningsomröstning till landets mest älskade målning, och presidentfrun Eleanor Roosevelt presenterade den på världsutställningen i Chicago."},
+  {"type": "fact", "text": "Då hade smaken på museerna hunnit ändras. Den moderna konsten hade kommit, och många experter tyckte att en bondflicka i gryningen såg sentimental och gammalmodig ut. Publiken röstade på henne ändå."},
+  {"type": "text", "text": "Skådespelaren Bill Murray har berättat hur han som ung i Chicago irrade in på museet efter en katastrofkväll på scenen och kände att han inte hade något kvar. Han ställde sig framför flickan och tänkte att inte heller hon har några lysande utsikter, men solen går upp och hon får en ny chans. Han gick därifrån och kämpade vidare."}
+ ],
+ "quiz": [
+  {"question": "Hur målar Breton lärkans sång?", "options": ["Med noter på himlen", "Genom att visa någon som stannar och lyssnar", "Genom att måla fågeln jättestor"], "explanation": "Han målar lyssnarens reaktion och låter dig själv föreställa dig sången."},
+  {"question": "Vilken tid på dagen är det?", "options": ["Soluppgång", "Mitt på dagen", "Solnedgång, efter arbetet"], "explanation": "Lärkor sjunger i gryningen, och hon är på väg till arbetet."},
+  {"question": "Vad har flickan i handen?", "options": ["En korg med vete", "En vattenkruka", "En skära"], "explanation": "Det är en krökt klinga för att skörda säd för hand."},
+  {"question": "Vilken berömd målare gick i dagar till Bretons by och vände sedan om?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Van Gogh kom fram till Bretons ateljévägg 1880 och tappade modet."},
+  {"question": "Vad hände med målningen 1934?", "options": ["Den röstades fram som Amerikas mest älskade målning", "Den stals från museet", "Den såldes till en fransk samlare"], "explanation": "Den vann en tidningsomröstning, och Eleanor Roosevelt presenterade den för publiken."}
+ ],
+ "facts": [
+  {"text": "Flickans ansikte belyses framifrån av solen.", "explanation": "Solen står bakom henne, så ansiktet ligger i skugga mot en glödande himmel."},
+  {"text": "Jules Breton gav också ut egna dikter.", "explanation": "Han publicerade flera diktsamlingar vid sidan av måleriet."},
+  {"text": "Willa Cathers roman gav målningen dess titel.", "explanation": "Det var tvärtom: Cather tog titeln till sin bok från 1915 från Bretons målning från 1884."}
+ ]
+}

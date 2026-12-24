@@ -1,0 +1,48 @@
+{
+ "teaser": "En järnvägsstation målad som en känsla, med ett kyligt nummer mitt i alltihop.",
+ "lesson": [
+  {"type": "text", "text": "Allt i den här bilden tycks smälta. Röken ringlar, kroppar flyter ihop till gröna vågor och järnet löses upp i ånga. Men nära mitten sitter något som vägrar smälta: talet 6943, i skarpa orangegula siffror, lika platt och exakt som en etikett på en packlår."},
+  {"type": "text", "text": "Den krocken är själva motivet. Umberto Boccioni målar en järnvägsstation just när ett tåg går, och han vill ha två saker på samma duk: maskinen, hård och numrerad, och känslan hos människorna som den strax ska skilja åt, en känsla utan några kanter alls."},
+  {"type": "find", "text": "Numret hör till ett lok. Skorstenen och den runda ångpannan är halvt gömda i ångan ovanför. Hittar du dem?", "spots": [
+   {"title": "Loket", "text": "Mörka ringar staplade på varandra: skorstenen och den runda ångpannan, sedda framifrån. Blek ånga med orange kanter väller ut på båda sidor."}
+  ]},
+  {"type": "text", "text": "När du väl har hittat loket faller resten på plats. Siffrorna är lokets nummer, målat på metallen. Boccioni visar loket framifrån, från sidan och i bitar, allt på en gång, som om flera ögonkast hade lagts ovanpå varandra."},
+  {"type": "fact", "text": "Målade eller schablonerade bokstäver och siffror var ett splitternytt grepp 1911. Georges Braque och Pablo Picasso hade just börjat lägga in dem i sina kubistiska bilder i Paris. Inom några månader hade Boccioni snappat upp idén."},
+  {"type": "text", "text": "Han hade själv sett de bilderna. Hösten 1911 reste han till Paris, där hans vän Gino Severini tog med honom runt i ateljéerna. Tillbaka i Milano arbetade han om sina stationsbilder med de vassa, splittrade plan han just hade upptäckt."},
+  {"type": "text", "text": "Men kubismen var sval och analytisk, ett sätt att studera en gitarr eller en flaska. Boccioni ville att den skulle bära känslor. Därför låter han långa, svällande strömmar av mörkgrönt gå runt loket, och i strömmarna gömmer han människor."},
+  {"type": "tour", "title": "Inne i vågorna", "text": "De gröna stråken på sidorna är inte rök. Följ dem långsamt.", "spots": [
+   {"title": "En omfamning", "text": "Två gestalter pressar sig tätt samman, med armarna om varandra. Kropparna är uppbrutna i facetter som slipad sten och är tonade i samma gröna färg som strömmen som bär dem."},
+   {"title": "Samma par igen", "text": "Till höger klamrar sig ett annat par fast vid varandra. Många ser det som samma avsked, upprepat över duken så som ett minne spelas upp om och om igen."},
+   {"title": "Strömmen", "text": "Längre ner hopar sig omfamningarna och tumlar fram längs ett snett flöde. Det går inte längre att räkna människorna. Uppbrottet har blivit en enda rinnande rörelse."}
+  ]},
+  {"type": "key", "text": "Boccioni kallade bilderna Sinnesstämningar. Han ville måla hur en plats känns inifrån, där tingen böjs av känslorna."},
+  {"type": "text", "text": "Avskeden är den första av tre. Den andra, De som reser, visar passagerarna som rycks bort i sneda streck. Den tredje, De som stannar, visar de kvarlämnade på väg hem under tunga lodräta linjer, som regn. Varje stämning har sin egen sorts linje, och här är det vågen."},
+  {"type": "lines", "text": "Kurvorna ordnar hela ytan, men en sak står emot dem.", "lines": [
+   {"label": "Underströmmen", "text": "En bred våg buktar nedåt över nedre halvan och drar med sig de omfamnade gestalterna. Boccioni ville att de gungande linjerna skulle kännas som förvirringen i ett avsked."},
+   {"label": "Det orange bandet", "text": "Ett stråk av rött och gult slingrar sig uppåt höger från loket, som eldsken på ånga. Det är den hetaste strimman i en mörk bild."},
+   {"label": "Den raka linjen", "text": "6943 står helt vågrätt. Mot alla kurvor framstår numret som ett obestridligt faktum: tåget kommer att gå."}
+  ]},
+  {"type": "fact", "text": "De tre Sinnesstämningarna visades tillsammans i Paris i februari 1912, på den första stora futuristutställningen utanför Italien. Nelson Rockefeller, tidigare vicepresident i USA, skänkte sviten till Museum of Modern Art 1979."},
+  {"type": "text", "text": "Här och där i diset finns också små spår av stationen. De är lätta att förbise eftersom de är så vardagliga: en ledningsmast, några signalljus. Vart och ett är en bit av samma kyliga system som numret."},
+  {"type": "explore", "spots": [
+   {"title": "Ledningsmasten", "text": "Uppe till vänster står en gallermast med tvärslåar, tecknad med tunna svarta streck. Elektriciteten och järnvägen kommer hand i hand."},
+   {"title": "Röd skiva", "text": "Strax under numret glöder ett runt rött ljus, som en signallampa eller en baklykta sedd genom ångan."},
+   {"title": "Gul lampa", "text": "Nere till vänster lyser en gul skiva med svart ring, en av de klaraste fläckarna i allt det mörkgröna."},
+   {"title": "6943", "text": "Platta siffror, utan skugga eller perspektiv. De ligger på dukens yta medan allt omkring dem sjunker in på djupet."},
+   {"title": "Mörk kil", "text": "En svart massa med skarpa kanter under ångpannan: lokets tunga front."}
+  ]},
+  {"type": "text", "text": "Duken är inte stor, omkring 70 gånger 96 centimeter. I den packade Boccioni in en idé som film och serier senare skulle ta för given: en enda bild kan rymma flera ögonblick. Och ett nummer på en maskin kan krossa ditt hjärta."}
+ ],
+ "quiz": [
+  {"question": "Vad är talet 6943?", "options": ["Målningens pris", "Lokets nummer", "Ett perrongnummer som kritiker hittat på"], "explanation": "Siffrorna är lokets nummer, målat på metallen."},
+  {"question": "Vad gömmer sig i de gröna vågorna på sidorna?", "options": ["Par som omfamnar varandra", "Hästar", "Träd"], "explanation": "Människor som håller om varandra till avsked förs med av de gröna strömmarna."},
+  {"question": "Vad tog Boccioni med sig från resan till Paris 1911?", "options": ["En förkärlek för landskap", "En ny sorts färg", "Kubismens splittrade plan och bokstäver"], "explanation": "Han arbetade om stationsbilderna efter att ha sett kubistiska verk där."},
+  {"question": "Avskeden är den första av hur många Sinnesstämningar?", "options": ["Två", "Tre", "Fem"], "explanation": "Sedan följer De som reser och De som stannar."},
+  {"question": "Vilken sorts linje dominerar Avskeden?", "options": ["Gungande vågor", "Stränga lodräta linjer", "Ett schackrutemönster"], "explanation": "Boccioni gav avskedet en egen sorts linje, vågen."}
+ ],
+ "facts": [
+  {"text": "De tre målningarna i Sinnesstämningar är utspridda på tre olika museer.", "explanation": "Hela sviten skänktes till Museum of Modern Art 1979."},
+  {"text": "Boccioni lånade idén med målade siffror av kubisterna.", "explanation": "Braque och Picasso hade just börjat lägga in siffror och bokstäver i sina bilder."},
+  {"text": "Avskeden är en jätteduk, mer än 3 meter bred.", "explanation": "Den är bara omkring 70 gånger 96 centimeter."}
+ ]
+}
