@@ -1,0 +1,35 @@
+{
+ "teaser": "Lind, kelle järgi maal on nime saanud, hõlmab lõuendist alla tuhandiku.",
+ "lesson": [
+  {"type": "text", "text": "Alla ühe tuhandiku: umbes nii suure osa sellest lõuendist saab lõoke, lind, kelle järgi maal on nime saanud. Kõik ülejäänu kuulub põllule, taevale ja paljajalu tüdrukule, kes on seisma jäänud."},
+  {"type": "find", "text": "Lõoke on pildil olemas ja laulab. Kas märkad teda?", "spots": [
+   {"title": "Lõoke", "text": "Tume kahe tiivaga täpike kõrgel kahvatus taevas. Põldlõoke laulab üles tõustes, sageli nii kõrgel, et kuuled teda ammu enne, kui näed. Breton paneb sind otsima, nagu otsib ka tüdruk."}
+  ]},
+  {"type": "text", "text": "Seega on pildi tegelik teema kuulamine. Jules Bretonil oli mure, mida ükski maalija otse lahendada ei saa: heli. Tema lahendus oli maalida inimene, kes seda kuuleb, ja näidata tema reaktsiooni nii selgelt, et laulu lisad sina ise."},
+  {"type": "tour", "title": "Kuidas maalida heli", "text": "Kolm kohta, kus Breton näitab laulu enda asemel seda, kuidas laul mõjub.", "spots": [
+   {"title": "Tüdruku nägu", "text": "Lõug püsti, huuled paokil, silmad üles ja kõrvale pööratud. Ta näib hinge kinni hoidvat, et kuulda."},
+   {"title": "Sirp", "text": "Kõver tera ripub unustatult tüdruku paremas käes. See ütleb, kuhu tüdruk teel on: vilja käsitsi lõikama, terve päeva küürus."},
+   {"title": "Paljad jalad", "text": "Jalad mullasel rajal, üks teisest ees, peatunud keset sammu. Lõokesed laulavad koidu ajal, seega on see tee tööle, mitte koju."}
+  ]},
+  {"type": "text", "text": "Nüüd saad teisiti aru ka punasest kettast silmapiiril: päike tõuseb. Valgus tuleb tüdruku selja tagant, seepärast jäävad nägu ja pluus varju, samal ajal kui taevas hõõgub oranžilt. Maalijad kutsuvad seda efekti contre-jour, mis on prantsuse keeles „vastu päevavalgust“."},
+  {"type": "fact", "text": "Breton mitte ainult ei maalinud, vaid kirjutas ka luulet. Ta avaldas mitu värsiraamatut ja hiljem mälestusraamatu lapsepõlvest maakohas, mida ta ei lakanud kunagi maalimast."},
+  {"type": "text", "text": "Breton kasvas üles Põhja-Prantsusmaal Courrières' põllumajanduskülas ja maalis aastakümneid sealseid inimesi. Aga võrdle teda karmimate maaelu maalijatega: Bretoni töölisi pole töö murdnud. See tüdruk on tugev, sirge seljaga, peaaegu nagu raidkuju. Austajad pidasid seda õilsaks, kriitikud liiga ilusaks, et tõsi olla."},
+  {"type": "fact", "text": "1880. aastal kõndis noor tundmatu Vincent van Gogh mitu päeva läbi Põhja-Prantsusmaa, et näha, kus elab ja töötab tema imetletud Breton. Ta jõudis külla, nägi maalija uhke uue ateljee tellisseina, kaotas julguse ja kõndis tagasi."},
+  {"type": "key", "text": "Bretoni seob realismiga teema: tavalised põllutöölised. Kuid ta maalib neid väärikusega, mille vanem kunst hoidis pühakutele ja jumalannadele."},
+  {"type": "text", "text": "Peagi lahkus pilt Prantsusmaalt Chicago koguja juurde ja Ameerika võttis selle omaks. 1915. aastal laenas kirjanik Willa Cather selle pealkirja raamatule väikelinna tüdrukust, kellest saab ooperilaulja. 1934. aastal kuulutati see ühe ajalehe konkursil riigi armastatuimaks maaliks ja esileedi Eleanor Roosevelt esitles seda Chicago maailmanäitusel."},
+  {"type": "fact", "text": "Selleks ajaks oli muuseumide maitse muutunud. Moodne kunst oli kohale jõudnud ja paljudele asjatundjatele tundus koidikul seisev talutüdruk härdameelne ja iganenud. Rahvas hääletas ikkagi tema poolt."},
+  {"type": "text", "text": "Näitleja Bill Murray on rääkinud, kuidas ta noorena Chicagos pärast katastroofilist õhtut laval muuseumisse uitas, tundes, et tal pole midagi järel. Ta seisis selle tüdruku ees ja mõtles: ka sellel tüdrukul pole suuri väljavaateid, ometi tõuseb päike ja tüdruk saab uue võimaluse. Murray väljus muuseumist ega andnud alla."}
+ ],
+ "quiz": [
+  {"question": "Kuidas maalib Breton lõokese laulu?", "options": ["Noodimärkidega taevas", "Näidates inimest, kes jääb kuulama", "Maalides linnu väga suurena"], "explanation": "Ta maalib kuulaja reaktsiooni ja laulu kujutled sina."},
+  {"question": "Mis kellaaeg pildil on?", "options": ["Päikesetõus", "Keskpäev", "Päikeseloojang pärast tööd"], "explanation": "Lõokesed laulavad koidu ajal ja tüdruk on teel tööle."},
+  {"question": "Mida tüdruk käes hoiab?", "options": ["Korvitäit nisu", "Veekannu", "Sirpi"], "explanation": "Kõvera teraga lõigatakse vilja käsitsi."},
+  {"question": "Milline kuulus maalija kõndis mitu päeva Bretoni külla ja pööras siis tagasi?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Van Gogh jõudis 1880. aastal Bretoni ateljee seinani ja kaotas julguse."},
+  {"question": "Mis juhtus maaliga 1934. aastal?", "options": ["See valiti Ameerika armastatuimaks maaliks", "See varastati muuseumist", "See müüdi prantsuse kogujale"], "explanation": "See võitis ajalehe konkursi ja Eleanor Roosevelt esitles seda rahvale."}
+ ],
+ "facts": [
+  {"text": "Päike valgustab tüdruku nägu eestpoolt.", "explanation": "Päike on tüdruku selja taga, nii et nägu jääb helendava taeva taustal varju."},
+  {"text": "Jules Breton oli ka avaldatud luuletaja.", "explanation": "Maalimise kõrval andis ta välja mitu värsiraamatut."},
+  {"text": "Maal sai pealkirja Willa Catheri samanimelise romaani järgi.", "explanation": "Vastupidi: Cather võttis 1915. aasta raamatu pealkirja Bretoni 1884. aasta maalilt."}
+ ]
+}
