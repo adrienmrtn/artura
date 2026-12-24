@@ -1,0 +1,44 @@
+{
+ "teaser": "Une princesse enfermée dans une tour, un dieu changé en pluie, et un petit rectangle noir.",
+ "lesson": [
+  {"type": "text", "text": "Tout commence par un refus. Dans les années 1890, l'État autrichien commande à Klimt trois immenses peintures de plafond pour l'université de Vienne. Des professeurs signent une pétition contre elles, des critiques les jugent laides et indécentes. En 1905, Klimt renonce, rend l'argent et garde ses toiles."},
+  {"type": "text", "text": "Dès lors, il fuit les commandes de l'État et peint ce qui lui plaît, pour des acheteurs privés. Deux ans plus tard, il s'empare d'un mythe grec que Titien et Rembrandt ont peint avant lui. Et il le traite avec une franchise qu'aucun ministère n'aurait acceptée."},
+  {"type": "text", "text": "Un roi apprend par une prophétie que son petit-fils le tuera. Il enferme alors sa fille unique, Danaé, là où aucun homme ne peut l'atteindre. Zeus, le roi des dieux, entre quand même : il se change en pluie d'or."},
+  {"type": "fact", "text": "Le plan du père échoue sur toute la ligne. Danaé met au monde le héros Persée. Des années plus tard, lors de jeux sportifs, Persée lance un disque et tue son grand-père par accident."},
+  {"type": "text", "text": "Les peintres d'autrefois montraient une chambre : un lit, des rideaux, souvent une servante qui tente d'attraper les pièces au vol. Klimt balaie tout cela. Voyons ce qui reste une fois les meubles partis."},
+  {"type": "lines", "text": "Deux mouvements remplissent cette petite toile presque carrée, et un bord oblique la partage.", "lines": [
+   {"label": "La boucle", "text": "La tête, les cheveux, la hanche et la cuisse relevée forment une boucle fermée. Danaé est pelotonnée comme une dormeuse, ou comme un enfant avant de naître. La boucle remplit la toile presque d'un bord à l'autre."},
+   {"label": "La pluie", "text": "L'or entre en haut à gauche et se déverse derrière la cuisse en un seul flot. C'est la seule chose du tableau qui vienne du dehors."},
+   {"label": "La peau et l'ombre", "text": "Une diagonale coupe l'image en deux : la peau claire au-dessus, un voile sombre et transparent au-dessous. Ni sol, ni mur, ni horizon pour te dire où elle se trouve."}
+  ]},
+  {"type": "text", "text": "Le corps est si rapproché qu'une seule cuisse occupe près d'un tiers de la toile. Tu ne regardes pas l'intérieur d'une pièce. La porte de la tour s'est refermée sur toi aussi : te voilà beaucoup plus près d'elle que la politesse ne le permet."},
+  {"type": "key", "text": "Klimt raconte le mythe sans aucun décor. Le corps devient à lui seul toute la composition, replié pour tenir dans un cadre presque carré."},
+  {"type": "text", "text": "Passons à l'or : il est peint en pièces, en paillettes, en petits gribouillis brillants. Et parmi toutes ces formes rondes, Klimt en a glissé une qui ne l'est pas du tout."},
+  {"type": "find", "text": "Quelque part dans le flot d'or se cache un rectangle noir, dressé à la verticale. Touche-le.", "spots": [
+   {"title": "L'intrus", "text": "Une petite barre noire cernée d'or, parmi les pièces, près du bord gauche. Klimt employait souvent les rectangles durs comme signe masculin et les cercles comme signe féminin. Beaucoup voient dans celui-ci Zeus en personne."}
+  ]},
+  {"type": "text", "text": "Une fois ce code connu, le voile de droite se lit autrement, lui aussi. Il est semé d'anneaux d'or et de formes arrondies : c'est le côté féminin du tableau, face au rectangle dur, de part et d'autre du corps."},
+  {"type": "fact", "text": "L'or était une affaire de famille. Le père de Klimt était graveur sur or, et Gustav a grandi en regardant travailler ce métal. Devenu peintre, il a utilisé de la vraie feuille d'or, de minces pellicules d'or battu appliquées sur la toile."},
+  {"type": "text", "text": "Et Danaé ? Dans les versions plus anciennes, elle lève souvent les yeux vers la pluie, surprise ou accueillante. La Danaé de Klimt, elle, ne regarde rien."},
+  {"type": "tour", "title": "Ce qu'elle ressent", "text": "Trois détails portent l'émotion du tableau.", "spots": [
+   {"title": "Le visage", "text": "Yeux clos, lèvres entrouvertes, joues rosies : elle dort, ou elle est perdue dans ses sensations. C'est ce plaisir affiché qui rendait le tableau audacieux en 1907."},
+   {"title": "La main", "text": "Près de la poitrine, ses doigts se crispent sur le tissu à motifs. Un geste tendu dans un corps qui paraît par ailleurs totalement détendu."},
+   {"title": "Les cheveux roux", "text": "Une masse de vagues rouge orangé remplit le haut du tableau, à droite. Klimt a donné cette chevelure de feu à bien des femmes qu'il a peintes. Ici, elle forme comme une seconde couverture autour de la tête."}
+  ]},
+  {"type": "text", "text": "La Vienne de ces années-là est la ville de Sigmund Freud, où médecins et écrivains commencent à parler ouvertement des rêves et du désir. Klimt peint le même sujet, avec un mythe pour prétexte."},
+  {"type": "fact", "text": "La toile ne mesure qu'environ 77 sur 83 centimètres, moins que bien des affiches qui en sont tirées. Elle appartient à une collection particulière : on la voit donc en public beaucoup moins souvent que « Le Baiser »."},
+  {"type": "text", "text": "Ceux qui s'en sont pris à Klimt attendaient de lui un plafond au sujet noble. Il a répondu par une femme endormie, une poignée d'or et un rectangle noir. D'après toi, lequel regarderait-on encore aujourd'hui : ce noble plafond ou ce tableau ?"}
+ ],
+ "quiz": [
+  {"question": "Pourquoi le père de Danaé l'a-t-il enfermée ?", "options": ["Elle refusait de se marier", "Une prophétie disait que le fils de Danaé le tuerait", "Elle avait volé son or"], "explanation": "Il redoutait la prophétie selon laquelle son petit-fils le tuerait."},
+  {"question": "Sous quelle forme Zeus parvient-il jusqu'à Danaé ?", "options": ["Une pluie d'or", "Un cygne", "Un rayon de lune"], "explanation": "Zeus se change en pluie d'or pour arriver jusqu'à elle."},
+  {"question": "Qu'est-ce que Klimt a supprimé par rapport aux peintures plus anciennes de ce mythe ?", "options": ["L'or", "Les cheveux de Danaé", "La chambre, le lit et la servante"], "explanation": "Il abandonne tout le décor et ne garde que le corps, le voile et l'or."},
+  {"question": "Comment lit-on souvent le petit rectangle noir perdu dans l'or ?", "options": ["Une fenêtre de la tour", "Un symbole masculin représentant Zeus", "La signature du peintre"], "explanation": "Chez Klimt, les rectangles durs sont souvent un signe masculin : beaucoup voient ici Zeus."},
+  {"question": "Qu'est-il arrivé à Klimt deux ans avant qu'il peigne Danaé ?", "options": ["Il a renoncé à une commande de l'État après les attaques contre ses peintures pour l'université", "Il a remporté une médaille d'or à Paris", "Il est parti vivre en Italie"], "explanation": "En 1905, il a remboursé l'État et gardé ses toiles de plafond tant attaquées."}
+ ],
+ "facts": [
+  {"text": "La Danaé de Klimt lève des yeux surpris vers l'or qui tombe.", "explanation": "Elle a les yeux fermés et ne regarde rien."},
+  {"text": "Le père de Klimt travaillait l'or comme graveur.", "explanation": "Gustav a grandi auprès de ce métal, qu'il a ensuite employé en vraie feuille d'or."},
+  {"text": "Le tableau montre la chambre en détail, avec un lit et des rideaux.", "explanation": "Klimt a supprimé tout décor : il ne reste que le corps, le voile et l'or."}
+ ]
+}
