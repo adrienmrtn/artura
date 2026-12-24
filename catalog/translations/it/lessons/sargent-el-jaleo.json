@@ -1,0 +1,43 @@
+{
+ "teaser": "Una ballerina colta a metà passo, illuminata dal basso, in una stanza che quasi si sente.",
+ "lesson": [
+  {"type": "text", "text": "Un tacco ha appena battuto il pavimento. La ballerina si piega all'indietro tanto che dovrebbe cadere, un braccio lanciato in fuori, l'altra mano stretta su un lembo di gonna. Tra mezzo secondo niente sarà più dov'è ora. Sargent ferma la musica proprio su quel colpo."},
+  {"type": "text", "text": "Il titolo dà un nome al chiasso. Nel flamenco il «jaleo» è il baccano intorno a chi balla: i battimani, i colpi di tacco, le grida d'incoraggiamento. Un quadro sul suono, fatto quasi soltanto di nero, bianco e grigio."},
+  {"type": "text", "text": "Come si fa a rendere rumorosa una tela muta? Parte della risposta sta in com'è costruita la scena. È larghissima, circa 3,5 metri, e Sargent usa tutta quella larghezza come un palcoscenico."},
+  {"type": "lines", "text": "Tre direzioni mettono ordine in tutto il quadro.", "lines": [
+   {"label": "La fila", "text": "I musicisti siedono fianco a fianco lungo il muro, in un'unica fascia scura, come note sul pentagramma. Sono loro il ritmo costante."},
+   {"label": "L'inclinazione", "text": "La ballerina si rovescia all'indietro contro quella fila immobile. Il suo corpo è una linea obliqua, e a reggerlo c'è soltanto il prossimo passo."},
+   {"label": "Il braccio", "text": "Il braccio teso scatta verso destra e spinge il tuo sguardo fino alle donne sul bordo del quadro."}
+  ]},
+  {"type": "text", "text": "Una fila orizzontale e un corpo che la attraversa cadendo: il ritmo, e la rottura del ritmo. Poi c'è la luce, la cosa più strana della stanza. Non arriva né da una finestra né da un lampadario."},
+  {"type": "text", "text": "Viene dal basso e da davanti, come da lampade a terra che non vediamo, come le luci della ribalta di un teatro. Ecco perché l'orlo della gonna sfolgora, i visi sono illuminati da sotto il mento e ombre enormi si arrampicano sul muro dietro tutti."},
+  {"type": "fact", "text": "Sargent aveva visto balli come questo circa tre anni prima, a 23 anni, viaggiando nel sud della Spagna. Ma la tela non la dipinse lì: la costruì nel 1882 nel suo atelier di Parigi, con schizzi, ricordi e una modella che teneva la posa."},
+  {"type": "text", "text": "Aveva 26 anni, e il quadro doveva farsi notare al Salon di Parigi di quell'anno, l'enorme mostra annuale. Ci riuscì. A chi lo guardava vennero in mente Goya e Velázquez, i maestri spagnoli che lui ammirava. Di colpo il giovane americano aveva un nome."},
+  {"type": "text", "text": "Per quanto tutto corra, la scena è piena di piccole cose immobili, che Sargent ha posato in mezzo al frastuono. Una di queste è la macchia di colore più viva di tutta la parte sinistra."},
+  {"type": "find", "text": "Qualcuno ha lasciato lì un frutto. Dov'è?", "spots": [
+   {"title": "L'arancia", "text": "Un'arancia solitaria sta su una sedia vuota, tra i musicisti. Un posto rimasto libero, uno spuntino dimenticato: un briciolo di vita quotidiana nel bel mezzo dello spettacolo."}
+  ]},
+  {"type": "text", "text": "All'altro capo della tela, lo scialle rosso arancio di una donna sulla destra risponde a quell'arancia. Due note calde, una minuscola e una grande, fanno da cornice a un mondo di grigi. Ora che il tuo occhio si è allenato, vai a trovare chi fa tutto quel chiasso."},
+  {"type": "tour", "title": "Il jaleo", "text": "Chi fa tutto questo baccano?", "spots": [
+   {"title": "Testa all'indietro", "text": "Un uomo appoggia il capo al muro, la bocca aperta: canta o grida, perso nella musica. Il davanti bianco della sua camicia prende la luce dal basso."},
+   {"title": "I chitarristi", "text": "Due chitarre fianco a fianco: il legno chiaro e le mani dei suonatori emergono dal buio. Sopra, i visi quasi svaniscono sotto le tese dei cappelli."},
+   {"title": "Le donne", "text": "All'estrema destra, donne in scialli sgargianti battono le mani, e una alza di scatto il braccio dritto in aria. Qui c'è il colore più acceso del quadro, ed è l'angolo più rumoroso della stanza."},
+   {"title": "La gonna", "text": "Metri di raso bianco, dipinti con lunghe pennellate cariche di bianco, crema e grigio. È la forma chiara più grande del quadro, ed è ancora in movimento."}
+  ]},
+  {"type": "fact", "text": "Sopra i musicisti, due chitarre appese al muro spoglio aspettano il loro turno. Più in basso, vicino alle teste degli uomini, ci sono deboli segni rossastri: uno sembra l'impronta di una mano."},
+  {"type": "fact", "text": "Il quadro ha uno spazio tutto suo. Nel 1914 la collezionista di Boston Isabella Stewart Gardner creò nel suo museo una nicchia in stile spagnolo, con un arco e luci basse che ricordano la ribalta. Lo fece quando il dipinto non era ancora suo. Il parente che lo possedeva colse l'allusione e glielo regalò."},
+  {"type": "key", "text": "In un'immagine ferma, il movimento nasce dallo squilibrio. Sargent ha scelto l'unico istante in cui la ballerina non può assolutamente restare com'è, così è la tua mente a completare il passo."}
+ ],
+ "quiz": [
+  {"question": "Che cosa significa «jaleo»?", "options": ["La gonna bianca della ballerina", "Le grida e i battimani intorno a chi balla il flamenco", "Una città del sud della Spagna"], "explanation": "È il baccano che incita la ballerina."},
+  {"question": "Da dove viene la luce della scena?", "options": ["Dal basso, come le luci della ribalta di un teatro", "Da una finestra a sinistra", "Da candele appese al muro"], "explanation": "La luce sale dal pavimento e proietta lunghe ombre sul muro."},
+  {"question": "Dove dipinse Sargent la tela?", "options": ["In una taverna di Siviglia", "A Boston", "Nel suo atelier di Parigi"], "explanation": "La dipinse a Parigi nel 1882, da schizzi e ricordi del viaggio in Spagna."},
+  {"question": "Che cosa c'è sulla sedia vuota?", "options": ["Un cappello", "Un'arancia", "Un tamburello"], "explanation": "Tra i musicisti, qualcuno ha lasciato un'arancia sulla sedia."},
+  {"question": "Che cosa fece Isabella Stewart Gardner per il quadro?", "options": ["Creò apposta una nicchia nel suo museo", "Ne fece ridipingere lo sfondo", "Lo vendette al Louvre"], "explanation": "Per esporlo realizzò uno spazio in stile spagnolo con luci basse."}
+ ],
+ "facts": [
+  {"text": "Nel quadro dominano il nero, il bianco e il grigio.", "explanation": "Solo poche note calde, come l'arancia e uno scialle, rompono i grigi."},
+  {"text": "La ballerina sta perfettamente dritta e in equilibrio.", "explanation": "È piegata molto all'indietro, in una posa che non potrebbe mantenere."},
+  {"text": "Sargent dipinse la scena dal vivo, durante uno spettacolo in Spagna.", "explanation": "La compose più tardi, nel suo atelier di Parigi."}
+ ]
+}
