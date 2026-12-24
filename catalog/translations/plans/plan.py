@@ -15,7 +15,7 @@ sys.path.insert(0, TR)
 import build  # noqa: E402
 
 LABEL = re.compile(r'(\.title|\.label)$')
-SLACK = {'ja': (0.3, 1.0), 'zh': (0.2, 0.8), 'ko': (0.35, 1.0)}  # compact scripts
+SLACK = {'he': (0.6, 1.2), 'ar': (0.65, 1.3), 'ja': (0.3, 1.0), 'zh': (0.2, 0.8), 'ko': (0.35, 1.0)}  # compact scripts
 
 
 def parse(line, path, english):
