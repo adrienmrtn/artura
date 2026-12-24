@@ -118,6 +118,36 @@ def check_meta(lang):
     return err
 
 
+MORE = open(os.path.join(HERE, 'selection_more.txt')).read().split() if os.path.exists(os.path.join(HERE, 'selection_more.txt')) else []
+
+
+def check_meta_more(lang):
+    """<lang>/meta_more.json: glossary of the 460 artworks of selection_more.txt."""
+    path = os.path.join(HERE, lang, 'meta_more.json')
+    if not os.path.exists(path):
+        return ['missing meta_more.json']
+    try:
+        m = json.load(open(path))
+    except Exception as e:
+        return [f'invalid JSON: {e}']
+    err = []
+    for key in MORE:
+        row = m.get('artworks', {}).get(key)
+        if not row:
+            err.append(f'artworks.{key}: missing')
+            continue
+        for k in ('title', 'artist', 'year_label', 'museum'):
+            v = str(row.get(k) or '')
+            if not v.strip():
+                err.append(f'artworks.{key}.{k}: empty')
+            if '\u2014' in v:
+                err.append(f'artworks.{key}.{k}: em dash')
+    for key in m.get('artworks', {}):
+        if key not in MORE:
+            err.append(f'artworks.{key}: unknown')
+    return err
+
+
 def merged(slug, lang):
     d = english(slug)
     t = json.load(open(os.path.join(HERE, lang, 'lessons', slug + '.json')))
@@ -136,7 +166,10 @@ def merged(slug, lang):
         q.update(question=tq['question'], options=tq['options'], explanation=tq['explanation'])
     for f, tf in zip(d['facts'], t['facts']):
         f.update(text=tf['text'], explanation=tf['explanation'])
-    d['meta'] = json.load(open(os.path.join(HERE, lang, 'meta.json')))['artworks'][slug]
+    meta = json.load(open(os.path.join(HERE, lang, 'meta.json')))['artworks']
+    if slug not in meta:
+        meta = json.load(open(os.path.join(HERE, lang, 'meta_more.json')))['artworks']
+    d['meta'] = meta[slug]
     return typeset(d) if lang == 'fr' else d
 
 
@@ -177,11 +210,17 @@ def main():
                 print(slug, e[:8])
         print(f'{lang}: {bad} file(s) with problems')
         sys.exit(1 if bad else 0)
+    elif cmd == 'check-more':
+        lang = sys.argv[2]
+        e = check_meta_more(lang)
+        print('meta_more.json', e[:12] if e else 'ok')
+        bad = [s for s in MORE if check_lesson(s, lang)]
+        print(f'{lang}: {len(MORE) - len(bad)}/{len(MORE)} extra lessons pass')
     elif cmd == 'merge':
         lang = sys.argv[2]
         out = os.path.join(HERE, 'build', lang)
         os.makedirs(out, exist_ok=True)
-        for slug in SLUGS:
+        for slug in SLUGS + [s for s in MORE if not check_lesson(s, lang)]:
             json.dump(merged(slug, lang), open(os.path.join(out, slug + '.json'), 'w'), ensure_ascii=False)
         print(len(SLUGS), 'merged')
 
