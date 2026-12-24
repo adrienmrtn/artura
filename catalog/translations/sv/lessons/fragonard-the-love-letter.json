@@ -1,0 +1,35 @@
+{
+ "teaser": "Hon vänder sig om, hunden tittar upp, och ett halvt läsligt kort behåller sin hemlighet.",
+ "lesson": [
+  {"type": "text", "text": "För ett halvt ögonblick sedan satt hon böjd över skrivbordet. Sedan öppnades en dörr, eller så knarrade en golvtilja, och hon vred på huvudet. Kroppen är fortfarande vänd mot fönstret, händerna håller kvar blommorna, bara ansiktet har hunnit vridas runt. Det halva ögonblicket målar Fragonard, och ingenting efter det."},
+  {"type": "text", "text": "Rummet är en vrå i ett välbärgat franskt hem omkring 1770: ett skrivbord vid ett fönster, lösa pappersark, ett draperi och en stoppad pall. Där sitter hon, lätt framåtlutad. I händerna har hon en bukett i en pappersstrut, och bland blommorna sticker ett litet kort fram."},
+  {"type": "tour", "title": "Ertappad", "text": "Två ansikten är vända mot dig. Börja med hennes.", "spots": [
+   {"title": "Sidoblicken", "text": "Blicken har glidit åt sidan, hon ler med slutna läppar och kinden blossar rosa. Hon har inte blivit skrämd. Det är blicken hos någon som väntade sällskap."},
+   {"title": "Mössan", "text": "Det pudrade håret är högt uppsatt under en spetsmössa med rosa band, enligt tidens mode. I nacken sitter ett smalt mörkt band knutet."},
+   {"title": "Hunden", "text": "En lockig vit knähund ligger på pallen bakom henne med en tass nära kanten. Också hunden har sina mörka ögon fästa på dig. Ett andra vittne till att du har kommit."}
+  ]},
+  {"type": "text", "text": "Eftersom båda stirrar ut ur bilden är det du som fattas i scenen. Fragonard ställer betraktaren i dörröppningen. Är du den som skickade blommorna och nu kommer för att se hur de togs emot? Eller någon som inte alls var tänkt att få se dem?"},
+  {"type": "text", "text": "Målningen ger en enda ledtråd, och den är skriftlig. Fragonard, som ofta antyder allting med några snabba penseldrag, har här gjort sig mödan att forma riktiga ord."},
+  {"type": "find", "text": "Någonstans i bilden finns det handskrivna ord. Tryck på dem.", "spots": [
+   {"title": "Kortet", "text": "En ljus papperslapp sticker upp ur buketten med två rader mörk skrift. Den är vinklad mot oss, som om hon lät oss läsa över axeln."}
+  ]},
+  {"type": "text", "text": "Problemet är att man inte är överens om vad det står. En läsning är ”Monsieur mon Cavalier”, ungefär ”min herr kavaljer”, alltså hennes beundrare. I så fall är det hon som skickar blommorna, och detta är en kärlekshälsning på väg ut. Den andra läsningen är ett namn, Cuvillier. Så hette svärsonen till François Boucher, målaren som lärde upp Fragonard. Då vore det här ett porträtt av en verklig ung hustru."},
+  {"type": "fact", "text": "Fragonard var berömd för sin snabbhet. Gamla etiketter på baksidan av några av hans porträtt från omkring 1769 hävdar att de målades ”på en timme”. Även om det är skryt visar penselföringen att han arbetade fort och sällan rättade något i efterhand."},
+  {"type": "text", "text": "Farten märks här. Det mesta av duken är brunt: en tunn, genomskinlig brun färg för draperiet, skrivbordet och golvet, struken som laveringen i en tuschteckning. Bara klänningens blå siden, det rosa i blommorna och banden och det vita på hunden har fått tjockare färg."},
+  {"type": "key", "text": "Fragonard lägger detaljerna där berättelsen finns: ett ansikte, ett kort, en hund. Resten blir ett varmt dis, och rummet känns mer upplyst av fönstret än utmålat i detalj."},
+  {"type": "text", "text": "Brev var ett omtyckt ämne i 1700-talets Frankrike. Hela romaner skrevs som brevväxlingar, och en lapp som smusslades över i hemlighet satte fart på många intriger på scenen. Med en sådan här bild kunde ägaren själv vara med i leken och gissa vem som skickar, vem som tar emot och vad som händer sedan."},
+  {"type": "fact", "text": "På 1900-talet korsade målningen Atlanten. Den tillhörde Jules Bache, en bankir i New York som fyllde sitt hus på Femte avenyn med gammalt europeiskt måleri. År 1949 kom den till Metropolitan Museum tillsammans med hans samling."},
+  {"type": "text", "text": "Är hon alltså en kokett som skickar ett budskap, eller en nygift som poserar med sitt eget namn på kortet? Handstilen har studerats länge utan att någon har kunnat avgöra saken. Hon ser fortfarande mot dörren och har inte sagt ett ord."}
+ ],
+ "quiz": [
+  {"question": "Vilket ögonblick visar målningen?", "options": ["Kvinnan sover vid sitt skrivbord", "Hon vrider just på huvudet mot någon som kommer", "Hon läser högt ur ett brev för en vän"], "explanation": "Kroppen är fortfarande vänd mot fönstret, bara huvudet har vridits."},
+  {"question": "Vem, förutom kvinnan, tittar ut mot betraktaren?", "options": ["En tjänsteflicka i dörren", "Ett porträtt på väggen", "Den vita hunden på pallen"], "explanation": "Knähunden bakom henne stirrar rakt på oss."},
+  {"question": "Varför diskuteras kortet i buketten så mycket?", "options": ["Orden kan läsas på två sätt, och det ändrar berättelsen", "Fragonards signatur står på det", "Det har lagts till av en senare målare"], "explanation": "Det kan stå ”min kavaljer” på franska eller namnet Cuvillier."},
+  {"question": "Vilken färg dominerar större delen av duken?", "options": ["Blått", "Grönt", "Brunt"], "explanation": "Tunn brun färg täcker rummet, och bara några få partier har fått stark färg."}
+ ],
+ "facts": [
+  {"text": "Experterna är överens om exakt vad det står på kortet i buketten.", "explanation": "Två läsningar står mot varandra, och frågan är fortfarande öppen."},
+  {"text": "Fragonard var elev till François Boucher.", "explanation": "Boucher var målaren som lärde upp honom."},
+  {"text": "Hela duken är målad med tjock, detaljerad färg från kant till kant.", "explanation": "Det mesta är tunn brun färg. Tjockare färg har sparats till klänningen, blommorna och hunden."}
+ ]
+}
