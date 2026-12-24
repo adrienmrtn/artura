@@ -1,0 +1,38 @@
+{
+ "teaser": "1869. gadā Salona žūrija to noraidīja. Vainīga, visticamāk, bija ēnu krāsa.",
+ "lesson": [
+  {"type": "text", "text": "1869. gada pavasaris. Parīzes Salona žūrija aplūko šo sniega ainavu un saka „nē“. Salons bija milzīga oficiālā izstāde, kurā veidojās karjeras, un atteikums nozīmēja maz pircēju. Monē bija 28 gadi, viņš bija tēvs un līdz ausīm parādos. Uz šo audeklu viņš bija licis lielas cerības."},
+  {"type": "text", "text": "Glezna tapa dažus mēnešus agrāk netālu no Etretā, Normandijas piekrastē. Tur mecenāts no Havras Luijs Godibērs bija palīdzējis Monē noīrēt māju ziemai. Vismaz šoreiz gleznotājam bija silta mājvieta, kur dzīvot kopā ar dzīvesbiedri Kamilu un mazo dēliņu. Un ārā zem zemas saules gulēja bieza sniega sega."},
+  {"type": "text", "text": "Ainavai, kurā gandrīz nekā nav, šī glezna ir liela. 89 × 130 centimetri lauka, žoga, dažu koku un jumta. Un viena dzīva būtne, kas ir devusi gleznai nosaukumu."},
+  {"type": "find", "text": "Nosaukums sola žagatu, bet tā gandrīz neaizņem vietu. Kur tā sēž?", "spots": [
+   {"title": "Žagata", "text": "Melns putns ar zilganu atspīdumu uz raupju koka vārtiņu augšējā šķērškoka. Kā viena maza tumša nots uz piecām nošu līnijām."}
+  ]},
+  {"type": "text", "text": "Viss pārējais ir sakārtots ap šo mazo melno komatu. Iztēlē aizbaidi putnu, un aina kļūs mēma un plakana. Pateicoties žagatai, baltumam ir, uz kā fona izcelties. Un tu sajūti tāda rīta auksto klusumu, kurā pat putns nekustas no vietas."},
+  {"type": "fact", "text": "Divas ziemas iepriekš kāds žurnālists Onflērā bija nejauši uzgājis Monē, kas gleznoja sniegā. Viņš aprakstīja kāju sildītāju, molbertu un vīru, kurš satinies trīs mēteļos, rokās cimdi, seja pusnosalusi."},
+  {"type": "text", "text": "Tagad par ēnām. Toreiz gleznotājiem mācīja, ka ēna ir priekšmeta paša krāsa, tikai aptumšota ar brūnu, pelēku vai melnu. Monē stāvēja sniegā un redzēja ko citu. Seko gaismai pa gleznu un nosauc krāsas, ko tur patiešām atrodi."},
+  {"type": "tour", "title": "Nekur nav tīri balta", "text": "Saule stāv zemu, aiz žoga. Saules mestās ēnas stiepjas tieši uz tavu pusi.", "spots": [
+   {"title": "Zilās ēnas", "text": "Žoga garā ēna ir zila un violeta, nevis pelēka. Sniegs ēnā atstaro debesis virs sevis, un tieši to Monē uzgleznoja."},
+   {"title": "Saulainais sniegs", "text": "Kur saule aizsniedz sniegu, baltais ir silts, sajaukts ar krēmkrāsu un nedaudz dzeltenā, un uzklāts biezā kārtā."},
+   {"title": "Iedzeltenas debesis", "text": "Pie apvāršņa debesis nemaz nav zilas, bet gan bāli dzeltenas un pelēkas. Tieši šīs siltās gaismas dēļ zilās ēnas šķiet tik zilas."},
+   {"title": "Rozā siena, sarkani skursteņi", "text": "Mājas siena ir sārti smilškrāsas, un divi skursteņi piemet ķieģeļsarkanus punktiņus. Tās ir ainas spēcīgākās siltās krāsas."}
+  ]},
+  {"type": "key", "text": "Ēnām ir krāsa. Dzeltena saules gaisma un zila ēna ir pretstati, kas viens otru pastiprina. No šī pāra Monē uzbūvēja veselu baltu ainavu."},
+  {"type": "text", "text": "Acīm, kas radušas pie tumšām ēnām, tas droši vien izskatījās nepareizi, pat pavirši: bāli, krītaini, bez tumšajiem toņiem, kas kārtīgai gleznai deva dziļumu. Nelīdzēja arī gleznošanas maniere, jo Monē visur atstāja redzamus triepienus. 1869. gadā tas izskatījās pēc skices, nevis pabeigta darba."},
+  {"type": "text", "text": "Taču viņš no sava ceļa nenovirzījās. Šis un citi tā laika atteikumi pamazām veda Monē un viņa draugus pie domas, kas īstenojās pēc pieciem gadiem: rādīt savus darbus pašu spēkiem, bez jebkādas žūrijas. Tieši šī pirmā neatkarīgā izstāde 1874. gadā deva impresionistiem vārdu."},
+  {"type": "fact", "text": "Mūža laikā Monē uzgleznoja ap 140 sniega ainavu. Šī agrīnā glezna ir lielākā no tām visām."},
+  {"type": "text", "text": "Noraidītā glezna vairāk nekā gadsimtu palika privātās rokās un Francijas nacionālajā kolekcijā nonāca tikai 1984. gadā. Šodien tā ir Orsē muzejā, viena no iemīļotākajām gleznām visā muzejā."},
+  {"type": "text", "text": "Kad nākamreiz izej ārā gaišā ziemas rītā, ieskaties ēnās uz sniega. Tu redzēsi, ka žūrija kļūdījās un taisnība bija žagatas gleznotājam."}
+ ],
+ "quiz": [
+  {"question": "Kas notika, kad Monē iesniedza „Žagatu“ 1869. gada Salonam?", "options": ["Tā ieguva medaļu", "Žūrija to noraidīja", "Valsts to nopirka"], "explanation": "Žūrija teica „nē“, un parādos nonākušam gleznotājam tas bija smags trieciens."},
+  {"question": "Kādā krāsā ir ēnas uz sniega?", "options": ["Zilā un violetā", "Brūnā un melnā", "Tīri pelēkā"], "explanation": "Monē tās gleznoja zilas, jo sniegs ēnā atstaro debesis."},
+  {"question": "Kur sēž žagata?", "options": ["Uz skursteņa", "Lielā koka zarā", "Uz koka vārtiņu augšējā šķērškoka"], "explanation": "Tā sēž uz vārtiņiem pa kreisi, mazs tumšs plankums uz sniega fona."},
+  {"question": "Kur Monē gleznoja šo ainu?", "options": ["Parīzē", "Netālu no Etretā, Normandijā", "Alpos"], "explanation": "Mecenāts bija palīdzējis noīrēt māju pie Etretā 1868./1869. gada ziemai."},
+  {"question": "Kad glezna nonāca Francijas nacionālajā kolekcijā?", "options": ["1869. gadā", "1900. gadā", "1984. gadā"], "explanation": "Vairāk nekā gadsimtu tā palika privātās rokās."}
+ ],
+ "facts": [
+  {"text": "Spēcīgākās siltās krāsas ainā ir mājai un tās sarkanajiem skursteņiem.", "explanation": "Gandrīz viss pārējais ir balts, zils, violets vai bāli dzeltens."},
+  {"text": "1869. gadā gleznotājiem parasti mācīja ēnas gleznot zilas.", "explanation": "Viņiem mācīja ēnas padarīt tumšākas, pievienojot brūnu, pelēku vai melnu krāsu."},
+  {"text": "„Žagata“ ir lielākā no daudzajām Monē sniega ainavām.", "explanation": "Viņš uzgleznoja ap 140 tādu, un šī agrīnā ir vislielākā."}
+ ]
+}
