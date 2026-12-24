@@ -1,0 +1,41 @@
+{
+ "teaser": "Jedan bljesak munje, jedan tigar pred skokom: ali tko je tu zapravo iznenađen?",
+ "lesson": [
+  {"type": "text", "text": "Puca grom. Na djelić sekunde cijela džungla pobijeli i u tom bljesku u visokoj travi ugledaš tigra: leđa izvijena, oči iskolačene, zubi iskeženi. Odmah zatim opet će biti mrak. Henri Rousseau slika taj djelić sekunde i ništa drugo."},
+  {"type": "text", "text": "Oluja je na vrhuncu: vjetar sve grane vuče na istu stranu, a kiša lije kao iz kabla. Prije nego što proučiš zvijer, pogledaj nebo. Uzrok bljeska još je ondje gore, samo ga je Rousseau nacrtao tako tanko da ga mnogi i ne primijete."},
+  {"type": "find", "text": "Gdje je munja?", "spots": [
+   {"title": "Munja", "text": "Bijela crta, tanka kao vlas, cik-cak se spušta iza tamnog lišća gore desno, a drugi krak ide niže, prema sredini. Po njoj znaš u kojem smo trenutku priče: sve se događa upravo sada."}
+  ]},
+  {"type": "text", "text": "Sad naslov ima više smisla. Rousseau je sliku 1891. izložio u Parizu pod naslovom „Surpris !“, s uskličnikom, što znači „iznenađen“. Ali tko? Tigar, kojega je prepao grom? Ili netko iza desnog ruba, koga će tigar upravo prepasti? Francuski dopušta oba čitanja."},
+  {"type": "fact", "text": "Godinama poslije Rousseau je to pitanje riješio na svoj način: rekao je da se tigar sprema skočiti na skupinu istraživača. Na platnu ih nema nigdje. Žrtve je ostavio izvan okvira."},
+  {"type": "text", "text": "Da bi ti dočarao nevrijeme, pokušao je nešto za sebe neobično. Preko već gotove džungle povukao je duge kose pruge tanke, prozirne sive boje, sloj koji slikari zovu lazura. Cijeli prizor gledaš kroz kišu."},
+  {"type": "lines", "text": "Na ovoj se slici križa nekoliko sila.", "lines": [
+   {"label": "Kiša", "text": "Blijede pruge padaju ukoso. Kad ih jednom uočiš, nalaziš ih posvuda: prelaze i preko lišća, i preko debala, i preko neba."},
+   {"label": "Vjetar", "text": "Velike grane zamahuju od debala prema desnom rubu slike, sve u istom naletu. Vjetar i kiša sijeku jedno drugome put."},
+   {"label": "Tigar", "text": "Leđa mu se dižu u grbu, a zatim se tijelo spušta prema glavi. Kreće se s vjetrom, udesno, prema onome što čeka izvan platna."}
+  ]},
+  {"type": "text", "text": "Ovo je Rousseauova prva džungla. Imao je 47 godina i još je radio kao carinik, a slikao u slobodno vrijeme. Puštao je ljude da vjeruju kako je takve šume vidio kao vojnik u Meksiku. Nije. Francusku nikad nije napustio, a svoje je tropske krajeve našao u staklenicima pariškog botaničkog vrta."},
+  {"type": "text", "text": "Kad to znaš, podrijetlo se odmah vidi: vrtno lišće i biljke iz tegli napuhane su do veličine drveća. A tigar je ukočen poput životinje precrtane s kakve grafike ili s preparirane zvijeri, a ne sa žive mačke."},
+  {"type": "tour", "title": "Zvijer izbliza", "text": "Tri pojedinosti koje su kritičarima 1891. bile smiješne, a kasnijim slikarima uzbudljive.", "spots": [
+   {"title": "Njuška", "text": "Okruglo oko, priljubljene uši, brkovi nacrtani jedan po jedan, crvene ralje pune zubi. Napola režanje, napola strah, i zato se naslov može čitati na oba načina."},
+   {"title": "Rep", "text": "Prošaran tamnim i svijetlim prugama, viri iz trave daleko lijevo, kao prugasta zmija. Po njemu se vidi koliko mora biti dugo to napola skriveno tijelo."},
+   {"title": "Crveno stablo", "text": "Buktaj grimiznog lišća u svijetu zelene i oker boje. Stoji točno ondje kamo je tigar krenuo: signalna raketa usred oluje."}
+  ]},
+  {"type": "text", "text": "Većina kritičara ismijala je sliku kao djetinjastu. Mladi švicarski slikar Félix Vallotton napisao je suprotno: tigra koji iznenađuje plijen ne smije se propustiti, „to je alfa i omega slikarstva“. Ozbiljna pohvala u tisku bila je za Rousseaua rijetkost."},
+  {"type": "fact", "text": "Pohvala ipak nije pokrenula niz džungli, barem ne odmah. Rousseau je čekao trinaestak godina prije nego što je naslikao sljedeću tropsku šumu. Gotovo sve njegove slavne džungle nastale su u posljednjih šest godina života."},
+  {"type": "text", "text": "Platno, veliko oko 130 puta 162 centimetra, desetljećima je bilo u privatnim rukama. Nacionalna galerija u Londonu kupila ga je 1972."},
+  {"type": "key", "text": "Rousseau je svoju džunglu izmislio od stakleničkog bilja i mašte, a onda je zaledio točno u trenutku bljeska munje. A tko će se prestrašiti? To naslov ostavlja tebi."}
+ ],
+ "quiz": [
+  {"question": "Koji trenutak slika hvata?", "options": ["Tigra koji spava nakon oluje", "Trenutak bljeska munje", "Izlazak sunca nad džunglom"], "explanation": "Tanka bijela munja na nebu pokazuje da prizor upravo u toj sekundi osvjetljava bljesak."},
+  {"question": "Na koga se tigar sprema skočiti, prema Rousseauu?", "options": ["Na skupinu istraživača izvan okvira", "Na zmiju u travi", "Na crvenu pticu"], "explanation": "Poslije je rekao da tigar samo što nije skočio na istraživače, koje ne vidimo."},
+  {"question": "Kako je Rousseau naslikao kišu?", "options": ["Debelim bijelim točkicama", "Grebući platno nožem", "Kosim prugama tanke, prozirne sive boje"], "explanation": "Preko cijelog prizora položio je lazuru od prozirnih sivih pruga."},
+  {"question": "Gdje je Rousseau proučavao tropsko bilje?", "options": ["U Meksiku, kao vojnik", "U staklenicima pariškog botaničkog vrta", "U Indiji"], "explanation": "Nikad nije napustio Francusku, nego je radio prema biljkama iz pariških staklenika."},
+  {"question": "Tko je o slici napisao da je „alfa i omega slikarstva“?", "options": ["Pablo Picasso", "Ravnatelj Nacionalne galerije", "Félix Vallotton"], "explanation": "Mladi švicarski slikar napisao je to u osvrtu iz 1891. godine."}
+ ],
+ "facts": [
+  {"text": "Ovo je prva slika džungle koju je Rousseau uopće naslikao.", "explanation": "Naslikao ju je 1891., a toj se temi vratio tek nakon trinaestak godina."},
+  {"text": "Rousseau je prizor temeljio na uspomenama iz vojne službe u Meksiku.", "explanation": "Puštao je da se tako misli, ali Francusku nikad nije napustio."},
+  {"text": "Istraživači koje tigar lovi vide se na desnom rubu slike.", "explanation": "Na platnu ih uopće nema: Rousseau ih je ostavio izvan okvira."}
+ ]
+}
