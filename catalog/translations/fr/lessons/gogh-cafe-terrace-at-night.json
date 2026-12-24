@@ -1,0 +1,51 @@
+{
+ "teaser": "Une nuit peinte dehors, dans l'obscurité, et sans noir : son auteur le disait avec fierté.",
+ "lesson": [
+  {"type": "text", "text": "Un serveur en blanc se tient entre les tables. Un couple traverse la place. Derrière eux, un cheval attelé à une voiture débouche de la rue sombre. Personne ne prête attention à l'homme au chevalet, debout sur les pavés de la place du Forum, à Arles, un soir de la mi-septembre 1888."},
+  {"type": "find", "text": "Commence par le serveur, la figure la plus lumineuse de la terrasse. Où est-il ?", "spots": [
+   {"title": "Le serveur", "text": "Une colonne blanche parmi les clients sombres. Presque pas de visage, pas de mains : quelques traits verticaux suffisent. Il prend toute la lumière de la lampe et fait presque office de seconde lanterne."}
+  ]},
+  {"type": "text", "text": "L'homme au chevalet fait quelque chose de presque absurde. D'habitude, un peintre réalise ses scènes de nuit le lendemain, à l'atelier, d'après un croquis. Vincent van Gogh, lui, s'installe dehors, dans le noir, et peint la nuit sur place. Il écrit à sa sœur que cela l'amuse énormément, quitte à prendre un bleu pour un vert dans la pénombre."},
+  {"type": "fact", "text": "Dans la même lettre, il souligne ce dont il est le plus fier : un tableau de nuit sans noir. L'obscurité est faite de bleu, de violet et de vert. Les ombres des maisons du fond sont d'un bleu profond, pas couleur de suie."},
+  {"type": "text", "text": "Pourquoi refuser le noir ? Parce qu'à Paris, les impressionnistes lui ont appris que les ombres ont une couleur, et que deux couleurs opposées s'avivent l'une l'autre quand elles se touchent. Le bleu et l'orange forment une de ces paires, le jaune et le violet une autre : ce sont des couleurs complémentaires. Tout le tableau repose sur cette seule idée."},
+  {"type": "tour", "title": "Le chaud contre le froid", "text": "Trois endroits où le monde jaune du café rencontre le monde bleu de la nuit.", "spots": [
+   {"title": "Le bec de gaz", "text": "Une grosse lanterne pend sous l'auvent. Tout ce qui est jaune ici vient d'elle. L'éclairage au gaz avait transformé le visage des villes après le coucher du soleil."},
+   {"title": "Mur et auvent", "text": "Le mur n'était pas vraiment jaune : la lampe le rendait ainsi, et le peintre a peint ce qu'il voyait. Un jaune soufre avec une pointe de vert citron, en longues touches qui suivent la toile de l'auvent."},
+   {"title": "Les étoiles", "text": "Des touches blanches et jaune pâle au halo doux, comme de petites fleurs semées sur le bleu. C'est la première fois qu'il peint un ciel étoilé. Les plus célèbres viendront après."}
+  ]},
+  {"type": "text", "text": "Ces étoiles en forme de fleurs n'ont rien d'un raccourci paresseux. Il veut que le ciel soit aussi coloré que la rue, et dit que la nuit lui paraît plus vivante et plus riche en couleurs que le jour. Un an plus tard, il fera enfler et tourbillonner les astres au-dessus d'un village. Ici, ils restent sages, épinglés au-dessus de la place d'une petite ville."},
+  {"type": "text", "text": "Avec ses tables qui penchent et ses maisons de guingois, la scène pourrait s'écrouler. Elle tient, parce qu'un dessin rigoureux se cache sous la peinture épaisse. Bien avant de partir pour le Midi, Vincent s'était exercé avec un cadre de perspective : un rectangle de bois tendu de fils, qui aide à voir comment les lignes filent vers le fond."},
+  {"type": "lines", "text": "Vois comme le tableau t'entraîne vers la rue sombre.", "lines": [
+   {"label": "Le bord de l'auvent", "text": "Depuis le haut à gauche, le bord de l'auvent plonge vers le milieu du tableau, pointé comme une flèche vers la rue."},
+   {"label": "La limite de la terrasse", "text": "Le sol orangé de la terrasse rétrécit en s'éloignant. Son bord monte vers le même point que la ligne de l'auvent."},
+   {"label": "Les maisons de droite", "text": "De l'autre côté, les façades sombres et la boutique éclairée fuient elles aussi vers le fond. Les trois lignes se referment sur le trou sombre de la rue, là où surgit la voiture."}
+  ]},
+  {"type": "text", "text": "Ton œil est ainsi tiré de la terrasse lumineuse vers l'inconnu : le tableau est à moitié accueil, à moitié mystère. Les tables vides du premier plan comptent aussi, car elles te laissent une chaise. Tu n'observes pas les clients depuis l'autre bout de la place, tu vas t'asseoir."},
+  {"type": "fact", "text": "Le bâtiment est toujours là. Longtemps après van Gogh, on a peint ses murs en jaune vif pour que le vrai café ressemble au tableau, et pendant des années l'établissement a misé sur le nom de l'artiste. Les touristes le photographient depuis l'endroit où se tenait le peintre."},
+  {"type": "text", "text": "La peinture épaisse fait le reste. Au sol, chaque pavé est une courte touche courbe, orange là où porte la lampe, bleue ou violette ailleurs. Posée en couche si épaisse qu'elle ressort de la toile, cette matière forme ce qu'on appelle un empâtement. L'éclairage de la salle où le tableau est exposé accroche ses reliefs, et le pavage scintille pour de bon."},
+  {"type": "fact", "text": "Un chercheur a compté une douzaine de personnages autour du serveur en blanc, remarqué une forme de croix dans la fenêtre derrière lui, et proposé d'y voir une Cène cachée. Van Gogh, fils de pasteur, n'en a jamais parlé. L'idée reste une hypothèse."},
+  {"type": "explore", "spots": [
+   {"title": "Cheval et voiture", "text": "Un cheval pâle sort de la rue, éclairé de côté. Il tient tout entier en quelques touches de jaune et de vert."},
+   {"title": "Les passants", "text": "Une femme en rouge, un couple côte à côte, une silhouette jaune immobile. Leurs pieds touchent à peine le sol. Le peintre n'avait que quelques secondes pour saisir chacun d'eux."},
+   {"title": "Les tables vides", "text": "Des plateaux ronds, vert pâle et blanc, reflètent la lampe. Les chaises grêles et les pieds des tables sont cernés d'un trait sombre, comme du fer forgé."},
+   {"title": "Un arbre vert", "text": "Les branches d'un arbre s'avancent depuis le bord droit. Leur vert se place entre le jaune et le bleu, et relie les deux moitiés du tableau."},
+   {"title": "La boutique éclairée", "text": "De l'autre côté de la place, une autre fenêtre brille d'orange et de jaune. C'est un petit écho du café : ainsi, la chaleur n'est pas toute du même côté."},
+   {"title": "Les pavés", "text": "Des arcs sombres sur de l'orange, du violet et du bleu. Les pierres grossissent en venant vers toi : une façon simple de faire avancer le sol sous tes pieds."},
+   {"title": "Le chambranle bleu", "text": "Au bord gauche, un pan de boiserie bleue, coupé par le cadre. Il agit comme une porte d'où tu regarderais dehors, et sa couleur froide rend le jaune plus chaud."}
+  ]},
+  {"type": "text", "text": "Vincent n'a jamais signé cette toile d'environ 81 cm sur 65. Nous savons qu'elle est de lui parce qu'il la décrit dans ses lettres. Plus tard dans le mois, il emporte son chevalet au bord du fleuve pour s'attaquer de nouveau à la nuit, avec plus de ciel et plus d'étoiles."},
+  {"type": "key", "text": "En peinture, l'obscurité n'a pas besoin de noir. Donne à la nuit ses propres couleurs, oppose-les à une lumière chaude, et les deux gagnent en force."}
+ ],
+ "quiz": [
+  {"question": "Qu'a d'inhabituel la façon dont cette scène de nuit a été réalisée ?", "options": ["Elle a été peinte d'après une photographie", "Elle a été peinte dehors, de nuit, sur place", "Elle a été peinte dans un atelier à Paris"], "explanation": "Van Gogh a planté son chevalet sur la place à la nuit tombée, au lieu de travailler le lendemain d'après un croquis."},
+  {"question": "Quelle couleur van Gogh se disait-il fier d'avoir écartée de ce tableau de nuit ?", "options": ["Le noir", "Le jaune", "Le vert"], "explanation": "Il a écrit à sa sœur : un tableau de nuit sans noir, fait de bleu, de violet et de vert."},
+  {"question": "Pourquoi le mur du café paraît-il jaune ?", "options": ["On venait de le peindre en jaune", "La lune l'éclairait", "Une grosse lampe à gaz l'illuminait"], "explanation": "La lanterne donnait au mur un ton jaune soufre. Le bâtiment n'a été peint en jaune que bien plus tard."},
+  {"question": "Vers quoi les grandes lignes de la composition mènent-elles le regard ?", "options": ["Vers l'étoile la plus brillante", "Vers la rue sombre derrière la terrasse", "Vers le coin en bas à gauche"], "explanation": "L'auvent, le bord de la terrasse et les maisons convergent vers le trou sombre de la rue."},
+  {"question": "Comment sait-on que ce tableau non signé est de van Gogh ?", "options": ["Il l'a décrit dans ses lettres", "On a trouvé une empreinte digitale dans la peinture", "Le patron du café avait gardé un reçu"], "explanation": "Il parle de ce tableau dans plusieurs lettres."}
+ ],
+ "facts": [
+  {"text": "C'est le premier tableau où van Gogh a peint un ciel étoilé.", "explanation": "Les ciels étoilés du Rhône et de Saint-Rémy sont venus ensuite."},
+  {"text": "Van Gogh a confirmé dans une lettre que la terrasse cache une Cène.", "explanation": "Il n'en a jamais parlé. C'est l'hypothèse d'un chercheur, bien plus tard."},
+  {"text": "Les tables vides du premier plan t'invitent à t'imaginer en train de t'asseoir.", "explanation": "Elles te placent au bord de la terrasse, et non à l'autre bout de la place."}
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "teaser": "Comme il ne pouvait pas payer de modèle, il s'est contenté d'un miroir et du dos d'une vieille toile.",
+ "lesson": [
+  {"type": "text", "text": "Comment apprendre à peindre des visages quand on n'a pas de quoi payer quelqu'un pour poser ? À Paris, en 1887, Vincent van Gogh trouve la solution la moins chère qui soit : un miroir, et lui-même."},
+  {"type": "text", "text": "Il a 34 ans, vit dans la capitale depuis plus d'un an avec son frère Theo, et l'argent manque. Pendant ses deux années parisiennes, il se peint plus de vingt fois. Pas par vanité, mais pour s'exercer, comme un musicien fait ses gammes."},
+  {"type": "fact", "text": "Retourne ce tableau : il y en a un autre. Au dos se trouve L'Éplucheuse de pommes de terre, une étude sombre d'une paysanne, peinte aux Pays-Bas deux ans plus tôt. La toile coûtait cher, alors il s'en est servi deux fois."},
+  {"type": "text", "text": "Le portrait est petit, environ 41 sur 32 cm : il tiendrait dans un sac. À bien des endroits, la toile brune reste nue entre les coups de pinceau. Vincent ne cherche pas à fignoler un portrait. Il met à l'essai quelque chose qu'il vient de découvrir."},
+  {"type": "text", "text": "À Paris, il a rencontré les peintres les plus novateurs. Au lieu de fondre les couleurs en douceur, ils construisent leurs images avec des points et de petits traits séparés, en couleurs pures. Van Gogh essaie leur méthode et l'adapte vite à sa manière : ses traits sont longs, et chaque groupe file dans sa propre direction."},
+  {"type": "tour", "text": "Observe où vont les coups de pinceau.", "spots": [
+   {"title": "Le chapeau", "text": "De longues touches courbes, jaunes avec un peu de vert, suivent le tressage de la paille autour de la calotte et du bord. Le pinceau fait le travail de la paille elle-même."},
+   {"title": "La barbe", "text": "De petits traits orange, jaunes et rouges partent en éventail de la bouche et du menton, hérissés comme de vrais poils. Sur la joue, des rehauts jaunes filent droit vers eux."},
+   {"title": "La veste", "text": "Sur la veste de travail bleue, les traits descendent en rangées obliques et lâches, mêlés de vert et de jaune pâle. C'est un vêtement d'ouvrier, pas un costume de monsieur."},
+   {"title": "Le fond", "text": "Derrière lui, des touches gris bleu et orange tournent autour de la tête, comme des rides autour d'un caillou dans l'eau. Un mur vide est devenu un champ d'énergie."}
+  ]},
+  {"type": "text", "text": "Chapeau, poils, tissu, air : quatre matières, obtenues rien qu'en changeant la direction du pinceau. Bientôt, il peindra tout ainsi, des champs de blé aux ciels de nuit. Ici, tu le vois mettre la méthode au point sur son propre visage."},
+  {"type": "key", "text": "Chez van Gogh, la direction d'un coup de pinceau te dit de quoi une chose est faite. Ce langage, il l'a d'abord pratiqué sur lui-même."},
+  {"type": "text", "text": "Même traitement pour la couleur. Chapeau jaune contre touches de violet, barbe orange contre veste bleue : il place les contraires côte à côte pour que chacun paraisse plus fort. Presque rien ici n'est neutre. Presque."},
+  {"type": "find", "text": "Un endroit de ce portrait est d'un blanc presque pur. Où ça ?", "spots": [
+   {"title": "Le col", "text": "Un coin de chemise blanche pointe juste sous la barbe. C'est l'endroit le plus calme du tableau, comme une pause. À côté, l'orange de la barbe paraît plus chaud et le bleu de la veste plus froid."}
+  ]},
+  {"type": "text", "text": "Et le visage, alors ? Les yeux verts semblent méfiants, un peu las. Le chapeau de paille, c'est ce qu'il portait pour peindre dehors, au soleil. Voilà donc comment il se montre : un peintre au travail, habillé pour la tâche."},
+  {"type": "fact", "text": "Presque tout ce que nous savons du visage de van Gogh adulte vient de tableaux comme celui-ci. Une seule photographie est aujourd'hui reconnue comme montrant ses traits, et il avait 19 ans quand elle a été prise."}
+ ],
+ "quiz": [
+  {"question": "Pourquoi van Gogh a-t-il peint tant d'autoportraits à Paris ?", "options": ["Une galerie les lui avait commandés", "Il ne pouvait pas payer de modèles et voulait s'exercer", "Son frère les lui réclamait"], "explanation": "Avec un miroir, il était son propre modèle gratuit."},
+  {"question": "Qu'y a-t-il au dos de cette toile ?", "options": ["La peinture d'une paysanne qui épluche des pommes de terre", "Une lettre à son frère", "Rien du tout"], "explanation": "Il a réutilisé une toile qui portait déjà L'Éplucheuse de pommes de terre."},
+  {"question": "Qu'est-ce qui distingue surtout les matières du chapeau, de la barbe et de la veste ?", "options": ["Des couches de vernis", "De la vraie paille collée sur la toile", "La direction changeante des coups de pinceau"], "explanation": "Chaque matière reçoit des touches qui filent dans leur propre direction."},
+  {"question": "Quelles couleurs oppose-t-il les unes aux autres ?", "options": ["Des contraires, comme jaune et violet, orange et bleu", "Uniquement des tons de brun", "Du noir et du blanc"], "explanation": "Il associe des couleurs opposées pour que chacune paraisse plus forte."}
+ ],
+ "facts": [
+  {"text": "Cet autoportrait est une grande toile, plus haute qu'une personne.", "explanation": "Il ne mesure qu'environ 41 sur 32 cm."},
+  {"text": "Les touches du fond tournent autour de la tête.", "explanation": "Les traits gris bleu et orange l'entourent comme des rides sur l'eau."},
+  {"text": "Il reste de nombreuses photographies de van Gogh adulte.", "explanation": "Une seule est reconnue comme montrant son visage : il avait 19 ans."}
+ ]
+}
