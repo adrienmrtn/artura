@@ -1,87 +1,542 @@
 {
- "riace-bronzes": {"title": "Riacei bronzok", "artist": "Ismeretlen (Görögország)", "year_label": "i. e. 460", "museum": "Magna Graecia Nemzeti Múzeum, Reggio Calabria"},
- "michelangelo-the-last-judgment": {"title": "Az utolsó ítélet", "artist": "Michelangelo", "year_label": "1541", "museum": "Sixtus-kápolna, Vatikánváros"},
- "manet-a-bar-at-the-folies-bergere": {"title": "A Folies-Bergère bárja", "artist": "Édouard Manet", "year_label": "1882", "museum": "Courtauld Gallery, London"},
- "millet-the-angelus": {"title": "Angelus", "artist": "Jean-François Millet", "year_label": "1859", "museum": "Orsay Múzeum, Párizs"},
- "gogh-self-portrait-with-bandaged-ear": {"title": "Önarckép bekötött füllel", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Courtauld Gallery, London"},
- "marc-the-yellow-cow": {"title": "A sárga tehén", "artist": "Franz Marc", "year_label": "1911", "museum": "Solomon R. Guggenheim Múzeum, New York"},
- "younger-portrait-of-henry-viii": {"title": "VIII. Henrik portréja", "artist": "Ifjabb Hans Holbein", "year_label": "1537", "museum": "Thyssen-Bornemisza Múzeum, Madrid"},
- "heda-still-life-with-a-gilt-cup": {"title": "Csendélet aranyozott serleggel", "artist": "Willem Claesz. Heda", "year_label": "1635", "museum": "Rijksmuseum, Amszterdam"},
- "boucher-madame-de-pompadour": {"title": "Madame de Pompadour", "artist": "François Boucher", "year_label": "1756", "museum": "Alte Pinakothek, München"},
- "gan-night-shining-white": {"title": "Éjben Ragyogó Fehér", "artist": "Han Kan", "year_label": "750", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "stella-brooklyn-bridge": {"title": "Brooklyn híd", "artist": "Joseph Stella", "year_label": "1920", "museum": "Yale Egyetem Művészeti Galériája, New Haven"},
- "vermeer-young-woman-with-a-water-pitcher": {"title": "Fiatal nő vizeskancsóval", "artist": "Johannes Vermeer", "year_label": "1662", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "equestrian-statue-of-marcus-aurelius": {"title": "Marcus Aurelius lovas szobra", "artist": "Ismeretlen (Róma)", "year_label": "175", "museum": "Capitoliumi Múzeumok, Róma"},
- "wilton-diptych": {"title": "Wilton-diptichon", "artist": "Ismeretlen", "year_label": "1397", "museum": "National Gallery, London"},
- "goes-portinari-altarpiece": {"title": "Portinari-oltár", "artist": "Hugo van der Goes", "year_label": "1475", "museum": "Uffizi, Firenze"},
- "hiroshige-naruto-whirlpool-awa-province": {"title": "A narutói örvény, Ava tartomány", "artist": "Utagava Hirosige", "year_label": "1855", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "ingres-the-turkish-bath": {"title": "A török fürdő", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1862", "museum": "Louvre, Párizs"},
- "monet-bridge-over-a-pond-of-water-lilies": {"title": "Híd a vízililiomos tó felett", "artist": "Claude Monet", "year_label": "1899", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "delacroix-women-of-algiers-in-their-apartment": {"title": "Algíri nők lakosztályukban", "artist": "Eugène Delacroix", "year_label": "1834", "museum": "Louvre, Párizs"},
- "turner-the-slave-ship": {"title": "A rabszolgahajó", "artist": "J. M. W. Turner", "year_label": "1840", "museum": "Szépművészeti Múzeum, Boston"},
- "angelico-the-annunciation": {"title": "Angyali üdvözlet", "artist": "Fra Angelico", "year_label": "1443", "museum": "San Marco Múzeum, Firenze"},
- "malevich-suprematist-composition-white-on-white": {"title": "Szuprematista kompozíció: Fehér a fehéren", "artist": "Kazimir Malevics", "year_label": "1918", "museum": "Modern Művészeti Múzeum, New York"},
- "xi-old-trees-level-distance": {"title": "Öreg fák, sík messzeség", "artist": "Kuo Hszi", "year_label": "1080", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "cezanne-boy-in-a-red-waistcoat": {"title": "Vörös mellényes fiú", "artist": "Paul Cézanne", "year_label": "1890", "museum": "National Gallery of Art, Washington"},
- "delaroche-the-execution-of-lady-jane-grey": {"title": "Lady Jane Grey kivégzése", "artist": "Paul Delaroche", "year_label": "1833", "museum": "National Gallery, London"},
- "duccio-madonna-and-child": {"title": "Madonna gyermekével", "artist": "Duccio di Buoninsegna", "year_label": "1300", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "mondrian-the-gray-tree": {"title": "A szürke fa", "artist": "Piet Mondrian", "year_label": "1911", "museum": "Kunstmuseum Den Haag, Hága"},
- "asselijn-the-threatened-swan": {"title": "A fenyegetett hattyú", "artist": "Jan Asselijn", "year_label": "1650", "museum": "Rijksmuseum, Amszterdam"},
- "bastien-lepage-joan-of-arc": {"title": "Jeanne d'Arc", "artist": "Jules Bastien-Lepage", "year_label": "1879", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "blake-newton": {"title": "Newton", "artist": "William Blake", "year_label": "1795", "museum": "Tate Britain, London"},
- "klimt-judith-and-the-head-of-holofernes": {"title": "Judit és Holofernész feje", "artist": "Gustav Klimt", "year_label": "1901", "museum": "Belvedere, Bécs"},
- "raphael-the-transfiguration": {"title": "Krisztus színeváltozása", "artist": "Raffaello", "year_label": "1520", "museum": "Vatikáni Múzeumok, Vatikánváros"},
- "rodin-the-kiss": {"title": "A csók", "artist": "Auguste Rodin", "year_label": "1889", "museum": "Rodin Múzeum, Párizs"},
- "botticelli-primavera": {"title": "Tavasz", "artist": "Sandro Botticelli", "year_label": "1482", "museum": "Uffizi, Firenze"},
- "courbet-sleep": {"title": "Álom", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Petit Palais, Párizs"},
- "courbet-young-ladies-on-the-banks-of-the-seine": {"title": "Kisasszonyok a Szajna partján", "artist": "Gustave Courbet", "year_label": "1857", "museum": "Petit Palais, Párizs"},
- "david-the-death-of-socrates": {"title": "Szókratész halála", "artist": "Jacques-Louis David", "year_label": "1787", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "gogh-almond-blossom": {"title": "Mandulavirágzás", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Van Gogh Múzeum, Amszterdam"},
- "monet-poppy-field": {"title": "Pipacsmező", "artist": "Claude Monet", "year_label": "1873", "museum": "Orsay Múzeum, Párizs"},
- "pissarro-boulevard-montmartre-at-night": {"title": "A Boulevard Montmartre éjjel", "artist": "Camille Pissarro", "year_label": "1897", "museum": "National Gallery, London"},
- "schiele-seated-woman-with-bent-knee": {"title": "Ülő nő felhúzott térddel", "artist": "Egon Schiele", "year_label": "1917", "museum": "Nemzeti Galéria, Prága"},
- "veronese-the-wedding-at-cana": {"title": "A kánai menyegző", "artist": "Paolo Veronese", "year_label": "1563", "museum": "Louvre, Párizs"},
- "aivazovsky-the-ninth-wave": {"title": "A kilencedik hullám", "artist": "Ivan Ajvazovszkij", "year_label": "1850", "museum": "Orosz Múzeum, Szentpétervár"},
- "alma-tadema-the-roses-of-heliogabalus": {"title": "Heliogabalus rózsái", "artist": "Lawrence Alma-Tadema", "year_label": "1888", "museum": "Pérez Simón-gyűjtemény, Mexikó"},
- "altdorfer-the-battle-of-alexander-at-issus": {"title": "Nagy Sándor isszoszi csatája", "artist": "Albrecht Altdorfer", "year_label": "1529", "museum": "Alte Pinakothek, München"},
- "athenodoros-laocoon-and-his-sons": {"title": "Laokoón-csoport", "artist": "Hageszandrosz, Athénodórosz és Polüdórosz", "year_label": "i. e. 30", "museum": "Vatikáni Múzeumok, Vatikánváros"},
- "bosch-ship-of-fools": {"title": "A bolondok hajója", "artist": "Hieronymus Bosch", "year_label": "1500", "museum": "Louvre, Párizs"},
- "bronzino-portrait-of-a-young-man": {"title": "Fiatalember portréja", "artist": "Bronzino", "year_label": "1535", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "bronzino-venus-cupid-folly-and-time": {"title": "Allegória Vénusszal és Ámorral", "artist": "Bronzino", "year_label": "1545", "museum": "National Gallery, London"},
- "cot-springtime": {"title": "Tavasz", "artist": "Pierre-Auguste Cot", "year_label": "1873", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "elder-landscape-with-the-fall-of-icarus": {"title": "Tájkép Ikarosz bukásával", "artist": "Idősebb Pieter Bruegel (neki tulajdonított)", "year_label": "1560", "museum": "Belgiumi Királyi Szépművészeti Múzeumok, Brüsszel"},
- "friedrich-the-monk-by-the-sea": {"title": "Szerzetes a tengerparton", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "gogh-irises": {"title": "Íriszek", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "J. Paul Getty Múzeum, Los Angeles"},
- "gogh-self-portrait-1887": {"title": "Önarckép (1887)", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Rijksmuseum, Amszterdam"},
- "goya-saturn-devouring-his-son": {"title": "Szaturnusz felfalja a fiát", "artist": "Francisco Goya", "year_label": "1823", "museum": "Prado, Madrid"},
- "hiroshige-night-snow-at-kambara": {"title": "Éjjeli hó Kanbarában", "artist": "Utagava Hirosige", "year_label": "1833", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "klimt-mada-primavesi": {"title": "Mäda Primavesi", "artist": "Gustav Klimt", "year_label": "1912", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "leochares-apollo-belvedere": {"title": "Belvederei Apollón", "artist": "Leókharész nyomán", "year_label": "130", "museum": "Vatikáni Múzeumok, Vatikánváros"},
- "modigliani-jeanne-hebuterne": {"title": "Jeanne Hébuterne", "artist": "Amedeo Modigliani", "year_label": "1919", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "monet-the-japanese-footbridge": {"title": "A japán gyaloghíd", "artist": "Claude Monet", "year_label": "1899", "museum": "National Gallery of Art, Washington"},
- "monet-the-magpie": {"title": "A szarka", "artist": "Claude Monet", "year_label": "1869", "museum": "Orsay Múzeum, Párizs"},
- "monet-water-lilies-agapanthus": {"title": "Vízililiomok (Agapanthus)", "artist": "Claude Monet", "year_label": "1920", "museum": "Clevelandi Művészeti Múzeum"},
- "redon-the-cyclops": {"title": "A küklopsz", "artist": "Odilon Redon", "year_label": "1914", "museum": "Kröller-Müller Múzeum, Otterlo"},
- "rembrandt-the-storm-on-the-sea-of-galilee": {"title": "Vihar a Galileai-tengeren", "artist": "Rembrandt", "year_label": "1633", "museum": "Isabella Stewart Gardner Múzeum, Boston"},
- "whistler-nocturne-in-black-and-gold-the-falling-rocket": {"title": "Noktürn feketében és aranyban – A hulló rakéta", "artist": "James McNeill Whistler", "year_label": "1875", "museum": "Detroiti Művészeti Intézet"},
- "arcimboldo-summer": {"title": "Nyár", "artist": "Giuseppe Arcimboldo", "year_label": "1563", "museum": "Kunsthistorisches Museum, Bécs"},
- "bamberg-horseman": {"title": "Bambergi lovas", "artist": "Ismeretlen", "year_label": "1235", "museum": "Bambergi dóm"},
- "bernini-david": {"title": "Dávid", "artist": "Gian Lorenzo Bernini", "year_label": "1624", "museum": "Galleria Borghese, Róma"},
- "boccioni-states-of-mind-i-the-farewells": {"title": "Lelkiállapotok I: A búcsúzások", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Modern Művészeti Múzeum, New York"},
- "breton-the-song-of-the-lark": {"title": "A pacsirta dala", "artist": "Jules Breton", "year_label": "1884", "museum": "Chicagói Művészeti Intézet"},
- "caillebotte-the-floor-scrapers": {"title": "Parkettgyalulók", "artist": "Gustave Caillebotte", "year_label": "1875", "museum": "Orsay Múzeum, Párizs"},
- "cassatt-the-child-s-bath": {"title": "A gyermek fürdetése", "artist": "Mary Cassatt", "year_label": "1893", "museum": "Chicagói Művészeti Intézet"},
- "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {"title": "A Sainte-Victoire-hegy és az Arc völgyének viaduktja", "artist": "Paul Cézanne", "year_label": "1885", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "degas-little-dancer-aged-fourteen": {"title": "Tizennégy éves kis táncosnő", "artist": "Edgar Degas", "year_label": "1881", "museum": "National Gallery of Art, Washington"},
- "degas-the-star-l-etoile": {"title": "A primabalerina (L’Étoile)", "artist": "Edgar Degas", "year_label": "1877", "museum": "Orsay Múzeum, Párizs"},
- "durer-knight-death-and-the-devil": {"title": "A lovag, a halál és az ördög", "artist": "Albrecht Dürer", "year_label": "1513", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "durer-melencolia-i": {"title": "Melencolia I", "artist": "Albrecht Dürer", "year_label": "1514", "museum": "Metropolitan Művészeti Múzeum, New York"},
- "eakins-the-gross-clinic": {"title": "A Gross-klinika", "artist": "Thomas Eakins", "year_label": "1875", "museum": "Philadelphiai Művészeti Múzeum"},
- "elder-the-peasant-wedding": {"title": "Parasztlakodalom", "artist": "Idősebb Pieter Bruegel", "year_label": "1567", "museum": "Kunsthistorisches Museum, Bécs"},
- "fabriano-adoration-of-the-magi": {"title": "A háromkirályok imádása", "artist": "Gentile da Fabriano", "year_label": "1423", "museum": "Uffizi, Firenze"},
- "friedrich-the-abbey-in-the-oakwood": {"title": "Apátság a tölgyerdőben", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "fuseli-the-nightmare": {"title": "Lidércnyomás", "artist": "Johann Heinrich Füssli", "year_label": "1781", "museum": "Detroiti Művészeti Intézet"},
- "gauguin-tahitian-women-on-the-beach": {"title": "Tahiti nők a tengerparton", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Orsay Múzeum, Párizs"},
- "gogh-cafe-terrace-at-night": {"title": "Kávéterasz éjjel", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Kröller-Müller Múzeum, Otterlo"},
- "gogh-self-portrait-with-a-straw-hat": {"title": "Önarckép szalmakalapban", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Metropolitan Művészeti Múzeum, New York"}
+ "riace-bronzes": {
+  "title": "Riacei bronzok",
+  "artist": "Ismeretlen (Görögország)",
+  "year_label": "i. e. 460",
+  "museum": "Magna Graecia Nemzeti Múzeum, Reggio Calabria"
+ },
+ "michelangelo-the-last-judgment": {
+  "title": "Az utolsó ítélet",
+  "artist": "Michelangelo",
+  "year_label": "1541",
+  "museum": "Sixtus-kápolna, Vatikánváros"
+ },
+ "manet-a-bar-at-the-folies-bergere": {
+  "title": "A Folies-Bergère bárja",
+  "artist": "Édouard Manet",
+  "year_label": "1882",
+  "museum": "Courtauld Gallery, London"
+ },
+ "millet-the-angelus": {
+  "title": "Angelus",
+  "artist": "Jean-François Millet",
+  "year_label": "1859",
+  "museum": "Orsay Múzeum, Párizs"
+ },
+ "gogh-self-portrait-with-bandaged-ear": {
+  "title": "Önarckép bekötött füllel",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Courtauld Gallery, London"
+ },
+ "marc-the-yellow-cow": {
+  "title": "A sárga tehén",
+  "artist": "Franz Marc",
+  "year_label": "1911",
+  "museum": "Solomon R. Guggenheim Múzeum, New York"
+ },
+ "younger-portrait-of-henry-viii": {
+  "title": "VIII. Henrik portréja",
+  "artist": "Ifjabb Hans Holbein",
+  "year_label": "1537",
+  "museum": "Thyssen-Bornemisza Múzeum, Madrid"
+ },
+ "heda-still-life-with-a-gilt-cup": {
+  "title": "Csendélet aranyozott serleggel",
+  "artist": "Willem Claesz. Heda",
+  "year_label": "1635",
+  "museum": "Rijksmuseum, Amszterdam"
+ },
+ "boucher-madame-de-pompadour": {
+  "title": "Madame de Pompadour",
+  "artist": "François Boucher",
+  "year_label": "1756",
+  "museum": "Alte Pinakothek, München"
+ },
+ "gan-night-shining-white": {
+  "title": "Éjben Ragyogó Fehér",
+  "artist": "Han Kan",
+  "year_label": "750",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "stella-brooklyn-bridge": {
+  "title": "Brooklyn híd",
+  "artist": "Joseph Stella",
+  "year_label": "1920",
+  "museum": "Yale Egyetem Művészeti Galériája, New Haven"
+ },
+ "vermeer-young-woman-with-a-water-pitcher": {
+  "title": "Fiatal nő vizeskancsóval",
+  "artist": "Johannes Vermeer",
+  "year_label": "1662",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "equestrian-statue-of-marcus-aurelius": {
+  "title": "Marcus Aurelius lovas szobra",
+  "artist": "Ismeretlen (Róma)",
+  "year_label": "175",
+  "museum": "Capitoliumi Múzeumok, Róma"
+ },
+ "wilton-diptych": {
+  "title": "Wilton-diptichon",
+  "artist": "Ismeretlen",
+  "year_label": "1397",
+  "museum": "National Gallery, London"
+ },
+ "goes-portinari-altarpiece": {
+  "title": "Portinari-oltár",
+  "artist": "Hugo van der Goes",
+  "year_label": "1475",
+  "museum": "Uffizi, Firenze"
+ },
+ "hiroshige-naruto-whirlpool-awa-province": {
+  "title": "A narutói örvény, Ava tartomány",
+  "artist": "Utagava Hirosige",
+  "year_label": "1855",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "ingres-the-turkish-bath": {
+  "title": "A török fürdő",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year_label": "1862",
+  "museum": "Louvre, Párizs"
+ },
+ "monet-bridge-over-a-pond-of-water-lilies": {
+  "title": "Híd a vízililiomos tó felett",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "delacroix-women-of-algiers-in-their-apartment": {
+  "title": "Algíri nők lakosztályukban",
+  "artist": "Eugène Delacroix",
+  "year_label": "1834",
+  "museum": "Louvre, Párizs"
+ },
+ "turner-the-slave-ship": {
+  "title": "A rabszolgahajó",
+  "artist": "J. M. W. Turner",
+  "year_label": "1840",
+  "museum": "Szépművészeti Múzeum, Boston"
+ },
+ "angelico-the-annunciation": {
+  "title": "Angyali üdvözlet",
+  "artist": "Fra Angelico",
+  "year_label": "1443",
+  "museum": "San Marco Múzeum, Firenze"
+ },
+ "malevich-suprematist-composition-white-on-white": {
+  "title": "Szuprematista kompozíció: Fehér a fehéren",
+  "artist": "Kazimir Malevics",
+  "year_label": "1918",
+  "museum": "Modern Művészeti Múzeum, New York"
+ },
+ "xi-old-trees-level-distance": {
+  "title": "Öreg fák, sík messzeség",
+  "artist": "Kuo Hszi",
+  "year_label": "1080",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "cezanne-boy-in-a-red-waistcoat": {
+  "title": "Vörös mellényes fiú",
+  "artist": "Paul Cézanne",
+  "year_label": "1890",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "delaroche-the-execution-of-lady-jane-grey": {
+  "title": "Lady Jane Grey kivégzése",
+  "artist": "Paul Delaroche",
+  "year_label": "1833",
+  "museum": "National Gallery, London"
+ },
+ "duccio-madonna-and-child": {
+  "title": "Madonna gyermekével",
+  "artist": "Duccio di Buoninsegna",
+  "year_label": "1300",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "mondrian-the-gray-tree": {
+  "title": "A szürke fa",
+  "artist": "Piet Mondrian",
+  "year_label": "1911",
+  "museum": "Kunstmuseum Den Haag, Hága"
+ },
+ "asselijn-the-threatened-swan": {
+  "title": "A fenyegetett hattyú",
+  "artist": "Jan Asselijn",
+  "year_label": "1650",
+  "museum": "Rijksmuseum, Amszterdam"
+ },
+ "bastien-lepage-joan-of-arc": {
+  "title": "Jeanne d'Arc",
+  "artist": "Jules Bastien-Lepage",
+  "year_label": "1879",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "blake-newton": {
+  "title": "Newton",
+  "artist": "William Blake",
+  "year_label": "1795",
+  "museum": "Tate Britain, London"
+ },
+ "klimt-judith-and-the-head-of-holofernes": {
+  "title": "Judit és Holofernész feje",
+  "artist": "Gustav Klimt",
+  "year_label": "1901",
+  "museum": "Belvedere, Bécs"
+ },
+ "raphael-the-transfiguration": {
+  "title": "Krisztus színeváltozása",
+  "artist": "Raffaello",
+  "year_label": "1520",
+  "museum": "Vatikáni Múzeumok, Vatikánváros"
+ },
+ "rodin-the-kiss": {
+  "title": "A csók",
+  "artist": "Auguste Rodin",
+  "year_label": "1889",
+  "museum": "Rodin Múzeum, Párizs"
+ },
+ "botticelli-primavera": {
+  "title": "Tavasz",
+  "artist": "Sandro Botticelli",
+  "year_label": "1482",
+  "museum": "Uffizi, Firenze"
+ },
+ "courbet-sleep": {
+  "title": "Álom",
+  "artist": "Gustave Courbet",
+  "year_label": "1866",
+  "museum": "Petit Palais, Párizs"
+ },
+ "courbet-young-ladies-on-the-banks-of-the-seine": {
+  "title": "Kisasszonyok a Szajna partján",
+  "artist": "Gustave Courbet",
+  "year_label": "1857",
+  "museum": "Petit Palais, Párizs"
+ },
+ "david-the-death-of-socrates": {
+  "title": "Szókratész halála",
+  "artist": "Jacques-Louis David",
+  "year_label": "1787",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "gogh-almond-blossom": {
+  "title": "Mandulavirágzás",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Gogh Múzeum, Amszterdam"
+ },
+ "monet-poppy-field": {
+  "title": "Pipacsmező",
+  "artist": "Claude Monet",
+  "year_label": "1873",
+  "museum": "Orsay Múzeum, Párizs"
+ },
+ "pissarro-boulevard-montmartre-at-night": {
+  "title": "A Boulevard Montmartre éjjel",
+  "artist": "Camille Pissarro",
+  "year_label": "1897",
+  "museum": "National Gallery, London"
+ },
+ "schiele-seated-woman-with-bent-knee": {
+  "title": "Ülő nő felhúzott térddel",
+  "artist": "Egon Schiele",
+  "year_label": "1917",
+  "museum": "Nemzeti Galéria, Prága"
+ },
+ "veronese-the-wedding-at-cana": {
+  "title": "A kánai menyegző",
+  "artist": "Paolo Veronese",
+  "year_label": "1563",
+  "museum": "Louvre, Párizs"
+ },
+ "aivazovsky-the-ninth-wave": {
+  "title": "A kilencedik hullám",
+  "artist": "Ivan Ajvazovszkij",
+  "year_label": "1850",
+  "museum": "Orosz Múzeum, Szentpétervár"
+ },
+ "alma-tadema-the-roses-of-heliogabalus": {
+  "title": "Heliogabalus rózsái",
+  "artist": "Lawrence Alma-Tadema",
+  "year_label": "1888",
+  "museum": "Pérez Simón-gyűjtemény, Mexikó"
+ },
+ "altdorfer-the-battle-of-alexander-at-issus": {
+  "title": "Nagy Sándor isszoszi csatája",
+  "artist": "Albrecht Altdorfer",
+  "year_label": "1529",
+  "museum": "Alte Pinakothek, München"
+ },
+ "athenodoros-laocoon-and-his-sons": {
+  "title": "Laokoón-csoport",
+  "artist": "Hageszandrosz, Athénodórosz és Polüdórosz",
+  "year_label": "i. e. 30",
+  "museum": "Vatikáni Múzeumok, Vatikánváros"
+ },
+ "bosch-ship-of-fools": {
+  "title": "A bolondok hajója",
+  "artist": "Hieronymus Bosch",
+  "year_label": "1500",
+  "museum": "Louvre, Párizs"
+ },
+ "bronzino-portrait-of-a-young-man": {
+  "title": "Fiatalember portréja",
+  "artist": "Bronzino",
+  "year_label": "1535",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "bronzino-venus-cupid-folly-and-time": {
+  "title": "Allegória Vénusszal és Ámorral",
+  "artist": "Bronzino",
+  "year_label": "1545",
+  "museum": "National Gallery, London"
+ },
+ "cot-springtime": {
+  "title": "Tavasz",
+  "artist": "Pierre-Auguste Cot",
+  "year_label": "1873",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "elder-landscape-with-the-fall-of-icarus": {
+  "title": "Tájkép Ikarosz bukásával",
+  "artist": "Idősebb Pieter Bruegel (neki tulajdonított)",
+  "year_label": "1560",
+  "museum": "Belgiumi Királyi Szépművészeti Múzeumok, Brüsszel"
+ },
+ "friedrich-the-monk-by-the-sea": {
+  "title": "Szerzetes a tengerparton",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Alte Nationalgalerie, Berlin"
+ },
+ "gogh-irises": {
+  "title": "Íriszek",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "J. Paul Getty Múzeum, Los Angeles"
+ },
+ "gogh-self-portrait-1887": {
+  "title": "Önarckép (1887)",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Rijksmuseum, Amszterdam"
+ },
+ "goya-saturn-devouring-his-son": {
+  "title": "Szaturnusz felfalja a fiát",
+  "artist": "Francisco Goya",
+  "year_label": "1823",
+  "museum": "Prado, Madrid"
+ },
+ "hiroshige-night-snow-at-kambara": {
+  "title": "Éjjeli hó Kanbarában",
+  "artist": "Utagava Hirosige",
+  "year_label": "1833",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "klimt-mada-primavesi": {
+  "title": "Mäda Primavesi",
+  "artist": "Gustav Klimt",
+  "year_label": "1912",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "leochares-apollo-belvedere": {
+  "title": "Belvederei Apollón",
+  "artist": "Leókharész nyomán",
+  "year_label": "130",
+  "museum": "Vatikáni Múzeumok, Vatikánváros"
+ },
+ "modigliani-jeanne-hebuterne": {
+  "title": "Jeanne Hébuterne",
+  "artist": "Amedeo Modigliani",
+  "year_label": "1919",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "monet-the-japanese-footbridge": {
+  "title": "A japán gyaloghíd",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "monet-the-magpie": {
+  "title": "A szarka",
+  "artist": "Claude Monet",
+  "year_label": "1869",
+  "museum": "Orsay Múzeum, Párizs"
+ },
+ "monet-water-lilies-agapanthus": {
+  "title": "Vízililiomok (Agapanthus)",
+  "artist": "Claude Monet",
+  "year_label": "1920",
+  "museum": "Clevelandi Művészeti Múzeum"
+ },
+ "redon-the-cyclops": {
+  "title": "A küklopsz",
+  "artist": "Odilon Redon",
+  "year_label": "1914",
+  "museum": "Kröller-Müller Múzeum, Otterlo"
+ },
+ "rembrandt-the-storm-on-the-sea-of-galilee": {
+  "title": "Vihar a Galileai-tengeren",
+  "artist": "Rembrandt",
+  "year_label": "1633",
+  "museum": "Isabella Stewart Gardner Múzeum, Boston"
+ },
+ "whistler-nocturne-in-black-and-gold-the-falling-rocket": {
+  "title": "Noktürn feketében és aranyban – A hulló rakéta",
+  "artist": "James McNeill Whistler",
+  "year_label": "1875",
+  "museum": "Detroiti Művészeti Intézet"
+ },
+ "arcimboldo-summer": {
+  "title": "Nyár",
+  "artist": "Giuseppe Arcimboldo",
+  "year_label": "1563",
+  "museum": "Kunsthistorisches Museum, Bécs"
+ },
+ "bamberg-horseman": {
+  "title": "Bambergi lovas",
+  "artist": "Ismeretlen",
+  "year_label": "1235",
+  "museum": "Bambergi dóm"
+ },
+ "bernini-david": {
+  "title": "Dávid",
+  "artist": "Gian Lorenzo Bernini",
+  "year_label": "1624",
+  "museum": "Galleria Borghese, Róma"
+ },
+ "boccioni-states-of-mind-i-the-farewells": {
+  "title": "Lelkiállapotok I: A búcsúzások",
+  "artist": "Umberto Boccioni",
+  "year_label": "1911",
+  "museum": "Modern Művészeti Múzeum, New York"
+ },
+ "breton-the-song-of-the-lark": {
+  "title": "A pacsirta dala",
+  "artist": "Jules Breton",
+  "year_label": "1884",
+  "museum": "Chicagói Művészeti Intézet"
+ },
+ "caillebotte-the-floor-scrapers": {
+  "title": "Parkettgyalulók",
+  "artist": "Gustave Caillebotte",
+  "year_label": "1875",
+  "museum": "Orsay Múzeum, Párizs"
+ },
+ "cassatt-the-child-s-bath": {
+  "title": "A gyermek fürdetése",
+  "artist": "Mary Cassatt",
+  "year_label": "1893",
+  "museum": "Chicagói Művészeti Intézet"
+ },
+ "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {
+  "title": "A Sainte-Victoire-hegy és az Arc völgyének viaduktja",
+  "artist": "Paul Cézanne",
+  "year_label": "1885",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "degas-little-dancer-aged-fourteen": {
+  "title": "Tizennégy éves kis táncosnő",
+  "artist": "Edgar Degas",
+  "year_label": "1881",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "degas-the-star-l-etoile": {
+  "title": "A primabalerina (L’Étoile)",
+  "artist": "Edgar Degas",
+  "year_label": "1877",
+  "museum": "Orsay Múzeum, Párizs"
+ },
+ "durer-knight-death-and-the-devil": {
+  "title": "A lovag, a halál és az ördög",
+  "artist": "Albrecht Dürer",
+  "year_label": "1513",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "durer-melencolia-i": {
+  "title": "Melencolia I",
+  "artist": "Albrecht Dürer",
+  "year_label": "1514",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "eakins-the-gross-clinic": {
+  "title": "A Gross-klinika",
+  "artist": "Thomas Eakins",
+  "year_label": "1875",
+  "museum": "Philadelphiai Művészeti Múzeum"
+ },
+ "elder-the-peasant-wedding": {
+  "title": "Parasztlakodalom",
+  "artist": "Idősebb Pieter Bruegel",
+  "year_label": "1567",
+  "museum": "Kunsthistorisches Museum, Bécs"
+ },
+ "fabriano-adoration-of-the-magi": {
+  "title": "A háromkirályok imádása",
+  "artist": "Gentile da Fabriano",
+  "year_label": "1423",
+  "museum": "Uffizi, Firenze"
+ },
+ "friedrich-the-abbey-in-the-oakwood": {
+  "title": "Apátság a tölgyerdőben",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Alte Nationalgalerie, Berlin"
+ },
+ "fuseli-the-nightmare": {
+  "title": "Lidércnyomás",
+  "artist": "Johann Heinrich Füssli",
+  "year_label": "1781",
+  "museum": "Detroiti Művészeti Intézet"
+ },
+ "gauguin-tahitian-women-on-the-beach": {
+  "title": "Tahiti nők a tengerparton",
+  "artist": "Paul Gauguin",
+  "year_label": "1891",
+  "museum": "Orsay Múzeum, Párizs"
+ },
+ "gogh-cafe-terrace-at-night": {
+  "title": "Kávéterasz éjjel",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Kröller-Müller Múzeum, Otterlo"
+ },
+ "gogh-self-portrait-with-a-straw-hat": {
+  "title": "Önarckép szalmakalapban",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Metropolitan Művészeti Múzeum, New York"
+ },
+ "gogh-the-night-cafe": {
+  "title": "Éjszakai kávézó",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Yale Egyetem Művészeti Galériája, New Haven"
+ },
+ "gogh-the-potato-eaters": {
+  "title": "A krumplievők",
+  "artist": "Vincent van Gogh",
+  "year_label": "1885",
+  "museum": "Van Gogh Múzeum, Amszterdam"
+ },
+ "gogh-wheatfield-with-crows": {
+  "title": "Búzamező varjakkal",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Gogh Múzeum, Amszterdam"
+ },
+ "heem-still-life-with-flowers-in-a-glass-vase": {
+  "title": "Csendélet virágokkal üvegvázában",
+  "artist": "Jan Davidsz. de Heem",
+  "year_label": "1665",
+  "museum": "Rijksmuseum, Amszterdam"
+ },
+ "hunt-the-awakening-conscience": {
+  "title": "Az ébredő lelkiismeret",
+  "artist": "William Holman Hunt",
+  "year_label": "1853",
+  "museum": "Tate Britain, London"
+ }
 }
