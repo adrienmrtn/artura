@@ -1,0 +1,399 @@
+{
+ "notes": [
+  "Entry for plans/meta: Irises, Vincent van Gogh, year_label 1889, J. Paul Getty Museum, Los Angeles (follow the glossary for Van Gogh and Saint-Rémy).",
+  "Thread: a record price for a practice piece; one flower that differs from the rest.",
+  "The white iris at the left is the only ALL-WHITE one: at the far right edge there is one that is half blue, half white. Always write \"all white\" or \"entirely white\".",
+  "Mental illness: sober words, no drama, no \"madness\". Van Gogh asked to be admitted himself.",
+  "His phrase (lightning conductor for my illness) and Theo's (strikes the eye from afar; full of air and life): quotation marks only for a real published wording in your language; otherwise report them without quotation marks.",
+  "\"Study\" = practice picture. \"Opposite colours\" = complementary colours. \"Bed\" = flower bed. Dollars stay dollars."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "53.9 million dollars for a flower bed"
+  ],
+  "ends_on": "in 1987 no painting had ever cost more",
+  "chars": 82
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, the price",
+    "points": [
+     "53.9 million dollars",
+     "in November 1987 that was the price paid at auction for this patch of garden, more than had ever been paid for any painting",
+     "the man who painted it, Vincent van Gogh, thought of it as a simple study, a practice piece"
+    ],
+    "ends_on": "he did not even make a drawing for it first",
+    "chars": 287
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the asylum",
+    "points": [
+     "he painted it in May 1889, in his first week in an asylum at Saint-Rémy, in the south of France",
+     "he had asked to be admitted after a breakdown",
+     "at first he was not allowed beyond the walls"
+    ],
+    "ends_on": "so he worked in the overgrown garden, with whatever was in flower at his feet",
+    "chars": 271
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the viewpoint",
+    "points": [
+     "that explains the strange viewpoint: no sky, no horizon, no wall",
+     "you are crouching low, almost among the leaves, as he must have been"
+    ],
+    "ends_on": "and in this crowd of blue flowers, one does not belong",
+    "chars": 209
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "one iris is not like the others",
+     "tap it"
+    ],
+    "chars": 40
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The white iris"
+     },
+     "text": {
+      "points": [
+       "a single all-white flower stands apart on the left, taller than its neighbours",
+       "many people read it as a self-portrait of a man who felt different from everyone around him",
+       "Van Gogh never said so"
+      ],
+      "chars": 195
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "flower by flower",
+    "points": [
+     "whatever the white one means, it shows how he worked",
+     "he did not paint irises as a mass: he painted this one, then that one",
+     "each has its own twist, its own way of opening or drooping"
+    ],
+    "ends_on": "no two are the same",
+    "chars": 213
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Van Gogh looked at flowers the way a portrait painter looks at faces"
+    ],
+    "ends_on": "one at a time, each with its own character",
+    "chars": 113
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "work",
+    "points": [
+     "he called painting the lightning conductor for his illness: working kept him steady"
+    ],
+    "ends_on": "in his year at the asylum he produced close to 130 paintings, more than two a week",
+    "chars": 173
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Japan",
+    "points": [
+     "the look of the picture owes a lot to Japan",
+     "Van Gogh collected Japanese woodblock prints and pinned them to his walls",
+     "he borrowed three habits from them"
+    ],
+    "ends_on": "dark outlines, flat areas of strong colour, a subject cut off by the edge",
+    "chars": 260
+   }
+  },
+  {
+   "type": "tour",
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "three lessons from Japanese prints, and one from the garden"
+    ],
+    "chars": 60
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Drawn in paint"
+     },
+     "text": {
+      "points": [
+       "every leaf is edged with a dark blue line, then filled with green: he draws with the brush",
+       "the leaves curve and cross like blades and give the picture its rhythm"
+      ],
+      "chars": 175
+     }
+    },
+    {
+     "title": {
+      "means": "Cut by the frame"
+     },
+     "text": {
+      "points": [
+       "the clump at the lower right spills past the edge, cut off in mid-flower",
+       "the garden clearly goes on beyond the canvas",
+       "Japanese printmakers loved this kind of cropping"
+      ],
+      "chars": 165
+     }
+    },
+    {
+     "title": {
+      "means": "Red earth"
+     },
+     "text": {
+      "points": [
+       "the soil is a mix of pink, rust and brick red in short choppy strokes",
+       "next to it the green leaves look greener: red and green are opposites that sharpen each other"
+      ],
+      "chars": 166
+     }
+    },
+    {
+     "title": {
+      "means": "Orange against blue"
+     },
+     "text": {
+      "points": [
+       "behind the irises, a bed of orange marigolds",
+       "orange is the opposite of blue, so the flowers at the back make the ones in front glow"
+      ],
+      "chars": 133
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the pairs",
+    "points": [
+     "blue against orange, green against red: the picture is built on pairs of opposite colours"
+    ],
+    "ends_on": "that is why it seems to vibrate, though nothing in it moves",
+    "chars": 175
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Theo",
+    "points": [
+     "his brother Theo, an art dealer in Paris, saw it at once",
+     "that September he sent the canvas to a big exhibition of independent artists",
+     "he wrote to Vincent that it strikes the eye from afar"
+    ],
+    "ends_on": "a beautiful study, full of air and life",
+    "chars": 234
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "after the sale",
+    "points": [
+     "the 1987 sale did not end well",
+     "the buyer, the Australian businessman Alan Bond, could not pay the full price",
+     "the painting was quietly sold again"
+    ],
+    "ends_on": "in 1990 it entered the Getty Museum in Los Angeles",
+    "chars": 199
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing, the faded red",
+    "points": [
+     "scientists who studied the paint believe these flowers were once more violet",
+     "a red pigment Van Gogh mixed into his blue has faded in the light",
+     "the irises we see are bluer than the ones he saw",
+     "would he mind?"
+    ],
+    "ends_on": "or would he say that a garden never keeps the same colour for long?",
+    "chars": 296
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "where Van Gogh painted Irises"
+   },
+   "options": [
+    {
+     "says": "in a flower market in Paris"
+    },
+    {
+     "says": "in the garden of an asylum at Saint-Rémy"
+    },
+    {
+     "says": "in his brother's apartment"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he painted it in the asylum garden in his first week there"
+    ],
+    "chars": 63
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what is special about the pale flower on the left"
+   },
+   "options": [
+    {
+     "says": "it is the only iris that is all white"
+    },
+    {
+     "says": "it is the only one with a stem"
+    },
+    {
+     "says": "it was added by another painter"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it stands alone among the blue ones"
+    ],
+    "chars": 47
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "which habit Van Gogh borrowed from Japanese prints"
+   },
+   "options": [
+    {
+     "says": "painting only at night"
+    },
+    {
+     "says": "using gold leaf"
+    },
+    {
+     "says": "dark outlines and subjects cut off by the edge"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he took outlines, flat colour and cropping from the prints he collected"
+    ],
+    "chars": 71
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "why the orange marigolds matter"
+   },
+   "options": [
+    {
+     "says": "they hide a mistake"
+    },
+    {
+     "says": "orange is the opposite of blue and makes the irises glow"
+    },
+    {
+     "says": "they were his favourite flower"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "opposite colours side by side sharpen each other"
+    ],
+    "chars": 51
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what happened after the record sale of 1987"
+   },
+   "options": [
+    {
+     "says": "the buyer could not pay the full price"
+    },
+    {
+     "says": "the painting was stolen"
+    },
+    {
+     "says": "it turned out to be a copy"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Alan Bond could not pay, and the Getty acquired the painting in 1990"
+    ],
+    "chars": 69
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Van Gogh made many careful drawings before painting Irises"
+   },
+   "explanation": {
+    "points": [
+     "he saw it as a study and made no drawing first"
+    ],
+    "chars": 58
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "in 1987 Irises became the most expensive painting ever sold up to then"
+   },
+   "explanation": {
+    "points": [
+     "it sold for 53.9 million dollars"
+    ],
+    "chars": 33
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the irises are probably more violet today than when they were painted"
+   },
+   "explanation": {
+    "points": [
+     "it is the reverse: a red pigment faded, so they look bluer now"
+    ],
+    "chars": 63
+   },
+   "truth": false
+  }
+ ]
+}
