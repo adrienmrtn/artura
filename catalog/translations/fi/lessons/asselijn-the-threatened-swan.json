@@ -1,0 +1,42 @@
+{
+ "teaser": "Maalarin kuoleman jälkeen joku kirjoitti tähän maalaukseen ja teki linnusta poliitikon.",
+ "lesson": [
+  {"type": "text", "text": "Oletko joskus kävellyt liian läheltä joutsenen pesää? Silloin tunnet tämän asennon. Kaula työntyy eteen käärmemäisesti, siivet nousevat kuin purjeet, ja tyylikkäästä valkoisesta linnusta purkautuu sähinä, joka tuntuu vatsanpohjassa asti. Muniaan puolustava joutsen saa aikuisenkin perääntymään."},
+  {"type": "text", "text": "Jan Asselijn maalasi tuon hetken vuoden 1650 tienoilla 1,44 metriä korkealle ja 1,71 metriä leveälle kankaalle. Lintu on suunnilleen oikean joutsenen kokoinen, joten seinälle ripustettuna se hyökkää kohti omalta korkeudeltasi. Kenelle se oikein on noin vihainen?"},
+  {"type": "find", "text": "Joutsen ei sähise sinulle. Vihollinen on jo kuvassa, ja lähellä. Etsi se.", "spots": [
+   {"title": "Koira", "text": "Tumma, takkuinen koira ui esiin alhaalta vasemmalta pää pystyssä ja katse naulittuna pesään. Se on melkein samanvärinen kuin takana oleva ranta, joten näet joutsenen raivon ennen kuin näet sen syyn."}
+  ]},
+  {"type": "text", "text": "Tuo viive on maalarin paras temppu. Syy saa pimeän nurkan, seuraus koko kankaan, niin että kuva iskee silmille ensin pelkkänä valkoisena räjähdyksenä. Sitten maalari lukitsee räjähdyksen paikalleen muutamalla vahvalla suunnalla."},
+  {"type": "lines", "text": "Kolme linjaa selittää, miksi lintu näyttää niin valtavalta.", "lines": [
+   {"label": "Siivenkärjestä siivenkärkeen", "text": "Siivet ulottuvat nousevana viistolinjana kankaan reunasta reunaan. Lintu on kehyksiinsä liian suuri, ja toinen siipi jää osin reunan taakse."},
+   {"label": "Hyökkäyslinja", "text": "Avoimesta nokasta toinen viistolinja laskeutuu suoraan koiraan. Linjat risteävät kuin X ja muodostavat törmäyksen kuvion."},
+   {"label": "Matala horisontti", "text": "Maa jää kuvassa kauas alas. Sinut on sijoitettu lähelle maanpintaa, suunnilleen koiran tasolle, katsomaan ylös taivasta vasten piirtyvää joutsenta."}
+  ]},
+  {"type": "text", "text": "Höyhenet viimeistelevät vaikutelman. Vasemmalla leijuu sinisessä pieniä valkoisia höyheniä, ja yksi on jo laskeutunut pesän viereen: siivet ovat juuri rävähtäneet auki. Höyhenpuku on maalattu yllättävän vaihtelevasti. Rinnassa maali on kermaista ja paksua, ja siellä, missä valo paistaa siipisulkien läpi, ohutta ja harmaata."},
+  {"type": "fact", "text": "Ystävät kutsuivat Asselijnia nimellä Krabbetje, ”pikku rapu”. Roomassa, jossa hän vietti useita vuosia, hollantilaistaiteilijat antoivat toisilleen lempinimiä. Hänen lempinimensä juontui kädestä, joka oli ollut syntymästä asti epämuotoinen. Rembrandt etsasi hänen muotokuvansa ja piilotti tuon käden näkyvistä."},
+  {"type": "text", "text": "Eläinmaalari hän ei ollut. Hänet tunnettiin aurinkoisista italialaisista maisemista raunioineen ja paimenineen, joita ostivat hollantilaiset, jotka eivät olleet koskaan käyneet etelässä. Mikään muu hänen tuotannossaan ei muistuta tätä lintua, eikä kukaan tiedä, kuka sen tilasi tai miksi. Hän kuoli vuonna 1652, noin kaksi vuotta sen maalaamisen jälkeen."},
+  {"type": "text", "text": "Sitten joku päätti, että kuva kaipaa selitystä. Omistaja, jonka nimi on kadonnut, tarttui siveltimeen ja kirjoitti kolmeen kohtaan maalausta. Ehkä huomasit jo kirjaimet: ne ovat tummia ja jäävät helposti huomaamatta."},
+  {"type": "tour", "title": "Kolme nimilappua", "text": "Sanat ovat hollantia. Lue ne tässä järjestyksessä.", "spots": [
+   {"title": "Munassa", "text": "HOLLAND. Ruokopesässä lepäävä muna on Holland, Alankomaiden tasavallan rikkain ja mahtavin maakunta."},
+   {"title": "Joutsenen alla", "text": "DE RAAD-PENSIONARIS: raatipensionääri, Hollandin korkein virkamies ja käytännössä koko tasavallan johtaja. Joutsen on siis valtiomies."},
+   {"title": "Koiran yllä", "text": "DE VIAND VAN DE STAAT: valtion vihollinen. Uiva koira edustaa nyt jokaista, joka uhkaa maata."}
+  ]},
+  {"type": "text", "text": "Näillä sanoilla luontokuvasta tuli allegoria, kuva, jossa jokainen asia edustaa jotakin ajatusta. Raatipensionääriä ajatellessaan kaikki näkivät mielessään Johan de Wittin, joka johti tasavaltaa lähes kaksikymmentä vuotta ja jonka väkijoukko surmasi Haagissa vuonna 1672 yhdessä hänen veljensä kanssa. Joutsen tulkittiin De Wittiksi, joka vartioi Hollandia."},
+  {"type": "fact", "text": "Vuosiluvut eivät täsmää. De Witt nousi raatipensionääriksi vuonna 1653. Asselijn oli kuollut edellisenä vuonna. Mitä hän joutsenellaan sitten tarkoittikin, miestä, johon tekstit viittaavat, hän ei voinut tarkoittaa."},
+  {"type": "key", "text": "Maalauksen merkitys ei lukitu silloin, kun maalari laskee siveltimen kädestään. Myöhemmät omistajat voivat kirjoittaa sen uusiksi, tässä aivan kirjaimellisesti. Ja uudesta merkityksestä voi tulla syy, miksi teos säilytetään."},
+  {"type": "fact", "text": "Isänmaallinen tulkinta kannatti. Vuonna 1800 upouusi kansallismuseo, Nationale Konst-Gallery, josta myöhemmin kasvoi Rijksmuseum, teki aivan ensimmäisen hankintansa. Se valitsi tämän joutsenen, jota pidettiin kunnianosoituksena De Wittille, ja maksoi siitä 100 guldenia."},
+  {"type": "text", "text": "Museo ei ole koskaan poistanut tekstejä: ne ovat nyt osa teoksen historiaa, kuin reunamerkintä vanhassa kirjassa. Kankaan voi siis nähdä kahdella tavalla. Siinä on joko höyhenpukuinen kansallissankari tai se, minkä Asselijn todennäköisimmin näki eräänä päivänä veden äärellä: raivostunut lintu ja koira, joka kohta katuu kaikkea."}
+ ],
+ "quiz": [
+  {"question": "Mitä vastaan joutsen puolustautuu?", "options": ["Aseistautunutta metsästäjää", "Pesää kohti uivaa koiraa", "Myrskyä"], "explanation": "Tumma koira lähestyy vasemmasta alakulmasta."},
+  {"question": "Kuka kirjoitti sanat maalaukseen?", "options": ["Myöhempi omistaja maalarin kuoleman jälkeen", "Asselijn itse", "Rembrandt"], "explanation": "Tuntematon omistaja lisäsi kolme tekstiä ja teki näkymästä poliittisen kuvan."},
+  {"question": "Mitä munaan on kirjoitettu?", "options": ["Maalarin nimi", "Amsterdam", "Holland"], "explanation": "Muna edustaa Hollandin maakuntaa, jota joutsen vartioi."},
+  {"question": "Miksi joutsenta ei ole voitu maalata Johan de Wittiksi?", "options": ["De Witt ei pitänyt joutsenista", "Asselijn kuoli ennen kuin De Witt nousi raatipensionääriksi", "Maalaus tehtiin Italiassa"], "explanation": "Asselijn kuoli 1652, De Witt astui virkaan 1653."},
+  {"question": "Millaisista kuvista Asselijn lähinnä tunnettiin?", "options": ["Italialaisista maisemista raunioineen ja paimenineen", "Kauppiaiden muotokuvista", "Kukka-asetelmista"], "explanation": "Joutsen on poikkeus maisemamaalarin tuotannossa."}
+ ],
+ "facts": [
+  {"text": "Tämä oli ensimmäinen maalaus, jonka Rijksmuseumiksi myöhemmin kasvanut museo osti.", "explanation": "Nationale Konst-Gallery hankki sen vuonna 1800 ensimmäisenä ostoksenaan."},
+  {"text": "Horisontti on sijoitettu korkealle, joten joutsenta katsotaan ylhäältä päin.", "explanation": "Horisontti on matala: olet lähellä maanpintaa ja katsot lintua alhaalta ylöspäin."},
+  {"text": "Allegoria on kuva, jossa asiat edustavat ajatuksia.", "explanation": "Tekstit tekevät joutsenesta valtiomiehen, munasta maakunnan ja koirasta vihollisen."}
+ ]
+}
