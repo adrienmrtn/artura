@@ -1,0 +1,42 @@
+{
+ "teaser": "Un niño de rojo, una urraca atada a un cordel y tres gatos que no pestañean desde 1788.",
+ "lesson": [
+  {"type": "text", "text": "Cuatro: es más o menos la edad del niño del traje rojo. Ocho es la edad a la que murió. Buena parte de lo que se siente ante este retrato viene de saber el segundo número mientras se mira el primero."},
+  {"type": "text", "text": "Su nombre recorre la parte baja del lienzo en letras mayúsculas: Manuel Osorio Manrique de Zúñiga, nacido en abril de 1784. Su padre, el conde de Altamira, era uno de los nobles más ricos de España y director del Banco Nacional. Hacia 1787 empezó a encargar a Goya los retratos de su familia, uno tras otro."},
+  {"type": "text", "text": "Goya, con cuarenta y pocos años, ascendía deprisa en la corte y tenía muy buena mano con los niños. Pintó a Manuel con un traje rojo vivo, fajín de raso y cuello de encaje, solo en una habitación vacía y verdosa. El niño sujeta un cordel. En el otro extremo está su mascota, una urraca."},
+  {"type": "text", "text": "Los retratos infantiles de la época incluyen a menudo un pájaro domesticado. Era un juguete habitual y, para los cristianos, un ave podía representar además el alma. Pero Goya le puso público a este pájaro, y una parte de ese público pasa inadvertida a primera vista."},
+  {"type": "find", "text": "Cerca de la urraca se ven claramente dos gatos. Hay un tercero escondido. ¿Dónde?", "spots": [
+   {"title": "El gato negro", "text": "De la oscuridad, detrás de los otros, solo asoman dos ojos ámbar y las puntas de dos orejas. Goya lo pintó negro sobre casi negro, así que aparece el último, como algo que se advierte demasiado tarde."}
+  ]},
+  {"type": "text", "text": "Cuando ya has visto los tres, el ambiente del cuadro cambia. Los gatos no están jugando. Aguardan con paciencia de cazadores, y entre ellos y su comida no hay más que un niño que tiene la mirada en otra parte."},
+  {"type": "lines", "text": "Sigue las miradas: quién mira adónde.", "lines": [
+   {"label": "El gato tricolor", "text": "Manchas blancas, negras y anaranjadas, los ojos muy abiertos hacia la urraca y el cuerpo agazapado."},
+   {"label": "El gato atigrado", "text": "El gris, tras el ave, mira fijo con ojos redondos. Con el negro, tres pares de ojos hacen guardia junto a la urraca."},
+   {"label": "El cordel", "text": "Un hilo fino baja de la mano de Manuel a la pata de la urraca. Es lo único que retiene al ave a su lado y lo único que le impide volar lejos del alcance de los gatos."},
+   {"label": "Los ojos del niño", "text": "Bien abiertos y de frente, miran fuera del cuadro, hacia nosotros. No ve nada de lo que pasa a sus pies."}
+  ]},
+  {"type": "key", "text": "Mucha gente lee la escena como una imagen de la propia infancia: la inocencia, tranquila y ajena a todo, a un paso del peligro. Goya nunca la explicó, y la lectura sigue abierta."},
+  {"type": "fact", "text": "Goya se sirvió del pájaro para firmar este retrato. La urraca sostiene en el pico una pequeña tarjeta, y en ella figuran el nombre del pintor y un dibujito de sus herramientas, una paleta y pinceles."},
+  {"type": "text", "text": "Hay otros dos detalles que recompensan una mirada sin prisas, uno en el pico del pájaro y otro en el lado derecho del suelo. Juntos muestran con cuánto cuidado compuso Goya esta escena de apariencia tan sencilla."},
+  {"type": "tour", "text": "Una firma, otra clase de mascota y un rostro.", "spots": [
+   {"title": "La tarjeta de Goya", "text": "La tarjeta que lleva la urraca funciona como las tarjetas de visita que se dejaban en las casas nobles. Aquí quien está de visita es el pintor, y se asegura de que sepas quién ha pasado."},
+   {"title": "La jaula verde", "text": "En el suelo hay una jaula llena de jilgueros. A esos pájaros los protegen los barrotes. La urraca, fuera, solo cuenta con un cordel y un niño."},
+   {"title": "El rostro", "text": "Grandes ojos oscuros, frente pálida, labios cerrados. Goya pintó la piel con capas finas y suaves, mientras que el encaje de abajo es un torbellino de toques ligeros y rápidos."}
+  ]},
+  {"type": "text", "text": "Manuel murió en 1792. El retrato se pintó cuando vivía, así que nunca fue pensado como un recuerdo fúnebre. La historia lo convirtió en eso. Hoy la quietud y los gatos al acecho parecen un aviso que nadie en aquella habitación podía descifrar."},
+  {"type": "fact", "text": "El banquero estadounidense Jules Bache compró el cuadro en los años veinte, y su colección pasó al Museo Metropolitano en 1949. La hija de Bache quería tanto este retrato que el museo le permitió tenerlo en su apartamento una parte de cada año, hasta que ella murió en 1979."},
+  {"type": "key", "text": "Goya era capaz de pintar un retrato de sociedad encantador y, aun así, plantar en la sombra tres pares de ojos que no parpadean. Esa mezcla de dulzura e inquietud recorre toda su carrera."}
+ ],
+ "quiz": [
+  {"question": "¿Qué edad tenía Manuel cuando murió?", "options": ["Cuatro años", "Ocho años", "Dieciséis años"], "explanation": "Nació en 1784 y murió en 1792, a los ocho años."},
+  {"question": "¿Cómo firmó Goya el cuadro?", "options": ["En una tarjeta que la urraca lleva en el pico", "En el fajín del niño", "En la puerta de la jaula"], "explanation": "La tarjeta lleva su nombre y una pequeña paleta con pinceles."},
+  {"question": "¿Cuántos gatos hay en el cuadro?", "options": ["Uno", "Dos", "Tres"], "explanation": "Dos se ven enseguida, y uno negro se esconde en la sombra detrás."},
+  {"question": "¿Hacia dónde mira Manuel?", "options": ["A la urraca", "A los gatos", "Fuera del cuadro, a quien lo mira"], "explanation": "Mira hacia nosotros y no ve nada del drama que hay a sus pies."},
+  {"question": "¿Quién encargó el retrato?", "options": ["El padre del niño, el conde de Altamira", "El rey Carlos IV", "El Museo Metropolitano"], "explanation": "El conde hizo que Goya retratara a varios miembros de su familia."}
+ ],
+ "facts": [
+  {"text": "El retrato se pintó tras la muerte de Manuel, en su memoria.", "explanation": "Se hizo hacia 1787-1788, cuando vivía; murió en 1792."},
+  {"text": "La urraca está atada a un cordel que sujeta el niño.", "explanation": "Un hilo fino va de su mano a la pata del ave."},
+  {"text": "Los jilgueros del cuadro vuelan sueltos por la habitación.", "explanation": "Están a salvo, encerrados en una jaula verde en el suelo."}
+ ]
+}
