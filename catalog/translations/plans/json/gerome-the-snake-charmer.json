@@ -1,0 +1,499 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Snake Charmer, Jean-Léon Gérôme, year_label 1879, Clark Art Institute, Williamstown (follow the glossary).",
+  "DELIBERATE CHANGES from the English (checked on the picture): the snake is wound around the boy's shoulders and waist and hangs at his hip; about ten spectators; ONE long weapon behind the shield; Istanbul and Cairo are more than a thousand km apart.",
+  "The boy is a child: sober wording, nothing about his body beyond the plan. Orientalism = usual art term in your language; Said's book under its published title in your language if one exists. Clark Art Institute and \"Nymphs and Satyr\" as in your Bouguereau lesson if you have it.",
+  "Thread: exact details, invented whole. The tone stays fair: admire the skill, question the story."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "a dazzling blue wall, a boy, a python"
+  ],
+  "ends_on": "and a place that never existed",
+  "chars": 70
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "the flute holds one note: the python's head hangs in the air at the end of the boy's raised arm, and a row of men sits against the wall without moving"
+    ],
+    "ends_on": "Jean-Léon Gérôme stops the show at the second when nothing has happened yet and anything could",
+    "chars": 245
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "where is"
+    ],
+    "ends_on": "the head of the snake?",
+    "chars": 31
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The head"
+     },
+     "text": {
+      "points": [
+       "it rises well above the boy, held up at the end of his arm"
+      ],
+      "ends_on": "not far from a round shield hanging on the wall",
+      "chars": 159
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the viewpoint",
+    "points": [
+     "from that head the heavy body runs down the arm, winds around the boy's shoulders and waist and hangs at his hip",
+     "he is naked, and he has his back to you: whatever his face shows, only the others get to see it"
+    ],
+    "ends_on": "you are placed behind the performance, watching the watchers",
+    "chars": 289
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Orientalism",
+    "points": [
+     "Gérôme painted this in Paris around 1879, at 55; he had travelled to Egypt and Turkey several times and returned with sketches, photographs, costumes and weapons",
+     "European buyers loved such scenes of the \"Orient\", their word for North Africa and the Middle East"
+    ],
+    "ends_on": "the style has a name: Orientalism",
+    "chars": 296
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the size",
+    "points": [
+     "the canvas is smaller than its fame suggests: about 82 by 121 cm"
+    ],
+    "ends_on": "every tile and floor crack is painted with the precision of a miniature",
+    "chars": 141
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the stage set",
+    "points": [
+     "it looks like a photograph of a real room; it is not"
+    ],
+    "ends_on": "researchers who tracked down each element found that the room was assembled from pieces more than a thousand kilometres apart, like a stage set",
+    "chars": 184
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "A room made of several places"
+   },
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "see where"
+    ],
+    "ends_on": "each part comes from",
+    "chars": 31
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The blue wall"
+     },
+     "text": {
+      "points": [
+       "these tile panels copy ones in the Topkapı Palace in Istanbul, home of the Ottoman sultans"
+      ],
+      "ends_on": "such tiles were made in the town of Iznik in the 1500s",
+      "chars": 141
+     }
+    },
+    {
+     "title": {
+      "means": "The stone floor"
+     },
+     "text": {
+      "points": [
+       "the worn paving with its round inlays is modelled on a mosque in Cairo, Egypt"
+      ],
+      "ends_on": "a different city, a different country",
+      "chars": 116
+     }
+    },
+    {
+     "title": {
+      "means": "The audience"
+     },
+     "text": {
+      "points": [
+       "turbans, a pointed steel helmet, long spears, robes of several regions"
+      ],
+      "ends_on": "the men form a costume collection more than a believable group",
+      "chars": 135
+     }
+    },
+    {
+     "title": {
+      "means": "The writing"
+     },
+     "text": {
+      "points": [
+       "a band of Arabic calligraphy runs along the top: part of it can be read as a verse of the Koran"
+      ],
+      "ends_on": "farther along, the letters turn into shapes that only imitate writing",
+      "chars": 167
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the disguise",
+    "points": [
+     "so the precision is a kind of disguise: because each tile is so exact, you trust the whole"
+    ],
+    "ends_on": "critics call this a \"reality effect\": a flood of small true details that makes an invented scene feel like eyewitness reporting",
+    "chars": 220
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "what it says",
+    "points": [
+     "and what does the invention say? idle men, a naked child, a dangerous animal, a splendid building left to crumble",
+     "for a Paris audience in the age of colonial empires, the picture confirmed a flattering story"
+    ],
+    "ends_on": "that the East was beautiful, sensual, lazy and stuck in the past",
+    "chars": 275
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "the wall is magnificent, but Gérôme painted it damaged"
+    ],
+    "ends_on": "find a place where tiles have fallen off",
+    "chars": 97
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "A missing tile"
+     },
+     "text": {
+      "points": [
+       "near the top left, bare brown plaster shows where tiles are gone, and there are more gaps along the left edge"
+      ],
+      "ends_on": "the message, for critics of the picture: nobody here repairs anything",
+      "chars": 149
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the cover",
+    "points": [
+     "in 1978 the scholar Edward Said's book \"Orientalism\", about how the West imagined the East, came out with this painting on its cover"
+    ],
+    "ends_on": "it has been the emblem of that debate ever since",
+    "chars": 177
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "what is missing",
+    "points": [
+     "the art historian Linda Nochlin pushed the point further in 1983 and noted what the picture leaves out: no Europeans, no tourists, no painter, no sign of the modern world that was arriving fast"
+    ],
+    "ends_on": "the smooth, strokeless surface hides the hand that made it, as if the scene simply existed",
+    "chars": 287
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "a painting can be accurate in every detail and still be a fiction"
+    ],
+    "ends_on": "ask what was put together, and for whom",
+    "chars": 107
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "both at once",
+    "points": [
+     "none of that cancels the pleasure of the paint: the blues shift from turquoise to cold silver along the wall, and a soft shadow slides across the floor"
+    ],
+    "ends_on": "you can admire the skill and question the story at the same time; many viewers today do both",
+    "chars": 253
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The charmer"
+     },
+     "text": {
+      "points": [
+       "an old man, bare-chested and seated on the floor, plays a long flute: he is the snake charmer of the title"
+      ],
+      "ends_on": "the boy only handles the animal",
+      "chars": 146
+     }
+    },
+    {
+     "title": {
+      "means": "The chief"
+     },
+     "text": {
+      "points": [
+       "a white-bearded man in a green turban lies back on furs with a sword at his side"
+      ],
+      "ends_on": "he looks completely at ease",
+      "chars": 121
+     }
+    },
+    {
+     "title": {
+      "means": "The child"
+     },
+     "text": {
+      "points": [
+       "the smallest spectator sits in front, holding a stick taller than himself"
+      ],
+      "ends_on": "and staring hard",
+      "chars": 91
+     }
+    },
+    {
+     "title": {
+      "means": "The basket"
+     },
+     "text": {
+      "points": [
+       "a woven basket with its lid beside it"
+      ],
+      "ends_on": "the python's travelling home, close to you in the foreground",
+      "chars": 100
+     }
+    },
+    {
+     "title": {
+      "means": "The shield"
+     },
+     "text": {
+      "points": [
+       "a round metal shield hangs on the wall with a long weapon behind it"
+      ],
+      "ends_on": "Gérôme owned a studio collection of such arms",
+      "chars": 119
+     }
+    },
+    {
+     "title": {
+      "means": "The coils"
+     },
+     "text": {
+      "points": [
+       "the scales are painted in grey and black patches with small highlights"
+      ],
+      "ends_on": "you sense the animal's weight on the boy's body",
+      "chars": 120
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "closing",
+    "points": [
+     "the painting belongs to the Clark Art Institute in Massachusetts, the same museum that owns Bouguereau's \"Nymphs and Satyr\""
+    ],
+    "ends_on": "its founder liked French academic polish when few other collectors did",
+    "chars": 196
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "why you can't see the boy's face"
+   },
+   "options": [
+    {
+     "says": "it is hidden by the snake"
+    },
+    {
+     "says": "he stands with his back to you"
+    },
+    {
+     "says": "he wears a mask"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he faces the audience by the wall, so you watch from behind"
+    ],
+    "chars": 60
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where the blue tiles really come from"
+   },
+   "options": [
+    {
+     "says": "a palace in Istanbul"
+    },
+    {
+     "says": "a mosque in Cairo"
+    },
+    {
+     "says": "a temple in India"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "they copy tile panels in the Topkapı Palace, Istanbul"
+    ],
+    "chars": 60
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what \"Orientalism\" is in painting"
+   },
+   "options": [
+    {
+     "says": "art made by Middle Eastern painters"
+    },
+    {
+     "says": "a technique using only blue"
+    },
+    {
+     "says": "European scenes of North Africa and the Middle East"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it names the Western taste for imagined scenes of the \"Orient\""
+    ],
+    "chars": 63
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "which book had this painting on its cover"
+   },
+   "options": [
+    {
+     "says": "\"Orientalism\" by Edward Said"
+    },
+    {
+     "says": "\"The Story of Art\""
+    },
+    {
+     "says": "\"The Arabian Nights\""
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Edward Said's 1978 book made the picture an emblem of the debate"
+    ],
+    "chars": 65
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "who plays the flute"
+   },
+   "options": [
+    {
+     "says": "the boy"
+    },
+    {
+     "says": "the chief in the green turban"
+    },
+    {
+     "says": "an old man sitting on the right"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the seated old man is the charmer; the boy handles the snake"
+    ],
+    "chars": 61
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "the room in the painting is a faithful view of one real building"
+   },
+   "explanation": {
+    "points": [
+     "it combines tiles from Istanbul and a floor from Cairo"
+    ],
+    "chars": 55
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "Gérôme painted missing tiles on the wall"
+   },
+   "explanation": {
+    "points": [
+     "bare patches near the top left suggest a neglected building"
+    ],
+    "chars": 60
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the canvas is larger than a person"
+   },
+   "explanation": {
+    "points": [
+     "it measures only about 82 by 121 cm"
+    ],
+    "chars": 45
+   },
+   "truth": false
+  }
+ ]
+}
