@@ -1,0 +1,398 @@
+{
+ "notes": [
+  "Entry for plans/meta: Almond Blossom, Vincent van Gogh, year_label 1890, Van Gogh Museum, Amsterdam (follow the glossary for the other Van Gogh entries).",
+  "Thread: a present for a baby; the baby grows up and gives the present a home. Two Vincents: the painter and the nephew; always clear which.",
+  "DATES (the English is wrong here): the baby was BORN on January 31; the letter with the news came a day or two later, in early February. Van Gogh died in late July, not quite SIX months after the birth.",
+  "\"Attacks\" = his illness: sober word, no diagnosis, never \"madness\". \"He died that July\": no method.",
+  "\"Red pigment has faded\": the flowers were pinker. The hanging in the parents' bedroom was the intention.",
+  "\"Almond blossom\": the usual title in your language. \"Jo\" = Theo's wife. Do not write \"the first painting he ever sold\": only that one found a buyer."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "a birth present for a baby"
+  ],
+  "ends_on": "who would grow up to found a museum around it",
+  "chars": 73
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "the painter",
+    "points": [
+     "February 1890",
+     "Vincent van Gogh was 36 and had been living for nine months in an asylum in the south of France",
+     "he had no income of his own: his younger brother Theo, an art dealer in Paris, paid for the room, the paint and the canvas"
+    ],
+    "ends_on": "between attacks of illness that could knock him out for weeks, he worked",
+    "chars": 309
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the good news",
+    "points": [
+     "that winter brought an odd run of good news",
+     "a critic had just published the first enthusiastic article about him, and one of his paintings had found a buyer at an exhibition in Brussels",
+     "then came a letter from Paris: on January 31, Theo and his wife Jo had had a son"
+    ],
+    "ends_on": "and they were naming him Vincent",
+    "chars": 300
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the present",
+    "points": [
+     "he was moved, and a little embarrassed",
+     "he set to work at once on a present for the baby: big branches of almond blossom against a blue sky, meant to hang in the parents' bedroom",
+     "almond trees flower as early as February in Provence, before any leaves appear"
+    ],
+    "ends_on": "they are the first sign that winter is losing",
+    "chars": 306
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the name",
+    "points": [
+     "Vincent's reaction to the choice of name was modest",
+     "he wrote that he would have preferred the boy to be called after their father, Theodorus"
+    ],
+    "ends_on": "rather than after him",
+    "chars": 165
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the view",
+    "points": [
+     "the picture has no trunk, no ground, no horizon and no shadow",
+     "you are lying under the tree, or you are a child being held up to it",
+     "that cropped view came from the Japanese woodblock prints Van Gogh collected"
+    ],
+    "ends_on": "where a flowering branch often cuts across flat, empty colour",
+    "chars": 272
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "with no ground to stand on, the branches have to organise everything themselves"
+    ],
+    "chars": 80
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The main limb"
+     },
+     "text": {
+      "points": [
+       "one thick, knotted branch enters from the bottom edge and bends to the left",
+       "it is the heaviest thing in the picture, and it is cut off before we learn where it comes from"
+      ],
+      "chars": 174
+     }
+    },
+    {
+     "label": {
+      "means": "Reaching up left"
+     },
+     "text": {
+      "points": [
+       "smaller branches climb from it toward the top corner, getting thinner at every fork"
+      ],
+      "chars": 84
+     }
+    },
+    {
+     "label": {
+      "means": "Reaching up right"
+     },
+     "text": {
+      "points": [
+       "another arm zigzags up and out of the picture on the right",
+       "the tree clearly continues beyond the frame in every direction"
+      ],
+      "chars": 123
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the outline",
+    "points": [
+     "look at the branches: almost all of them wear a dark edge",
+     "Van Gogh draws with the brush, running a blue-black or dark green contour along the wood, then fills it with stripes of pale green"
+    ],
+    "ends_on": "that firm outline against flat colour is another lesson taken from Japanese prints",
+    "chars": 273
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Japanese prints taught Van Gogh that a picture needs no horizon and no shadows"
+    ],
+    "ends_on": "a bold outline, a daring crop and one field of colour can be enough",
+    "chars": 147
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the flowers",
+    "points": [
+     "the flowers are handled differently",
+     "each petal is a thick curl of paint, placed on top of the finished sky"
+    ],
+    "ends_on": "but the colour you see today is not quite the colour he left",
+    "chars": 168
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Petals and buds"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "two blossoms, and the sky between them"
+    ],
+    "chars": 39
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The whitest flower"
+     },
+     "text": {
+      "points": [
+       "one blossom stands out, almost pure white, with stiff petals",
+       "most of the others are creamy or greenish",
+       "many were once pinker: the red pigment he used has faded with light"
+      ],
+      "chars": 172
+     }
+    },
+    {
+     "title": {
+      "means": "Traces of pink"
+     },
+     "text": {
+      "points": [
+       "around this cluster you can still catch rosy edges and small red marks on the buds",
+       "they hint at the warmer, pinker tree he actually painted"
+      ],
+      "chars": 141
+     }
+    },
+    {
+     "title": {
+      "means": "The sky"
+     },
+     "text": {
+      "points": [
+       "the blue is not flat",
+       "it shifts between turquoise and a deeper blue in short, criss-crossing strokes, brushed carefully around each twig"
+      ],
+      "chars": 137
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the price",
+    "points": [
+     "the effort cost him",
+     "shortly after finishing the canvas he suffered one of his worst attacks, and when he recovered weeks later the blossom was over",
+     "he regretted it bitterly: he had hoped to paint a whole series of trees in flower"
+    ],
+    "ends_on": "he died that July, not quite six months after the baby's birth",
+    "chars": 287
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "closing",
+    "points": [
+     "the baby, Vincent Willem van Gogh, inherited his uncle's paintings and spent his later life finding them a permanent home",
+     "the result was the Van Gogh Museum in Amsterdam, which opened in 1973"
+    ],
+    "ends_on": "his birth present hangs there",
+    "chars": 224
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "why Van Gogh painted Almond Blossom"
+   },
+   "options": [
+    {
+     "says": "as a gift for his newborn nephew"
+    },
+    {
+     "says": "as a commission from a Japanese collector"
+    },
+    {
+     "says": "to decorate the asylum chapel"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it celebrated the birth of Theo and Jo's son, named Vincent after him"
+    ],
+    "chars": 70
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "who paid for Van Gogh's room, paint and canvas"
+   },
+   "options": [
+    {
+     "says": "the French state"
+    },
+    {
+     "says": "the asylum doctors"
+    },
+    {
+     "says": "his brother Theo"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Theo, an art dealer in Paris, supported him financially"
+    ],
+    "chars": 56
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what Van Gogh borrowed from Japanese prints here"
+   },
+   "options": [
+    {
+     "says": "gold leaf backgrounds"
+    },
+    {
+     "says": "a cropped view with outlines and flat colour"
+    },
+    {
+     "says": "deep shadows and candlelight"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the branch cut by the edge, the dark contours and the plain sky all echo Japanese woodblock prints"
+    ],
+    "chars": 99
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "how the blossoms have changed since 1890"
+   },
+   "options": [
+    {
+     "says": "they have darkened to brown"
+    },
+    {
+     "says": "they were repainted by a restorer"
+    },
+    {
+     "says": "they have lost much of their pink"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the red pigment has faded with light, leaving the flowers whiter"
+    ],
+    "chars": 65
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what the baby did as an adult"
+   },
+   "options": [
+    {
+     "says": "he helped create the Van Gogh Museum"
+    },
+    {
+     "says": "he sold the painting to an American collector"
+    },
+    {
+     "says": "he became a painter of orchards"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Vincent Willem van Gogh worked to give the collection a home, the museum that opened in 1973"
+    ],
+    "chars": 93
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "almond trees in Provence can flower as early as February, before their leaves appear"
+   },
+   "explanation": {
+    "points": [
+     "that early bloom makes them a sign of new life at the end of winter"
+    ],
+    "chars": 68
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the painting shows the whole almond tree, from roots to crown"
+   },
+   "explanation": {
+    "points": [
+     "there is no trunk and no ground, only branches against the sky"
+    ],
+    "chars": 63
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "after this canvas, Van Gogh went on to paint a long series of blossoming trees that spring"
+   },
+   "explanation": {
+    "points": [
+     "an attack of illness stopped him, and the blossom was over when he recovered"
+    ],
+    "chars": 77
+   },
+   "truth": false
+  }
+ ]
+}

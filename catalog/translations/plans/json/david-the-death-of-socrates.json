@@ -1,0 +1,484 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Death of Socrates, Jacques-Louis David, year_label 1787, The Metropolitan Museum of Art, New York (follow the glossary for the other Met and David entries).",
+  "Thread: the gap between the fingers and the cup; a man who stays calm while the others fall apart; what is true and what is staged.",
+  "Socrates, Plato, Crito, Xanthippe, \"Phaedo\", hemlock: the usual forms in your language.",
+  "Keep the doubts: Chénier's advice (tradition says); the woman on the stairs is \"usually read as\" Xanthippe; Crito is the usual reading. \"By his own account\" = Plato's. The last question stays open.",
+  "\"Up\", \"Toward the cup\", \"The light\" are labels on three lines drawn over the picture.",
+  "\"Block\" = the stone seat; \"class\" = a lesson he gives; \"the act\" = drinking, not a theatre act. Do not name the suicide debate; he is executed."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "the poison is ready"
+  ],
+  "ends_on": "the old man would rather finish his sentence",
+  "chars": 66
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, the cup",
+    "points": [
+     "the young jailer cannot watch: he holds out the cup with one arm and hides his eyes with the other",
+     "in the cup is hemlock, a poison brewed from a plant",
+     "the old man on the bed is supposed to drink it"
+    ],
+    "ends_on": "he goes on talking instead, one finger in the air, as if the cup were an interruption",
+    "chars": 287
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the sentence",
+    "points": [
+     "Athens, 399 BC",
+     "a jury has condemned the philosopher Socrates, about seventy years old, for disrespecting the gods and corrupting the young with his endless questions",
+     "he could have escaped, his friends had a plan ready"
+    ],
+    "ends_on": "he refused: a man who spent his life teaching respect for the law would not run from it",
+    "chars": 309
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the last class",
+    "points": [
+     "so this is a class, his last one",
+     "he is telling his followers that the soul does not die and that there is nothing to fear",
+     "they are falling apart, he is not"
+    ],
+    "ends_on": "Jacques-Louis David builds the entire picture on that contrast, and on two gestures of the same man",
+    "chars": 259
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "three lines hold the painting together"
+    ],
+    "chars": 39
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The light"
+     },
+     "text": {
+      "points": [
+       "light falls from the upper left like a stage lamp",
+       "it leaves the grey wall in shadow and lands on Socrates's chest and white robe, the brightest things in the cell"
+      ],
+      "chars": 155
+     }
+    },
+    {
+     "label": {
+      "means": "Up"
+     },
+     "text": {
+      "points": [
+       "one arm shoots straight up",
+       "he points to where he believes he is going: a higher world of ideas, beyond the body"
+      ],
+      "chars": 113
+     }
+    },
+    {
+     "label": {
+      "means": "Toward the cup"
+     },
+     "text": {
+      "points": [
+       "the other hand reaches for the poison without a glance, and does not touch it yet",
+       "that small gap between fingers and cup is the tense centre of the picture"
+      ],
+      "chars": 157
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the chosen instant",
+    "points": [
+     "the gap was a decision",
+     "David could have shown Socrates drinking, or already dead",
+     "he chose the half second before, when the choice is made and nothing has happened yet",
+     "tradition says a poet friend, André Chénier, advised him"
+    ],
+    "ends_on": "let Socrates stay lost in his ideas and reach out only when he has finished speaking",
+    "chars": 313
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the body",
+    "points": [
+     "ancient writers describe the real Socrates as short, snub-nosed and pot-bellied, and he was seventy",
+     "David gave him the torso of an athlete"
+    ],
+    "ends_on": "in this kind of painting the body displays the mind: firm character, firm shoulders",
+    "chars": 225
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the style",
+    "points": [
+     "the style has a name: Neoclassicism",
+     "it swept Europe in the late 1700s and looked back to ancient Greece and Rome for lessons in courage",
+     "its rules are all here: a bare stone room, figures lined up side by side like a carved relief, sharp outlines, smooth paint with no visible brushwork"
+    ],
+    "ends_on": "and nothing that is there only to look pretty",
+    "chars": 325
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the homework",
+    "points": [
+     "David did his homework",
+     "he read Plato's \"Phaedo\", the ancient account of this day",
+     "in it, Socrates sends his wife Xanthippe home before the end, because he does not want to hear her weeping"
+    ],
+    "ends_on": "David did not forget her",
+    "chars": 221
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "Xanthippe is on her way out",
+     "where is she?"
+    ],
+    "chars": 42
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The staircase"
+     },
+     "text": {
+      "points": [
+       "deep in the background, small figures climb the stairs",
+       "one turns back and lifts a hand in farewell",
+       "she is usually read as Xanthippe: family life leaves, philosophy stays in the cell"
+      ],
+      "chars": 184
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the grief",
+    "points": [
+     "that staircase is the only exit in the painting, and David makes it small, dim and already behind everyone",
+     "in the foreground each follower grieves in his own way: one claws at the wall, one buries his face, one stares"
+    ],
+    "ends_on": "a few of them are hiding something",
+    "chars": 255
+   }
+  },
+  {
+   "type": "tour",
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "begin on the left, with the one man who is not looking"
+    ],
+    "chars": 55
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Plato"
+     },
+     "text": {
+      "points": [
+       "the old man at the foot of the bed, head bowed, is Plato, who wrote the story down",
+       "in reality he was a young man then, and by his own account he was absent that day, ill"
+      ],
+      "chars": 171
+     }
+    },
+    {
+     "title": {
+      "means": "Scrolls and ink"
+     },
+     "text": {
+      "points": [
+       "on the floor by his seat: rolled scrolls, an inkpot, a pen",
+       "a hint that the whole scene could be what Plato remembered, or imagined, when he wrote it years later"
+      ],
+      "chars": 162
+     }
+    },
+    {
+     "title": {
+      "means": "Crito's hand"
+     },
+     "text": {
+      "points": [
+       "Crito, the old friend who had offered to arrange an escape, lays his hand on his teacher's thigh and looks up at him, as if he could still hold him back"
+      ],
+      "chars": 142
+     }
+    },
+    {
+     "title": {
+      "means": "The stone block"
+     },
+     "text": {
+      "points": [
+       "David signed on the block Crito sits on, and put his initials on Plato's seat as well",
+       "some read it as the painter taking a seat beside the two men"
+      ],
+      "chars": 161
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the memory",
+    "points": [
+     "so the witness who records everything was never in the room, and David knew it",
+     "seating Plato there as an old man makes the canvas something stranger than a report: it becomes a memory, replayed in a writer's mind long afterward"
+    ],
+    "ends_on": "that may be why everything looks so clear and so still",
+    "chars": 290
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Jefferson",
+    "points": [
+     "Thomas Jefferson, then the American envoy in Paris, saw the canvas at the Salon of 1787, the big public art exhibition held at the Louvre"
+    ],
+    "ends_on": "he wrote to a friend that it was the best thing in the show",
+    "chars": 199
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the shackles",
+    "points": [
+     "one object in the image is easy to miss: the open shackles and the chain lying on the floor by the bed",
+     "Socrates has just been unchained"
+    ],
+    "ends_on": "he is free to move, and he stays where he is",
+    "chars": 188
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the canvas",
+    "points": [
+     "for all its grandeur, the canvas is not huge: about 1.3 by 2 metres",
+     "it was painted for a private client, a wealthy young judge named Trudaine de la Sablière"
+    ],
+    "ends_on": "and it has been in New York since the Metropolitan Museum bought it in 1931",
+    "chars": 232
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "David stops the clock just before the act",
+     "his subject is not a death but a choice"
+    ],
+    "ends_on": "a man who would rather die than give up what he thinks is right",
+    "chars": 148
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "two years later the French Revolution broke out",
+     "David threw himself into it, sat in the assembly and voted for the death of the king",
+     "was this picture, painted in the Paris of Louis XVI, already a call to put principles above your own life?",
+     "or did the Revolution lend it that meaning afterward?"
+    ],
+    "ends_on": "historians have not settled it",
+    "chars": 327
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what is in the cup"
+   },
+   "options": [
+    {
+     "says": "wine for a last toast"
+    },
+    {
+     "says": "water from the prison well"
+    },
+    {
+     "says": "hemlock, a plant poison"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Socrates was sentenced to die by drinking hemlock"
+    ],
+    "chars": 50
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what Socrates's raised finger points to"
+   },
+   "options": [
+    {
+     "says": "a higher world beyond the body"
+    },
+    {
+     "says": "the jailer who must leave"
+    },
+    {
+     "says": "the window, his escape route"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he is teaching that the soul survives, and points upward to where he believes he is going"
+    ],
+    "chars": 90
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what is odd about Plato's presence at the foot of the bed"
+   },
+   "options": [
+    {
+     "says": "he was Socrates's enemy"
+    },
+    {
+     "says": "he was actually absent that day, and young, not old"
+    },
+    {
+     "says": "he had died years before"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Plato wrote that he was ill and absent, and he was a young man at the time"
+    ],
+    "chars": 75
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what is typical of Neoclassicism, as seen here"
+   },
+   "options": [
+    {
+     "says": "thick, visible brushstrokes"
+    },
+    {
+     "says": "bright decorative patterns"
+    },
+    {
+     "says": "figures lined up like a carved relief, with sharp outlines"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Neoclassical painters favoured bare settings, clear outlines and rows of figures inspired by antiquity"
+    ],
+    "chars": 105
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "who the small figure waving from the staircase is usually said to be"
+   },
+   "options": [
+    {
+     "says": "Xanthippe, the wife of Socrates"
+    },
+    {
+     "says": "the judge who condemned him"
+    },
+    {
+     "says": "David himself"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "in Plato's account Socrates sends his wife home before the end"
+    ],
+    "chars": 63
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "David shows Socrates in the act of drinking the poison"
+   },
+   "explanation": {
+    "points": [
+     "his hand has not yet touched the cup: David chose the instant before"
+    ],
+    "chars": 69
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the painting was shown in Paris two years before the French Revolution began"
+   },
+   "explanation": {
+    "points": [
+     "it was exhibited at the Salon of 1787, and the Revolution started in 1789"
+    ],
+    "chars": 74
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "David painted Socrates with the frail body of a seventy-year-old"
+   },
+   "explanation": {
+    "points": [
+     "he gave the old philosopher an athlete's torso to express strength of character"
+    ],
+    "chars": 80
+   },
+   "truth": false
+  }
+ ]
+}
