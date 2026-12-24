@@ -1,0 +1,36 @@
+{
+ "teaser": "Mintegy 200 évig gladiátornak hitték, de a nyakperece és a frizurája rácáfol.",
+ "lesson": [
+  {"type": "text", "text": "Körülbelül 200 év: ennyit töltött ez a szobor téves néven. Attól fogva, hogy 1623-ban felbukkant egy római gyűjteményben, egészen addig, amíg az 1800-as években a tudósok alaposabban meg nem nézték, Haldokló gladiátorként ismerték. Költők siratták az arénában puszta szórakozásból megölt férfit. Valójában valaki mást gyászoltak."},
+  {"type": "text", "text": "A bizonyíték mindvégig ott volt a szobron: egy római gladiátor nem így nézett ki. Hogy kiderüljön, ki ő valójában, elég három dolgot megvizsgálnod a fején és a nyakán."},
+  {"type": "tour", "title": "Ki ez a férfi?", "text": "Három nyom, mind egészen közel egymáshoz.", "spots": [
+   {"title": "A nyakperec", "text": "Vastag, csavart pánt, elöl nyitott. Ez a torques, a kelta harcosok és nemesek fém nyakperece. A rómaiak diadaljelként szedték le az elesett ellenségről."},
+   {"title": "A haj", "text": "Merev, csomós tincsek merednek el a fejétől. Ókori szerzők szerint a gallok meszes vízzel mosták a hajukat, amíg olyan vastag és durva nem lett, mint a ló sörénye."},
+   {"title": "A bajusz", "text": "Bajusz szakáll nélkül: ilyet görög és római szinte sosem viselt. Az ókori szerzők a gall előkelők divatjaként írják le."}
+  ]},
+  {"type": "text", "text": "Tehát gall: azoknak a kelta népeknek a fia, amelyek az i. e. 3. században benyomultak Görögországba és a mai Törökország területére. I. e. 230 körül I. Attalosz, a gazdag kis-ázsiai görög város, Pergamon királya legyőzte őket. Győzelmét a legyőzött ellenséget ábrázoló, bronzalakos emlékművel ünnepelte meg. Ez a harcos nagyon valószínűleg az egyikük volt."},
+  {"type": "fact", "text": "A bronz eredeti elveszett, valószínűleg beolvasztották a fémjéért, mint a legtöbb ókori bronzszobrot. Ami ránk maradt, az egy római megrendelőnek készült márványmásolat. Az egyik elmélet szerint azért rendelték meg, hogy Róma saját, gallok elleni háborúit ünnepeljék vele."},
+  {"type": "text", "text": "És most jön a furcsaság: győzelmi emlékművet látsz, amelyen nincs győztes. Egyetlen görög katona sem magasodik fölé. A szobrász a vesztest mutatja, erős testet és komoly arcot ad neki, és annyi erőt, hogy még egy pillanatig fent tartsa magát. Egy görög nézőnek ez ravaszul azt üzente: lám, milyen félelmetes ellenfelet győztünk le."},
+  {"type": "key", "text": "A Haldokló gall a vesztes megbecsülésével dicséri a győztest. Az ókor kevés műve kér ilyen nyíltan részvétet egy legyőzött ellenség iránt."},
+  {"type": "text", "text": "A meztelensége nem pusztán művészi szokás. Görög és római történetírók szerint némelyik gall harcos valóban csak fegyverrel és torquesszel rontott a csatába, hogy megrémítse az ellenfelet. Most pedig nézd meg, mit helyezett a szobrász köréje a földre."},
+  {"type": "find", "text": "A saját pajzsán ül, azon pedig keresztben egy törött, görbe harci kürt hever. Hol van?", "spots": [
+   {"title": "A kürt", "text": "Hosszú, ívelt, törött cső fekszik az ovális pajzson. Elnémult a jelzés, amely harcba hívta a népét. A talapzat bal szélén, a térde közelében ott a kardja is."}
+  ]},
+  {"type": "text", "text": "Pajzs, kürt, kard: mind a földre került. Egyik karja még megtartja, de érzed, hogy mindjárt megrogyik. Egyetlen sebe egy kardvágás a mellkasa jobb oldalán, ebből a nézetből nem is látszik. Az egész test balra süllyed, a föld felé, amelyre a tekintete szegeződik."},
+  {"type": "fact", "text": "Byron Rómában látta, és egy híres, 1818-as költeményébe is beleírta, még gladiátornak hitte. „Butchered to make a Roman holiday” (lemészárolták, hogy Rómának ünnepe legyen): e sor óta angolul a „római ünnep” mások szenvedése árán szerzett mulatság."},
+  {"type": "text", "text": "Napóleon hadserege 1797-ben Párizsba hurcolta a szobrot, és az csak 1816-ban került haza Rómába. Aztán majdnem két évszázadig el sem mozdult onnan."},
+  {"type": "fact", "text": "2013 végén a szobor átkelt az Atlanti-óceánon, hogy kiállítsák Washingtonban, a National Gallery of Artban. A bejelentés szerint a Franciaországból való visszatérése óta ez volt az első útja Olaszországon kívülre. A gladiátor elnevezés addigra rég lekopott róla."}
+ ],
+ "quiz": [
+  {"question": "Milyen néven ismerték tévesen ezt a szobrot mintegy két évszázadon át?", "options": ["A sebesült görög", "A haldokló gladiátor", "Az alvó katona"], "explanation": "Haldokló gladiátornak hívták, amíg fel nem ismerték a kelta jegyeket."},
+  {"question": "A nyakán lévő melyik tárgy árulja el, hogy kelta?", "options": ["A torques, egy csavart fém nyakperec", "Egy pajzstartó bőrszíj", "Egy babérkoszorú"], "explanation": "A torques a kelta harcosok jellegzetes nyakperece volt."},
+  {"question": "Kinek a győzelmét ünnepelte az elveszett bronz eredeti?", "options": ["Julius Caesarét", "Napóleonét", "I. Attalosz pergamoni királyét"], "explanation": "I. Attalosz az i. e. 230 körüli, gallok fölötti győzelme után állíttatta."},
+  {"question": "Mi a szokatlan ebben a győzelmi emlékműben?", "options": ["Aranyból készült", "A legyőzöttet mutatja méltósággal, győztes nélkül", "Rajta van a szobrász arcképe"], "explanation": "Csak a vesztest látjuk, erősnek és nemesnek."},
+  {"question": "Mi hever törötten a pajzsán?", "options": ["Egy görbe harci kürt", "Egy lándzsa", "Egy sisak"], "explanation": "Egy törött kürt fekszik keresztben az ovális pajzson, amelyen a harcos ül."}
+ ],
+ "facts": [
+  {"text": "A Rómában látható szobor a pergamoni bronz eredeti.", "explanation": "A bronz elveszett, ez egy római márványmásolat."},
+  {"text": "Ókori szerzők szerint a gallok meszes vízzel merevítették a hajukat.", "explanation": "Ezért faragták a haját vastag, durva csomókba."},
+  {"text": "Byron „butchered to make a Roman holiday” sora erről a szoborról szól.", "explanation": "Byron 1818-ban írt róla, abban a hitben, hogy gladiátort ábrázol."}
+ ]
+}
