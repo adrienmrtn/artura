@@ -12,3 +12,5 @@ Then check titles, artists and museums of the batch in `plans/meta/<lang>.json` 
 Finish with `PYTHONDONTWRITEBYTECODE=1 python3 plans/plan.py check <lang> $(cat plans/batches/<batch>)` without errors. Do the work yourself, no delegation, no other file, no git command that changes files.
 
 Final report, 10 lines at most: number of factual fixes and of language fixes, the most serious ones (before and after, with an English gloss), overall quality from 1 to 10, anything a native human should check.
+
+Temporary files: other authors work at the same time. Put yours only in a subfolder of the scratchpad named `<lang>_<batch>`, never at its root, and never run a file you did not write.

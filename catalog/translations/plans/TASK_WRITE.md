@@ -12,3 +12,5 @@ You are given a language (`<lang>`) and a batch file in `plans/batches/`. You ar
 Write no other file. Do not commit, push or run any git command that changes files.
 
 Final report, 6 lines at most: check result, warnings kept, doubts about the plans, titles where you hesitated.
+
+Temporary files: other authors work at the same time. Put yours only in a subfolder of the scratchpad named `<lang>_<batch>`, never at its root, and never run a file you did not write.
