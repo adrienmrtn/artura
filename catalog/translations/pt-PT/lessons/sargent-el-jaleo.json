@@ -1,0 +1,43 @@
+{
+  "teaser": "Uma bailarina apanhada a meio do passo, iluminada a partir do chão, numa sala que quase se ouve.",
+  "lesson": [
+    {"type": "text", "text": "Um tacão acaba de bater no chão. A bailarina inclina-se tanto para trás que devia cair, um braço atirado para o lado, a outra mão a agarrar um punhado de saia. Meio segundo depois, tudo isto estará noutro sítio. Sargent detém a música precisamente nesse instante."},
+    {"type": "text", "text": "O título dá nome ao barulho. No flamenco, o «jaleo» é o alvoroço à volta de quem dança: as palmas, o sapateado, os gritos de incentivo. Um quadro sobre o som, feito quase só de preto, branco e cinzento."},
+    {"type": "text", "text": "Como se põe uma tela muda a fazer barulho? Parte da resposta está na construção da cena. A tela é muito larga, cerca de 3,5 m, e Sargent usa essa largura como um palco."},
+    {"type": "lines", "text": "Três direções organizam o quadro inteiro.", "lines": [
+      {"label": "A fila", "text": "Os músicos sentam-se lado a lado, encostados à parede, numa faixa escura, como notas numa pauta. São o compasso certo."},
+      {"label": "A inclinação", "text": "A bailarina tomba para trás contra essa fila imóvel. O corpo é uma linha oblíqua, sem nada que o segure a não ser o passo seguinte."},
+      {"label": "O braço", "text": "O braço estendido dispara para a direita e leva o teu olhar até às mulheres na margem do quadro."}
+    ]},
+    {"type": "text", "text": "Uma fila direita e um corpo que a atravessa a cair: o ritmo e a quebra do ritmo. Depois há a luz, a coisa mais estranha da sala. Não vem de uma janela nem de um candeeiro no teto."},
+    {"type": "text", "text": "Vem de baixo e de frente, como se houvesse no chão lâmpadas que não vemos, iguais às da ribalta de um teatro. Por isso a bainha da saia flameja, a luz apanha os rostos por baixo do queixo e sombras enormes trepam pela parede atrás de toda a gente."},
+    {"type": "fact", "text": "Sargent vira dançar assim uns três anos antes, aos 23, numa viagem pelo sul de Espanha. Mas não pintou lá a tela. Construiu-a no ateliê de Paris, em 1882, a partir de esboços e da memória, com uma modelo a manter a pose."},
+    {"type": "text", "text": "Tinha 26 anos, e o quadro era para dar nas vistas no Salon de Paris desse ano, a gigantesca exposição anual. E deu. Ao vê-lo, pensou-se em Goya e Velázquez, os mestres espanhóis que ele admirava. De repente, o jovem americano tinha um nome."},
+    {"type": "text", "text": "Apesar de toda a velocidade, a cena está cheia de pequenas coisas quietas que Sargent pousou no meio do barulho. Uma delas é a mancha de cor mais viva de todo o lado esquerdo."},
+    {"type": "find", "text": "Alguém deixou ali uma peça de fruta. Onde está?", "spots": [
+      {"title": "A laranja", "text": "Uma única laranja está numa cadeira vazia, entre os músicos. Um lugar livre, um lanche esquecido: um pedacinho de vida comum no meio do espetáculo."}
+    ]},
+    {"type": "text", "text": "Do outro lado da tela, o xaile vermelho-alaranjado de uma mulher, à direita, responde a essa laranja. Duas notas quentes, uma minúscula e outra grande, enquadram um mundo de cinzentos. Com o olhar já afinado, vai visitar quem faz o barulho."},
+    {"type": "tour", "title": "O jaleo", "text": "Quem está a fazer o alvoroço?", "spots": [
+      {"title": "Cabeça para trás", "text": "Um homem inclina a cabeça para trás contra a parede, de boca aberta. Canta ou grita, perdido na música. O peitilho branco da camisa apanha a luz que vem de baixo."},
+      {"title": "Os guitarristas", "text": "Duas guitarras lado a lado: a madeira clara e as mãos dos tocadores saltam do escuro. Os rostos, lá em cima, quase desaparecem sob as abas dos chapéus."},
+      {"title": "As mulheres", "text": "Na ponta direita, mulheres de xailes vivos batem palmas, e uma atira o braço ao alto. É a única cor forte e o canto mais ruidoso da sala."},
+      {"title": "A saia", "text": "Metros de cetim branco, pintados com pinceladas longas e carregadas de branco, creme e cinzento. É a maior forma clara do quadro, e ainda está em movimento."}
+    ]},
+    {"type": "fact", "text": "Por cima dos músicos, duas guitarras penduradas na parede nua esperam a sua vez. Mais abaixo, perto das cabeças dos homens, há marcas avermelhadas muito ténues; uma parece a impressão de uma mão."},
+    {"type": "fact", "text": "O quadro tem uma sala própria. Em 1914, a colecionadora de Boston Isabella Stewart Gardner construiu no seu museu uma alcova ao estilo espanhol, com um arco e luzes baixas a lembrar a ribalta. Fê-lo antes de o quadro ser seu. O familiar que o possuía percebeu a indireta e ofereceu-lho."},
+    {"type": "key", "text": "Numa imagem parada, o movimento nasce do desequilíbrio. Sargent escolheu o único instante em que a bailarina não pode, de maneira nenhuma, ficar como está, e a tua cabeça completa o passo."}
+  ],
+  "quiz": [
+    {"question": "O que significa «jaleo»?", "options": ["A saia branca da bailarina", "Os gritos e as palmas à volta de quem dança flamenco", "Uma vila do sul de Espanha"], "explanation": "É o alvoroço que puxa por quem dança."},
+    {"question": "De onde vem a luz da cena?", "options": ["De baixo, como as luzes da ribalta de um teatro", "De uma janela à esquerda", "De velas na parede"], "explanation": "A luz sobe do chão e lança sombras altas pela parede acima."},
+    {"question": "Onde pintou Sargent, de facto, esta tela?", "options": ["Numa taberna de Sevilha", "Em Boston", "No seu ateliê de Paris"], "explanation": "Pintou-a em Paris, em 1882, a partir de esboços e recordações da viagem a Espanha."},
+    {"question": "Que pequeno objeto está na cadeira vazia?", "options": ["Um chapéu", "Uma laranja", "Uma pandeireta"], "explanation": "Há uma laranja esquecida na cadeira, entre os músicos."},
+    {"question": "O que fez Isabella Stewart Gardner pelo quadro?", "options": ["Construiu-lhe uma alcova especial no seu museu", "Mandou repintar o fundo", "Vendeu-o ao Louvre"], "explanation": "Criou um espaço ao estilo espanhol, com luz baixa, para o mostrar."}
+  ],
+  "facts": [
+    {"text": "O quadro é dominado pelo preto, pelo branco e pelo cinzento.", "explanation": "Só algumas notas quentes, como a laranja e um xaile, quebram os cinzentos."},
+    {"text": "A bailarina está perfeitamente direita e em equilíbrio.", "explanation": "Está muito inclinada para trás, numa pose que não conseguiria manter."},
+    {"text": "Sargent pintou a cena no local, durante um espetáculo em Espanha.", "explanation": "Compô-la mais tarde, no ateliê de Paris."}
+  ]
+}
