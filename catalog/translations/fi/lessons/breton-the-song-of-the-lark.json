@@ -1,0 +1,35 @@
+{
+ "teaser": "Nimessä mainittu lintu vie alle tuhannesosan kankaasta.",
+ "lesson": [
+  {"type": "text", "text": "Alle yksi tuhannesosa: suunnilleen sen verran tästä kankaasta on annettu kiurulle, linnulle, jonka mukaan maalaus on nimetty. Kaikki muu kuuluu pellolle, taivaalle ja paljasjalkaiselle tytölle, joka on pysähtynyt kesken kävelyn."},
+  {"type": "find", "text": "Kiuru on kuvassa ja laulaa. Huomaatko sen?", "spots": [
+   {"title": "Kiuru", "text": "Tumma pilkku ja kaksi siipeä korkealla vaalealla taivaalla. Kiurut laulavat noustessaan, usein niin korkealla, että kuulet linnun paljon ennen kuin näet sen. Breton panee sinut etsimään niin kuin tyttökin etsii."}
+  ]},
+  {"type": "text", "text": "Varsinainen aihe onkin kuunteleminen. Jules Bretonilla oli pulma, jota yksikään maalari ei voi ratkaista suoraan: ääni. Hänen ratkaisunsa oli maalata ihminen, joka kuulee sen, ja näyttää reaktio niin selvästi, että täydennät laulun itse."},
+  {"type": "tour", "title": "Näin maalataan ääni", "text": "Kolme kohtaa, joissa Breton näyttää laulun vaikutuksen itse laulun sijaan.", "spots": [
+   {"title": "Tytön kasvot", "text": "Leuka koholla, huulet raollaan, silmät kääntyneinä ylös ja sivulle. Tyttö näyttää pidättävän hengitystään kuullakseen."},
+   {"title": "Sirppi", "text": "Kaareva terä roikkuu unohtuneena tytön oikeassa kädessä. Se kertoo, minne hän oli menossa: leikkaamaan viljaa käsin, selkä kumarassa koko päivän."},
+   {"title": "Paljaat jalat", "text": "Ne ovat hiekkatiellä, toinen toisen edellä, kesken askeleen. Kiurut laulavat päivän ensi valossa, joten tyttö on matkalla töihin eikä töistä kotiin."}
+  ]},
+  {"type": "text", "text": "Silloin horisontin punainen kiekkokin saa selityksensä: aurinko on nousemassa. Valo tulee tytön takaa, ja siksi kasvot ja pusero jäävät varjoon, kun taivas hehkuu oranssina. Maalarit kutsuvat ilmiötä nimellä contre-jour, ranskaksi ”päivänvaloa vastaan”, siis vastavalo."},
+  {"type": "fact", "text": "Breton sekä maalasi että kirjoitti runoja. Hän julkaisi useita runokokoelmia ja myöhemmällä iällä muistelmat lapsuudestaan maaseudulla, jota hän ei koskaan lakannut maalaamasta."},
+  {"type": "text", "text": "Breton kasvoi Courrièresissa, maalaiskylässä Pohjois-Ranskassa, ja maalasi sen ihmisiä vuosikymmeniä. Vertaa häntä kuitenkin ankarampiin maaseudun kuvaajiin: Bretonin työläisiä raadanta ei ole murtanut. Tämä tyttö on vahva ja suoraselkäinen, melkein kuin patsas. Ihailijoista se oli jaloa, kriitikoista liian kaunista ollakseen totta."},
+  {"type": "fact", "text": "Vuonna 1880 nuori, tuntematon Vincent van Gogh käveli päiväkausia Pohjois-Ranskan halki nähdäkseen, missä hänen ihailemansa Breton asui ja työskenteli. Van Gogh pääsi kylään, näki maalarin hienon uuden ateljeen tiiliseinän, menetti rohkeutensa ja käveli takaisin."},
+  {"type": "key", "text": "Breton kuuluu realismiin aiheensa, tavallisten maatyöläisten, vuoksi. Hän kuitenkin antaa heille saman arvokkuuden, jonka vanhempi taide varasi pyhimyksille ja jumalattarille."},
+  {"type": "text", "text": "Pian maalaus lähti Ranskasta chicagolaiselle keräilijälle, ja Amerikka otti sen omakseen. Vuonna 1915 kirjailija Willa Cather lainasi sen nimen kirjalleen The Song of the Lark, joka kertoo pikkukaupungin tytöstä, josta tulee oopperalaulaja. Vuonna 1934 sanomalehden äänestys teki siitä maan rakastetuimman maalauksen, ja presidentin puoliso Eleanor Roosevelt esitteli sen Chicagon maailmannäyttelyssä."},
+  {"type": "fact", "text": "Siihen mennessä museoiden maku oli jo muuttunut. Moderni taide oli saapunut, ja monen asiantuntijan silmissä maalaistyttö aamunkoitossa näytti tunteilevalta ja vanhanaikaiselta. Yleisö äänesti silti tytön puolesta."},
+  {"type": "text", "text": "Näyttelijä Bill Murray on kertonut, miten hän nuorena Chicagossa päätyi harhaillessaan museoon katastrofaalisen esiintymisillan jälkeen ja tunsi, ettei hänellä ollut enää mitään jäljellä. Hän seisoi tämän tytön edessä ja ajatteli: tälläkään tytöllä ei ole kummoisia näkymiä, mutta aurinko on nousemassa ja edessä on uusi mahdollisuus. Murray käveli ulos ja jatkoi eteenpäin."}
+ ],
+ "quiz": [
+  {"question": "Miten Breton maalaa kiurun laulun?", "options": ["Piirtämällä taivaalle nuotteja", "Näyttämällä ihmisen, joka pysähtyy kuuntelemaan", "Maalaamalla linnun hyvin suureksi"], "explanation": "Hän maalaa kuulijan reaktion ja antaa sinun kuvitella laulun."},
+  {"question": "Mikä vuorokaudenaika kuvassa on?", "options": ["Auringonnousu", "Keskipäivä", "Auringonlasku työpäivän jälkeen"], "explanation": "Kiurut laulavat päivän ensi valossa, ja tyttö on matkalla töihin."},
+  {"question": "Mitä tytöllä on kädessään?", "options": ["Vehnäkori", "Vesiruukku", "Sirppi"], "explanation": "Kaarevalla terällä leikattiin viljaa käsin."},
+  {"question": "Kuka kuuluisa maalari käveli päiväkausia Bretonin kylään ja kääntyi takaisin?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Vuonna 1880 Van Gogh pääsi Bretonin ateljeen seinän luo ja menetti rohkeutensa."},
+  {"question": "Mitä maalaukselle tapahtui vuonna 1934?", "options": ["Se äänestettiin Amerikan rakastetuimmaksi maalaukseksi", "Se varastettiin museosta", "Se myytiin ranskalaiselle keräilijälle"], "explanation": "Se voitti sanomalehden äänestyksen, ja Eleanor Roosevelt esitteli sen yleisölle."}
+ ],
+ "facts": [
+  {"text": "Aurinko valaisee tytön kasvot edestä.", "explanation": "Aurinko on tytön takana, joten kasvot ovat varjossa hehkuvaa taivasta vasten."},
+  {"text": "Jules Breton oli myös julkaissut runoilija.", "explanation": "Hän julkaisi maalaamisen ohella useita runokokoelmia."},
+  {"text": "Maalaus sai nimensä Willa Catherin romaanista The Song of the Lark.", "explanation": "Asia on päinvastoin: Cather otti vuoden 1915 kirjansa nimen Bretonin vuoden 1884 maalauksesta."}
+ ]
+}
