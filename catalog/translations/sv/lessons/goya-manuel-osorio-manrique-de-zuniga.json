@@ -1,0 +1,42 @@
+{
+ "teaser": "En pojke i rött, en tam skata i ett snöre och tre katter som inte har blinkat sedan 1788.",
+ "lesson": [
+  {"type": "text", "text": "Fyra: ungefär så gammal är pojken i den röda dräkten. Åtta: så gammal var han när han dog. Mycket av det man känner framför porträttet kommer av att man vet den andra siffran medan man ser på den första."},
+  {"type": "text", "text": "Längs dukens nederkant står hans namn med versaler: Manuel Osorio Manrique de Zúñiga, född i april 1784. Hans far var greven av Altamira, en av Spaniens rikaste adelsmän och direktör i nationalbanken. Omkring 1787 började greven låta Goya måla familjen, det ena porträttet efter det andra."},
+  {"type": "text", "text": "Goya var drygt fyrtio, gjorde snabb karriär vid hovet och hade god hand med barn. Han målade Manuel i en klarröd dräkt med skärp av satäng och spetskrage, ensam i ett tomt, grönaktigt rum. Pojken håller i ett snöre. I andra änden sitter hans husdjur, en skata."},
+  {"type": "text", "text": "På barnporträtt från den tiden finns ofta en tam fågel. Den var en vanlig leksak, och för de kristna kunde en fågel också stå för själen. Men Goya gav den här fågeln en publik. Och en del av publiken är lätt att missa."},
+  {"type": "find", "text": "Två katter syns tydligt nära skatan. En tredje gömmer sig. Var?", "spots": [
+   {"title": "Den svarta katten", "text": "Bara två bärnstensgula ögon och två öronspetsar sticker fram ur mörkret bakom de andra. Goya målade den svart mot nästan svart, så man ser den först efter de andra, som något man upptäcker för sent."}
+  ]},
+  {"type": "text", "text": "När du väl har sett alla tre blir bilden en annan. Katterna leker inte. De väntar med jägarens tålamod, och det enda som står mellan dem och en måltid är ett barn med blicken åt ett helt annat håll."},
+  {"type": "lines", "text": "Följ vem som tittar vart.", "lines": [
+   {"label": "Den trefärgade kattens blick", "text": "Stora ögon vända mot skatan, kroppen lågt hopkrupen."},
+   {"label": "Den tigrerade kattens blick", "text": "Den grå sitter bakom fågeln med runda, stela ögon. Med den svarta ovanför håller tre par ögon vakt runt skatan."},
+   {"label": "Snöret", "text": "En tunn tråd går från Manuels hand till skatans ben. Den är det enda som håller fågeln kvar hos honom, och det enda som hindrar den från att flyga utom räckhåll för katterna."},
+   {"label": "Pojkens ögon", "text": "Lugna och vidöppna ser de ut ur bilden, mot oss. Han märker ingenting av det som pågår vid hans fötter."}
+  ]},
+  {"type": "key", "text": "Många ser scenen som en bild av själva barndomen: oskulden som står lugn och ovetande ett steg från faran. Goya förklarade den aldrig, så tolkningen är öppen."},
+  {"type": "fact", "text": "Goya signerade porträttet med fågelns hjälp. Skatan håller ett litet kort i näbben, och på det står målarens namn och en pytteliten teckning av hans verktyg: palett och penslar."},
+  {"type": "text", "text": "Två detaljer till belönar den som dröjer kvar, en vid fågelns näbb och en till höger på golvet. Tillsammans visar de hur omsorgsfullt Goya iscensatte den till synes enkla scenen."},
+  {"type": "tour", "text": "En signatur, en annan sorts husdjur och ett ansikte.", "spots": [
+   {"title": "Goyas visitkort", "text": "Kortet i skatans näbb fungerar som de visitkort besökare lämnade i adelshusen. Här är det målaren som är på besök, och han ser till att du vet vem som har varit där."},
+   {"title": "Den gröna buren", "text": "En bur full av små finkar står på golvet. De fåglarna skyddas av galler. Skatan, utanför buren, har bara ett snöre och ett barn."},
+   {"title": "Ansiktet", "text": "Stora mörka ögon, blek panna, slutna läppar. Huden målade Goya tunt och mjukt, medan spetsen nedanför är ett yrväder av snabba, lätta penseldrag."}
+  ]},
+  {"type": "text", "text": "Manuel dog 1792. Porträttet målades medan han levde och var alltså aldrig tänkt som ett minne över en död. Det gjorde historien det till. Nu framstår stillheten och de lurande katterna som en varning som ingen i rummet hade kunnat tyda."},
+  {"type": "fact", "text": "Den amerikanske bankiren Jules Bache köpte målningen på 1920-talet, och med hans samling kom den till Metropolitan Museum 1949. Hans dotter älskade den så mycket att museet lät henne ha den hemma i lägenheten en del av varje år, ända tills hon dog 1979."},
+  {"type": "key", "text": "Goya kunde måla ett helt förtjusande societetsporträtt och ändå plantera tre par ögon i skuggorna som aldrig blinkar. Den blandningen av ljuvlighet och obehag går genom hela hans karriär."}
+ ],
+ "quiz": [
+  {"question": "Hur gammal var Manuel när han dog?", "options": ["Fyra år", "Åtta år", "Sexton år"], "explanation": "Han föddes 1784 och dog 1792, åtta år gammal."},
+  {"question": "Hur signerade Goya målningen?", "options": ["På ett kort i skatans näbb", "På pojkens skärp", "På burens lucka"], "explanation": "Kortet bär hans namn och en liten palett med penslar."},
+  {"question": "Hur många katter finns det på bilden?", "options": ["En", "Två", "Tre"], "explanation": "Två syns direkt, och en svart gömmer sig i skuggan bakom dem."},
+  {"question": "Vart tittar Manuel?", "options": ["På skatan", "På katterna", "Ut ur bilden, mot betraktaren"], "explanation": "Han ser mot oss och märker inget av dramat vid sina fötter."},
+  {"question": "Vem beställde porträttet?", "options": ["Pojkens far, greven av Altamira", "Kung Karl IV", "Metropolitan Museum"], "explanation": "Greven lät Goya måla flera i familjen."}
+ ],
+ "facts": [
+  {"text": "Porträttet målades efter Manuels död, som ett minne över honom.", "explanation": "Det målades omkring 1787–1788, medan han levde. Han dog 1792."},
+  {"text": "Skatan är bunden med ett snöre som pojken håller i.", "explanation": "En tunn tråd går från hans hand till fågelns ben."},
+  {"text": "De små finkarna på bilden flyger fritt omkring i rummet.", "explanation": "De är instängda i en grön bur på golvet."}
+ ]
+}
