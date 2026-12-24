@@ -1,0 +1,42 @@
+{
+ "teaser": "Räkna ögonen i målningen: de är tre, och det tredje tillhör en död man.",
+ "lesson": [
+  {"type": "text", "text": "Två av dem, halvslutna, tillhör kvinnan som blickar ner på dig. Det tredje har slutits för gott och trängts in mot högerkanten, dit nästan ingen tittar först. Det tillhör mannen vars huvud hon håller."},
+  {"type": "text", "text": "Historien kommer från Judits bok. En assyrisk här belägrar en judisk stad. Änkan Judit går rakt in i fiendens läger, tjusar fältherren Holofernes, väntar tills han är berusad och hugger huvudet av honom med hans eget svärd. Staden är räddad. I århundraden stod hon för mod och dygd."},
+  {"type": "find", "text": "Målningen har fått namn efter två personer. Var är Holofernes?", "spots": [
+   {"title": "Ett halvt huvud", "text": "Mörkt hår, ett slutet ögonlock, en skäggig kind, alltihop skuret mitt itu av ramen. Hennes fingrar vilar i håret lika lätt som i pälsen på ett husdjur."}
+  ]},
+  {"type": "text", "text": "Målarna före Klimt älskade ämnet för dramatikens skull: svärdet, kampen, blodet, tjänarinnan som väntar med en säck. Klimt stryker alltihop. Inget vapen, inget sår, bara det som kommer efteråt. Och den berömde fältherren får knappt plats i sin egen bild."},
+  {"type": "key", "text": "Klimt flyttar ämnet från dådet till kvinnan. Det som visas upp är inte en halshuggning, utan vad Judit känner inför den."},
+  {"type": "text", "text": "Vad känner hon då? Svaret finns i ansiktet, målat med en mjukhet som inget annat i bilden har. Runt omkring råder platt guld och mönster. Bara ansiktet ser ut som någon du kunde möta på ett kafé i Wien år 1901."},
+  {"type": "tour", "title": "Läs hennes ansikte", "text": "Vandra från ögonen ner till halsen.", "spots": [
+   {"title": "Ögonen", "text": "Det ena ögonlocket hänger lägre än det andra. Hon ser ner på dig med lyft haka, som om det var du som låg på knä."},
+   {"title": "Munnen", "text": "Läpparna är särade och tänderna syns. Varken leende eller morrning. Betraktarna 1901 tolkade det som njutning, och det var det som väckte skandal."},
+   {"title": "Halsbandet", "text": "Ett brett, åtsittande halsband av guld med infattade stenar, högsta mode i Klimts Wien. Det skär också tvärs över halsen, så att hennes eget huvud tycks sväva fritt från kroppen."}
+  ]},
+  {"type": "fact", "text": "Ansiktet är så personligt att man länge har försökt sätta namn på modellen. Den vanligaste gissningen är Adele Bloch-Bauer, en värdinna i Wiens societet som Klimt senare porträtterade i guld och som bar juvelbesatta halsband av just det här slaget. Inget dokument bevisar det."},
+  {"type": "text", "text": "En biblisk hjältinna med modernt ansikte, halvöppen klädnad och nöjd min var mer än många kunde godta. Så man döpte om henne. I åratal kallade kataloger och tidskrifter målningen Salome, efter dansösen som krävde att få en profets huvud. En ond kvinna var lättare för dem att förstå än en from kvinna som njöt."},
+  {"type": "text", "text": "Klimt hade sett det komma, eller så lämnade han åtminstone inget utrymme för tvivel. Beviset finns inte alls på själva duken. Det sitter ovanför den, och det avgör vem hon är."},
+  {"type": "lines", "text": "Tre snitt ordnar bilden, och ett av dem är av metall.", "lines": [
+   {"label": "Namnet", "text": "JUDITH UND HOLOFERNES, tyska för Judit och Holofernes, står i upphöjda bokstäver överst på ramen. Den som kallade henne Salome fick blunda för en titel i metall."},
+   {"label": "Hennes hals", "text": "Halsbandet drar ett hårt vågrätt streck över Judits strupe: på den levande kvinnan ekar det hon gjorde med mannen."},
+   {"label": "Hans huvud", "text": "Ramens innerkant går rakt ner genom Holofernes ansikte. Klimt halshugger honom en andra gång, med själva bildkanten."}
+  ]},
+  {"type": "fact", "text": "Ramen är ett familjeprojekt: Gustav ritade den och hans yngre bror Georg, som var metallhantverkare, utförde den. Klimt såg den som en del av verket, och målningen har haft den kvar ända sedan dess."},
+  {"type": "text", "text": "Guldet bakom Judit är mer än bara glitter. Fikonträden, vinrankorna och bergen, tecknade som rader av små fiskfjäll, är lånade från forntida assyriska stenreliefer, alltså konsten hos Holofernes eget folk. Det här är också en av de första oljemålningar där Klimt lade på äkta bladguld, steget som inledde hans gyllene period."},
+  {"type": "fact", "text": "År 1909 återvände Klimt till henne med en andra Judit, som nu finns i Venedig: längre, magrare, med klolika händer och huvudet hängande i en säck. Även hon fick genast öknamnet Salome."},
+  {"type": "text", "text": "Målningen är liten, 84 gånger 42 cm, smal som en skåpdörr. Ta ett steg bort från guldet och gå tillbaka till ögonen du började med att räkna. Två ögon ser på dig, och de har inte blinkat sedan 1901."}
+ ],
+ "quiz": [
+  {"question": "Var i målningen finns Holofernes?", "options": ["Liggande vid Judits fötter", "Halvt dold vid högerkanten, kapad av ramen", "Han syns inte alls"], "explanation": "Bara halva huvudet syns, nere till höger."},
+  {"question": "Vad utelämnade Klimt som tidigare målare brukade visa?", "options": ["Svärdet och själva dödandet", "Judits smycken", "Den gyllene bakgrunden"], "explanation": "Inget vapen, inget blod och ingen kamp."},
+  {"question": "Varför kallade folk målningen för Salome?", "options": ["Klimt gav den först den titeln", "Det står Salome på ramen", "En sinnlig och nöjd Judit krockade med bilden av den dygdiga hjältinnan"], "explanation": "Det var lättare att göra henne till skurk än att godta en sådan Judit."},
+  {"question": "Vem utförde ramen av metall?", "options": ["Klimts bror Georg", "Museet Belvedere", "Adele Bloch-Bauers make"], "explanation": "Gustav ritade den och brodern Georg, metallhantverkare, utförde den."},
+  {"question": "Varifrån kommer träden och bergen med fiskfjällsmönster i bakgrunden?", "options": ["Japanska träsnitt", "Assyriska stenreliefer", "Wienska tapeter"], "explanation": "De är ett eko av den forntida konsten hos Holofernes eget folk."}
+ ],
+ "facts": [
+  {"text": "Målningens titel står skriven på ramen.", "explanation": "JUDITH UND HOLOFERNES löper i upphöjda bokstäver längs överkanten."},
+  {"text": "Judit håller ett blodigt svärd i höger hand.", "explanation": "Klimt visar inget vapen alls."},
+  {"text": "Det är bevisat att Adele Bloch-Bauer satt modell för Judit.", "explanation": "Hon är den vanligaste gissningen, men inget dokument bevisar det."}
+ ]
+}
