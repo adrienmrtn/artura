@@ -1,0 +1,35 @@
+{
+ "teaser": "Elle se retourne, le chien lève les yeux, et un billet à demi lisible garde son secret.",
+ "lesson": [
+  {"type": "text", "text": "Il y a une demi-seconde, elle était penchée sur son bureau. Puis une porte s'est ouverte, ou une lame de parquet a grincé, et sa tête a pivoté. Le corps est encore face à la fenêtre, les mains tiennent toujours les fleurs, seul le visage a eu le temps de se tourner. Fragonard peint cette demi-seconde, et rien de ce qui suit."},
+  {"type": "text", "text": "Nous sommes dans le coin d'une riche demeure française, vers 1770 : un bureau près d'une fenêtre, des feuilles volantes, un rideau, un tabouret rembourré. Elle y est assise, penchée en avant. Elle tient un bouquet enveloppé dans un cornet de papier, avec une petite carte glissée parmi les fleurs."},
+  {"type": "tour", "title": "Surprise", "text": "Deux visages sont tournés vers toi. Commence par le sien.", "spots": [
+   {"title": "Le regard", "text": "Un regard en coin, un sourire bouche close, du rose à la joue. Elle ne sursaute pas. C'est l'air de quelqu'un qui attendait de la visite."},
+   {"title": "Le bonnet", "text": "Ses cheveux poudrés montent haut sous un bonnet de dentelle orné de ruban rose, à la mode du temps. Un fin ruban sombre est noué sur sa nuque."},
+   {"title": "Le chien", "text": "Un petit chien blanc et frisé est couché sur le tabouret derrière elle, une patte près du bord. Ses yeux noirs te fixent aussi : un second témoin de ton arrivée."}
+  ]},
+  {"type": "text", "text": "Ils regardent tous deux hors du tableau : le personnage qui manque à la scène, c'est toi. Fragonard te place sur le seuil. Est-ce toi qui as envoyé les fleurs, et qui viens voir quel accueil on leur fait ? Ou bien es-tu quelqu'un qui n'aurait jamais dû les voir ?"},
+  {"type": "text", "text": "Le tableau offre un indice, et il est écrit. Fragonard, qui suggère souvent tout en quelques coups de pinceau rapides, a pris la peine de tracer de vrais mots."},
+  {"type": "find", "text": "Quelque part dans ce tableau se cachent des mots écrits à la main. Touche-les.", "spots": [
+   {"title": "La carte", "text": "Un bout de papier pâle dépasse du bouquet, avec deux lignes d'écriture sombre. Il est incliné vers nous, comme si elle nous laissait lire par-dessus son épaule."}
+  ]},
+  {"type": "text", "text": "L'ennui, c'est que personne ne s'accorde sur ce qu'il dit. Certains lisent « Monsieur mon Cavalier », c'est-à-dire son galant, son admirateur : elle enverrait alors les fleurs, et ce serait un mot d'amour sur le départ. D'autres lisent un nom, Cuvillier, celui du mari de la fille de François Boucher, le maître de Fragonard. Nous aurions là le portrait d'une jeune épouse bien réelle."},
+  {"type": "fact", "text": "Fragonard était réputé pour sa rapidité. Au dos de certains de ses portraits, peints vers 1769, de vieilles étiquettes affirment qu'ils l'ont été « en une heure ». Même s'il y a là de la vantardise, la touche montre qu'il travaillait vite, en revenant rarement sur son geste."},
+  {"type": "text", "text": "Cette vitesse se voit ici. La toile est en grande partie brune : un brun mince et transparent pour le rideau, le bureau et le sol, posé comme un lavis d'encre sur un dessin. Seuls la soie bleue de la robe, le rose des fleurs et des rubans et le blanc du chien ont droit à une peinture plus épaisse."},
+  {"type": "key", "text": "Fragonard réserve les détails à ce qui raconte : un visage, une carte, un chien. Le reste demeure un flou chaud, et la pièce semble éclairée par la fenêtre plutôt que décrite."},
+  {"type": "text", "text": "La France du 18e siècle adorait les histoires de lettres. Des romans entiers se composaient de correspondances, et au théâtre, un billet passé en cachette lançait bien des intrigues. Avec un tel tableau, son propriétaire entrait lui aussi dans le jeu : qui écrit, à qui, et que va-t-il se passer ?"},
+  {"type": "fact", "text": "Le tableau a traversé l'Atlantique au 20e siècle. Il a appartenu à Jules Bache, un banquier new-yorkais qui remplissait de peintures européennes anciennes sa maison de la Cinquième Avenue. Il est entré au Metropolitan Museum avec sa collection en 1949."},
+  {"type": "text", "text": "Alors, coquette qui envoie un message, ou jeune mariée posant avec son propre nom sur la carte ? On étudie cette écriture depuis longtemps, sans parvenir à trancher. Elle regarde toujours vers la porte, et n'a pas dit un mot."}
+ ],
+ "quiz": [
+  {"question": "Quel moment le tableau montre-t-il ?", "options": ["La femme endormie à son bureau", "L'instant où elle tourne la tête vers quelqu'un qui arrive", "La femme lisant une lettre à voix haute à une amie"], "explanation": "Son corps fait encore face à la fenêtre ; seule la tête s'est tournée."},
+  {"question": "En dehors de la femme, qui regarde vers le spectateur ?", "options": ["Une servante dans l'embrasure de la porte", "Un portrait au mur", "Le chien blanc sur le tabouret"], "explanation": "Le petit chien, derrière elle, nous regarde droit dans les yeux."},
+  {"question": "Pourquoi la carte dans le bouquet fait-elle tant parler ?", "options": ["Ses mots se lisent de deux façons, ce qui change l'histoire", "Elle porte la signature de Fragonard", "Un peintre l'a ajoutée plus tard"], "explanation": "On y lit « mon Cavalier » ou bien le nom Cuvillier."},
+  {"question": "Quelle couleur domine sur la plus grande partie de la toile ?", "options": ["Le bleu", "Le vert", "Le brun"], "explanation": "Un brun mince couvre la pièce ; la couleur franche est réservée à quelques endroits."}
+ ],
+ "facts": [
+  {"text": "Les experts s'accordent sur ce que dit exactement le billet du bouquet.", "explanation": "Deux lectures s'opposent, et la question reste ouverte."},
+  {"text": "Fragonard a été l'élève de François Boucher.", "explanation": "Boucher est le peintre auprès de qui il s'est formé."},
+  {"text": "Toute la toile est peinte d'un bord à l'autre en pâte épaisse et détaillée.", "explanation": "C'est surtout un brun mince ; la pâte épaisse va à la robe, aux fleurs et au chien."}
+ ]
+}
