@@ -1,0 +1,55 @@
+{
+ "teaser": "Yksi sekunti Pariisin kadulla vuonna 1919: julisteita, teräspalkkeja, savua, kirjaimia, kaikki yhtaikaa.",
+ "lesson": [
+  {"type": "text", "text": "Nouset portaita kadulle, ja sekunnin ajan kaikki iskee päälle yhtaikaa: punainen juliste, pala rakennustelinettä, puolikas sana valtavin kirjaimin ja lyhtypylväs niin lähellä, että se katkaisee näkymän kahtia. Ennen kuin aivosi ehtivät järjestellä mitään, sekunti on jo ohi."},
+  {"type": "text", "text": "Fernand Léger halusi juuri tuon sekunnin, järjestelemättömänä. Hän maalasi sen vuonna 1919 kankaalle, joka on lähes kolme metriä leveä ja yli kaksi metriä korkea. Se on niin suuri, että läheltä katsottuna reunat karkaavat näkyvistä, aivan kuten oikealla kadulla."},
+  {"type": "fact", "text": "Léger vietti suuren osan ensimmäisestä maailmansodasta rintamalla, muun muassa paarinkantajana, ja sai kaasumyrkytyksen lähellä Verdunia. Hän kertoi, ettei häntä muuttanut mikään maalaus. Käänteen teki auringossa kimalteleva 75 millimetrin tykin avoin lukko, se takapää, josta ammus työnnetään sisään."},
+  {"type": "text", "text": "Sodasta palasi mies, joka oli vakuuttunut, että kiillotetulla metallilla ja arkisilla tehdastavaroilla on oma kauneutensa ja että maalarit sivuuttivat sen. Rauhan ajan Pariisi tarjosi sitä lisää: jättijulisteita, kauppojen kylttejä, nostokurkia, liikennettä. Kaupungista oli tullut viestien seinä."},
+  {"type": "text", "text": "Kaikessa tässä hälinässä ihmiset jäävät helposti huomaamatta. Léger pani kuvaan muutaman, mutta ei sinne, minne maalari yleensä sijoittaisi kuvan sankarit, eivätkä he sankareilta näytäkään."},
+  {"type": "find", "text": "Tämän kaupungin läpi kävelee kaksi ihmistä. Missä he ovat?", "spots": [
+   {"title": "Kaksi harmaata kulkijaa", "text": "Keskellä portaikossa on kaksi kasvotonta hahmoa, koottu harmaista putkista ja palloista. Ne ovat pyöreitä ja varjostettuja kuvassa, joka on enimmäkseen litteää väriä."}
+  ]},
+  {"type": "text", "text": "Kasvottomina, värittöminä ja koneenosien tapaan rakennettuina kaupunkilaiset ovat alkaneet näyttää ympäristöltään. Portaat, joita he kulkevat, ovat niitä harvoja kohtia, joissa kuvaan avautuu syvyyttä. Lähes kaikkialla muualla se on litteä kuin juliste."},
+  {"type": "text", "text": "Tuo litteys on koko menetelmän ydin. Léger ei piirrä katua perspektiivissä, jossa talot pienenevät kohti kaukaista pistettä. Hän ottaa kadun paloja ja asettelee ne vierekkäin kuin värillisiä paperiarkkeja, limittäin, niin että jokaisen katkaisee seuraava."},
+  {"type": "tour", "title": "Kadun paloja", "text": "Neljä kävelyretkeltä poimittua sirpaletta, kiinnitetty vierekkäin.", "spots": [
+   {"title": "Kirjaimet", "text": "Jättimäinen sabluunalla maalattu B ja muita kirjainmaisia muotojen paloja. Nykyajan kadulla sanoja on kaikkialla, ja ohi kulkiessasi luet niistä vain riekaleita. Léger säilyttää riekaleet."},
+   {"title": "Juliste", "text": "Punainen paneeli, sisäkkäisiä kehyksiä ja vihreä siluetti, joka tuo mieleen ihmishahmon. Mainosjulisteet olivat kaupungin kirkkaimpia asioita. Léger kohtelee niitä kuin valmiita maalauksia."},
+   {"title": "Teräsristikko", "text": "Ristikkäisiä palkkeja vasemmassa yläkulmassa, lisää alempana ja vielä aivan oikeassa laidassa. Nostokurkia, sähköpylväitä, ehkä häivähdys Eiffel-tornia. Uuden kaupungin luuranko."},
+   {"title": "Savu", "text": "Päällekkäin pinottuja tummia kiekkoja. Kiekkopino tulkitaan yleensä savuksi. Kaupungin pehmeinkin asia muuttuu riviksi kiinteitä, koneella tehtyjä muotoja."}
+  ]},
+  {"type": "text", "text": "Mikään tällä kierroksella ei ollut sumeaa, eikä mikään ollut kaunista vanhassa mielessä. Jokaisella palalla on jyrkkä reuna ja yksinkertainen, voimakas väri. Léger halusi maalaustensa pitävän puolensa hyvin tehdyn koneen rinnalla."},
+  {"type": "key", "text": "”Kaupunki” lainaa kadun omaa kieltä: litteää väriä, jyrkkiä reunoja, isoja kirjaimia, äkillisiä leikkauksia. Moderni aihe, maalattu modernilla näkemisen tavalla."},
+  {"type": "fact", "text": "Newyorkilainen keräilijä A. E. Gallatin osti maalauksen 1930-luvulla ja ripusti sen Gallery of Living Artiin, yliopistorakennuksessa toimineeseen maksuttomaan näyttelytilaansa. Siellä nuoret amerikkalaiset maalarit saattoivat tutkia sitä aikana, jolloin harva museo näytti tällaista taidetta."},
+  {"type": "text", "text": "Miksei näin monesta palasta koottu kuva hajoa? Koska sekamelskan alla on tiukka runko, yhtä luja kuin siinä näkyvä teräs."},
+  {"type": "lines", "text": "Karsi yksityiskohdat pois, ja kolme asiaa pitää palasten seinän paikallaan.", "lines": [
+   {"label": "Pylväs", "text": "Malvanvärinen tolppa kulkee ylhäältä alas, lähempänä sinua kuin mikään muu. Se halkaisee näkymän kuin lyhtypylväs aivan nenäsi edessä."},
+   {"label": "Reitti sisään", "text": "Portaikko ja sen kaksi kulkijaa muodostavat polun syvyyteen. Katse menee sisään ja kimpoaa sitten takaisin pintaan."},
+   {"label": "Sininen ja keltainen", "text": "Suuri sininen laatta kohtaa keltaisen kaaren. Nämä vasemman puolen rauhalliset, leveät muodot tasapainottavat oikean puolen vilkasta puna-valkoista paneelia."}
+  ]},
+  {"type": "text", "text": "Pylvään kaltaiset pystypalkit toistuvat koko leveydellä: mustina, valkoisina, punaisina, malvanvärisinä. Ne toimivat kuin musiikin perussyke, ja värilliset muodot ovat sen päälle sijoitetut sävelet."},
+  {"type": "fact", "text": "Viisi vuotta myöhemmin Léger teki elokuvan ”Ballet mécanique”, jossa ei ole juonta lainkaan: mäntiä, kattilankansia, heiluva heiluri ja naisen hymy, leikattuina vauhdikkaasti yhteen. Se tekee ajassa saman, minkä ”Kaupunki” tekee kankaalla."},
+  {"type": "text", "text": "Näin suurelle pinnalle väriasteikko on pikkuruinen: punaista, keltaista, sinistä, vihreää, malvaa sekä mustaa, valkoista ja harmaata. Suunnilleen samoja olisi vuonna 1919 käyttänyt kylttimaalari tai julisteiden painaja. Léger ei väheksynyt esikuviaan vaan ihaili niitä."},
+  {"type": "explore", "spots": [
+   {"title": "Maalitaulu", "text": "Punaisia, keltaisia ja valkoisia kaaria, kuin osa liikennemerkkiä tai kaupan kylttiä. Puhdasta geometriaa, jossa on yhä kadun tuoksu."},
+   {"title": "Keltainen kaari", "text": "Suuri keltainen muoto, jonka reuna on pyöristetty ja toinen sivu hieman varjostettu. Se voi olla pylväs tai markiisi. Tehtävänsä se hoitaa nimettäkin."},
+   {"title": "Katkennut sana", "text": "Valkoisia lohkoja mustalla, osa malvanvärisen pylvään katkaisemia. Ne voisivat olla ikkunoita tai suurten kirjainten reunoja. Aistit kyltin, vaikket pysty lukemaan sitä."},
+   {"title": "Toinen kulkija", "text": "Alempana portaissa toinen harmaa hahmo, päänä pallo. Se on niin lähellä alareunaa, että se on jo poistumassa kuvasta."},
+   {"title": "Ristikkomasto", "text": "Ohut ristikkomasto lähellä oikeaa reunaa, vasemman laidan palkkien kaksonen. Yhdessä ne kehystävät näkymää kuin näyttämön sivukulissit."},
+   {"title": "Signeeraus", "text": "”F. LÉGER PARIS-19” siistein suuraakkosin, tekstattuna kuin yksi kadun kylteistä lisää."}
+  ]},
+  {"type": "text", "text": "Léger toivoi, että koneiden ja mainostaulujen keskellä työskentelevät ihmiset tunnistaisivat maalauksesta oman maailmansa ja näkisivät sen kauniina. Kävikö niin, on toinen juttu. Mutta kävele tänään minkä tahansa kaupungin keskustassa näyttöjen, logojen ja rakennustelineiden keskellä: tuo vuoden 1919 sekunti tuntuu yhä tutulta."}
+ ],
+ "quiz": [
+  {"question": "Miten Léger näyttää kadun?", "options": ["Syvänä ja tarkkana perspektiivinä", "Vierekkäin aseteltuina litteinä paloina", "Lentokoneesta nähtynä näkymänä"], "explanation": "Perspektiivin sijaan hän limittää litteitä paloja kuin värillisiä paperiarkkeja."},
+  {"question": "Millaisilta maalauksen kaksi kulkijaa näyttävät?", "options": ["Kasvottomilta harmailta hahmoilta, jotka on koottu putkista ja palloista", "Hienostuneilta naisilta kirkkaissa puvuissa", "Leikkiviltä lapsilta"], "explanation": "Portaiden kaksi kulkijaa ovat harmaita, konemaisia ja kasvottomia."},
+  {"question": "Mikä sodassa nähty näky muutti Légerin mukaan hänen käsityksensä kauneudesta?", "options": ["Raunioituneen katedraalin", "Unikkopellon", "Auringossa kimaltavan tykin lukon"], "explanation": "Häneen teki vaikutuksen 75 millimetrin tykin kiiltävä lukko."},
+  {"question": "Mikä kulkee kankaalla ylhäältä alas, kaiken muun edessä?", "options": ["Joki", "Malvanvärinen pylväs", "Punainen nauha"], "explanation": "Malvanvärinen tolppa halkaisee näkymän kuin lyhtypylväs aivan kasvojesi edessä."},
+  {"question": "Mitä Léger teki viisi vuotta ”Kaupungin” jälkeen?", "options": ["Elokuvan nimeltä ”Ballet mécanique”", "Pronssiveistoksen työläisestä", "Kuvakudoksen katedraaliin"], "explanation": "Hänen vuoden 1924 elokuvassaan koneenosia ja kasvoja leikataan yhteen ilman juonta."},
+  {"question": "Kuinka leveä maalaus suunnilleen on?", "options": ["Metrin", "Lähes kolme metriä", "Kymmenen metriä"], "explanation": "Se on lähes kolme metriä leveä ja yli kaksi metriä korkea."}
+ ],
+ "facts": [
+  {"text": "”Kaupunki” käyttää hyvin suppeaa väriasteikkoa, aivan kuin juliste.", "explanation": "Punainen, keltainen, sininen, vihreä ja malva sekä musta, valkoinen ja harmaa muodostavat lähes koko kuvan."},
+  {"text": "Léger täytti ”Kaupungin” yksityiskohtaisilla pariisilaisten muotokuvilla.", "explanation": "Kuvan kulkijat ovat kaksi kasvotonta harmaata hahmoa portaikossa."},
+  {"text": "Maalauksen savu näyttää pinottujen kiekkojen pylväältä.", "explanation": "Léger muuttaa savunkin kiinteiksi, säännöllisiksi muodoiksi."}
+ ]
+}
