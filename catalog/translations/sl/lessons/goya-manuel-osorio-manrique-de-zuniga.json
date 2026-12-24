@@ -1,0 +1,42 @@
+{
+ "teaser": "Deček v rdečem, njegova sraka na vrvici in tri mačke, ki od leta 1788 niso pomežiknile.",
+ "lesson": [
+  {"type": "text", "text": "Štiri: približno toliko let ima deček v rdeči obleki. Osem: pri teh letih je umrl. Marsikaj, kar ljudje občutijo pred tem portretom, izvira iz tega, da poznajo drugo številko, medtem ko gledajo prvo."},
+  {"type": "text", "text": "Ob spodnjem robu platna je z velikimi črkami izpisano njegovo ime: Manuel Osorio Manrique de Zúñiga, rojen aprila 1784. Njegov oče, grof Altamira, je bil eden najbogatejših španskih plemičev in eden od direktorjev narodne banke. Okrog leta 1787 je začel pri Goyi naročati portrete svoje družine, enega za drugim."},
+  {"type": "text", "text": "Goya je bil v začetku štiridesetih, na dvoru je hitro napredoval, otroke pa je znal odlično slikati. Manuela je naslikal v živo rdeči obleki s satenastim pasom in čipkastim ovratnikom, samega v prazni zelenkasti sobi. Deček drži vrvico. Na drugem koncu je njegova ljubljenka, sraka."},
+  {"type": "text", "text": "Na otroških portretih tistega časa se pogosto pojavi ptič. Bil je običajna igrača, kristjanom pa je lahko pomenil tudi dušo. Goya pa je temu ptiču dodal še občinstvo, in del tega občinstva zlahka spregledaš."},
+  {"type": "find", "text": "Ob sraki se jasno vidita dve mački. Tretja se skriva. Kje?", "spots": [
+   {"title": "Črna mačka", "text": "Iz teme za drugima dvema se prikažeta le jantarni očesi in konici ušes. Goya jo je naslikal črno na skoraj črnem ozadju, zato se pokaže zadnja, kot nekaj, kar opaziš prepozno."}
+  ]},
+  {"type": "text", "text": "Ko enkrat opaziš vse tri, se vzdušje slike povsem spremeni. Te mačke se ne igrajo. Čakajo, potrpežljivo, kot znajo le lovci. In med njimi in njihovim obedom stoji samo še otrok, čigar pogled je nekje čisto drugje."},
+  {"type": "lines", "text": "Sledi, kdo kam gleda.", "lines": [
+   {"label": "Trobarvna mačka", "text": "Široko odprte oči, uprte v srako, telo pa nizko prihuljeno."},
+   {"label": "Tigrasta mačka", "text": "Siva sedi tik za ptico, z okroglimi, negibnimi očmi. Skupaj s črno nad njo so to trije pari oči, ki stražijo okrog srake."},
+   {"label": "Vrvica", "text": "Od Manuelove roke se k sračji nogi spušča tanka nit. Samo ta nit drži ptico pri njem in samo zaradi nje sraka ne more odleteti mačkam izpred tačk."},
+   {"label": "Dečkove oči", "text": "Mirne in široko odprte gledajo iz slike, proti nam. Od tega, kar se dogaja pri njegovih nogah, ne vidi ničesar."}
+  ]},
+  {"type": "key", "text": "Mnogi vidijo v prizoru podobo otroštva samega: nedolžnost, ki mirno stoji, nič hudega sluteča, korak od nevarnosti. Goya tega ni nikoli razložil, zato je razlaga še vedno odprta."},
+  {"type": "fact", "text": "Goya je portret podpisal s pomočjo ptice. Sraka drži v kljunu listek, na njem pa sta slikarjevo ime in drobna risbica njegovega orodja, palete in čopičev."},
+  {"type": "text", "text": "Splača se še malo pomuditi pri dveh podrobnostih: ena je pri ptičjem kljunu, druga desno na tleh. Skupaj pokažeta, kako skrbno je Goya zrežiral ta na videz preprosti prizor."},
+  {"type": "tour", "text": "Podpis, še ena vrsta ljubljenčkov in obraz.", "spots": [
+   {"title": "Goyeva posetnica", "text": "Listek v sračjem kljunu deluje kot posetnica, ki jo je obiskovalec pustil v plemiški hiši. Slikar je tu na obisku in poskrbi, da veš, kdo je potrkal."},
+   {"title": "Zelena kletka", "text": "Na tleh stoji kletka, polna majhnih ščinkavcev. Te ptice so na varnem za rešetkami. Sraka, ki je zunaj na prostem, ima le vrvico in otroka."},
+   {"title": "Obraz", "text": "Velike temne oči, bledo čelo, sklenjene ustnice. Kožo je Goya naslikal tanko in mehko, čipka spodaj pa je vihar hitrih svetlih potez."}
+  ]},
+  {"type": "text", "text": "Manuel je umrl leta 1792. Portret je nastal, ko je bil deček še živ, zato nikoli ni bil mišljen kot spomenik mrtvemu. To je iz njega naredila zgodovina. Mirnost in prežeče mačke so danes videti kot svarilo, ki ga v tisti sobi ni mogel prebrati nihče."},
+  {"type": "fact", "text": "Ameriški bankir Jules Bache je sliko kupil v dvajsetih letih 20. stoletja, v Metropolitanski muzej pa je prišla z njegovo zbirko leta 1949. Njegova hči jo je imela tako rada, da ji jo je muzej vsako leto za nekaj časa posodil v njeno stanovanje, vse do njene smrti leta 1979."},
+  {"type": "key", "text": "Goya je znal naslikati povsem očarljiv družabni portret in vseeno v sence posaditi tri pare oči, ki ne pomežiknejo. Ta mešanica miline in nelagodja se vleče skozi vse njegovo ustvarjanje."}
+ ],
+ "quiz": [
+  {"question": "Koliko je bil Manuel star, ko je umrl?", "options": ["Štiri leta", "Osem let", "Šestnajst let"], "explanation": "Rodil se je leta 1784 in umrl leta 1792, pri osmih."},
+  {"question": "Kako je Goya podpisal sliko?", "options": ["Na listku v sračjem kljunu", "Na dečkovem pasu", "Na vratcih kletke"], "explanation": "Na listku sta njegovo ime in majhna paleta s čopiči."},
+  {"question": "Koliko mačk je na sliki?", "options": ["Ena", "Dve", "Tri"], "explanation": "Dve sta očitni, črna pa se skriva v senci za njima."},
+  {"question": "Kam gleda Manuel?", "options": ["V srako", "V mačke", "Iz slike, proti gledalcu"], "explanation": "Obrnjen je k nam in ne vidi drame pri svojih nogah."},
+  {"question": "Kdo je naročil portret?", "options": ["Dečkov oče, grof Altamira", "Kralj Karel IV.", "Metropolitanski muzej"], "explanation": "Grof je pri Goyi naročil portrete več članov družine."}
+ ],
+ "facts": [
+  {"text": "Portret je nastal po Manuelovi smrti, v njegov spomin.", "explanation": "Naslikan je bil okrog 1787–1788, za dečkovega življenja; umrl je 1792."},
+  {"text": "Sraka je privezana na vrvico, ki jo drži deček.", "explanation": "Od njegove roke k ptičji nogi teče tanka nit."},
+  {"text": "Mali ščinkavci na sliki prosto letajo po sobi.", "explanation": "Varno so zaprti v zeleni kletki na tleh."}
+ ]
+}
