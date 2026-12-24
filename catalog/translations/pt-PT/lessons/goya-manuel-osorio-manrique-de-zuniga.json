@@ -1,0 +1,42 @@
+{
+ "teaser": "Um menino de vermelho, uma pega presa por um fio e três gatos que não pestanejam desde 1788.",
+ "lesson": [
+  {"type": "text", "text": "Quatro: é mais ou menos a idade do menino de fato vermelho. Oito é a idade com que morreu. Muito do que se sente diante deste retrato vem de conhecer o segundo número enquanto se olha para o primeiro."},
+  {"type": "text", "text": "O nome lê-se em maiúsculas na base da tela: Manuel Osorio Manrique de Zúñiga, nascido em abril de 1784. O pai era o conde de Altamira, um dos nobres mais ricos de Espanha e diretor do banco nacional. Por volta de 1787, o conde começou a encomendar a Goya retratos da família, um atrás do outro."},
+  {"type": "text", "text": "Goya tinha quarenta e poucos anos, subia depressa na corte e tinha muito jeito para crianças. Pintou Manuel com um fato vermelho vivo, faixa de cetim e gola de renda, sozinho numa sala vazia e esverdeada. O menino segura um fio. Na outra ponta está o seu animal de estimação: uma pega."},
+  {"type": "text", "text": "Nos retratos de crianças da época aparece muitas vezes um pássaro. Era um brinquedo habitual e, para os cristãos, uma ave podia também representar a alma. Mas Goya deu a esta ave um público, e parte dele passa facilmente despercebida."},
+  {"type": "find", "text": "Perto da pega, veem-se bem dois gatos. Há um terceiro escondido. Onde?", "spots": [
+   {"title": "O gato preto", "text": "Do escuro, atrás dos outros, só saem dois olhos cor de âmbar e as pontas das orelhas. Goya pintou-o preto sobre um fundo quase preto, e só se dá por ele depois, como algo em que se repara tarde demais."}
+  ]},
+  {"type": "text", "text": "Vistos os três, o ambiente do quadro muda. Os gatos não estão a brincar. Esperam, com a paciência dos caçadores. E entre eles e uma refeição há apenas uma criança com os olhos postos noutro lado."},
+  {"type": "lines", "text": "Repara em quem olha para onde.", "lines": [
+   {"label": "O gato tricolor", "text": "De olhos arregalados virados para a pega e corpo agachado."},
+   {"label": "O gato tigrado", "text": "O cinzento, atrás da ave, tem olhos redondos e fixos. Com o preto acima, três pares de olhos vigiam em redor da pega."},
+   {"label": "O fio", "text": "Um cordel fino desce da mão de Manuel até à pata da pega. É tudo o que mantém a ave junto dele, e tudo o que a impede de voar para fora do alcance dos gatos."},
+   {"label": "Os olhos do menino", "text": "Serenos e bem abertos, olham para fora do quadro, na nossa direção. Ele não vê nada do que se passa a seus pés."}
+  ]},
+  {"type": "key", "text": "Muita gente lê a cena como um retrato da infância em si: a inocência, calma e distraída, a um passo do perigo. Goya nunca a explicou, e a leitura fica em aberto."},
+  {"type": "fact", "text": "Goya serviu-se da ave para assinar este retrato. A pega traz no bico um cartãozinho com o nome do pintor e um minúsculo desenho das suas ferramentas, uma paleta e pincéis."},
+  {"type": "text", "text": "Há mais dois pormenores que pedem um olhar demorado, um no bico da ave e outro do lado direito, no chão. Juntos, mostram o cuidado com que Goya encenou esta cena aparentemente simples."},
+  {"type": "tour", "text": "Uma assinatura, outros animais e um rosto.", "spots": [
+   {"title": "O cartão de Goya", "text": "O cartão no bico da pega funciona como o cartão de visita que se deixava numa casa nobre. Aqui o visitante é o pintor, e faz questão de que saibas quem passou por lá."},
+   {"title": "A gaiola verde", "text": "No chão, há uma gaiola cheia de pintassilgos. Estes têm grades a protegê-los. A pega, cá fora, só tem um fio e uma criança."},
+   {"title": "O rosto", "text": "Grandes olhos escuros, testa pálida, lábios fechados. Goya pintou a pele em camadas finas e suaves, enquanto a renda por baixo é um alvoroço de pinceladas claras e rápidas."}
+  ]},
+  {"type": "text", "text": "Manuel morreu em 1792. O retrato foi pintado com o menino ainda vivo e nunca pretendeu homenagear um morto. A história é que fez dele um memorial. Hoje, aquela quietude e os gatos à espreita parecem um aviso que ninguém na sala poderia ter lido."},
+  {"type": "fact", "text": "O banqueiro americano Jules Bache comprou o quadro nos anos 1920, e este chegou ao Metropolitan Museum em 1949, com a coleção dele. A filha de Bache gostava tanto da obra que o museu a deixou tê-la no apartamento durante parte de cada ano, até ela morrer, em 1979."},
+  {"type": "key", "text": "Goya era capaz de pintar um retrato mundano absolutamente encantador e ainda assim colocar três pares de olhos fixos na sombra. Essa mistura de doçura e inquietação atravessa toda a sua carreira."}
+ ],
+ "quiz": [
+  {"question": "Com que idade morreu Manuel?", "options": ["Quatro anos", "Oito anos", "Dezasseis anos"], "explanation": "Nasceu em 1784 e morreu em 1792, aos oito anos."},
+  {"question": "Como assinou Goya o quadro?", "options": ["Num cartão no bico da pega", "Na faixa do menino", "Na porta da gaiola"], "explanation": "O cartão tem o nome dele e uma pequena paleta com pincéis."},
+  {"question": "Quantos gatos há no quadro?", "options": ["Um", "Dois", "Três"], "explanation": "Dois saltam à vista e um preto esconde-se na sombra, atrás deles."},
+  {"question": "Para onde olha Manuel?", "options": ["Para a pega", "Para os gatos", "Para fora do quadro, para quem o vê"], "explanation": "Olha na nossa direção e não vê o drama a seus pés."},
+  {"question": "Quem encomendou o retrato?", "options": ["O pai do menino, o conde de Altamira", "O rei Carlos IV", "O Metropolitan Museum"], "explanation": "O conde mandou Goya pintar vários membros da família."}
+ ],
+ "facts": [
+  {"text": "O retrato foi pintado depois da morte de Manuel, em sua memória.", "explanation": "Foi feito por volta de 1787-1788, em vida do menino, que só morreu em 1792."},
+  {"text": "A pega está presa a um fio que o menino segura.", "explanation": "Um cordel fino vai da mão dele até à pata da ave."},
+  {"text": "Os pintassilgos do quadro voam à solta pela sala.", "explanation": "Estão bem fechados numa gaiola verde, no chão."}
+ ]
+}
