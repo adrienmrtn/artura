@@ -1,0 +1,39 @@
+{
+ "teaser": "Yksi pikkuruinen mies, yksi valtava taivas eikä juuri muuta: vuonna 1810 se järkytti.",
+ "lesson": [
+  {"type": "text", "text": "Rannalla kävellyt mies on juuri pysähtynyt. Hän seisoo matalalla dyynillä paljain päin, käsi nostettuna leualle. Tuuli on noussut, ja mustassa vedessä välkkyy valkoisia vaahtopäitä. Laivaa ei näy, myrsky ei puhkea, aurinko ei laske. Kuva pysäyttää hetken, jona ei tapahdu mitään."},
+  {"type": "text", "text": "Caspar David Friedrich työsti tätä tyhjyyttä noin kaksi vuotta Dresdenissä, vuodesta 1808 vuoteen 1810. Kangas on leveä, 110 × 171,5 cm. Kun seisot sen edessä, kohtaat ensin seinällisen pelkkää ilmaa ja huomaat vasta sitten, että siellä on joku."},
+  {"type": "find", "text": "Etsi mies. Maalauksessa ei ole mitään muuta pystysuoraa.", "spots": [
+   {"title": "Munkki", "text": "Laiha tumma hahmo pitkässä kaavussa, keskikohdasta vasemmalle. Kalpea pää jää juuri ja juuri horisontin alapuolelle. Joidenkin mielestä Friedrich antoi munkille omat piirteensä."}
+  ]},
+  {"type": "text", "text": "Mies on niin pieni, että voit peittää hänet sormenpäällä. Friedrich olisi voinut maalata hänet suuremmaksi tai asettaa keskelle. Kumpaakaan hän ei tehnyt. Jotta aistisit, miten hän käytti kaiken jäljelle jääneen tilan, jaa kangas kerroksiin."},
+  {"type": "lines", "text": "Kolme kaistaletta päällekkäin.", "lines": [
+   {"label": "Hiekka", "text": "Vaalea dyynikaistale, vain noin kymmenesosa kuvan korkeudesta. Se nousee loivasti, ja munkki seisoo lähellä sen korkeinta kohtaa."},
+   {"label": "Meri", "text": "Horisontti on suora kuin viivoitin ja hyvin matalalla. Sen alla meri on kapea, lähes musta juova. Yksikään vene ei ylitä sitä."},
+   {"label": "Taivas", "text": "Loput, noin neljä viidesosaa kankaasta. Alimpana tummaa usvaa, sitten harmaita pilviä ja ylimpänä kirkasta sineä."}
+  ]},
+  {"type": "key", "text": "Friedrich riisui pois kaiken, mitä maisemaan ennen kuului: puut reunoilta, etäisyyteen vievän polun, tarinan. Jäljelle jää ihminen, jota mitataan pelkkää avaruutta vasten."},
+  {"type": "fact", "text": "Friedrich poisti asioita myös aivan kirjaimellisesti. Infrapunakuvat näyttävät tutkijoille pinnan alla piilevän piirroksen ja aiemmat maalikerrokset. Niistä paljastuu, että hän maalasi ensin merelle purjelaivoja. Sitten hän peitti ne."},
+  {"type": "text", "text": "Keskeneräisen työn nähneet olivat hämillään. Eräs ateljeessa käynyt nainen valitti, ettei katseella ollut mitään, mihin levähtää: ei venettä, ei edes merihirviötä. Kun teos oli esillä Berliinissä vuonna 1810, kirjailija Heinrich von Kleist keksi rajumman vertauksen. Koska edessä ei ollut muuta kuin kehys, tuntui hänen mukaansa siltä kuin silmäluomet olisi leikattu pois."},
+  {"type": "text", "text": "Kleist tarkoitti sen sekä kehuksi että varoitukseksi. Vanhemmissa maisemissa etualalla oli jotain, minkä taakse katsoja saattoi suojautua. Tässä olet yhtä paljaana kuin munkki. Rukoileeko hän, epäileekö, vai tunteeko vain itsensä pieneksi? Harras protestantti Friedrich ei anna vihjettä eikä lohtuakaan."},
+  {"type": "fact", "text": "Taulun osti Preussin kuningas. Kerrotaan, että kuningas teki kaupan, koska hänen viisitoistavuotias poikansa, kruununprinssi, vaati sitä."},
+  {"type": "text", "text": "Taivas ei silti ole tyhjä. Pidä kolme kaistaletta mielessä ja viivy hetki niistä suurimmassa."},
+  {"type": "tour", "title": "Taivaan sisällä", "text": "Kaksi kohtaa, joissa harmaus herää eloon.", "spots": [
+   {"title": "Rako", "text": "Munkin yläpuolella, hiukan oikealle, pilvi avautuu ja muuttuu valkoiseksi. Se on kuvan valoisin kohta, ja se on kaukana miehen pään yläpuolella."},
+   {"title": "Valkoiset pilkut", "text": "Pieniä vaaleita merkkejä horisontin tuntumassa: lokkeja ilmassa, vaahtoa aalloilla. Ne ovat munkin ainoa seura ja ainoa merkki tuulesta."}
+  ]},
+  {"type": "text", "text": "Puolitoista vuosisataa myöhemmin Mark Rothkon kaltaiset maalarit täyttivät kankaita pehmeillä vaakasuorilla värikaistoilla, joissa ei näy ainuttakaan hahmoa. Taidehistorioitsijat etsivät niille esi-isää ja palasivat yhä uudelleen tälle rannalle. Peitä munkki sormella, ja teos on lähellä abstraktia maalausta. Ota sormi pois, ja hetki palaa: mies, pysähtyneenä, vastassaan koko taivas."}
+ ],
+ "quiz": [
+  {"question": "Mitä maalauksen näyttämällä hetkellä tapahtuu?", "options": ["Laiva uppoaa myrskyssä", "Mies on vain pysähtynyt dyynille", "Aurinko nousee meren ylle"], "explanation": "Kuva pysäyttää hetken, jona ei tapahdu mitään dramaattista."},
+  {"question": "Mitä infrapunakuvat paljastivat maalin alta?", "options": ["Purjelaivoja, jotka Friedrich maalasi piiloon", "Toisen munkin", "Majakan"], "explanation": "Friedrich maalasi merelle ensin laivoja ja peitti ne sitten."},
+  {"question": "Kuinka suuri osa kankaasta on taivasta?", "options": ["Kolmasosa", "Puolet", "Noin neljä viidesosaa"], "explanation": "Meri ja hiekka on puristettu kapeiksi kaistaleiksi alareunaan."},
+  {"question": "Miltä teoksen katsominen kirjailija Heinrich von Kleistin mukaan tuntui?", "options": ["Kuin nukahtaisi", "Kuin silmäluomet olisi leikattu pois", "Kuin kuuntelisi urkuja"], "explanation": "Kun etualalla ei ole suojaa, katsoja tuntee olevansa täysin paljaana."},
+  {"question": "Ketä myöhempää maalaria verrataan usein tähän teokseen?", "options": ["Mark Rothkoa", "Claude Monet'ta", "Pablo Picassoa"], "explanation": "Rothkon pehmeät vaakasuorat värikaistat tuovat mieleen teoksen kolme kerrosta."}
+ ],
+ "facts": [
+  {"text": "Munkki seisoo täsmälleen maalauksen keskellä.", "explanation": "Munkki seisoo dyynillä keskikohdasta vasemmalle."},
+  {"text": "Eräs ateljeessa vieraillut valitti, ettei taulussa ollut mitään katsottavaa.", "explanation": "Tämä nainen kaipasi katseelle levähdyspaikaksi venettä tai vaikka merihirviötä."},
+  {"text": "Horisontti on sijoitettu korkealle, lähelle kankaan yläreunaa.", "explanation": "Horisontti kulkee hyvin matalalla ja jättää suurimman osan pinnasta taivaalle."}
+ ]
+}
