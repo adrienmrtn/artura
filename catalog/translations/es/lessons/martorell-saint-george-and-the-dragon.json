@@ -1,0 +1,42 @@
+{
+ "teaser": "Medio segundo antes de la lanzada, una ciudad entera contiene el aliento en las murallas.",
+ "lesson": [
+  {"type": "text", "text": "Todavía no ha pasado nada. El caballo se alza sobre las patas traseras, el caballero levanta una lanza más larga que él y el dragón gira la cabeza y abre tanto las fauces que podrías contarle los dientes. Bernat Martorell detiene la historia medio segundo antes del golpe y te deja ahí."},
+  {"type": "text", "text": "Una escena congelada solo funciona si presientes lo que viene. Por eso Martorell organiza toda la tabla para lanzar tu mirada hacia un solo punto. De casi todo se encargan tres líneas."},
+  {"type": "lines", "text": "Sigue el recorrido de la fuerza por el cuadro.", "lines": [
+   {"label": "La lanza", "text": "Nace en el borde de arriba, pasa por el puño levantado de Jorge y cruza su cuerpo y el del caballo. Es la recta más larga de un cuadro lleno de curvas."},
+   {"label": "El tramo que falta", "text": "Alarga la lanza solo un poco más y acabará dentro de la boca roja y abierta. Tu mirada termina la estocada que el pintor dejó en suspenso."},
+   {"label": "El caballo", "text": "El lomo blanco sube desde la cola hasta la cabeza como una ola a punto de romper. Los cascos delanteros quedan en el aire, sobre la cabeza del dragón."}
+  ]},
+  {"type": "text", "text": "El relato viene de la «Leyenda dorada», un libro de vidas de santos escrito hacia 1260 y conocido en toda la Europa medieval. Un dragón envenena una ciudad con su aliento y, para calmarlo, le dan dos ovejas al día. Cuando empiezan a faltar, envían una oveja y una persona elegida por sorteo. Un día, la suerte cae sobre la hija del rey."},
+  {"type": "fact", "text": "A san Jorge se le veneraba como soldado romano ejecutado por su fe cristiana hacia el año 303. El dragón entró en su historia muchos siglos después, y acabó adueñándose de ella."},
+  {"type": "text", "text": "Así que este monstruo lleva mucho tiempo comiendo, y Martorell quiere que lo sepas. El suelo arenoso que rodea el combate no está vacío: entre las piedras, el pintor ha esparcido los restos de comidas anteriores, de animales y de algo más."},
+  {"type": "find", "text": "No todas las víctimas del dragón fueron ovejas. ¿Encuentras la prueba?", "spots": [
+   {"title": "Una calavera humana", "text": "Abajo del todo, una calavera mira hacia arriba con las cuencas vacías. A su izquierda hay huesos sueltos y el cráneo con cuernos de un carnero. Esto es lo que le espera a la princesa si la lanza falla."}
+  ]},
+  {"type": "text", "text": "Martorell disfruta con estas cosas. Hay lagartijas que trepan por las rocas junto a la cueva del dragón, y las alas de murciélago de la bestia están salpicadas de manchas que parecen ojos. El halo y los remaches de la armadura oscura no son pintura plana: son relieves de yeso dorado, que resaltaban y atrapaban la luz de las velas."},
+  {"type": "fact", "text": "Martorell dirigió el taller más importante de Barcelona hasta su muerte, en 1452. Sin embargo, solo una pintura conservada está ligada a él por un contrato. Las demás, esta incluida, se le atribuyen porque su estilo coincide."},
+  {"type": "text", "text": "Ahora levanta la vista del combate. El paisaje del fondo se empina como un mapa, bajo una estrecha franja de cielo, para que nada quede oculto: huertos, caminos, un castillo. Y el castillo está a rebosar. Este duelo tiene público."},
+  {"type": "tour", "title": "Los espectadores", "text": "Cuatro testigos, desde las murallas hasta el campo.", "spots": [
+   {"title": "Los vecinos", "text": "Cabezas con gorros rojos, verdes y azules se apretujan en un balcón y en la torre que hay encima. Se asoman al borde como quien mira un accidente en plena calle."},
+   {"title": "El palco real", "text": "Una tela roja y dorada cuelga de la muralla y señala el lugar de honor. Las dos figuritas coronadas que hay detrás son el rey y la reina, que ven lo que le ocurre a su propia hija."},
+   {"title": "La princesa", "text": "Reza en la ladera, con corona y un manto rosa forrado de armiño, la piel blanca de la realeza. Va vestida para una ceremonia, y su rostro no deja ver nada."},
+   {"title": "La oveja", "text": "Detrás de la princesa pasta una oveja, tan tranquila. Es la otra mitad de la comida del dragón, enviada con ella como manda la norma de la ciudad."}
+  ]},
+  {"type": "key", "text": "El combate ocupa la mitad de abajo, pero la de arriba es la que le da peso. Al pintar a quienes miran, Martorell te recuerda que la vida de una ciudad entera depende de una sola lanzada."},
+  {"type": "text", "text": "La tabla, de alrededor de 1,5 metros de alto, era el centro de un retablo pintado en Barcelona hacia 1435, probablemente para la capilla del palacio del gobierno catalán. A sus lados había cuatro escenas más pequeñas del tormento y la muerte del santo. Hoy están en el Louvre, en París, separadas por un océano de la tabla central."},
+  {"type": "fact", "text": "Jorge, o Sant Jordi, es el patrón de Cataluña. En la versión local de la leyenda, donde cae la sangre del dragón brota un rosal. Cada 23 de abril, en Barcelona la gente todavía se regala rosas, y libros."}
+ ],
+ "quiz": [
+  {"question": "¿Qué momento de la historia pinta Martorell?", "options": ["El dragón ya muerto", "El instante justo antes de que golpee la lanza", "La princesa saliendo de la ciudad"], "explanation": "La punta de la lanza aún no ha llegado a la boca abierta del dragón."},
+  {"question": "Según la leyenda, ¿por qué enviaron a la princesa ante el dragón?", "options": ["La eligieron por sorteo", "Se ofreció a luchar contra él", "Su padre quería castigarla"], "explanation": "Cuando faltaron ovejas, se enviaba una junto con una persona elegida por sorteo."},
+  {"question": "¿Cómo consiguió Martorell que resaltaran el halo y los remaches de la armadura?", "options": ["Pegó joyas auténticas", "Los pintó con veladuras de óleo", "Los modeló en yeso y los doró"], "explanation": "El yeso en relieve y dorado atrapaba la luz de las velas."},
+  {"question": "¿Dónde están hoy las tablas laterales de este retablo?", "options": ["En el Louvre, en París", "En la catedral de Barcelona", "Fueron destruidas"], "explanation": "Las cuatro escenas del martirio del santo están en el Louvre."},
+  {"question": "¿Quiénes miran desde detrás de la tela roja y dorada de la muralla?", "options": ["Soldados con ballestas", "El rey y la reina", "Monjes de la ciudad"], "explanation": "El palco engalanado es el sitio de la pareja real, los padres de la princesa."}
+ ],
+ "facts": [
+  {"text": "El dragón formó parte de la historia de san Jorge desde el principio.", "explanation": "Se añadió muchos siglos después de su muerte, ocurrida hacia el año 303."},
+  {"text": "En el suelo que rodea al dragón hay huesos y una calavera humana.", "explanation": "Son los restos de sus víctimas anteriores."},
+  {"text": "Se conservan decenas de cuadros firmados por Martorell.", "explanation": "Solo una obra conservada está ligada a él por contrato; las demás se le atribuyen por su estilo."}
+ ]
+}
