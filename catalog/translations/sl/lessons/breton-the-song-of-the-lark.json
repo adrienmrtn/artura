@@ -1,0 +1,35 @@
+{
+ "teaser": "Ptica, po kateri se slika imenuje, zavzema manj kot tisočino platna.",
+ "lesson": [
+  {"type": "text", "text": "Manj kot tisočino platna: približno toliko ga je dobil škrjanec, ptica, po kateri se slika imenuje. Vse drugo pripada polju, nebu in bosemu dekletu, ki je sredi poti obstalo."},
+  {"type": "find", "text": "Škrjanec je na sliki in poje. Ga opaziš?", "spots": [
+   {"title": "Škrjanec", "text": "Temna pikica z dvema perutma, visoko na bledem nebu. Škrjanci pojejo med dviganjem, pogosto tako visoko, da jih slišiš dolgo, preden jih zagledaš. Breton te prisili, da ga iščeš tako kot dekle."}
+  ]},
+  {"type": "text", "text": "Prava tema je torej poslušanje. Jules Breton je imel težavo, ki je noben slikar ne more rešiti neposredno: zvok. Zato je naslikal dekle, ki ga sliši, in njen odziv pokazal tako jasno, da si pesem zlahka predstavljaš."},
+  {"type": "tour", "title": "Kako naslikati zvok", "text": "Tri mesta, kjer Breton namesto pesmi pokaže, kaj pesem naredi.", "spots": [
+   {"title": "Obraz", "text": "Dvignjena brada, priprte ustnice, oči, uprte navzgor in vstran. Kot bi dekle zadrževalo dih, da bi bolje slišalo."},
+   {"title": "Srp", "text": "Ukrivljeno rezilo pozabljeno visi v dekletovi desnici. Pove, kam je dekle namenjeno: ročno žet žito, ves dan sklonjeno."},
+   {"title": "Bose noge", "text": "Trdno na zemljeni poti, ena pred drugo, ujete sredi koraka. Škrjanci pojejo ob prvem svitu, torej je to pot na delo, ne z dela."}
+  ]},
+  {"type": "text", "text": "Tako tudi rdeči kolut na obzorju beremo drugače: to je vzhajajoče sonce. Svetloba prihaja izza dekleta, zato sta obraz in bluza v senci, nebo pa žari oranžno. Slikarji temu pravijo contre-jour, po francosko „proti dnevni svetlobi“."},
+  {"type": "fact", "text": "Breton ni le slikal, pisal je tudi poezijo. Izdal je več pesniških zbirk, v poznejših letih pa še spomine na odraščanje na podeželju, ki ga ni nikoli nehal slikati."},
+  {"type": "text", "text": "Odraščal je v kmečki vasi Courrières na severu Francije in njene ljudi slikal desetletja. A drugače kot pri neizprosnejših slikarjih podeželja njegovih delavcev delo ne zlomi. To dekle je močno, pokončno, skoraj kip. Občudovalcem se je to zdelo plemenito, kritikom pa prelepo, da bi bilo res."},
+  {"type": "fact", "text": "Leta 1880 je mladi, še neznani Vincent van Gogh več dni pešačil po severu Francije, da bi videl, kje živi in dela občudovani Breton. Prišel je do vasi, zagledal opečnati zid slikarjevega imenitnega novega ateljeja, izgubil pogum in se vrnil."},
+  {"type": "key", "text": "Breton sodi v realizem zaradi svojih motivov, navadnih kmečkih delavcev. A slika jih z dostojanstvom, ki ga je starejša umetnost namenjala le svetnikom in boginjam."},
+  {"type": "text", "text": "Slika je kmalu zapustila Francijo in pristala pri zbiratelju v Chicagu, Amerika pa jo je vzela za svojo. Leta 1915 si je pisateljica Willa Cather sposodila njen naslov za roman The Song of the Lark o dekletu iz majhnega mesta, ki postane operna pevka. Leta 1934 je v časopisnem natečaju obveljala za najljubšo sliko v državi in prva dama Eleanor Roosevelt jo je predstavila na svetovni razstavi v Chicagu."},
+  {"type": "fact", "text": "Takrat je bil okus v muzejih že drugačen. Prišla je moderna umetnost in številnim strokovnjakom se je kmečko dekle ob zori zdelo sentimentalno in zastarelo. Občinstvo je vseeno glasovalo zanj."},
+  {"type": "text", "text": "Igralec Bill Murray je povedal, kako je kot mladenič v Chicagu po ponesrečenem večeru na odru zašel v muzej z občutkom, da mu ni ostalo nič. Obstal je pred tem dekletom in pomislil: tudi ona nima velikih obetov, a sonce vzhaja in dobila bo novo priložnost. Nato je odšel iz muzeja in šel naprej."}
+ ],
+ "quiz": [
+  {"question": "Kako Breton naslika škrjančevo pesem?", "options": ["Z notami na nebu", "Tako, da pokaže nekoga, ki obstane in posluša", "Tako, da ptico naslika zelo veliko"], "explanation": "Naslika odziv poslušalke, pesem pa dodaš v mislih."},
+  {"question": "Kateri del dneva je na sliki?", "options": ["Sončni vzhod", "Poldne", "Sončni zahod po delu"], "explanation": "Škrjanci pojejo ob prvem svitu in dekle gre na delo."},
+  {"question": "Kaj drži dekle v roki?", "options": ["Košaro pšenice", "Vrč za vodo", "Srp"], "explanation": "To je ukrivljeno rezilo za ročno žetev žita."},
+  {"question": "Kateri slavni slikar je več dni pešačil do Bretonove vasi in se nato obrnil?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Van Gogh je leta 1880 prišel do zidu Bretonovega ateljeja in izgubil pogum."},
+  {"question": "Kaj se je s sliko zgodilo leta 1934?", "options": ["Izbrali so jo za najljubšo sliko Amerike", "Ukradli so jo iz muzeja", "Prodali so jo francoskemu zbiratelju"], "explanation": "Zmagala je v časopisnem natečaju in Eleanor Roosevelt jo je predstavila javnosti."}
+ ],
+ "facts": [
+  {"text": "Dekletov obraz sonce osvetljuje od spredaj.", "explanation": "Sonce je za dekletom, zato je obraz v senci pred žarečim nebom."},
+  {"text": "Jules Breton je bil tudi pesnik, ki je svoje pesmi objavljal.", "explanation": "Poleg tega, da je slikal, je izdal tudi več pesniških zbirk."},
+  {"text": "Slika je dobila naslov po romanu Wille Cather The Song of the Lark.", "explanation": "Bilo je obratno: Cather si je leta 1915 naslov za roman sposodila pri sliki iz leta 1884."}
+ ]
+}
