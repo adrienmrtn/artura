@@ -1,0 +1,35 @@
+{
+ "teaser": "L'uccello che dà il titolo al quadro occupa meno di un millesimo della tela.",
+ "lesson": [
+  {"type": "text", "text": "Meno di un millesimo: è più o meno lo spazio che questa tela concede all'allodola, l'uccello da cui il quadro prende il nome. Tutto il resto va a un campo, a un cielo e a una ragazza scalza che ha smesso di camminare."},
+  {"type": "find", "text": "L'allodola è nel quadro, e sta cantando. Riesci a vederla?", "spots": [
+   {"title": "L'allodola", "text": "Un puntino scuro con due ali, alto nel cielo pallido. Le allodole cantano mentre salgono, spesso così in alto che le senti molto prima di vederle. Breton ti costringe a cercarla, come fa la ragazza."}
+  ]},
+  {"type": "text", "text": "Il vero soggetto, allora, è l'ascolto. Jules Breton aveva un problema che nessun pittore può risolvere direttamente: un suono. La sua soluzione fu dipingere una persona che lo sente, con una reazione così chiara che il canto ce lo metti tu."},
+  {"type": "tour", "title": "Come dipingere un suono", "text": "Tre punti in cui Breton mostra l'effetto del canto al posto del canto.", "spots": [
+   {"title": "Il suo viso", "text": "Il mento sollevato, le labbra socchiuse, gli occhi rivolti in alto e di lato. Sembra che trattenga il respiro per sentire meglio."},
+   {"title": "Il falcetto", "text": "La lama ricurva pende dimenticata dalla mano destra. Ti dice dove stava andando la ragazza: a tagliare il grano a mano, con la schiena china tutto il giorno."},
+   {"title": "I piedi nudi", "text": "Piantati sul sentiero di terra, uno davanti all'altro, fermati a metà di un passo. Le allodole cantano alle prime luci: questa è la strada per andare al lavoro, non quella del ritorno."}
+  ]},
+  {"type": "text", "text": "Questo cambia il modo di leggere il disco rosso all'orizzonte: è un'alba. La luce arriva da dietro la ragazza, perciò il viso e la camicia restano in ombra mentre il cielo si accende di arancio. È il controluce, che i pittori chiamano anche contre-jour, in francese «contro la luce del giorno»."},
+  {"type": "fact", "text": "Breton, oltre a dipingere, scriveva poesie. Pubblicò diverse raccolte di versi e, più avanti negli anni, un libro di memorie sull'infanzia in quella campagna che non smise mai di dipingere."},
+  {"type": "text", "text": "Era cresciuto a Courrières, un villaggio agricolo nel nord della Francia, e ne dipinse la gente per decenni. Ma prova a confrontarlo con chi dipingeva la vita nei campi in modo più crudo: i suoi lavoratori non sono spezzati dalla fatica. Questa ragazza è forte, eretta, quasi una statua. Gli ammiratori ci vedevano nobiltà, i critici troppa grazia per essere vera."},
+  {"type": "fact", "text": "Nel 1880 un giovane e sconosciuto Vincent van Gogh camminò per giorni nel nord della Francia per vedere il luogo dove viveva e lavorava Breton, che ammirava. Arrivò al villaggio, vide il muro di mattoni del nuovo, elegante studio, si perse d'animo e tornò indietro."},
+  {"type": "key", "text": "Breton appartiene al Realismo per il suo soggetto, la gente comune dei campi. Ma a quei contadini dà la dignità che l'arte più antica riservava a santi e dee."},
+  {"type": "text", "text": "Il quadro lasciò presto la Francia per un collezionista di Chicago, e l'America lo adottò. Nel 1915 la scrittrice Willa Cather ne prese in prestito il titolo per un romanzo su una ragazza di provincia che diventa cantante d'opera. Nel 1934 un concorso di un giornale lo proclamò il dipinto più amato del Paese, e la first lady Eleanor Roosevelt lo presentò all'Esposizione mondiale di Chicago."},
+  {"type": "fact", "text": "Nel frattempo il gusto dei musei era cambiato. Era arrivata l'arte moderna, e a molti esperti una contadina all'alba pareva sdolcinata e fuori moda. Il pubblico la votò lo stesso."},
+  {"type": "text", "text": "L'attore Bill Murray ha raccontato che da giovane, a Chicago, dopo una serata disastrosa sul palco, entrò per caso nel museo con la sensazione di non avere più niente. Si fermò davanti a questa ragazza e pensò: neanche lei ha grandi prospettive, eppure il sole sta sorgendo e per lei c'è un'altra occasione. Uscì e andò avanti."}
+ ],
+ "quiz": [
+  {"question": "Come fa Breton a dipingere il canto dell'allodola?", "options": ["Con note musicali nel cielo", "Mostrando una persona che si ferma ad ascoltare", "Dipingendo l'uccello molto grande"], "explanation": "Dipinge la reazione di chi ascolta e lascia a te immaginare il canto."},
+  {"question": "Che momento della giornata è?", "options": ["L'alba", "Mezzogiorno", "Il tramonto, dopo il lavoro"], "explanation": "Le allodole cantano alle prime luci, e la ragazza va al lavoro."},
+  {"question": "Che cosa tiene in mano la ragazza?", "options": ["Un cesto di grano", "Una brocca d'acqua", "Un falcetto"], "explanation": "È una lama ricurva per tagliare il grano a mano."},
+  {"question": "Quale famoso pittore camminò per giorni fino al villaggio di Breton e poi tornò indietro?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Nel 1880 Van Gogh arrivò al muro dello studio di Breton e si perse d'animo."},
+  {"question": "Che cosa successe al quadro nel 1934?", "options": ["Fu votato il dipinto più amato d'America", "Fu rubato dal museo", "Fu venduto a un collezionista francese"], "explanation": "Vinse il concorso di un giornale, ed Eleanor Roosevelt lo presentò al pubblico."}
+ ],
+ "facts": [
+  {"text": "Il sole illumina il viso della ragazza da davanti.", "explanation": "Il sole è alle sue spalle: il viso è in ombra contro il cielo acceso."},
+  {"text": "Jules Breton pubblicò anche libri di poesia.", "explanation": "Accanto alla pittura, pubblicò diverse raccolte di versi."},
+  {"text": "Il canto dell'allodola, romanzo di Willa Cather, ha dato il titolo al quadro.", "explanation": "È il contrario: Cather prese il titolo del libro del 1915 dal quadro di Breton del 1884."}
+ ]
+}
