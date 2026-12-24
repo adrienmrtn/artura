@@ -1,0 +1,37 @@
+{
+ "teaser": "Jedna hora, přes šedesátkrát malovaná a kreslená. A tady stojí přímo uprostřed výhledu borovice.",
+ "lesson": [
+  {"type": "text", "text": "Víc než šedesátkrát. Zhruba tolikrát Paul Cézanne zpracoval v olejích a akvarelech jedinou vápencovou horu. Sainte-Victoire je vysoká asi 1 000 metrů a zvedá se východně od Aix-en-Provence, města, kde se narodil i zemřel."},
+  {"type": "text", "text": "Tenhle obraz patří k raným, vznikl v první polovině 80. let 19. století. Cézanne postavil stojan na kopci u Montbriandu, venkovského statku, který nedávno koupil manžel jeho sestry, a díval se na východ přes údolí řeky Arc. Hora vlevo je ještě daleko, bledá a narůžovělá, a obrazu nevládne. V pozdních verzích zabere celé plátno."},
+  {"type": "fact", "text": "Poprvé o tom výhledu psal poté, co ho spatřil z vlaku. Roku 1878 líčil příteli z chlapeckých let, spisovateli Émilu Zolovi, jak se před ním ta hora objevila, když trať vedla právě tudy, a jak si pomyslel: jaký krásný motiv. „Motivem“ nazýval námět, který stojí za namalování."},
+  {"type": "text", "text": "Ta železnice na obraze je. Spousta lidí si Cézanna představuje jako malíře věčné přírody, a on přitom do svého údolí zasadil skoro zbrusu nové inženýrské dílo. Snadno si ho spleteš s něčím mnohem starším."},
+  {"type": "find", "text": "Vlak přejíždí údolí po dlouhém mostě s oblouky. Kde ten most je?", "spots": [
+   {"title": "Viadukt", "text": "Světlý pás na řadě malých oblouků, který běží k pravému okraji. Tehdy stál teprve pár let a vedla po něm trať z Aix do Marseille. Do údolí ale zapadá jako římský akvadukt."}
+  ]},
+  {"type": "text", "text": "Ten klidný, starobylý dojem není náhoda. Cézanne obdivoval klasické krajiny 17. století, kde má každý kopec i chrám své pečlivě vybrané místo. Chtěl spojit svěží barvu impresionistů, kteří malovali venku a rychle, s pevností těch starých obrazů. Proto výhled uspořádal kolem několika silných linií."},
+  {"type": "lines", "text": "Údolí poskládané jako stavba.", "lines": [
+   {"label": "Borovice", "text": "Holý kmen stoupá téměř přes celou výšku plátna a dělí výhled na dvě části. Leckterý malíř by popošel stranou. Cézanne udělal z překážky hlavní pilíř."},
+   {"label": "Viadukt", "text": "Dlouhá, skoro vodorovná linie protíná kmen v pravém úhlu. Svislý strom, vodorovný most: o tenhle kříž se obraz opírá."},
+   {"label": "Cesta", "text": "Světlá cesta šikmo protíná pole a mizí za kmenem. Zavede tě z popředí do údolí."},
+   {"label": "Hřeben", "text": "Obrys hory šplhá k vrcholu a pak se dlouhým svahem spouští doprava a pokračuje za borovicí."}
+  ]},
+  {"type": "text", "text": "Teď se podívej, co vyplňuje místa mezi liniemi. Pole tvoří drobné plošky zelené, okrové a oranžové, nanesené krátkými rovnoběžnými tahy, které se většinou kloní stejným směrem. Podobně je pojednaná i obloha. Blízké a daleké je utkáno z jedné látky, a proto hora působí vzdáleně, a zároveň jako přitisknutá k ploše plátna."},
+  {"type": "key", "text": "Cézanne výhled nekopíroval, stavěl ho znovu tah po tahu. Obraz tak drží pohromadě jako plochý vzor i jako hluboký prostor zároveň."},
+  {"type": "fact", "text": "Plátno koupili Havemeyerovi, newyorská rodina, která zbohatla na rafinaci cukru a patřila k prvním americkým sběratelům Cézanna. Do Metropolitan Museum přišlo s jejich odkazem roku 1929."},
+  {"type": "text", "text": "Řada kmenů vlevo funguje jako odhrnutá divadelní opona. Za nimi jsou po rovině rozseté drobné domky jako kostky, každý z několika tahů krémové a oranžové. Asi o pětadvacet let později se na takové domy dívali mladí malíři v Paříži a dovedli ten nápad mnohem dál. Jejich styl dostal jméno kubismus."},
+  {"type": "text", "text": "Cézanne se k hoře vracel ještě dvě desetiletí a tahy čím dál víc uvolňoval, až jsou poslední verze skoro mozaikami modré a zelené. V říjnu 1906 ho při malování venku zastihla bouřka a cestou domů se zhroutil. Asi o týden později zemřel."},
+  {"type": "fact", "text": "Jméno hory znamená „Hora svatého vítězství“. Místní tradice ho spojuje s římským vojevůdcem, který na rovině pod ní porazil vetřelecké kmeny asi sto let před naším letopočtem."}
+ ],
+ "quiz": [
+  {"question": "Kolikrát zhruba Cézanne horu Sainte-Victoire namaloval nebo nakreslil?", "options": ["Asi pětkrát", "Více než šedesátkrát", "Přesně dvanáctkrát"], "explanation": "Vrátil se k ní ve více než šedesáti olejích a akvarelech."},
+  {"question": "Co je ta dlouhá stavba s oblouky v údolí?", "options": ["Železniční viadukt starý jen pár let", "Římský akvadukt", "Středověké městské hradby"], "explanation": "Vedla po něm trať mezi Aix a Marseille."},
+  {"question": "Co udělal Cézanne s borovicí uprostřed výhledu?", "options": ["Vynechal ji", "Posunul ji k okraji", "Udělal z ní hlavní pilíř obrazu"], "explanation": "Kmen dělí plátno a protíná viadukt v pravém úhlu."},
+  {"question": "Jak jsou namalovaná pole?", "options": ["Krátkými rovnoběžnými tahy, většinou skloněnými stejně", "Hladkými, neviditelnými přechody", "Tečkami čisté barvy"], "explanation": "Pole i obloha mají podobný šikmý rukopis."},
+  {"question": "Co Cézanne myslel slovem „motiv“?", "options": ["Ozdobný okraj", "Námět, který stojí za namalování", "Hudební téma"], "explanation": "Tak říkal výhledu nebo námětu, který chtěl malovat."}
+ ],
+ "facts": [
+  {"text": "Cézanne ten výhled poprvé popsal poté, co ho spatřil z vlaku.", "explanation": "Napsal o něm roku 1878 Zolovi."},
+  {"text": "Na této rané verzi vyplňuje hora celé plátno.", "explanation": "Tady je hora vzdálená a bledá, plátno ovládne až v pozdních verzích."},
+  {"text": "Obraz se do Metropolitan Museum dostal díky rodině Havemeyerových.", "explanation": "Přišel s jejich odkazem roku 1929."}
+ ]
+}
