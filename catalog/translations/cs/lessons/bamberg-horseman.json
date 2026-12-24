@@ -1,0 +1,43 @@
+{
+ "teaser": "Na hlavě korunu, v ruce žádnou zbraň, a jeho jméno už 800 let nikdo s jistotou nezná.",
+ "lesson": [
+  {"type": "text", "text": "Muž s korunou, takže král. Jenže nemá meč, žezlo ani štít a nikde na soše nestojí, kdo to je. Sedí na koni, ale kůň stojí pod střechou, na římse vysoko na pilíři katedrály. Jako by se tu každá část sochy přela s nějakou jinou."},
+  {"type": "text", "text": "V bamberské katedrále na jihu Německa je jezdec zhruba od roku 1235. Sochaře neznáme a nevíme ani, co chtěl objednavatel. Na tak velkou a nápadnou postavu je pozoruhodné, že ji nezmiňuje jediná listina té doby."},
+  {"type": "fact", "text": "Jezdec je vytesaný z pískovce a měří asi 2,3 metru. Často se o něm píše, že je to první kamenný jezdec v životní velikosti, který v Evropě vznikl od dob římské říše, tedy asi po osmi stoletích."},
+  {"type": "text", "text": "Proč to trvalo tak dlouho? Kůň s jezdcem je v kameni tvrdý oříšek: těžké tělo na čtyřech tenkých nohách. Římští císaři měli své jezdecké sochy z bronzu a středověcí sochaři tesali hlavně postavy, které patřily ke zdem a sloupům. Tenhle se sice drží u pilíře, ale je to plná, oblá postava."},
+  {"type": "text", "text": "Co socha znamená, nejlíp napoví to, jak muž sedí. Kůň míří jedním směrem, ale jezdec míří trochu jinam."},
+  {"type": "lines", "text": "Projdi postupně, kam se v sousoší co obrací.", "lines": [
+   {"label": "Kůň", "text": "Kůň je vidět přesně z profilu, stojí rovnoběžně s pilířem, hlavu má zdviženou a uši nastražené. Vypadá to, že se zrovna teď zastavil."},
+   {"label": "Pohled", "text": "Jezdec odvrátil hlavu od směru, kterým míří kůň, a dívá se do chrámu. Něco tam upoutalo jeho pozornost."},
+   {"label": "Svislá osa", "text": "Od kamenného městečka nad hlavou přes korunu, hruď a bok se jezdec drží téměř dokonale svisle. Sedí vzpřímeně a bez námahy."}
+  ]},
+  {"type": "text", "text": "Jezdec tedy přitáhl koni uzdu, otočil hlavu a dívá se. Oči mu míří někam do prostoru katedrály. Co tam vidí? Podle jednoho starého výkladu hledí k hrobu jejích zakladatelů, císaře Jindřicha II. a jeho ženy Kunhuty."},
+  {"type": "text", "text": "To by se hodilo k dnes nejoblíbenějšímu kandidátovi: Štěpána I., prvního křesťanského krále Uher a Jindřichova švagra. Jedna legenda dokonce vypráví, že Štěpán vjel ještě jako pohan na koni rovnou do katedrály a v úžasu se zastavil."},
+  {"type": "fact", "text": "Během let padla i jiná jména: císaři Jindřich II. a Fridrich II., král Konrád III., král Filip Švábský, zavražděný v Bamberku roku 1208, jeden ze Tří králů, a dokonce i Mesiáš z Knihy Zjevení."},
+  {"type": "tour", "title": "Dvorný jezdec", "text": "Ať je to kdokoli, sochař z něj udělal vzor rytířské elegance. Ukazují to tři detaily.", "spots": [
+   {"title": "Tvář", "text": "Mladá, bez vousů, se zvlněnými vlasy pod širokou korunou. Obočí je lehce stažené a rty pootevřené. Vypadá bděle, ne obřadně vážně."},
+   {"title": "Prst za šňůrou", "text": "Prst pravé ruky má zaháknutý za šňůru, která mu na prsou drží plášť. Bylo to tehdy módní gesto, známka nenucenosti a dobrého vychování."},
+   {"title": "Otěže", "text": "Levá ruka drží otěže nízko a volně. Řemeny odtud vedou ke koňské tlamě: mocné zvíře ovládá skoro bez námahy."}
+  ]},
+  {"type": "key", "text": "Bamberský jezdec není ani tak portrét jako ideál: křesťanský král, jak si ho představovalo jeho století, mladý, klidný a pán situace."},
+  {"type": "text", "text": "Sloh přišel z Francie. Sochaři, kteří v Bamberku pracovali kolem roku 1230, zjevně dobře znali nové sochy katedrály v Remeši s jejich přirozenými tvářemi a hlubokými, měkkými záhyby. Tu školu poznáš na látce, která jezdci splývá přes koleno."},
+  {"type": "text", "text": "Socha nevypadala vždycky jako holý kámen. Restaurátoři na ní našli stopy barvy: kdysi byla pestrá jako většina středověkých soch. A teď sjeď očima dolů, k tomu, na čem kůň stojí. Římsu pokrývá vytesané listí a kdesi v něm tě něco pozoruje."},
+  {"type": "find", "text": "Pod jezdcem se skrývá obličej z listí. Kde je?", "spots": [
+   {"title": "Zelený muž", "text": "Na konzole pod předními kopyty vyrůstá z velkého zubatého listu maska s očima, nosem a ústy. Takoví „zelení muži“ jsou ve středověkých kostelech běžní a o jejich významu se dodnes vedou spory."}
+  ]},
+  {"type": "fact", "text": "Ve 30. letech 20. století udělala z jezdce nacistická propaganda symbol ideálního Němce, v učebnicích i na plakátech. Už předtím, v roce 1920, se jeho hlava objevila na bankovce v hodnotě 100 marek."},
+  {"type": "text", "text": "Socha tohle zneužití přežila, stejně jako přežila osm století dohadů. Ze svého pilíře se dál dívá na něco, co nevidíme. Katedrála si nechává obě tajemství: kdo to je a co ho zastavilo."}
+ ],
+ "quiz": [
+  {"question": "Co korunovanému jezdci chybí?", "options": ["Kůň", "Koruna", "Jakákoli zbraň i jméno"], "explanation": "Korunu má, ale nemá meč, žezlo ani nápis."},
+  {"question": "Z jakého materiálu je socha?", "options": ["Z pískovce", "Z bronzu", "Z mramoru"], "explanation": "Je vytesaná z pískovce a měří asi 2,3 metru."},
+  {"question": "Koho dnes v jezdci vidí nejčastěji?", "options": ["Karla Velikého", "Štěpána I. Uherského", "Svatého Jiří"], "explanation": "Štěpán I., švagr císaře Jindřicha II., je nejoblíbenější kandidát."},
+  {"question": "Co dělá jezdec pravou rukou?", "options": ["Má prst zaháknutý za šňůru pláště", "Zvedá ji k požehnání", "Drží meč"], "explanation": "Bylo to módní, dvorné gesto."},
+  {"question": "Sochy které katedrály ovlivnily sochaře v Bamberku?", "options": ["V Canterbury", "V Remeši", "Ve Florencii"], "explanation": "Přirozené tváře a měkké záhyby pocházejí z Remeše ve Francii."}
+ ],
+ "facts": [
+  {"text": "Listina z 13. století uvádí jméno jezdce i jeho sochaře.", "explanation": "Sochu nezmiňuje žádná listina té doby."},
+  {"text": "Socha byla kdysi pomalovaná.", "explanation": "Restaurátoři našli na kameni stopy barvy."},
+  {"text": "Na konzole pod koněm je vytesaný obličej z listí.", "explanation": "V listoví podpěry se skrývá maska „zeleného muže“."}
+ ]
+}

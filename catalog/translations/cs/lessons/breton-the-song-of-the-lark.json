@@ -1,0 +1,35 @@
+{
+ "teaser": "Ptáček, po kterém se obraz jmenuje, zabírá méně než tisícinu plátna.",
+ "lesson": [
+  {"type": "text", "text": "Méně než jedna tisícina: zhruba tolik z celého plátna dostal skřivan, po kterém se obraz jmenuje. Zbytek patří poli, obloze a bosé dívce, která se zastavila v chůzi."},
+  {"type": "find", "text": "Skřivan na obraze opravdu je a zpívá. Zahlédneš ho?", "spots": [
+   {"title": "Skřivan", "text": "Tmavá tečka se dvěma křídly vysoko na bledé obloze. Skřivani zpívají při stoupání, často tak vysoko, že je slyšíš dávno předtím, než je uvidíš. Breton tě nutí hledat stejně, jako hledá ta dívka."}
+  ]},
+  {"type": "text", "text": "Skutečným námětem je tedy naslouchání. Jules Breton stál před úkolem, který žádný malíř nevyřeší přímo: zvuk. Poradil si tak, že namaloval někoho, kdo ho slyší, a jeho reakci ukázal tak zřetelně, že si zpěv v duchu doplníš."},
+  {"type": "tour", "title": "Jak namalovat zvuk", "text": "Tři detaily, na nichž Breton místo písně ukazuje její účinek.", "spots": [
+   {"title": "Její tvář", "text": "Zdvižená brada, pootevřené rty, oči obrácené vzhůru a ke straně. Jako by zadržovala dech, aby lépe slyšela."},
+   {"title": "Srp", "text": "Zahnutá čepel visí zapomenutá v její pravé ruce. Prozrazuje, kam má namířeno: celý den bude v předklonu ručně žnout obilí."},
+   {"title": "Bosé nohy", "text": "Stojí na hliněné cestě, jedna před druhou, zastavené uprostřed kroku. Skřivani zpívají za svítání, takže tohle je cesta do práce, ne z práce."}
+  ]},
+  {"type": "text", "text": "Tím se mění i to, jak chápeš rudý kotouč na obzoru: slunce vychází. Světlo přichází zpoza dívky, a proto její tvář i halenka zůstávají ve stínu, zatímco obloha oranžově žhne. Malíři tomu říkají contre-jour, francouzsky „proti dennímu světlu“."},
+  {"type": "fact", "text": "Breton nejen maloval, ale také psal verše. Vydal několik básnických sbírek a později i vzpomínky na dětství na venkově, který nikdy nepřestal malovat."},
+  {"type": "text", "text": "Vyrostl v Courrières, zemědělské vsi na severu Francie, a tamní lidi maloval celá desetiletí. Srovnej ho ale s drsnějšími malíři venkova: jeho venkovany práce nezlomila. Tahle dívka je silná, vzpřímená, skoro jako socha. Obdivovatelé v tom viděli ušlechtilost, kritici líbivost, které se nedá věřit."},
+  {"type": "fact", "text": "V roce 1880 šel mladý, neznámý Vincent van Gogh celé dny pěšky přes severní Francii, aby viděl, kde žije a pracuje Breton, kterého obdivoval. Došel do vsi, spatřil cihlovou zeď malířova elegantního nového ateliéru, ztratil odvahu a vydal se zpátky."},
+  {"type": "key", "text": "K realismu patří Breton díky námětu, obyčejným lidem pracujícím na poli. Maluje je ale s důstojností, kterou starší umění vyhrazovalo světcům a bohyním."},
+  {"type": "text", "text": "Obraz brzy opustil Francii, zamířil k jednomu sběrateli do Chicaga a Amerika ho přijala za svůj. V roce 1915 si spisovatelka Willa Catherová vypůjčila jeho název pro knihu o dívce z maloměsta, která se stane operní pěvkyní. A v roce 1934 ho anketa jedněch novin vyhlásila nejmilovanějším obrazem v zemi. Na světové výstavě v Chicagu ho představila první dáma Eleanor Rooseveltová."},
+  {"type": "fact", "text": "V muzeích už tou dobou vládl jiný vkus. Nastoupilo moderní umění a mnoha odborníkům připadala selská dívka za úsvitu sentimentální a zastaralá. Veřejnost pro ni přesto hlasovala."},
+  {"type": "text", "text": "Herec Bill Murray vyprávěl, jak jako mladý v Chicagu po katastrofálním večeru na jevišti zašel do muzea s pocitem, že už nemá nic. Stál před touhle dívkou a pomyslel si: velké vyhlídky taky nemá, a přesto vychází slunce a ona dostává další šanci. Z muzea odešel a nevzdal to."}
+ ],
+ "quiz": [
+  {"question": "Jak Breton maluje skřivanův zpěv?", "options": ["Notami na obloze", "Ukazuje někoho, kdo se zastaví a naslouchá", "Velmi velkým ptákem"], "explanation": "Maluje, jak na píseň reaguje posluchačka, a zpěv si pak domyslíš."},
+  {"question": "Jaká denní doba je na obraze?", "options": ["Východ slunce", "Poledne", "Západ slunce po práci"], "explanation": "Skřivani zpívají za svítání a dívka jde do práce."},
+  {"question": "Co dívka drží?", "options": ["Koš pšenice", "Džbán s vodou", "Srp"], "explanation": "Je to zahnutá čepel na ruční žnutí obilí."},
+  {"question": "Který slavný malíř šel celé dny do Bretonovy vsi, a pak se obrátil zpátky?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Van Gogh v roce 1880 došel až ke zdi Bretonova ateliéru a ztratil odvahu."},
+  {"question": "Co se s obrazem stalo v roce 1934?", "options": ["Byl zvolen nejmilovanějším obrazem Ameriky", "Ukradli ho z muzea", "Prodali ho francouzskému sběrateli"], "explanation": "Vyhrál novinovou anketu a veřejnosti ho představila Eleanor Rooseveltová."}
+ ],
+ "facts": [
+  {"text": "Dívčinu tvář zepředu osvětluje slunce.", "explanation": "Slunce má za zády, takže její tvář je ve stínu proti zářící obloze."},
+  {"text": "Jules Breton vydával také vlastní básně.", "explanation": "Kromě malování vydal několik básnických sbírek."},
+  {"text": "Obraz dostal název podle románu Willy Catherové Píseň skřivana.", "explanation": "Bylo to naopak: Catherová převzala název pro svou knihu z roku 1915 od Bretonova obrazu z roku 1884."}
+ ]
+}
