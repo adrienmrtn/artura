@@ -1,0 +1,626 @@
+{
+ "notes": [
+  "Entry for plans/meta: Primavera, Sandro Botticelli, year_label 1482, Uffizi Gallery, Florence (follow the glossary for the other Botticelli and Uffizi entries). Title: the usual one in your language (\"Primavera\" or \"Spring\").",
+  "Thread: a forgotten picture found again; a story that runs from right to left; a meaning nobody has pinned down.",
+  "Zephyr, Chloris, Flora, Venus, Cupid, Mercury, the Three Graces: the usual mythological names in your language.",
+  "The flowers fall from Chloris's mouth: she is CHANGING into Flora. \"Takes her by force\": plain and sober, neither softened into romance nor crude.",
+  "\"Right to left, against the way you read a page\": in Hebrew and Arabic readers DO read right to left: say it is the direction they read in, and against the habit of the Western page.",
+  "Keep the doubts: Vasari's account; \"about\", \"roughly\"; the calendar and the wedding are hypotheses (\"some scholars\", \"would suit\").",
+  "Dates: 1510 death, about 1550 Vasari, 1815 Uffizi, 1919 back for good, 1482 wedding, 1499 inventory, 1982 restoration, 1944 found."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "nine figures, hundreds of flowers, and a meaning nobody has managed to pin down"
+  ],
+  "chars": 80
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, forgotten",
+    "points": [
+     "when Botticelli died in 1510, Florence had moved on: the new names were Leonardo, Michelangelo and Raphael, and his graceful, linear style looked old",
+     "the writer Vasari says he ended his days poor and unable to work"
+    ],
+    "ends_on": "for about three hundred years his name meant very little",
+    "chars": 282
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the picture's eclipse",
+    "points": [
+     "this painting shared his eclipse",
+     "it hung in a Medici country villa, reached the Uffizi in 1815, then was sent to another Florentine museum for decades, as if nobody knew what to do with it"
+    ],
+    "ends_on": "travellers on the grand tour of Italy walked past Botticelli to get to Raphael",
+    "chars": 273
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the comeback",
+    "points": [
+     "it started in England in the 1800s",
+     "painters and critics tired of polished academic art fell for his thin, wistful figures",
+     "by 1919 the panel was back in the Uffizi for good"
+    ],
+    "ends_on": "from forgotten to one of the most reproduced images in Europe",
+    "chars": 283
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the name",
+    "points": [
+     "Botticelli never called it \"Primavera\", Italian for spring",
+     "the name comes from Vasari, who saw it around 1550 and wrote that it showed Venus and the Graces \"signifying spring\""
+    ],
+    "ends_on": "the original title, if it had one, is lost",
+    "chars": 221
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "what they found",
+    "points": [
+     "a wooden panel over three metres wide (203 by 314 cm), with nine figures strung across an orange grove",
+     "no one tells you who they are",
+     "but one corner is clear"
+    ],
+    "ends_on": "and it begins with something strange coming out of a mouth",
+    "chars": 236
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "on the right, a girl is being grabbed",
+     "something is spilling from her lips",
+     "tap it"
+    ],
+    "chars": 83
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Flowers from her mouth"
+     },
+     "text": {
+      "points": [
+       "a sprig of flowers falls from her lips as she twists to look at her pursuer",
+       "she is the nymph Chloris, and she is changing as you watch"
+      ],
+      "chars": 136
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the myth",
+    "points": [
+     "from the Roman poet Ovid",
+     "Zephyr, the west wind, chases the nymph Chloris and takes her by force",
+     "then he marries her and makes her Flora, goddess of flowers"
+    ],
+    "ends_on": "so the frightened girl and the calm woman in the flowered dress beside her are the same person, before and after",
+    "chars": 288
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "right to left",
+    "points": [
+     "so this half of the painting runs from right to left, against the way you read a page"
+    ],
+    "ends_on": "once you accept that direction, the rest of the grove starts to organise itself",
+    "chars": 175
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 4 lines",
+    "points": [
+     "four lines, starting at the right edge, where the wind blows in"
+    ],
+    "chars": 64
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "Wind, nymph, goddess"
+     },
+     "text": {
+      "points": [
+       "blue-skinned Zephyr dives through the trees, Chloris flees, Flora steps forward",
+       "one story told in three bodies, moving left"
+      ],
+      "chars": 125
+     }
+    },
+    {
+     "label": {
+      "means": "The arch"
+     },
+     "text": {
+      "points": [
+       "behind Venus the dark trees part and pale sky shows through in a rounded shape",
+       "it works like a halo and tells you she is in charge here"
+      ],
+      "chars": 137
+     }
+    },
+    {
+     "label": {
+      "means": "The arrow"
+     },
+     "text": {
+      "points": [
+       "above her, Cupid aims a flaming arrow down to the left",
+       "follow it and you land on the middle one of three dancing women"
+      ],
+      "chars": 116
+     }
+    },
+    {
+     "label": {
+      "means": "The glance"
+     },
+     "text": {
+      "points": [
+       "that middle dancer is already looking away from the circle, toward the young man at the far left",
+       "the arrow has not left the bow, but the result is in"
+      ],
+      "chars": 151
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Venus",
+    "points": [
+     "she stands slightly behind the others, a step higher, one hand raised like a hostess greeting you",
+     "dressed, not nude, she wears the headdress of a married Florentine woman"
+    ],
+    "ends_on": "the bush behind her is myrtle, the plant sacred to her",
+    "chars": 237
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Primavera is not a single scene"
+    ],
+    "ends_on": "it is a chain of episodes about love, read from right to left, with Venus at the centre as its calm ruler",
+    "chars": 139
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the technique",
+    "points": [
+     "now drop your eyes to the ground",
+     "Botticelli painted in tempera, pigment bound with egg yolk, which dries in minutes and forces the painter to build with tiny strokes"
+    ],
+    "ends_on": "he used that patience on the meadow, flower by flower",
+    "chars": 222
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the count",
+    "points": [
+     "botanists who studied the panel counted around 500 individual plants, including roughly 190 different kinds of flowers"
+    ],
+    "ends_on": "many can be named, and most bloom around Florence between March and May",
+    "chars": 192
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the restoration",
+    "points": [
+     "much of that garden was invisible for a long time: layers of old varnish had turned the grove into a brown gloom",
+     "a restoration finished in 1982 removed them and the flowers came back"
+    ],
+    "ends_on": "the left side gained the most, so that is where to go next",
+    "chars": 257
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "The left side"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three dancers and a man who ignores them"
+    ],
+    "chars": 41
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Linked fingers"
+     },
+     "text": {
+      "points": [
+       "two of the Three Graces, goddesses of charm and generosity, lace their fingers high above their heads",
+       "the dance is a closed ring of hands"
+      ],
+      "chars": 139
+     }
+    },
+    {
+     "title": {
+      "means": "Dresses like water"
+     },
+     "text": {
+      "points": [
+       "their gowns are nearly transparent",
+       "Botticelli drew them with thin white lines over the skin, so the cloth is more outline than fabric"
+      ],
+      "chars": 135
+     }
+    },
+    {
+     "title": {
+      "means": "Mercury's wand"
+     },
+     "text": {
+      "points": [
+       "Mercury, messenger of the gods, reaches up with his staff into a few grey wisps at the top corner",
+       "he is pushing clouds out of the garden",
+       "nothing may spoil the season"
+      ],
+      "chars": 168
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Mercury and the calendar",
+    "points": [
+     "he wears winged boots and a sword, and turns his back on everyone",
+     "he is the picture's exit, the point where the story leaves the garden"
+    ],
+    "ends_on": "some scholars read the row of figures as a calendar: Zephyr's blustery March on the right, Mercury's May on the left",
+    "chars": 263
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the wedding",
+    "points": [
+     "others tie it to a wedding",
+     "in 1482 a young Medici cousin, Lorenzo di Pierfrancesco, married Semiramide Appiani",
+     "an inventory from 1499 lists this panel in his town house in Florence, hung above a daybed"
+    ],
+    "ends_on": "a painting about desire turning into marriage would suit a bridal room",
+    "chars": 276
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the war",
+    "points": [
+     "during the Second World War the panel was moved out of Florence and stored in a castle in the Tuscan countryside, Montegufoni, with other Uffizi treasures"
+    ],
+    "ends_on": "Allied soldiers found them there in 1944, unharmed",
+    "chars": 215
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "your turn",
+    "points": [
+     "calendar, wedding gift, a lesson in philosophy for a teenager: every reading explains some figures and stumbles on others"
+    ],
+    "ends_on": "so the fairest way to finish is to wander the grove yourself and decide which story you believe",
+    "chars": 219
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "Cupid"
+     },
+     "text": {
+      "points": [
+       "Venus's son hovers over her head, blindfolded, because love does not look where it strikes",
+       "his arrow is tipped with fire"
+      ],
+      "chars": 122
+     }
+    },
+    {
+     "title": {
+      "means": "Venus's face"
+     },
+     "text": {
+      "points": [
+       "head tilted, eyes on you",
+       "no other figure greets the viewer so clearly"
+      ],
+      "chars": 85
+     }
+    },
+    {
+     "title": {
+      "means": "Flora"
+     },
+     "text": {
+      "points": [
+       "she wears a wreath and a collar of flowers and almost smiles, a rare thing in Botticelli",
+       "her dress is strewn with blooms"
+      ],
+      "chars": 127
+     }
+    },
+    {
+     "title": {
+      "means": "A lap of roses"
+     },
+     "text": {
+      "points": [
+       "Flora carries roses in a fold of her dress and is about to scatter them on the grass"
+      ],
+      "chars": 85
+     }
+    },
+    {
+     "title": {
+      "means": "Zephyr"
+     },
+     "text": {
+      "points": [
+       "his skin is a cold blue-green and his cheeks are puffed",
+       "the trees bend where he pushes through, the only trees in the grove that move"
+      ],
+      "chars": 135
+     }
+    },
+    {
+     "title": {
+      "means": "Oranges"
+     },
+     "text": {
+      "points": [
+       "fruit and white blossom hang on the same branches, as they really do on orange trees",
+       "golden fruit was also a badge of the Medici family"
+      ],
+      "chars": 137
+     }
+    },
+    {
+     "title": {
+      "means": "The meadow"
+     },
+     "text": {
+      "points": [
+       "dozens of small flowers stand out against near-black grass, each painted on its own, like a woven tapestry"
+      ],
+      "chars": 107
+     }
+    },
+    {
+     "title": {
+      "means": "Winged boots"
+     },
+     "text": {
+      "points": [
+       "Mercury's boots, the footwear of a messenger",
+       "his feet are planted, though: he is the stillest figure in the painting"
+      ],
+      "chars": 118
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "who gave the painting the name \"Primavera\""
+   },
+   "options": [
+    {
+     "says": "Botticelli himself"
+    },
+    {
+     "says": "the writer Vasari, decades later"
+    },
+    {
+     "says": "the Uffizi in 1919"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Vasari saw it around 1550 and said it signified spring"
+    ],
+    "chars": 55
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "in which direction the story on the right side runs"
+   },
+   "options": [
+    {
+     "says": "from right to left"
+    },
+    {
+     "says": "from left to right"
+    },
+    {
+     "says": "from top to bottom"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Zephyr enters at the right edge and the story moves left"
+    ],
+    "chars": 57
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "who the girl with flowers in her mouth and the woman in the flowered dress are"
+   },
+   "options": [
+    {
+     "says": "mother and daughter"
+    },
+    {
+     "says": "two of the Three Graces"
+    },
+    {
+     "says": "the same person, before and after her change"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Chloris becomes Flora, goddess of flowers"
+    ],
+    "chars": 42
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what Mercury is doing with his raised staff"
+   },
+   "options": [
+    {
+     "says": "picking an orange"
+    },
+    {
+     "says": "pushing clouds away"
+    },
+    {
+     "says": "pointing at Venus"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he stirs away a few grey wisps so nothing spoils the garden"
+    ],
+    "chars": 60
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what the 1982 restoration revealed"
+   },
+   "options": [
+    {
+     "says": "a hidden tenth figure"
+    },
+    {
+     "says": "Botticelli's signature"
+    },
+    {
+     "says": "the flowers, hidden under dark varnish"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "removing old varnish brought the meadow back"
+    ],
+    "chars": 45
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "where Cupid's arrow points"
+   },
+   "options": [
+    {
+     "says": "at the middle Grace"
+    },
+    {
+     "says": "at Flora"
+    },
+    {
+     "says": "at Mercury"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "follow the arrow and you land on the middle dancer"
+    ],
+    "chars": 51
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Botticelli was famous without interruption from his lifetime to today"
+   },
+   "explanation": {
+    "points": [
+     "he was largely forgotten for about three hundred years and rediscovered in the 1800s"
+    ],
+    "chars": 85
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "botanists have identified roughly 190 kinds of flowers in the painting"
+   },
+   "explanation": {
+    "points": [
+     "about 500 plants were counted, including some 190 flowering kinds"
+    ],
+    "chars": 66
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Venus appears nude at the centre of Primavera"
+   },
+   "explanation": {
+    "points": [
+     "she is clothed and wears the headdress of a married Florentine woman"
+    ],
+    "chars": 69
+   },
+   "truth": false
+  }
+ ]
+}
