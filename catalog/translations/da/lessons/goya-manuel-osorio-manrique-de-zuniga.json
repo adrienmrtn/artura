@@ -1,0 +1,42 @@
+{
+  "teaser": "En dreng i rødt, en tam skade i snor og tre katte, der ikke har blinket siden 1788.",
+  "lesson": [
+    {"type": "text", "text": "Fire: Så gammel er drengen i den røde dragt omtrent. Otte: Så gammel var han, da han døde. Meget af det, man føler foran dette portræt, kommer af, at man kender det andet tal, mens man ser på det første."},
+    {"type": "text", "text": "Hans navn løber med store bogstaver langs bunden af lærredet: Manuel Osorio Manrique de Zúñiga, født i april 1784. Faren var greve af Altamira, en af Spaniens rigeste adelsmænd og direktør i nationalbanken. Omkring 1787 begyndte greven at lade Goya male sin familie, det ene portræt efter det andet."},
+    {"type": "text", "text": "Goya var i begyndelsen af fyrrerne, på vej hurtigt frem ved hoffet og havde et godt tag på børn. Han malede Manuel i en knaldrød dragt med skærf af satin og blondekrave, alene i et tomt, grønligt rum. Drengen holder en snor. I den anden ende sidder hans kæledyr, en skade."},
+    {"type": "text", "text": "Tidens børneportrætter har ofte en tam fugl med. Den var et velkendt legetøj, og for kristne kunne en fugl også stå for sjælen. Men Goya gav denne fugl et publikum, og en del af det er let at overse."},
+    {"type": "find", "text": "To katte er lette at få øje på tæt ved skaden. En tredje gemmer sig. Hvor?", "spots": [
+      {"title": "Den sorte kat", "text": "Kun to ravgule øjne og spidserne af to ører dukker frem af mørket bag de andre. Goya malede den sort på næsten sort, så den viser sig sidst, som noget, man opdager for sent."}
+    ]},
+    {"type": "text", "text": "Når du først har set alle tre, skifter stemningen i billedet. Kattene leger ikke. De venter med jægerens tålmodighed, og det eneste, der står mellem dem og et måltid, er et barn, hvis blik er et helt andet sted."},
+    {"type": "lines", "text": "Følg, hvem der ser hvorhen.", "lines": [
+      {"label": "Den trefarvede kat", "text": "Store øjne rettet mod skaden, kroppen trykket lavt."},
+      {"label": "Den grå kat", "text": "Lige bag fuglen: runde, stive øjne. Med den sorte ovenover holder tre par øjne vagt om skaden."},
+      {"label": "Snoren", "text": "En tynd snor går fra Manuels hånd ned til skadens ben. Den er alt, hvad der holder fuglen hos ham, og alt, hvad der hindrer den i at flyve uden for kattenes rækkevidde."},
+      {"label": "Drengens øjne", "text": "Rolige og vidt åbne ser de ud af billedet, mod os. Han ser intet af det, der foregår ved hans fødder."}
+    ]},
+    {"type": "key", "text": "Mange ser scenen som et billede på selve barndommen: uskylden, der står roligt og intetanende et skridt fra en fare. Goya forklarede det aldrig, så tolkningen står åben."},
+    {"type": "fact", "text": "Goya signerede portrættet ved hjælp af fuglen. Skaden holder et lille kort i næbbet, og på det står malerens navn og en lillebitte tegning af hans redskaber, en palet og pensler."},
+    {"type": "text", "text": "To detaljer mere belønner den, der tager sig tid: en ved fuglens næb og en til højre på gulvet. Tilsammen viser de, hvor omhyggeligt Goya har iscenesat denne tilsyneladende enkle scene."},
+    {"type": "tour", "text": "En signatur, endnu et kæledyr og et ansigt.", "spots": [
+      {"title": "Goyas visitkort", "text": "Kortet i skadens næb fungerer som det, en gæst efterlod i et adeligt hjem. Maleren er på besøg her, og han sørger for, at du ved, hvem der har været forbi."},
+      {"title": "Det grønne bur", "text": "Et bur fuldt af små finker står på gulvet. De fugle er beskyttet af tremmer. Skaden uden for buret har kun en snor og et barn."},
+      {"title": "Ansigtet", "text": "Store, mørke øjne, bleg pande, lukkede læber. Goya malede huden tyndt og blødt, mens blonderne nedenunder er et fygende virvar af hurtige, lyse strøg."}
+    ]},
+    {"type": "text", "text": "Manuel døde i 1792. Portrættet blev malet, mens han levede, og var altså aldrig tænkt som et mindebillede. Det har tiden gjort det til. I dag ligner stilheden og de vagtsomme katte et varsel, som ingen i rummet kunne have tydet."},
+    {"type": "fact", "text": "Den amerikanske bankmand Jules Bache købte maleriet i 1920'erne, og i 1949 kom det til Metropolitan Museum med hans samling. Hans datter elskede det så højt, at museet lod hende have det i sin lejlighed en del af hvert år, indtil hun døde i 1979."},
+    {"type": "key", "text": "Goya kunne male et fuldendt charmerende portræt for det fine selskab og alligevel plante tre par øjne, der aldrig blinker, i skyggerne. Den blanding af sødme og uro går igennem hele hans karriere."}
+  ],
+  "quiz": [
+    {"question": "Hvor gammel var Manuel, da han døde?", "options": ["Fire år", "Otte år", "Seksten år"], "explanation": "Han blev født i 1784 og døde i 1792, otte år gammel."},
+    {"question": "Hvordan signerede Goya maleriet?", "options": ["På et kort i skadens næb", "På drengens skærf", "På lågen til buret"], "explanation": "Kortet viser hans navn og en lille palet med pensler."},
+    {"question": "Hvor mange katte er der på billedet?", "options": ["Én", "To", "Tre"], "explanation": "To er tydelige, og en sort gemmer sig i skyggen bag dem."},
+    {"question": "Hvor ser Manuel hen?", "options": ["På skaden", "På kattene", "Ud af billedet, mod beskueren"], "explanation": "Han vender sig mod os og ser intet af dramaet ved sine fødder."},
+    {"question": "Hvem bestilte portrættet?", "options": ["Drengens far, greven af Altamira", "Kong Karl 4.", "Metropolitan Museum"], "explanation": "Greven lod Goya male flere medlemmer af familien."}
+  ],
+  "facts": [
+    {"text": "Portrættet blev malet efter Manuels død som et mindebillede.", "explanation": "Det blev malet omkring 1787-1788, mens han levede. Han døde i 1792."},
+    {"text": "Skaden er bundet til en snor, som drengen holder.", "explanation": "En tynd snor går fra hans hånd til fuglens ben."},
+    {"text": "De små finker på billedet flyver frit rundt i rummet.", "explanation": "De er lukket sikkert inde i et grønt bur på gulvet."}
+  ]
+}
