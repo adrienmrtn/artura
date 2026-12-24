@@ -1,172 +1,1052 @@
 {
- "riace-bronzes": {"title": "Riace Bronzları", "artist": "Anonim (Yunanistan)", "year_label": "MÖ 460", "museum": "Ulusal Arkeoloji Müzesi, Reggio Calabria"},
- "michelangelo-the-last-judgment": {"title": "Son Yargı", "artist": "Michelangelo", "year_label": "1541", "museum": "Sistina Şapeli, Vatikan"},
- "manet-a-bar-at-the-folies-bergere": {"title": "Folies-Bergère'de Bir Bar", "artist": "Édouard Manet", "year_label": "1882", "museum": "Courtauld Galerisi, Londra"},
- "millet-the-angelus": {"title": "Angelus", "artist": "Jean-François Millet", "year_label": "1859", "museum": "Orsay Müzesi, Paris"},
- "gogh-self-portrait-with-bandaged-ear": {"title": "Kulağı Sargılı Otoportre", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Courtauld Galerisi, Londra"},
- "marc-the-yellow-cow": {"title": "Sarı İnek", "artist": "Franz Marc", "year_label": "1911", "museum": "Solomon R. Guggenheim Müzesi, New York"},
- "younger-portrait-of-henry-viii": {"title": "VIII. Henry'nin Portresi", "artist": "Genç Hans Holbein", "year_label": "1537", "museum": "Thyssen-Bornemisza Müzesi, Madrid"},
- "heda-still-life-with-a-gilt-cup": {"title": "Yaldızlı Kadehli Natürmort", "artist": "Willem Claesz. Heda", "year_label": "1635", "museum": "Rijksmuseum, Amsterdam"},
- "boucher-madame-de-pompadour": {"title": "Madame de Pompadour", "artist": "François Boucher", "year_label": "1756", "museum": "Alte Pinakothek, Münih"},
- "gan-night-shining-white": {"title": "Geceyi Aydınlatan Beyaz", "artist": "Han Gan", "year_label": "750", "museum": "Metropolitan Sanat Müzesi, New York"},
- "stella-brooklyn-bridge": {"title": "Brooklyn Köprüsü", "artist": "Joseph Stella", "year_label": "1920", "museum": "Yale Üniversitesi Sanat Galerisi, New Haven"},
- "vermeer-young-woman-with-a-water-pitcher": {"title": "Su Sürahili Genç Kadın", "artist": "Johannes Vermeer", "year_label": "1662", "museum": "Metropolitan Sanat Müzesi, New York"},
- "equestrian-statue-of-marcus-aurelius": {"title": "Marcus Aurelius'un Atlı Heykeli", "artist": "Anonim (Roma)", "year_label": "175", "museum": "Capitolini Müzeleri, Roma"},
- "wilton-diptych": {"title": "Wilton Diptiği", "artist": "Anonim", "year_label": "1397", "museum": "National Gallery, Londra"},
- "goes-portinari-altarpiece": {"title": "Portinari Triptiği", "artist": "Hugo van der Goes", "year_label": "1475", "museum": "Uffizi, Floransa"},
- "hiroshige-naruto-whirlpool-awa-province": {"title": "Naruto Girdabı, Awa Eyaleti", "artist": "Utagawa Hiroshige", "year_label": "1855", "museum": "Metropolitan Sanat Müzesi, New York"},
- "ingres-the-turkish-bath": {"title": "Türk Hamamı", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1862", "museum": "Louvre, Paris"},
- "monet-bridge-over-a-pond-of-water-lilies": {"title": "Nilüfer Havuzu Üzerinde Köprü", "artist": "Claude Monet", "year_label": "1899", "museum": "Metropolitan Sanat Müzesi, New York"},
- "delacroix-women-of-algiers-in-their-apartment": {"title": "Odalarında Cezayirli Kadınlar", "artist": "Eugène Delacroix", "year_label": "1834", "museum": "Louvre, Paris"},
- "turner-the-slave-ship": {"title": "Köle Gemisi", "artist": "J. M. W. Turner", "year_label": "1840", "museum": "Güzel Sanatlar Müzesi, Boston"},
- "angelico-the-annunciation": {"title": "Meryem'e Müjde", "artist": "Fra Angelico", "year_label": "1443", "museum": "San Marco Müzesi, Floransa"},
- "malevich-suprematist-composition-white-on-white": {"title": "Süprematist Kompozisyon: Beyaz Üzerine Beyaz", "artist": "Kazimir Maleviç", "year_label": "1918", "museum": "Modern Sanat Müzesi (MoMA), New York"},
- "xi-old-trees-level-distance": {"title": "Yaşlı Ağaçlar, Düz Uzaklık", "artist": "Guo Xi", "year_label": "1080", "museum": "Metropolitan Sanat Müzesi, New York"},
- "cezanne-boy-in-a-red-waistcoat": {"title": "Kırmızı Yelekli Çocuk", "artist": "Paul Cézanne", "year_label": "1890", "museum": "Ulusal Sanat Galerisi, Washington"},
- "delaroche-the-execution-of-lady-jane-grey": {"title": "Lady Jane Grey'in İdamı", "artist": "Paul Delaroche", "year_label": "1833", "museum": "National Gallery, Londra"},
-"duccio-madonna-and-child": {"title": "Meryem ve Çocuk İsa", "artist": "Duccio di Buoninsegna", "year_label": "1300", "museum": "Metropolitan Sanat Müzesi, New York"},
-"mondrian-the-gray-tree": {"title": "Gri Ağaç", "artist": "Piet Mondrian", "year_label": "1911", "museum": "Kunstmuseum, Lahey"},
-"asselijn-the-threatened-swan": {"title": "Tehdit Altındaki Kuğu", "artist": "Jan Asselijn", "year_label": "1650", "museum": "Rijksmuseum, Amsterdam"},
-"bastien-lepage-joan-of-arc": {"title": "Jeanne d'Arc", "artist": "Jules Bastien-Lepage", "year_label": "1879", "museum": "Metropolitan Sanat Müzesi, New York"},
-"blake-newton": {"title": "Newton", "artist": "William Blake", "year_label": "1795", "museum": "Tate Britain, Londra"},
- "klimt-judith-and-the-head-of-holofernes": {"title": "Judith ve Holofernes'in Başı", "artist": "Gustav Klimt", "year_label": "1901", "museum": "Belvedere, Viyana"},
- "raphael-the-transfiguration": {"title": "İsa'nın Başkalaşımı", "artist": "Raffaello", "year_label": "1520", "museum": "Vatikan Müzeleri, Vatikan"},
- "rodin-the-kiss": {"title": "Öpücük", "artist": "Auguste Rodin", "year_label": "1889", "museum": "Rodin Müzesi, Paris"},
- "botticelli-primavera": {"title": "Primavera", "artist": "Sandro Botticelli", "year_label": "1482", "museum": "Uffizi, Floransa"},
- "courbet-sleep": {"title": "Uyku", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Petit Palais, Paris"},
- "courbet-young-ladies-on-the-banks-of-the-seine": {"title": "Seine Kıyısındaki Genç Hanımlar", "artist": "Gustave Courbet", "year_label": "1857", "museum": "Petit Palais, Paris"},
- "david-the-death-of-socrates": {"title": "Sokrates'in Ölümü", "artist": "Jacques-Louis David", "year_label": "1787", "museum": "Metropolitan Sanat Müzesi, New York"},
- "gogh-almond-blossom": {"title": "Badem Çiçeği", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Van Gogh Müzesi, Amsterdam"},
- "monet-poppy-field": {"title": "Gelincik Tarlası", "artist": "Claude Monet", "year_label": "1873", "museum": "Orsay Müzesi, Paris"},
- "pissarro-boulevard-montmartre-at-night": {"title": "Geceleyin Montmartre Bulvarı", "artist": "Camille Pissarro", "year_label": "1897", "museum": "National Gallery, Londra"},
- "schiele-seated-woman-with-bent-knee": {"title": "Dizini Bükmüş Oturan Kadın", "artist": "Egon Schiele", "year_label": "1917", "museum": "Ulusal Galeri, Prag"},
- "veronese-the-wedding-at-cana": {"title": "Kana Düğünü", "artist": "Paolo Veronese", "year_label": "1563", "museum": "Louvre, Paris"},
- "aivazovsky-the-ninth-wave": {"title": "Dokuzuncu Dalga", "artist": "İvan Ayvazovski", "year_label": "1850", "museum": "Rus Müzesi, Sankt Petersburg"},
- "alma-tadema-the-roses-of-heliogabalus": {"title": "Heliogabalus'un Gülleri", "artist": "Lawrence Alma-Tadema", "year_label": "1888", "museum": "Pérez Simón Koleksiyonu, Meksika"},
- "altdorfer-the-battle-of-alexander-at-issus": {"title": "İskender'in İssos Savaşı", "artist": "Albrecht Altdorfer", "year_label": "1529", "museum": "Alte Pinakothek, Münih"},
- "athenodoros-laocoon-and-his-sons": {"title": "Laokoon ve Oğulları", "artist": "Agesandros, Athenodoros ve Polydoros", "year_label": "MÖ 30", "museum": "Vatikan Müzeleri, Vatikan"},
- "bosch-ship-of-fools": {"title": "Deliler Gemisi", "artist": "Hieronymus Bosch", "year_label": "1500", "museum": "Louvre, Paris"},
- "bronzino-portrait-of-a-young-man": {"title": "Genç Bir Adamın Portresi", "artist": "Bronzino", "year_label": "1535", "museum": "Metropolitan Sanat Müzesi, New York"},
- "bronzino-venus-cupid-folly-and-time": {"title": "Venüs, Cupid, Budalalık ve Zaman", "artist": "Bronzino", "year_label": "1545", "museum": "National Gallery, Londra"},
- "cot-springtime": {"title": "Bahar", "artist": "Pierre-Auguste Cot", "year_label": "1873", "museum": "Metropolitan Sanat Müzesi, New York"},
- "elder-landscape-with-the-fall-of-icarus": {"title": "İkarus'un Düşüşüyle Manzara", "artist": "Yaşlı Pieter Bruegel (atfedilen)", "year_label": "1560", "museum": "Belçika Kraliyet Güzel Sanatlar Müzeleri, Brüksel"},
- "friedrich-the-monk-by-the-sea": {"title": "Deniz Kıyısındaki Keşiş", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "gogh-irises": {"title": "Süsenler", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "J. Paul Getty Müzesi, Los Angeles"},
- "gogh-self-portrait-1887": {"title": "Otoportre (1887)", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Rijksmuseum, Amsterdam"},
- "goya-saturn-devouring-his-son": {"title": "Oğlunu Yiyen Satürn", "artist": "Francisco Goya", "year_label": "1823", "museum": "Prado, Madrid"},
- "hiroshige-night-snow-at-kambara": {"title": "Kambara'da Gece Karı", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitan Sanat Müzesi, New York"},
- "klimt-mada-primavesi": {"title": "Mäda Primavesi", "artist": "Gustav Klimt", "year_label": "1912", "museum": "Metropolitan Sanat Müzesi, New York"},
- "leochares-apollo-belvedere": {"title": "Belvedere Apollonu", "artist": "Leochares'ten kopya", "year_label": "130", "museum": "Vatikan Müzeleri, Vatikan"},
- "modigliani-jeanne-hebuterne": {"title": "Jeanne Hébuterne", "artist": "Amedeo Modigliani", "year_label": "1919", "museum": "Metropolitan Sanat Müzesi, New York"},
- "monet-the-japanese-footbridge": {"title": "Japon Köprüsü", "artist": "Claude Monet", "year_label": "1899", "museum": "Ulusal Sanat Galerisi, Washington"},
-"monet-the-magpie": {"title": "Saksağan", "artist": "Claude Monet", "year_label": "1869", "museum": "Orsay Müzesi, Paris"},
-"monet-water-lilies-agapanthus": {"title": "Nilüferler (Agapanthus)", "artist": "Claude Monet", "year_label": "1920", "museum": "Cleveland Sanat Müzesi"},
-"redon-the-cyclops": {"title": "Kiklop", "artist": "Odilon Redon", "year_label": "1914", "museum": "Kröller-Müller Müzesi, Otterlo"},
-"rembrandt-the-storm-on-the-sea-of-galilee": {"title": "Celile Denizi'nde Fırtına", "artist": "Rembrandt", "year_label": "1633", "museum": "Isabella Stewart Gardner Müzesi, Boston"},
-"whistler-nocturne-in-black-and-gold-the-falling-rocket": {"title": "Siyah ve Altın Noktürn: Düşen Havai Fişek", "artist": "James McNeill Whistler", "year_label": "1875", "museum": "Detroit Sanat Enstitüsü"},
- "arcimboldo-summer": {"title": "Yaz", "artist": "Giuseppe Arcimboldo", "year_label": "1563", "museum": "Kunsthistorisches Museum, Viyana"},
- "bamberg-horseman": {"title": "Bamberg Atlısı", "artist": "Anonim (Almanya)", "year_label": "1235", "museum": "Bamberg Katedrali"},
- "bernini-david": {"title": "Davut", "artist": "Gian Lorenzo Bernini", "year_label": "1624", "museum": "Borghese Galerisi, Roma"},
- "boccioni-states-of-mind-i-the-farewells": {"title": "Ruh Halleri I: Vedalar", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Modern Sanat Müzesi (MoMA), New York"},
- "breton-the-song-of-the-lark": {"title": "Tarlakuşunun Şarkısı", "artist": "Jules Breton", "year_label": "1884", "museum": "Chicago Sanat Enstitüsü"},
- "caillebotte-the-floor-scrapers": {"title": "Parke Kazıyıcıları", "artist": "Gustave Caillebotte", "year_label": "1875", "museum": "Orsay Müzesi, Paris"},
- "cassatt-the-child-s-bath": {"title": "Çocuğun Banyosu", "artist": "Mary Cassatt", "year_label": "1893", "museum": "Chicago Sanat Enstitüsü"},
- "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {"title": "Sainte-Victoire Dağı ve Arc Vadisi Viyadüğü", "artist": "Paul Cézanne", "year_label": "1885", "museum": "Metropolitan Sanat Müzesi, New York"},
- "degas-little-dancer-aged-fourteen": {"title": "On Dört Yaşındaki Küçük Dansçı", "artist": "Edgar Degas", "year_label": "1881", "museum": "Ulusal Sanat Galerisi, Washington"},
- "degas-the-star-l-etoile": {"title": "Yıldız (L'Étoile)", "artist": "Edgar Degas", "year_label": "1877", "museum": "Orsay Müzesi, Paris"},
- "durer-knight-death-and-the-devil": {"title": "Şövalye, Ölüm ve Şeytan", "artist": "Albrecht Dürer", "year_label": "1513", "museum": "Metropolitan Sanat Müzesi, New York"},
- "durer-melencolia-i": {"title": "Melencolia I", "artist": "Albrecht Dürer", "year_label": "1514", "museum": "Metropolitan Sanat Müzesi, New York"},
- "eakins-the-gross-clinic": {"title": "Gross Kliniği", "artist": "Thomas Eakins", "year_label": "1875", "museum": "Philadelphia Sanat Müzesi"},
- "elder-the-peasant-wedding": {"title": "Köylü Düğünü", "artist": "Yaşlı Pieter Bruegel", "year_label": "1567", "museum": "Kunsthistorisches Museum, Viyana"},
- "fabriano-adoration-of-the-magi": {"title": "Üç Kral'ın Tapınması", "artist": "Gentile da Fabriano", "year_label": "1423", "museum": "Uffizi, Floransa"},
- "friedrich-the-abbey-in-the-oakwood": {"title": "Meşelikteki Manastır", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "fuseli-the-nightmare": {"title": "Kâbus", "artist": "Henry Fuseli", "year_label": "1781", "museum": "Detroit Sanat Enstitüsü"},
- "gauguin-tahitian-women-on-the-beach": {"title": "Sahilde Tahitili Kadınlar", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Orsay Müzesi, Paris"},
- "gogh-cafe-terrace-at-night": {"title": "Gece Kafe Terası", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Kröller-Müller Müzesi, Otterlo"},
- "gogh-self-portrait-with-a-straw-hat": {"title": "Hasır Şapkalı Otoportre", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Metropolitan Sanat Müzesi, New York"},
- "gogh-the-night-cafe": {"title": "Gece Kafesi", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Yale Üniversitesi Sanat Galerisi, New Haven"},
- "gogh-the-potato-eaters": {"title": "Patates Yiyenler", "artist": "Vincent van Gogh", "year_label": "1885", "museum": "Van Gogh Müzesi, Amsterdam"},
- "gogh-wheatfield-with-crows": {"title": "Buğday Tarlası ve Kargalar", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Van Gogh Müzesi, Amsterdam"},
- "heem-still-life-with-flowers-in-a-glass-vase": {"title": "Cam Vazoda Çiçekli Natürmort", "artist": "Jan Davidsz. de Heem", "year_label": "1665", "museum": "Rijksmuseum, Amsterdam"},
- "hunt-the-awakening-conscience": {"title": "Uyanan Vicdan", "artist": "William Holman Hunt", "year_label": "1853", "museum": "Tate Britain, Londra"},
- "kirchner-self-portrait-as-a-soldier": {"title": "Asker Olarak Otoportre", "artist": "Ernst Ludwig Kirchner", "year_label": "1915", "museum": "Allen Memorial Sanat Müzesi, Oberlin"},
- "klimt-beethoven-frieze": {"title": "Beethoven Frizi", "artist": "Gustav Klimt", "year_label": "1902", "museum": "Sezesyon Binası, Viyana"},
- "klimt-death-and-life": {"title": "Ölüm ve Yaşam", "artist": "Gustav Klimt", "year_label": "1915", "museum": "Leopold Müzesi, Viyana"},
- "kollwitz-woman-with-dead-child": {"title": "Ölü Çocuğuyla Kadın", "artist": "Käthe Kollwitz", "year_label": "1903", "museum": "Çeşitli koleksiyonlar"},
- "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {"title": "Cadı Takiyasha ve İskelet Hayalet", "artist": "Utagawa Kuniyoshi", "year_label": "1844", "museum": "Victoria and Albert Müzesi, Londra"},
- "leighton-flaming-june": {"title": "Alevli Haziran", "artist": "Frederic Leighton", "year_label": "1895", "museum": "Ponce Sanat Müzesi, Porto Riko"},
- "leighton-the-accolade": {"title": "Şövalyeliğe Kabul", "artist": "Edmund Blair Leighton", "year_label": "1901", "museum": "Özel koleksiyon"},
- "mantegna-lamentation-over-the-dead-christ": {"title": "Ölü İsa'ya Ağıt", "artist": "Andrea Mantegna", "year_label": "1480", "museum": "Brera Resim Galerisi, Milano"},
- "masaccio-holy-trinity": {"title": "Kutsal Üçlü", "artist": "Masaccio", "year_label": "1427", "museum": "Santa Maria Novella, Floransa"},
- "monet-la-grenouillere": {"title": "La Grenouillère", "artist": "Claude Monet", "year_label": "1869", "museum": "Metropolitan Sanat Müzesi, New York"},
- "monet-rouen-cathedral-west-facade-sunlight": {"title": "Rouen Katedrali, Batı Cephesi, Güneş Işığı", "artist": "Claude Monet", "year_label": "1894", "museum": "Ulusal Sanat Galerisi, Washington"},
- "mucha-the-seasons": {"title": "Mevsimler", "artist": "Alphonse Mucha", "year_label": "1896", "museum": "Afiş serisi (çeşitli koleksiyonlar)"},
- "renoir-two-sisters-on-the-terrace": {"title": "İki Kız Kardeş (Terasta)", "artist": "Pierre-Auguste Renoir", "year_label": "1881", "museum": "Chicago Sanat Enstitüsü"},
- "sargent-el-jaleo": {"title": "El Jaleo", "artist": "John Singer Sargent", "year_label": "1882", "museum": "Isabella Stewart Gardner Müzesi, Boston"},
- "schiele-the-embrace": {"title": "Kucaklaşma", "artist": "Egon Schiele", "year_label": "1917", "museum": "Belvedere, Viyana"},
- "sphinx-of-hatshepsut": {"title": "Hatşepsut Sfenksi", "artist": "Anonim (Mısır)", "year_label": "MÖ 1470", "museum": "Metropolitan Sanat Müzesi, New York"},
- "stella-battle-of-lights-coney-island-mardi-gras": {"title": "Işıkların Savaşı, Coney Island, Mardi Gras", "artist": "Joseph Stella", "year_label": "1914", "museum": "Yale Üniversitesi Sanat Galerisi, New Haven"},
- "tohaku-pine-trees": {"title": "Çam Ağaçları", "artist": "Hasegawa Tōhaku", "year_label": "1595", "museum": "Tokyo Ulusal Müzesi"},
- "waterhouse-hylas-and-the-nymphs": {"title": "Hylas ve Su Perileri", "artist": "John William Waterhouse", "year_label": "1896", "museum": "Manchester Sanat Galerisi"},
- "watts-hope": {"title": "Umut", "artist": "George Frederic Watts", "year_label": "1886", "museum": "Tate Britain, Londra"},
- "zurbaran-agnus-dei": {"title": "Agnus Dei", "artist": "Francisco de Zurbarán", "year_label": "1640", "museum": "Prado, Madrid"},
- "avercamp-winter-landscape-with-ice-skaters": {"title": "Buz Patencileriyle Kış Manzarası", "artist": "Hendrick Avercamp", "year_label": "1608", "museum": "Rijksmuseum, Amsterdam"},
- "bernini-the-rape-of-proserpina": {"title": "Proserpina'nın Kaçırılışı", "artist": "Gian Lorenzo Bernini", "year_label": "1622", "museum": "Borghese Galerisi, Roma"},
- "bierstadt-the-rocky-mountains-lander-s-peak": {"title": "Kayalık Dağlar, Lander Zirvesi", "artist": "Albert Bierstadt", "year_label": "1863", "museum": "Metropolitan Sanat Müzesi, New York"},
- "bingham-fur-traders-descending-the-missouri": {"title": "Missouri'de Akıntıyla İnen Kürk Tüccarları", "artist": "George Caleb Bingham", "year_label": "1845", "museum": "Metropolitan Sanat Müzesi, New York"},
- "bouguereau-the-birth-of-venus": {"title": "Venüs'ün Doğuşu", "artist": "William-Adolphe Bouguereau", "year_label": "1879", "museum": "Orsay Müzesi, Paris"},
- "brun-marie-antoinette-and-her-children": {"title": "Marie Antoinette ve Çocukları", "artist": "Élisabeth Vigée Le Brun", "year_label": "1787", "museum": "Versay Sarayı"},
- "caillebotte-paris-street-rainy-day": {"title": "Paris Sokağı; Yağmurlu Gün", "artist": "Gustave Caillebotte", "year_label": "1877", "museum": "Chicago Sanat Enstitüsü"},
- "caravaggio-judith-beheading-holofernes": {"title": "Judith Holofernes'in Başını Keserken", "artist": "Caravaggio", "year_label": "1599", "museum": "Palazzo Barberini, Roma"},
- "caravaggio-medusa": {"title": "Medusa", "artist": "Caravaggio", "year_label": "1597", "museum": "Uffizi, Floransa"},
- "caravaggio-supper-at-emmaus": {"title": "Emmaus'ta Akşam Yemeği", "artist": "Caravaggio", "year_label": "1601", "museum": "National Gallery, Londra"},
- "cezanne-the-basket-of-apples": {"title": "Elma Sepeti", "artist": "Paul Cézanne", "year_label": "1893", "museum": "Chicago Sanat Enstitüsü"},
- "chardin-the-ray": {"title": "Vatoz", "artist": "Jean Siméon Chardin", "year_label": "1728", "museum": "Louvre, Paris"},
- "church-niagara": {"title": "Niagara", "artist": "Frederic Edwin Church", "year_label": "1857", "museum": "Ulusal Sanat Galerisi, Washington"},
- "cot-the-storm": {"title": "Fırtına", "artist": "Pierre-Auguste Cot", "year_label": "1880", "museum": "Metropolitan Sanat Müzesi, New York"},
- "courbet-the-painter-s-studio": {"title": "Ressamın Atölyesi", "artist": "Gustave Courbet", "year_label": "1855", "museum": "Orsay Müzesi, Paris"},
- "courbet-the-stone-breakers": {"title": "Taş Kıranlar", "artist": "Gustave Courbet", "year_label": "1849", "museum": "1945'te yok oldu (eskiden Dresden'de)"},
- "courbet-woman-with-a-parrot": {"title": "Papağanlı Kadın", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Metropolitan Sanat Müzesi, New York"},
- "cross-the-evening-air": {"title": "Akşam Havası", "artist": "Henri-Edmond Cross", "year_label": "1893", "museum": "Orsay Müzesi, Paris"},
- "david-antoine-laurent-lavoisier-and-his-wife": {"title": "Antoine-Laurent Lavoisier ve Eşi", "artist": "Jacques-Louis David", "year_label": "1788", "museum": "Metropolitan Sanat Müzesi, New York"},
- "david-the-coronation-of-napoleon": {"title": "Napolyon'un Taç Giyme Töreni", "artist": "Jacques-Louis David", "year_label": "1807", "museum": "Louvre, Paris"},
- "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {"title": "İmparator Napolyon Tuileries'deki Çalışma Odasında", "artist": "Jacques-Louis David", "year_label": "1812", "museum": "Ulusal Sanat Galerisi, Washington"},
- "degas-the-millinery-shop": {"title": "Şapkacı Dükkânı", "artist": "Edgar Degas", "year_label": "1885", "museum": "Chicago Sanat Enstitüsü"},
- "donatello-david": {"title": "Davut", "artist": "Donatello", "year_label": "1440", "museum": "Bargello Müzesi, Floransa"},
- "duccio-maesta": {"title": "Maestà", "artist": "Duccio di Buoninsegna", "year_label": "1311", "museum": "Opera del Duomo Müzesi, Siena"},
- "durer-praying-hands": {"title": "Dua Eden Eller", "artist": "Albrecht Dürer", "year_label": "1508", "museum": "Albertina, Viyana"},
- "dying-gaul": {"title": "Ölen Galyalı", "artist": "Anonim (Roma kopyası)", "year_label": "MÖ 220", "museum": "Capitolini Müzeleri, Roma"},
- "elder-adam-and-eve": {"title": "Âdem ile Havva", "artist": "Yaşlı Lucas Cranach", "year_label": "1526", "museum": "Courtauld Galerisi, Londra"},
- "elder-the-triumph-of-death": {"title": "Ölümün Zaferi", "artist": "Yaşlı Pieter Bruegel", "year_label": "1562", "museum": "Prado, Madrid"},
- "fragonard-the-love-letter": {"title": "Aşk Mektubu", "artist": "Jean-Honoré Fragonard", "year_label": "1770", "museum": "Metropolitan Sanat Müzesi, New York"},
- "friedrich-the-sea-of-ice": {"title": "Buz Denizi", "artist": "Caspar David Friedrich", "year_label": "1824", "museum": "Hamburg Kunsthalle"},
- "gainsborough-mr-and-mrs-andrews": {"title": "Bay ve Bayan Andrews", "artist": "Thomas Gainsborough", "year_label": "1750", "museum": "National Gallery, Londra"},
- "gauguin-ia-orana-maria-hail-mary": {"title": "Ia Orana Maria (Selam Sana Meryem)", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Metropolitan Sanat Müzesi, New York"},
- "gauguin-the-yellow-christ": {"title": "Sarı İsa", "artist": "Paul Gauguin", "year_label": "1889", "museum": "Buffalo AKG Sanat Müzesi, Buffalo"},
- "gerard-portrait-of-juliette-recamier": {"title": "Juliette Récamier'nin Portresi", "artist": "François Gérard", "year_label": "1805", "museum": "Carnavalet Müzesi, Paris"},
- "ghiberti-gates-of-paradise": {"title": "Cennet Kapıları", "artist": "Lorenzo Ghiberti", "year_label": "1452", "museum": "Opera del Duomo Müzesi, Floransa"},
- "giotto-ognissanti-madonna": {"title": "Ognissanti Madonnası", "artist": "Giotto", "year_label": "1310", "museum": "Uffizi, Floransa"},
- "gogh-the-bedroom": {"title": "Yatak Odası", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Chicago Sanat Enstitüsü"},
- "gogh-wheat-field-with-cypresses": {"title": "Servili Buğday Tarlası", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Metropolitan Sanat Müzesi, New York"},
- "goya-manuel-osorio-manrique-de-zuniga": {"title": "Manuel Osorio Manrique de Zúñiga", "artist": "Francisco Goya", "year_label": "1788", "museum": "Metropolitan Sanat Müzesi, New York"},
- "goya-the-dog": {"title": "Köpek", "artist": "Francisco Goya", "year_label": "1823", "museum": "Prado, Madrid"},
- "hippopotamus-william": {"title": "Su Aygırı (“William”)", "artist": "Anonim (Mısır)", "year_label": "MÖ 1900", "museum": "Metropolitan Sanat Müzesi, New York"},
- "hiroshige-shono-driving-rain": {"title": "Shōno'da Sağanak Yağmur", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitan Sanat Müzesi, New York"},
- "ingres-napoleon-i-on-his-imperial-throne": {"title": "İmparatorluk Tahtında I. Napolyon", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1806", "museum": "Ordu Müzesi, Paris"},
- "kandinsky-composition-vii": {"title": "Kompozisyon VII", "artist": "Wassily Kandinsky", "year_label": "1913", "museum": "Tretyakov Galerisi, Moskova"},
- "kirchner-potsdamer-platz": {"title": "Potsdamer Platz", "artist": "Ernst Ludwig Kirchner", "year_label": "1914", "museum": "Neue Nationalgalerie, Berlin"},
- "klimt-danae": {"title": "Danae", "artist": "Gustav Klimt", "year_label": "1907", "museum": "Özel koleksiyon"},
- "klimt-the-tree-of-life-stoclet-frieze": {"title": "Hayat Ağacı (Stoclet Frizi)", "artist": "Gustav Klimt", "year_label": "1909", "museum": "MAK, Viyana"},
- "klint-the-swan-no-17": {"title": "Kuğu, No. 17", "artist": "Hilma af Klint", "year_label": "1915", "museum": "Hilma af Klint Vakfı, Stockholm"},
- "leger-the-city": {"title": "Şehir", "artist": "Fernand Léger", "year_label": "1919", "museum": "Philadelphia Sanat Müzesi"},
- "martorell-saint-george-and-the-dragon": {"title": "Aziz Georgios ve Ejderha", "artist": "Bernat Martorell", "year_label": "1435", "museum": "Chicago Sanat Enstitüsü"},
- "masaccio-the-tribute-money": {"title": "Vergi Parası", "artist": "Masaccio", "year_label": "1425", "museum": "Brancacci Şapeli, Floransa"},
- "matisse-goldfish": {"title": "Japon Balıkları", "artist": "Henri Matisse", "year_label": "1912", "museum": "Puşkin Müzesi, Moskova"},
- "michelangelo-doni-tondo": {"title": "Doni Tondo", "artist": "Michelangelo", "year_label": "1507", "museum": "Uffizi, Floransa"},
- "michelangelo-dying-slave": {"title": "Ölen Köle", "artist": "Michelangelo", "year_label": "1516", "museum": "Louvre, Paris"},
- "michelangelo-moses": {"title": "Musa", "artist": "Michelangelo", "year_label": "1515", "museum": "San Pietro in Vincoli Kilisesi, Roma"},
- "monet-garden-at-sainte-adresse": {"title": "Sainte-Adresse'te Bahçe", "artist": "Claude Monet", "year_label": "1867", "museum": "Metropolitan Sanat Müzesi, New York"},
- "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {"title": "Lavacourt'da Seine Üzerinde Gün Batımı, Kış Etkisi", "artist": "Claude Monet", "year_label": "1880", "museum": "Petit Palais, Paris"},
- "monet-the-houses-of-parliament-sunset": {"title": "Parlamento Binası, Gün Batımı", "artist": "Claude Monet", "year_label": "1903", "museum": "Ulusal Sanat Galerisi, Washington"},
- "moreau-the-apparition": {"title": "Beliriş", "artist": "Gustave Moreau", "year_label": "1876", "museum": "Orsay Müzesi, Paris"}
+ "riace-bronzes": {
+  "title": "Riace Bronzları",
+  "artist": "Anonim (Yunanistan)",
+  "year_label": "MÖ 460",
+  "museum": "Ulusal Arkeoloji Müzesi, Reggio Calabria"
+ },
+ "michelangelo-the-last-judgment": {
+  "title": "Son Yargı",
+  "artist": "Michelangelo",
+  "year_label": "1541",
+  "museum": "Sistina Şapeli, Vatikan"
+ },
+ "manet-a-bar-at-the-folies-bergere": {
+  "title": "Folies-Bergère'de Bir Bar",
+  "artist": "Édouard Manet",
+  "year_label": "1882",
+  "museum": "Courtauld Galerisi, Londra"
+ },
+ "millet-the-angelus": {
+  "title": "Angelus",
+  "artist": "Jean-François Millet",
+  "year_label": "1859",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "gogh-self-portrait-with-bandaged-ear": {
+  "title": "Kulağı Sargılı Otoportre",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Courtauld Galerisi, Londra"
+ },
+ "marc-the-yellow-cow": {
+  "title": "Sarı İnek",
+  "artist": "Franz Marc",
+  "year_label": "1911",
+  "museum": "Solomon R. Guggenheim Müzesi, New York"
+ },
+ "younger-portrait-of-henry-viii": {
+  "title": "VIII. Henry'nin Portresi",
+  "artist": "Genç Hans Holbein",
+  "year_label": "1537",
+  "museum": "Thyssen-Bornemisza Müzesi, Madrid"
+ },
+ "heda-still-life-with-a-gilt-cup": {
+  "title": "Yaldızlı Kadehli Natürmort",
+  "artist": "Willem Claesz. Heda",
+  "year_label": "1635",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "boucher-madame-de-pompadour": {
+  "title": "Madame de Pompadour",
+  "artist": "François Boucher",
+  "year_label": "1756",
+  "museum": "Alte Pinakothek, Münih"
+ },
+ "gan-night-shining-white": {
+  "title": "Geceyi Aydınlatan Beyaz",
+  "artist": "Han Gan",
+  "year_label": "750",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "stella-brooklyn-bridge": {
+  "title": "Brooklyn Köprüsü",
+  "artist": "Joseph Stella",
+  "year_label": "1920",
+  "museum": "Yale Üniversitesi Sanat Galerisi, New Haven"
+ },
+ "vermeer-young-woman-with-a-water-pitcher": {
+  "title": "Su Sürahili Genç Kadın",
+  "artist": "Johannes Vermeer",
+  "year_label": "1662",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "equestrian-statue-of-marcus-aurelius": {
+  "title": "Marcus Aurelius'un Atlı Heykeli",
+  "artist": "Anonim (Roma)",
+  "year_label": "175",
+  "museum": "Capitolini Müzeleri, Roma"
+ },
+ "wilton-diptych": {
+  "title": "Wilton Diptiği",
+  "artist": "Anonim",
+  "year_label": "1397",
+  "museum": "National Gallery, Londra"
+ },
+ "goes-portinari-altarpiece": {
+  "title": "Portinari Triptiği",
+  "artist": "Hugo van der Goes",
+  "year_label": "1475",
+  "museum": "Uffizi, Floransa"
+ },
+ "hiroshige-naruto-whirlpool-awa-province": {
+  "title": "Naruto Girdabı, Awa Eyaleti",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1855",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "ingres-the-turkish-bath": {
+  "title": "Türk Hamamı",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year_label": "1862",
+  "museum": "Louvre, Paris"
+ },
+ "monet-bridge-over-a-pond-of-water-lilies": {
+  "title": "Nilüfer Havuzu Üzerinde Köprü",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "delacroix-women-of-algiers-in-their-apartment": {
+  "title": "Odalarında Cezayirli Kadınlar",
+  "artist": "Eugène Delacroix",
+  "year_label": "1834",
+  "museum": "Louvre, Paris"
+ },
+ "turner-the-slave-ship": {
+  "title": "Köle Gemisi",
+  "artist": "J. M. W. Turner",
+  "year_label": "1840",
+  "museum": "Güzel Sanatlar Müzesi, Boston"
+ },
+ "angelico-the-annunciation": {
+  "title": "Meryem'e Müjde",
+  "artist": "Fra Angelico",
+  "year_label": "1443",
+  "museum": "San Marco Müzesi, Floransa"
+ },
+ "malevich-suprematist-composition-white-on-white": {
+  "title": "Süprematist Kompozisyon: Beyaz Üzerine Beyaz",
+  "artist": "Kazimir Maleviç",
+  "year_label": "1918",
+  "museum": "Modern Sanat Müzesi (MoMA), New York"
+ },
+ "xi-old-trees-level-distance": {
+  "title": "Yaşlı Ağaçlar, Düz Uzaklık",
+  "artist": "Guo Xi",
+  "year_label": "1080",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "cezanne-boy-in-a-red-waistcoat": {
+  "title": "Kırmızı Yelekli Çocuk",
+  "artist": "Paul Cézanne",
+  "year_label": "1890",
+  "museum": "Ulusal Sanat Galerisi, Washington"
+ },
+ "delaroche-the-execution-of-lady-jane-grey": {
+  "title": "Lady Jane Grey'in İdamı",
+  "artist": "Paul Delaroche",
+  "year_label": "1833",
+  "museum": "National Gallery, Londra"
+ },
+ "duccio-madonna-and-child": {
+  "title": "Meryem ve Çocuk İsa",
+  "artist": "Duccio di Buoninsegna",
+  "year_label": "1300",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "mondrian-the-gray-tree": {
+  "title": "Gri Ağaç",
+  "artist": "Piet Mondrian",
+  "year_label": "1911",
+  "museum": "Kunstmuseum, Lahey"
+ },
+ "asselijn-the-threatened-swan": {
+  "title": "Tehdit Altındaki Kuğu",
+  "artist": "Jan Asselijn",
+  "year_label": "1650",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "bastien-lepage-joan-of-arc": {
+  "title": "Jeanne d'Arc",
+  "artist": "Jules Bastien-Lepage",
+  "year_label": "1879",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "blake-newton": {
+  "title": "Newton",
+  "artist": "William Blake",
+  "year_label": "1795",
+  "museum": "Tate Britain, Londra"
+ },
+ "klimt-judith-and-the-head-of-holofernes": {
+  "title": "Judith ve Holofernes'in Başı",
+  "artist": "Gustav Klimt",
+  "year_label": "1901",
+  "museum": "Belvedere, Viyana"
+ },
+ "raphael-the-transfiguration": {
+  "title": "İsa'nın Başkalaşımı",
+  "artist": "Raffaello",
+  "year_label": "1520",
+  "museum": "Vatikan Müzeleri, Vatikan"
+ },
+ "rodin-the-kiss": {
+  "title": "Öpücük",
+  "artist": "Auguste Rodin",
+  "year_label": "1889",
+  "museum": "Rodin Müzesi, Paris"
+ },
+ "botticelli-primavera": {
+  "title": "Primavera",
+  "artist": "Sandro Botticelli",
+  "year_label": "1482",
+  "museum": "Uffizi, Floransa"
+ },
+ "courbet-sleep": {
+  "title": "Uyku",
+  "artist": "Gustave Courbet",
+  "year_label": "1866",
+  "museum": "Petit Palais, Paris"
+ },
+ "courbet-young-ladies-on-the-banks-of-the-seine": {
+  "title": "Seine Kıyısındaki Genç Hanımlar",
+  "artist": "Gustave Courbet",
+  "year_label": "1857",
+  "museum": "Petit Palais, Paris"
+ },
+ "david-the-death-of-socrates": {
+  "title": "Sokrates'in Ölümü",
+  "artist": "Jacques-Louis David",
+  "year_label": "1787",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "gogh-almond-blossom": {
+  "title": "Badem Çiçeği",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Gogh Müzesi, Amsterdam"
+ },
+ "monet-poppy-field": {
+  "title": "Gelincik Tarlası",
+  "artist": "Claude Monet",
+  "year_label": "1873",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "pissarro-boulevard-montmartre-at-night": {
+  "title": "Geceleyin Montmartre Bulvarı",
+  "artist": "Camille Pissarro",
+  "year_label": "1897",
+  "museum": "National Gallery, Londra"
+ },
+ "schiele-seated-woman-with-bent-knee": {
+  "title": "Dizini Bükmüş Oturan Kadın",
+  "artist": "Egon Schiele",
+  "year_label": "1917",
+  "museum": "Ulusal Galeri, Prag"
+ },
+ "veronese-the-wedding-at-cana": {
+  "title": "Kana Düğünü",
+  "artist": "Paolo Veronese",
+  "year_label": "1563",
+  "museum": "Louvre, Paris"
+ },
+ "aivazovsky-the-ninth-wave": {
+  "title": "Dokuzuncu Dalga",
+  "artist": "İvan Ayvazovski",
+  "year_label": "1850",
+  "museum": "Rus Müzesi, Sankt Petersburg"
+ },
+ "alma-tadema-the-roses-of-heliogabalus": {
+  "title": "Heliogabalus'un Gülleri",
+  "artist": "Lawrence Alma-Tadema",
+  "year_label": "1888",
+  "museum": "Pérez Simón Koleksiyonu, Meksika"
+ },
+ "altdorfer-the-battle-of-alexander-at-issus": {
+  "title": "İskender'in İssos Savaşı",
+  "artist": "Albrecht Altdorfer",
+  "year_label": "1529",
+  "museum": "Alte Pinakothek, Münih"
+ },
+ "athenodoros-laocoon-and-his-sons": {
+  "title": "Laokoon ve Oğulları",
+  "artist": "Agesandros, Athenodoros ve Polydoros",
+  "year_label": "MÖ 30",
+  "museum": "Vatikan Müzeleri, Vatikan"
+ },
+ "bosch-ship-of-fools": {
+  "title": "Deliler Gemisi",
+  "artist": "Hieronymus Bosch",
+  "year_label": "1500",
+  "museum": "Louvre, Paris"
+ },
+ "bronzino-portrait-of-a-young-man": {
+  "title": "Genç Bir Adamın Portresi",
+  "artist": "Bronzino",
+  "year_label": "1535",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "bronzino-venus-cupid-folly-and-time": {
+  "title": "Venüs, Cupid, Budalalık ve Zaman",
+  "artist": "Bronzino",
+  "year_label": "1545",
+  "museum": "National Gallery, Londra"
+ },
+ "cot-springtime": {
+  "title": "Bahar",
+  "artist": "Pierre-Auguste Cot",
+  "year_label": "1873",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "elder-landscape-with-the-fall-of-icarus": {
+  "title": "İkarus'un Düşüşüyle Manzara",
+  "artist": "Yaşlı Pieter Bruegel (atfedilen)",
+  "year_label": "1560",
+  "museum": "Belçika Kraliyet Güzel Sanatlar Müzeleri, Brüksel"
+ },
+ "friedrich-the-monk-by-the-sea": {
+  "title": "Deniz Kıyısındaki Keşiş",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Alte Nationalgalerie, Berlin"
+ },
+ "gogh-irises": {
+  "title": "Süsenler",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "J. Paul Getty Müzesi, Los Angeles"
+ },
+ "gogh-self-portrait-1887": {
+  "title": "Otoportre (1887)",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "goya-saturn-devouring-his-son": {
+  "title": "Oğlunu Yiyen Satürn",
+  "artist": "Francisco Goya",
+  "year_label": "1823",
+  "museum": "Prado, Madrid"
+ },
+ "hiroshige-night-snow-at-kambara": {
+  "title": "Kambara'da Gece Karı",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1833",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "klimt-mada-primavesi": {
+  "title": "Mäda Primavesi",
+  "artist": "Gustav Klimt",
+  "year_label": "1912",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "leochares-apollo-belvedere": {
+  "title": "Belvedere Apollonu",
+  "artist": "Leochares'ten kopya",
+  "year_label": "130",
+  "museum": "Vatikan Müzeleri, Vatikan"
+ },
+ "modigliani-jeanne-hebuterne": {
+  "title": "Jeanne Hébuterne",
+  "artist": "Amedeo Modigliani",
+  "year_label": "1919",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "monet-the-japanese-footbridge": {
+  "title": "Japon Köprüsü",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "Ulusal Sanat Galerisi, Washington"
+ },
+ "monet-the-magpie": {
+  "title": "Saksağan",
+  "artist": "Claude Monet",
+  "year_label": "1869",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "monet-water-lilies-agapanthus": {
+  "title": "Nilüferler (Agapanthus)",
+  "artist": "Claude Monet",
+  "year_label": "1920",
+  "museum": "Cleveland Sanat Müzesi"
+ },
+ "redon-the-cyclops": {
+  "title": "Kiklop",
+  "artist": "Odilon Redon",
+  "year_label": "1914",
+  "museum": "Kröller-Müller Müzesi, Otterlo"
+ },
+ "rembrandt-the-storm-on-the-sea-of-galilee": {
+  "title": "Celile Denizi'nde Fırtına",
+  "artist": "Rembrandt",
+  "year_label": "1633",
+  "museum": "Isabella Stewart Gardner Müzesi, Boston"
+ },
+ "whistler-nocturne-in-black-and-gold-the-falling-rocket": {
+  "title": "Siyah ve Altın Noktürn: Düşen Havai Fişek",
+  "artist": "James McNeill Whistler",
+  "year_label": "1875",
+  "museum": "Detroit Sanat Enstitüsü"
+ },
+ "arcimboldo-summer": {
+  "title": "Yaz",
+  "artist": "Giuseppe Arcimboldo",
+  "year_label": "1563",
+  "museum": "Kunsthistorisches Museum, Viyana"
+ },
+ "bamberg-horseman": {
+  "title": "Bamberg Atlısı",
+  "artist": "Anonim (Almanya)",
+  "year_label": "1235",
+  "museum": "Bamberg Katedrali"
+ },
+ "bernini-david": {
+  "title": "Davut",
+  "artist": "Gian Lorenzo Bernini",
+  "year_label": "1624",
+  "museum": "Borghese Galerisi, Roma"
+ },
+ "boccioni-states-of-mind-i-the-farewells": {
+  "title": "Ruh Halleri I: Vedalar",
+  "artist": "Umberto Boccioni",
+  "year_label": "1911",
+  "museum": "Modern Sanat Müzesi (MoMA), New York"
+ },
+ "breton-the-song-of-the-lark": {
+  "title": "Tarlakuşunun Şarkısı",
+  "artist": "Jules Breton",
+  "year_label": "1884",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "caillebotte-the-floor-scrapers": {
+  "title": "Parke Kazıyıcıları",
+  "artist": "Gustave Caillebotte",
+  "year_label": "1875",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "cassatt-the-child-s-bath": {
+  "title": "Çocuğun Banyosu",
+  "artist": "Mary Cassatt",
+  "year_label": "1893",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {
+  "title": "Sainte-Victoire Dağı ve Arc Vadisi Viyadüğü",
+  "artist": "Paul Cézanne",
+  "year_label": "1885",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "degas-little-dancer-aged-fourteen": {
+  "title": "On Dört Yaşındaki Küçük Dansçı",
+  "artist": "Edgar Degas",
+  "year_label": "1881",
+  "museum": "Ulusal Sanat Galerisi, Washington"
+ },
+ "degas-the-star-l-etoile": {
+  "title": "Yıldız (L'Étoile)",
+  "artist": "Edgar Degas",
+  "year_label": "1877",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "durer-knight-death-and-the-devil": {
+  "title": "Şövalye, Ölüm ve Şeytan",
+  "artist": "Albrecht Dürer",
+  "year_label": "1513",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "durer-melencolia-i": {
+  "title": "Melencolia I",
+  "artist": "Albrecht Dürer",
+  "year_label": "1514",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "eakins-the-gross-clinic": {
+  "title": "Gross Kliniği",
+  "artist": "Thomas Eakins",
+  "year_label": "1875",
+  "museum": "Philadelphia Sanat Müzesi"
+ },
+ "elder-the-peasant-wedding": {
+  "title": "Köylü Düğünü",
+  "artist": "Yaşlı Pieter Bruegel",
+  "year_label": "1567",
+  "museum": "Kunsthistorisches Museum, Viyana"
+ },
+ "fabriano-adoration-of-the-magi": {
+  "title": "Üç Kral'ın Tapınması",
+  "artist": "Gentile da Fabriano",
+  "year_label": "1423",
+  "museum": "Uffizi, Floransa"
+ },
+ "friedrich-the-abbey-in-the-oakwood": {
+  "title": "Meşelikteki Manastır",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Alte Nationalgalerie, Berlin"
+ },
+ "fuseli-the-nightmare": {
+  "title": "Kâbus",
+  "artist": "Henry Fuseli",
+  "year_label": "1781",
+  "museum": "Detroit Sanat Enstitüsü"
+ },
+ "gauguin-tahitian-women-on-the-beach": {
+  "title": "Sahilde Tahitili Kadınlar",
+  "artist": "Paul Gauguin",
+  "year_label": "1891",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "gogh-cafe-terrace-at-night": {
+  "title": "Gece Kafe Terası",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Kröller-Müller Müzesi, Otterlo"
+ },
+ "gogh-self-portrait-with-a-straw-hat": {
+  "title": "Hasır Şapkalı Otoportre",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "gogh-the-night-cafe": {
+  "title": "Gece Kafesi",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Yale Üniversitesi Sanat Galerisi, New Haven"
+ },
+ "gogh-the-potato-eaters": {
+  "title": "Patates Yiyenler",
+  "artist": "Vincent van Gogh",
+  "year_label": "1885",
+  "museum": "Van Gogh Müzesi, Amsterdam"
+ },
+ "gogh-wheatfield-with-crows": {
+  "title": "Buğday Tarlası ve Kargalar",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Gogh Müzesi, Amsterdam"
+ },
+ "heem-still-life-with-flowers-in-a-glass-vase": {
+  "title": "Cam Vazoda Çiçekli Natürmort",
+  "artist": "Jan Davidsz. de Heem",
+  "year_label": "1665",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "hunt-the-awakening-conscience": {
+  "title": "Uyanan Vicdan",
+  "artist": "William Holman Hunt",
+  "year_label": "1853",
+  "museum": "Tate Britain, Londra"
+ },
+ "kirchner-self-portrait-as-a-soldier": {
+  "title": "Asker Olarak Otoportre",
+  "artist": "Ernst Ludwig Kirchner",
+  "year_label": "1915",
+  "museum": "Allen Memorial Sanat Müzesi, Oberlin"
+ },
+ "klimt-beethoven-frieze": {
+  "title": "Beethoven Frizi",
+  "artist": "Gustav Klimt",
+  "year_label": "1902",
+  "museum": "Sezesyon Binası, Viyana"
+ },
+ "klimt-death-and-life": {
+  "title": "Ölüm ve Yaşam",
+  "artist": "Gustav Klimt",
+  "year_label": "1915",
+  "museum": "Leopold Müzesi, Viyana"
+ },
+ "kollwitz-woman-with-dead-child": {
+  "title": "Ölü Çocuğuyla Kadın",
+  "artist": "Käthe Kollwitz",
+  "year_label": "1903",
+  "museum": "Çeşitli koleksiyonlar"
+ },
+ "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {
+  "title": "Cadı Takiyasha ve İskelet Hayalet",
+  "artist": "Utagawa Kuniyoshi",
+  "year_label": "1844",
+  "museum": "Victoria and Albert Müzesi, Londra"
+ },
+ "leighton-flaming-june": {
+  "title": "Alevli Haziran",
+  "artist": "Frederic Leighton",
+  "year_label": "1895",
+  "museum": "Ponce Sanat Müzesi, Porto Riko"
+ },
+ "leighton-the-accolade": {
+  "title": "Şövalyeliğe Kabul",
+  "artist": "Edmund Blair Leighton",
+  "year_label": "1901",
+  "museum": "Özel koleksiyon"
+ },
+ "mantegna-lamentation-over-the-dead-christ": {
+  "title": "Ölü İsa'ya Ağıt",
+  "artist": "Andrea Mantegna",
+  "year_label": "1480",
+  "museum": "Brera Resim Galerisi, Milano"
+ },
+ "masaccio-holy-trinity": {
+  "title": "Kutsal Üçlü",
+  "artist": "Masaccio",
+  "year_label": "1427",
+  "museum": "Santa Maria Novella, Floransa"
+ },
+ "monet-la-grenouillere": {
+  "title": "La Grenouillère",
+  "artist": "Claude Monet",
+  "year_label": "1869",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "monet-rouen-cathedral-west-facade-sunlight": {
+  "title": "Rouen Katedrali, Batı Cephesi, Güneş Işığı",
+  "artist": "Claude Monet",
+  "year_label": "1894",
+  "museum": "Ulusal Sanat Galerisi, Washington"
+ },
+ "mucha-the-seasons": {
+  "title": "Mevsimler",
+  "artist": "Alphonse Mucha",
+  "year_label": "1896",
+  "museum": "Afiş serisi (çeşitli koleksiyonlar)"
+ },
+ "renoir-two-sisters-on-the-terrace": {
+  "title": "İki Kız Kardeş (Terasta)",
+  "artist": "Pierre-Auguste Renoir",
+  "year_label": "1881",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "sargent-el-jaleo": {
+  "title": "El Jaleo",
+  "artist": "John Singer Sargent",
+  "year_label": "1882",
+  "museum": "Isabella Stewart Gardner Müzesi, Boston"
+ },
+ "schiele-the-embrace": {
+  "title": "Kucaklaşma",
+  "artist": "Egon Schiele",
+  "year_label": "1917",
+  "museum": "Belvedere, Viyana"
+ },
+ "sphinx-of-hatshepsut": {
+  "title": "Hatşepsut Sfenksi",
+  "artist": "Anonim (Mısır)",
+  "year_label": "MÖ 1470",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "stella-battle-of-lights-coney-island-mardi-gras": {
+  "title": "Işıkların Savaşı, Coney Island, Mardi Gras",
+  "artist": "Joseph Stella",
+  "year_label": "1914",
+  "museum": "Yale Üniversitesi Sanat Galerisi, New Haven"
+ },
+ "tohaku-pine-trees": {
+  "title": "Çam Ağaçları",
+  "artist": "Hasegawa Tōhaku",
+  "year_label": "1595",
+  "museum": "Tokyo Ulusal Müzesi"
+ },
+ "waterhouse-hylas-and-the-nymphs": {
+  "title": "Hylas ve Su Perileri",
+  "artist": "John William Waterhouse",
+  "year_label": "1896",
+  "museum": "Manchester Sanat Galerisi"
+ },
+ "watts-hope": {
+  "title": "Umut",
+  "artist": "George Frederic Watts",
+  "year_label": "1886",
+  "museum": "Tate Britain, Londra"
+ },
+ "zurbaran-agnus-dei": {
+  "title": "Agnus Dei",
+  "artist": "Francisco de Zurbarán",
+  "year_label": "1640",
+  "museum": "Prado, Madrid"
+ },
+ "avercamp-winter-landscape-with-ice-skaters": {
+  "title": "Buz Patencileriyle Kış Manzarası",
+  "artist": "Hendrick Avercamp",
+  "year_label": "1608",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "bernini-the-rape-of-proserpina": {
+  "title": "Proserpina'nın Kaçırılışı",
+  "artist": "Gian Lorenzo Bernini",
+  "year_label": "1622",
+  "museum": "Borghese Galerisi, Roma"
+ },
+ "bierstadt-the-rocky-mountains-lander-s-peak": {
+  "title": "Kayalık Dağlar, Lander Zirvesi",
+  "artist": "Albert Bierstadt",
+  "year_label": "1863",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "bingham-fur-traders-descending-the-missouri": {
+  "title": "Missouri'de Akıntıyla İnen Kürk Tüccarları",
+  "artist": "George Caleb Bingham",
+  "year_label": "1845",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "bouguereau-the-birth-of-venus": {
+  "title": "Venüs'ün Doğuşu",
+  "artist": "William-Adolphe Bouguereau",
+  "year_label": "1879",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "brun-marie-antoinette-and-her-children": {
+  "title": "Marie Antoinette ve Çocukları",
+  "artist": "Élisabeth Vigée Le Brun",
+  "year_label": "1787",
+  "museum": "Versay Sarayı"
+ },
+ "caillebotte-paris-street-rainy-day": {
+  "title": "Paris Sokağı; Yağmurlu Gün",
+  "artist": "Gustave Caillebotte",
+  "year_label": "1877",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "caravaggio-judith-beheading-holofernes": {
+  "title": "Judith Holofernes'in Başını Keserken",
+  "artist": "Caravaggio",
+  "year_label": "1599",
+  "museum": "Palazzo Barberini, Roma"
+ },
+ "caravaggio-medusa": {
+  "title": "Medusa",
+  "artist": "Caravaggio",
+  "year_label": "1597",
+  "museum": "Uffizi, Floransa"
+ },
+ "caravaggio-supper-at-emmaus": {
+  "title": "Emmaus'ta Akşam Yemeği",
+  "artist": "Caravaggio",
+  "year_label": "1601",
+  "museum": "National Gallery, Londra"
+ },
+ "cezanne-the-basket-of-apples": {
+  "title": "Elma Sepeti",
+  "artist": "Paul Cézanne",
+  "year_label": "1893",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "chardin-the-ray": {
+  "title": "Vatoz",
+  "artist": "Jean Siméon Chardin",
+  "year_label": "1728",
+  "museum": "Louvre, Paris"
+ },
+ "church-niagara": {
+  "title": "Niagara",
+  "artist": "Frederic Edwin Church",
+  "year_label": "1857",
+  "museum": "Ulusal Sanat Galerisi, Washington"
+ },
+ "cot-the-storm": {
+  "title": "Fırtına",
+  "artist": "Pierre-Auguste Cot",
+  "year_label": "1880",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "courbet-the-painter-s-studio": {
+  "title": "Ressamın Atölyesi",
+  "artist": "Gustave Courbet",
+  "year_label": "1855",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "courbet-the-stone-breakers": {
+  "title": "Taş Kıranlar",
+  "artist": "Gustave Courbet",
+  "year_label": "1849",
+  "museum": "1945'te yok oldu (eskiden Dresden'de)"
+ },
+ "courbet-woman-with-a-parrot": {
+  "title": "Papağanlı Kadın",
+  "artist": "Gustave Courbet",
+  "year_label": "1866",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "cross-the-evening-air": {
+  "title": "Akşam Havası",
+  "artist": "Henri-Edmond Cross",
+  "year_label": "1893",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "david-antoine-laurent-lavoisier-and-his-wife": {
+  "title": "Antoine-Laurent Lavoisier ve Eşi",
+  "artist": "Jacques-Louis David",
+  "year_label": "1788",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "david-the-coronation-of-napoleon": {
+  "title": "Napolyon'un Taç Giyme Töreni",
+  "artist": "Jacques-Louis David",
+  "year_label": "1807",
+  "museum": "Louvre, Paris"
+ },
+ "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {
+  "title": "İmparator Napolyon Tuileries'deki Çalışma Odasında",
+  "artist": "Jacques-Louis David",
+  "year_label": "1812",
+  "museum": "Ulusal Sanat Galerisi, Washington"
+ },
+ "degas-the-millinery-shop": {
+  "title": "Şapkacı Dükkânı",
+  "artist": "Edgar Degas",
+  "year_label": "1885",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "donatello-david": {
+  "title": "Davut",
+  "artist": "Donatello",
+  "year_label": "1440",
+  "museum": "Bargello Müzesi, Floransa"
+ },
+ "duccio-maesta": {
+  "title": "Maestà",
+  "artist": "Duccio di Buoninsegna",
+  "year_label": "1311",
+  "museum": "Opera del Duomo Müzesi, Siena"
+ },
+ "durer-praying-hands": {
+  "title": "Dua Eden Eller",
+  "artist": "Albrecht Dürer",
+  "year_label": "1508",
+  "museum": "Albertina, Viyana"
+ },
+ "dying-gaul": {
+  "title": "Ölen Galyalı",
+  "artist": "Anonim (Roma kopyası)",
+  "year_label": "MÖ 220",
+  "museum": "Capitolini Müzeleri, Roma"
+ },
+ "elder-adam-and-eve": {
+  "title": "Âdem ile Havva",
+  "artist": "Yaşlı Lucas Cranach",
+  "year_label": "1526",
+  "museum": "Courtauld Galerisi, Londra"
+ },
+ "elder-the-triumph-of-death": {
+  "title": "Ölümün Zaferi",
+  "artist": "Yaşlı Pieter Bruegel",
+  "year_label": "1562",
+  "museum": "Prado, Madrid"
+ },
+ "fragonard-the-love-letter": {
+  "title": "Aşk Mektubu",
+  "artist": "Jean-Honoré Fragonard",
+  "year_label": "1770",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "friedrich-the-sea-of-ice": {
+  "title": "Buz Denizi",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1824",
+  "museum": "Hamburg Kunsthalle"
+ },
+ "gainsborough-mr-and-mrs-andrews": {
+  "title": "Bay ve Bayan Andrews",
+  "artist": "Thomas Gainsborough",
+  "year_label": "1750",
+  "museum": "National Gallery, Londra"
+ },
+ "gauguin-ia-orana-maria-hail-mary": {
+  "title": "Ia Orana Maria (Selam Sana Meryem)",
+  "artist": "Paul Gauguin",
+  "year_label": "1891",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "gauguin-the-yellow-christ": {
+  "title": "Sarı İsa",
+  "artist": "Paul Gauguin",
+  "year_label": "1889",
+  "museum": "Buffalo AKG Sanat Müzesi, Buffalo"
+ },
+ "gerard-portrait-of-juliette-recamier": {
+  "title": "Juliette Récamier'nin Portresi",
+  "artist": "François Gérard",
+  "year_label": "1805",
+  "museum": "Carnavalet Müzesi, Paris"
+ },
+ "ghiberti-gates-of-paradise": {
+  "title": "Cennet Kapıları",
+  "artist": "Lorenzo Ghiberti",
+  "year_label": "1452",
+  "museum": "Opera del Duomo Müzesi, Floransa"
+ },
+ "giotto-ognissanti-madonna": {
+  "title": "Ognissanti Madonnası",
+  "artist": "Giotto",
+  "year_label": "1310",
+  "museum": "Uffizi, Floransa"
+ },
+ "gogh-the-bedroom": {
+  "title": "Yatak Odası",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "gogh-wheat-field-with-cypresses": {
+  "title": "Servili Buğday Tarlası",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "goya-manuel-osorio-manrique-de-zuniga": {
+  "title": "Manuel Osorio Manrique de Zúñiga",
+  "artist": "Francisco Goya",
+  "year_label": "1788",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "goya-the-dog": {
+  "title": "Köpek",
+  "artist": "Francisco Goya",
+  "year_label": "1823",
+  "museum": "Prado, Madrid"
+ },
+ "hippopotamus-william": {
+  "title": "Su Aygırı (“William”)",
+  "artist": "Anonim (Mısır)",
+  "year_label": "MÖ 1900",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "hiroshige-shono-driving-rain": {
+  "title": "Shōno'da Sağanak Yağmur",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1833",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "ingres-napoleon-i-on-his-imperial-throne": {
+  "title": "İmparatorluk Tahtında I. Napolyon",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year_label": "1806",
+  "museum": "Ordu Müzesi, Paris"
+ },
+ "kandinsky-composition-vii": {
+  "title": "Kompozisyon VII",
+  "artist": "Wassily Kandinsky",
+  "year_label": "1913",
+  "museum": "Tretyakov Galerisi, Moskova"
+ },
+ "kirchner-potsdamer-platz": {
+  "title": "Potsdamer Platz",
+  "artist": "Ernst Ludwig Kirchner",
+  "year_label": "1914",
+  "museum": "Neue Nationalgalerie, Berlin"
+ },
+ "klimt-danae": {
+  "title": "Danae",
+  "artist": "Gustav Klimt",
+  "year_label": "1907",
+  "museum": "Özel koleksiyon"
+ },
+ "klimt-the-tree-of-life-stoclet-frieze": {
+  "title": "Hayat Ağacı (Stoclet Frizi)",
+  "artist": "Gustav Klimt",
+  "year_label": "1909",
+  "museum": "MAK, Viyana"
+ },
+ "klint-the-swan-no-17": {
+  "title": "Kuğu, No. 17",
+  "artist": "Hilma af Klint",
+  "year_label": "1915",
+  "museum": "Hilma af Klint Vakfı, Stockholm"
+ },
+ "leger-the-city": {
+  "title": "Şehir",
+  "artist": "Fernand Léger",
+  "year_label": "1919",
+  "museum": "Philadelphia Sanat Müzesi"
+ },
+ "martorell-saint-george-and-the-dragon": {
+  "title": "Aziz Georgios ve Ejderha",
+  "artist": "Bernat Martorell",
+  "year_label": "1435",
+  "museum": "Chicago Sanat Enstitüsü"
+ },
+ "masaccio-the-tribute-money": {
+  "title": "Vergi Parası",
+  "artist": "Masaccio",
+  "year_label": "1425",
+  "museum": "Brancacci Şapeli, Floransa"
+ },
+ "matisse-goldfish": {
+  "title": "Japon Balıkları",
+  "artist": "Henri Matisse",
+  "year_label": "1912",
+  "museum": "Puşkin Müzesi, Moskova"
+ },
+ "michelangelo-doni-tondo": {
+  "title": "Doni Tondo",
+  "artist": "Michelangelo",
+  "year_label": "1507",
+  "museum": "Uffizi, Floransa"
+ },
+ "michelangelo-dying-slave": {
+  "title": "Ölen Köle",
+  "artist": "Michelangelo",
+  "year_label": "1516",
+  "museum": "Louvre, Paris"
+ },
+ "michelangelo-moses": {
+  "title": "Musa",
+  "artist": "Michelangelo",
+  "year_label": "1515",
+  "museum": "San Pietro in Vincoli Kilisesi, Roma"
+ },
+ "monet-garden-at-sainte-adresse": {
+  "title": "Sainte-Adresse'te Bahçe",
+  "artist": "Claude Monet",
+  "year_label": "1867",
+  "museum": "Metropolitan Sanat Müzesi, New York"
+ },
+ "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {
+  "title": "Lavacourt'da Seine Üzerinde Gün Batımı, Kış Etkisi",
+  "artist": "Claude Monet",
+  "year_label": "1880",
+  "museum": "Petit Palais, Paris"
+ },
+ "monet-the-houses-of-parliament-sunset": {
+  "title": "Parlamento Binası, Gün Batımı",
+  "artist": "Claude Monet",
+  "year_label": "1903",
+  "museum": "Ulusal Sanat Galerisi, Washington"
+ },
+ "moreau-the-apparition": {
+  "title": "Beliriş",
+  "artist": "Gustave Moreau",
+  "year_label": "1876",
+  "museum": "Orsay Müzesi, Paris"
+ },
+ "morisot-summer-s-day": {
+  "title": "Yaz Günü",
+  "artist": "Berthe Morisot",
+  "year_label": "1879",
+  "museum": "National Gallery, Londra"
+ },
+ "moronobu-beauty-looking-back": {
+  "title": "Geriye Bakan Güzel",
+  "artist": "Hishikawa Moronobu",
+  "year_label": "1690",
+  "museum": "Tokyo Ulusal Müzesi"
+ },
+ "mucha-job": {
+  "title": "JOB",
+  "artist": "Alphonse Mucha",
+  "year_label": "1896",
+  "museum": "Afiş (çeşitli koleksiyonlar)"
+ },
+ "munch-madonna": {
+  "title": "Madonna",
+  "artist": "Edvard Munch",
+  "year_label": "1894",
+  "museum": "Munch Müzesi, Oslo"
+ },
+ "munch-the-sick-child": {
+  "title": "Hasta Çocuk",
+  "artist": "Edvard Munch",
+  "year_label": "1886",
+  "museum": "Ulusal Müze, Oslo"
+ }
 }
