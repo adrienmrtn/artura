@@ -1,0 +1,41 @@
+{
+ "teaser": "Jeden blesk a jeden tygr přikrčený ke skoku. Jenže kdo je tady vlastně překvapený?",
+ "lesson": [
+  {"type": "text", "text": "Práskne hrom. Na zlomek vteřiny celá džungle zbělá a v tom záblesku zahlédneš ve vysoké trávě tygra: hřbet prohnutý, oči vypoulené, zuby vyceněné. Za chvilku bude zase tma. Henri Rousseau maluje právě ten zlomek vteřiny a nic jiného."},
+  {"type": "text", "text": "Bouře vrcholí. Vítr strhává větve na jednu stranu a déšť padá v celých provazcích. Než si prohlédneš zvíře, mrkni na oblohu. To, co záblesk způsobilo, je tam nahoře pořád, jen to Rousseau namaloval tak tence, že to spousta lidí přehlédne."},
+  {"type": "find", "text": "Kde je blesk?", "spots": [
+   {"title": "Blesk", "text": "Bílá čára tenká jako vlas se klikatí vpravo nahoře za tmavým listím. Druhá větev blesku běží níž, směrem ke středu. A blesk určuje čas: tohle se děje právě teď."}
+  ]},
+  {"type": "text", "text": "Teď dává název větší smysl. Rousseau obraz vystavil v Paříži roku 1891 jako „Surpris !“, i s vykřičníkem. Jenže kdo je překvapený? Tygr, kterého vylekal hrom? Nebo někdo za pravým okrajem, koho se tygr právě chystá zaskočit? Francouzský název připouští obojí."},
+  {"type": "fact", "text": "O pár let později to Rousseau rozhodl po svém: tygr se prý právě chystá skočit na skupinu cestovatelů. Na plátně je ale nenajdeš. Oběti zůstaly za rámem."},
+  {"type": "text", "text": "Aby bylo to počasí skoro cítit na kůži, zkusil Rousseau něco, co u něj nebylo obvyklé. Hotovou džungli přejel dlouhými šikmými pruhy řídké, průsvitné šedé barvy. Malíři takové vrstvě říkají lazura. Celou scénu tak vidíš skrz déšť."},
+  {"type": "lines", "text": "V obraze se kříží několik sil.", "lines": [
+   {"label": "Déšť", "text": "Bledé, průsvitné pruhy deště padají šikmo. Jakmile si jich jednou všimneš, najdeš je všude: běží přes listy, kmeny i oblohu."},
+   {"label": "Vítr", "text": "Velké větve se od kmenů prudce ohýbají k pravému okraji plátna. Vítr a déšť si tak navzájem přetínají cestu."},
+   {"label": "Tygr", "text": "Hřbet má vyklenutý a tělo se pak svažuje k hlavě. Tygr míří po větru doprava, k tomu, co čeká mimo plátno."}
+  ]},
+  {"type": "text", "text": "Byla to Rousseauova první džungle. Bylo mu 47 let, pořád pracoval jako celník a maloval ve volném čase. Nechával lidi v domnění, že takové lesy viděl jako voják v Mexiku. Neviděl. Francii nikdy neopustil a tropy si přinesl ze skleníků pařížské botanické zahrady."},
+  {"type": "text", "text": "Jakmile to víš, je ten původ na obraze znát: listy ze zahrady a pokojové rostliny z květináčů tu vyrostly do velikosti stromů. A tygr je toporný jako zvíře překreslené z obrázku nebo podle vycpaniny, ne podle živé šelmy."},
+  {"type": "tour", "title": "Zvíře zblízka", "text": "Tři detaily, které kritikům v roce 1891 přišly směšné a pozdější malíře nadchly.", "spots": [
+   {"title": "Tlama a oči", "text": "Kulaté oko, přitisknuté uši, vousy kreslené jeden po druhém a červená tlama plná zubů. Napůl výhrůžka a napůl úlek, proto se název dá číst oběma způsoby."},
+   {"title": "Ocas", "text": "Tmavě a světle pruhovaný trčí z trávy daleko vlevo jako had. Podle toho poznáš, jak dlouhé musí být napůl skryté tělo."},
+   {"title": "Červený strom", "text": "Trs šarlatových listů ve světě zelené a okrové. Stojí přesně tam, kam tygr míří, jako výstražná světlice uprostřed bouře."}
+  ]},
+  {"type": "text", "text": "Většina recenzentů obraz odbyla jako dětinský. Mladý švýcarský malíř Félix Vallotton ale napsal pravý opak: tygra, který přepadá kořist, si nenechte ujít, „je to alfa a omega malířství“. Takové vážně míněné chvály se Rousseau v tisku dočkal jen zřídka."},
+  {"type": "fact", "text": "Po té pochvale ale série džunglí nepřišla, aspoň ne hned. Další tropický prales Rousseau namaloval až asi po třinácti letech. Skoro všechny jeho slavné džungle vznikly v posledních šesti letech jeho života."},
+  {"type": "text", "text": "Plátno o rozměrech asi 130 × 162 cm zůstávalo celá desetiletí v soukromých rukou. Londýnská National Gallery ho koupila v roce 1972."},
+  {"type": "key", "text": "Rousseau si džungli vymyslel ze skleníkových rostlin a vlastní fantazie a pak ji zastavil přesně v okamžiku blesku. Kdo se tu má leknout, to už název nechává na tobě."}
+ ],
+ "quiz": [
+  {"question": "Který okamžik obraz zachycuje?", "options": ["Tygra, který spí po bouři", "Okamžik záblesku", "Východ slunce nad džunglí"], "explanation": "Tenký bílý blesk na obloze prozrazuje, co scénu právě v tu vteřinu osvětluje."},
+  {"question": "Na koho se tygr podle Rousseaua chystá skočit?", "options": ["Na skupinu cestovatelů za rámem", "Na hada v trávě", "Na červeného ptáka"], "explanation": "Rousseau později řekl, že tygr chce skočit na cestovatele, které na obraze nevidíme."},
+  {"question": "Jak Rousseau namaloval déšť?", "options": ["Hustými bílými tečkami", "Vyškrábal ho do plátna nožem", "Šikmými pruhy řídké, průsvitné šedé barvy"], "explanation": "Přes celou scénu položil lazuru z průsvitných šedých pruhů."},
+  {"question": "Kde Rousseau studoval tropické rostliny?", "options": ["V Mexiku jako voják", "Ve sklenících pařížské botanické zahrady", "V Indii"], "explanation": "Francii nikdy neopustil a vycházel z rostlin v pařížských sklenících."},
+  {"question": "Kdo o obraze napsal, že je to „alfa a omega malířství“?", "options": ["Pablo Picasso", "Ředitel National Gallery", "Félix Vallotton"], "explanation": "Mladý švýcarský malíř to napsal v recenzi z roku 1891."}
+ ],
+ "facts": [
+  {"text": "Byla to vůbec první džungle, kterou Rousseau namaloval.", "explanation": "Vznikla v roce 1891 a malíř se k tématu vrátil až asi po třinácti letech."},
+  {"text": "Rousseau scénu namaloval podle vzpomínek na vojenskou službu v Mexiku.", "explanation": "Nechával lidi v tom domnění, ale Francii nikdy neopustil."},
+  {"text": "Cestovatele, které tygr loví, je vidět u pravého okraje.", "explanation": "Na plátně vůbec nejsou, Rousseau je nechal za rámem."}
+ ]
+}
