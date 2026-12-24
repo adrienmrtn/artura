@@ -1,0 +1,575 @@
+{
+ "notes": [
+  "Entry for plans/meta: Marriage A-la-Mode: The Tête à Tête, William Hogarth, year_label 1743, National Gallery, London (follow the glossary; title = the usual one in your language, \"tête à tête\" explained in the text).",
+  "If your language uses \"tête-à-tête\" as an ordinary word, play with it instead of explaining it at length. \"Squanderfield\" stays English with a gloss (to squander = to waste money). Pounds stay pounds.",
+  "DELIBERATE CHANGES from the English: the sword lies broken on the carpet (do not say it is in its scabbard); of the bills only one is paid, so the quiz says \"mostly unpaid bills\".",
+  "Thread: a marriage read like a crime scene; objects do the talking."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "breakfast after noon, a dog sniffing a pocket, a broken sword"
+  ],
+  "ends_on": "a marriage read like a crime scene",
+  "chars": 98
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "in June 1751 William Hogarth put six paintings up for sale and waited for the bidders; one man turned up ready to buy",
+     "John Lane walked away with all six for 126 pounds, a price that humiliated the most famous artist in London"
+    ],
+    "ends_on": "this is the second of those six pictures",
+    "chars": 269
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the hit",
+    "points": [
+     "the flop is strange, because the story was already a hit: Hogarth made his money from engravings, prints pulled in large numbers from copper plates, and the prints of this series had sold very well in 1745",
+     "people loved the tale: a bankrupt earl marries his son to a rich merchant's daughter"
+    ],
+    "ends_on": "he gets money, she gets a title, nobody gets love",
+    "chars": 343
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "scene two",
+    "points": [
+     "scene one was the contract; here, a few months later, we are in the couple's fine new London house",
+     "the title means a private chat, literally \"head to head\" in French"
+    ],
+    "ends_on": "before reading the faces, check the hour",
+    "chars": 209
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "a clock in this room tells you how late the day already is"
+    ],
+    "ends_on": "where is it?",
+    "chars": 72
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Past noon"
+     },
+     "text": {
+      "points": [
+       "a gilt clock sits in a tangle of green leaves, with a cat above it, fish beside it and a fat little idol below; its hands show that midday has passed"
+      ],
+      "ends_on": "breakfast is only now on the table",
+      "chars": 186
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the night",
+    "points": [
+     "past noon, and candles are still burning in the back room: nobody in this house went to bed at a decent hour, and the two of them did not spend the night together"
+    ],
+    "ends_on": "their bodies say the rest",
+    "chars": 198
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Three bodies, three moods"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "no one in this room"
+    ],
+    "ends_on": "is speaking to anyone else",
+    "chars": 47
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The husband"
+     },
+     "text": {
+      "points": [
+       "hat still on, hands deep in his pockets, legs flung out, he stares at nothing"
+      ],
+      "ends_on": "he has just come home, exhausted and probably hung over",
+      "chars": 135
+     }
+    },
+    {
+     "title": {
+      "means": "The wife"
+     },
+     "text": {
+      "points": [
+       "she stretches, eyes half closed, with a sideways glance that is more amused than worried"
+      ],
+      "ends_on": "she has had her own long night",
+      "chars": 128
+     }
+    },
+    {
+     "title": {
+      "means": "The steward"
+     },
+     "text": {
+      "points": [
+       "the man who keeps the accounts gives up: he raises his eyes and one hand to heaven and leaves with a fistful of bills"
+      ],
+      "ends_on": "only one of them has been paid",
+      "chars": 150
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the name",
+    "points": [
+     "Hogarth named his characters like labels on jars"
+    ],
+    "ends_on": "the young husband is Viscount Squanderfield: to squander is to waste money",
+    "chars": 125
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the detective",
+    "points": [
+     "where has the viscount been? Hogarth never tells you in words: he leaves clues around the armchair, as a crime writer would"
+    ],
+    "ends_on": "and gives the job of detective to the smallest character in the room",
+    "chars": 194
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "The evidence"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three clues"
+    ],
+    "ends_on": "all within reach of the husband's chair",
+    "chars": 53
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The dog's discovery"
+     },
+     "text": {
+      "points": [
+       "a little dog stretches up to sniff at his coat pocket; poking out of it is a woman's lace cap"
+      ],
+      "ends_on": "it does not belong to his wife",
+      "chars": 126
+     }
+    },
+    {
+     "title": {
+      "means": "The sword"
+     },
+     "text": {
+      "points": [
+       "his sword lies on the carpet, broken"
+      ],
+      "ends_on": "there was a brawl last night, and he did not win it",
+      "chars": 117
+     }
+    },
+    {
+     "title": {
+      "means": "A black spot"
+     },
+     "text": {
+      "points": [
+       "just under his ear is a round black patch"
+      ],
+      "ends_on": "across the series this mark hints at syphilis, a sexually transmitted disease then treated with mercury",
+      "chars": 133
+     }
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "Hogarth tells stories without a narrator"
+    ],
+    "ends_on": "objects do the talking, and you become the detective",
+    "chars": 95
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "her night",
+    "points": [
+     "her night left traces too: in the far room a servant yawns among chairs pushed about; playing cards litter the floor; near her feet lies a book on how to win at whist, a card game for money"
+    ],
+    "ends_on": "in front, a chair has been knocked over with the music books and violin cases still on it",
+    "chars": 281
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Hoyle",
+    "points": [
+     "that card book was real and brand new: Edmond Hoyle's guide to whist came out in 1742"
+    ],
+    "ends_on": "it sold so well that English speakers still say \"according to Hoyle\" to mean \"by the rules\"",
+    "chars": 179
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the taste",
+    "points": [
+     "there is a third target: taste",
+     "the rooms follow the grand Italian-inspired style that rich Londoners adored, and they are stuffed with expensive imports",
+     "Hogarth, who thought English buyers were being fleeced by dealers in foreign art, had fun with every shelf"
+    ],
+    "ends_on": "wander around it yourself",
+    "chars": 289
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The Roman bust"
+     },
+     "text": {
+      "points": [
+       "pride of place on the mantelpiece goes to an antique head with a broken nose"
+      ],
+      "ends_on": "for Hogarth, damaged antiques bought at high prices summed up a collector's foolishness",
+      "chars": 161
+     }
+    },
+    {
+     "title": {
+      "means": "The figurines"
+     },
+     "text": {
+      "points": [
+       "a crowd of squat imported figures and jars lines the shelf"
+      ],
+      "ends_on": "bought by the dozen because they were in fashion",
+      "chars": 109
+     }
+    },
+    {
+     "title": {
+      "means": "Cupid among ruins"
+     },
+     "text": {
+      "points": [
+       "over the fireplace, the god of love plays the bagpipes, sitting in rubble"
+      ],
+      "ends_on": "love in this house is already a ruin",
+      "chars": 112
+     }
+    },
+    {
+     "title": {
+      "means": "The curtained picture"
+     },
+     "text": {
+      "points": [
+       "next to solemn saints hangs a canvas so indecent it is kept behind a green curtain"
+      ],
+      "ends_on": "only a bare foot sticks out",
+      "chars": 118
+     }
+    },
+    {
+     "title": {
+      "means": "The yawning servant"
+     },
+     "text": {
+      "points": [
+       "a servant with a cloth cap on his head stretches and yawns"
+      ],
+      "ends_on": "last night's party kept the whole household up",
+      "chars": 92
+     }
+    },
+    {
+     "title": {
+      "means": "Hoyle on the floor"
+     },
+     "text": {
+      "points": [
+       "the whist manual lies open where it fell"
+      ],
+      "ends_on": "near the wife's slipper",
+      "chars": 66
+     }
+    },
+    {
+     "title": {
+      "means": "Music on the carpet"
+     },
+     "text": {
+      "points": [
+       "violin cases and an open music book lie on the upturned chair; in older pictures, a couple making music meant harmony"
+      ],
+      "ends_on": "here the instruments are shut away",
+      "chars": 153
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the paint",
+    "points": [
+     "for all the mockery, notice how lovely the paint is: her pink skirt, the silvery tablecloth, the soft greens of the wall",
+     "Hogarth attacked French fashion and painted in a light, pretty manner learned from French artists"
+    ],
+    "ends_on": "he even hired engravers from Paris to make the prints, because they were the best",
+    "chars": 303
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the law",
+    "points": [
+     "Hogarth was so often copied by pirate printers that he lobbied Parliament for protection"
+    ],
+    "ends_on": "the copyright law for engravers of 1735 is still nicknamed Hogarth's Act",
+    "chars": 160
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the end of the story",
+    "points": [
+     "the story ends badly in four more scenes: the wife takes a lover, the lover kills the viscount, the lover is hanged, and she swallows poison",
+     "\"à la mode\" means \"in fashion\""
+    ],
+    "ends_on": "Hogarth's point is that marrying for rank and cash was the fashion, and that it killed people",
+    "chars": 268
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "the six pictures had a happier fate than their characters: in 1824, when Britain bought the first paintings for its new National Gallery, the series that had drawn a single buyer in 1751 was among them"
+    ],
+    "ends_on": "it has belonged to the museum ever since",
+    "chars": 232
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "how the sale of the six paintings went in 1751"
+   },
+   "options": [
+    {
+     "says": "they sparked a bidding war"
+    },
+    {
+     "says": "a single buyer got all six cheaply"
+    },
+    {
+     "says": "they were seized by the king"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "John Lane bought the whole series for 126 pounds"
+    ],
+    "chars": 49
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what gives away the husband's night out"
+   },
+   "options": [
+    {
+     "says": "a letter on the table"
+    },
+    {
+     "says": "a woman's cap in his pocket, sniffed by the dog"
+    },
+    {
+     "says": "a portrait of his mistress on the wall"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the dog noses at a lace cap that is not his wife's"
+    ],
+    "chars": 51
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what the title phrase \"tête à tête\" literally means"
+   },
+   "options": [
+    {
+     "says": "head to head"
+    },
+    {
+     "says": "late breakfast"
+    },
+    {
+     "says": "marriage of fashion"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it is French for a private conversation, which this couple is not having"
+    ],
+    "chars": 73
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what the steward is carrying as he leaves"
+   },
+   "options": [
+    {
+     "says": "a tray of tea"
+    },
+    {
+     "says": "a bundle of mostly unpaid bills"
+    },
+    {
+     "says": "the wife's jewels"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he walks out in despair with the household bills"
+    ],
+    "chars": 49
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where Hogarth earned most of his money"
+   },
+   "options": [
+    {
+     "says": "from selling engravings"
+    },
+    {
+     "says": "from royal portraits"
+    },
+    {
+     "says": "from teaching at a university"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he sold prints in large numbers; these paintings sold poorly"
+    ],
+    "chars": 70
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "why one picture in the far room is kept behind a curtain"
+   },
+   "options": [
+    {
+     "says": "it is unfinished"
+    },
+    {
+     "says": "it is too indecent to show"
+    },
+    {
+     "says": "it is a mirror"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "only a bare foot peeks out of the hidden, improper painting"
+    ],
+    "chars": 60
+   },
+   "answer": 1
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "the scene takes place early in the morning, at dawn"
+   },
+   "explanation": {
+    "points": [
+     "the clock shows it is already past noon"
+    ],
+    "chars": 40
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the book on the floor is a guide to the card game whist"
+   },
+   "explanation": {
+    "points": [
+     "it is Hoyle's whist manual, first published in 1742"
+    ],
+    "chars": 52
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the series ends with the couple happily reconciled"
+   },
+   "explanation": {
+    "points": [
+     "the husband is killed by her lover and she takes poison"
+    ],
+    "chars": 56
+   },
+   "truth": false
+  }
+ ]
+}
