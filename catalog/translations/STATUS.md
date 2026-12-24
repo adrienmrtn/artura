@@ -29,3 +29,8 @@ Verified: quiz answers, true/false values and zoom coordinates are identical to 
 - Source inconsistencies in the English lessons, reported by translators and translated as written (Marc "two details" for three spots, Creation of Adam "three places" for four, Las Meninas nine vs eleven figures, Jonghelinck spelling, Bosch "strawberry" (madroño), Seurat/Gauguin "three kinds"/"two directions" line counts, Cezanne "five versions"). Worth fixing in the English first, then re-propagating.
 - Quotation marks: pt-PT normalised to « »; Latvian lessons mix „ “ and “ ” (not normalised).
 - Titles chosen by translators from memory (not looked up) in every glossary: a native review of `<lang>/meta.json` is advisable before release.
+
+## Beyond the first 100: written from a detailed plan (started 2026-12-24)
+- Method: `plans/<slug>.txt` (one detailed plan per lesson, in English notes, used by every language), `plans/BRIEF_WRITE.md` (the author never sees the English lesson), then a comparison of the facts with the English. Tool: `plans/plan.py build | check <lang> <slug>`.
+- Done, in Italian and Hungarian: `riace-bronzes`, `michelangelo-the-last-judgment`, `manet-a-bar-at-the-folies-bergere`, `millet-the-angelus`, `gogh-self-portrait-with-bandaged-ear`. Titles and museums in `plans/meta/<lang>.json`.
+- Not in the app and not in Supabase yet: these slugs are not in `selection.txt`. Not read by a native speaker.

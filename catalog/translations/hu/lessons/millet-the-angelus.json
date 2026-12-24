@@ -1,0 +1,41 @@
+{
+ "teaser": "1000 frankot ért, harminc évvel később pedig két nemzet küzdött érte, egészen 553 000 frankig.",
+ "lesson": [
+  {"type": "text", "text": "1860-ban nagyjából 1000 frankot adtak érte. 1889-ben egy párizsi árverésen 553 000 frankért ütötték le, ami rekord volt egy modern képért. Egy évre rá egy francia vevő már 800 000-et fizetett, hogy hazahozza Amerikából. Ugyanaz a festék, ugyanaz a vászon, harminc év különbséggel."},
+  {"type": "text", "text": "És mi rejlik a nagy számok mögött? Egy kis kép, körülbelül 55 x 66 cm, alig szélesebb egy kabinbőröndnél. Két földműves egy krumpliföldön, a nap végén. Abbahagyták az ásást, lehajtják a fejüket. Más nem is történik."},
+  {"type": "text", "text": "A cím elárulja, miért. Az Angelus, magyarul Úrangyala, katolikus imádság, amelyet naponta háromszor, reggel, délben és alkonyatkor mondanak el, amikor megszólal érte a harang. Ez tehát egy hang festménye. Jean-François Millet saját szavai szerint azt akarta, hogy hallani lehessen a harangokat. Még azt is megmutatja, hol szólnak."},
+  {"type": "find", "text": "Valahol ezen a tájon éppen harangoznak. Fülelj! Honnan jön a hang?", "spots": [
+   {"title": "A templomtorony", "text": "Parányi toronysisak a látóhatáron, épp a nő válla mögött. A hagyomány a Barbizon melletti Chailly templomának tartja. Millet Barbizonban élt."}
+  ]},
+  {"type": "text", "text": "A torony utólagos ötlet volt. A képet 1857-ben egy amerikai gyűjtő rendelte meg, de sosem jött el érte. Millet átdolgozta a vásznat, odafestette a templomtornyot, és új címet adott neki. Az első cím még a krumplitermésért mondott imáról szólt. Egy kései változtatás ikont csinált egy paraszti jelenetből."},
+  {"type": "fact", "text": "Az ötlet a gyerekkorából jött, egy normandiai tanyáról. Ha megszólalt az esti harang, a nagymamája mindenkit leállított a mezőn, és levett kalappal elmondatta az Úrangyalát a halottakért."},
+  {"type": "text", "text": "A pár az ég legvilágosabb foltja előtt áll, a fény tehát hátulról jön. Ezt hívják ellenfénynek. Az alakokból sötét formák lesznek, izzó szegéllyel, az arckifejezésük pedig elrejtőzik. Az arcukból semmit sem tudsz kiolvasni. Így minden mást kell figyelmesen olvasnod."},
+  {"type": "tour", "title": "Félbehagyott munka", "text": "Az arcok árnyékban vannak: a kezek és a szerszámok mesélnek.", "spots": [
+   {"title": "A kalap", "text": "Levette, és két kézzel, kissé esetlenül forgatva tartja a mellkasa előtt. Fedetlen fején megül az utolsó fény."},
+   {"title": "A nő keze", "text": "Álla alatt összeszorított tenyerek, és az egész teste rájuk hajol. A hátával és a vállával legalább annyira imádkozik, mint a kezével."},
+   {"title": "A villa", "text": "Az ásóvilla egyenesen áll a földben, pont ott, ahol a férfi abbahagyta. Hosszú nyele úgy dől, mint egy harmadik alak. Egy perc, és újra kézbe veszik."}
+  ]},
+  {"type": "text", "text": "A földben hagyott villa, a levett kalap: ez szünet, nem befejezés. Millet nem volt templomjáró, és nem tekintette ezt vallásos képnek. Egy szokást festett meg, a munkanapba beépült egypercnyi csendet, ahogy nemzedékek óta mindig."},
+  {"type": "fact", "text": "Az 1889-es árverés nemzeti drámává nőtt. Franciaország meg akarta szerezni a képet a Louvre-nak, de egy amerikai csoport nyert, és fizetős körútra küldte az Egyesült Államokban. 1890-ben Alfred Chauchard, egy párizsi áruház tulajdonosa visszavásárolta, később pedig a francia államra hagyta."},
+  {"type": "text", "text": "Ebből a pénzből Millet semmit sem látott. 1875 óta halott volt, a családja szegénységben élt, miközben a kereskedők vagyonokat kerestek a vásznain. A botrány is hozzájárult, hogy 1920-ban francia törvény született: minden újraeladásból jár egy kis rész a művésznek és örököseinek."},
+  {"type": "text", "text": "A hírnév furcsább figyelmet is hozott. A szürrealista Salvador Dalít valósággal kísértette az Angelus, újra meg újra megfestette. Meg volt győződve, hogy ez nem esti ima. Szerinte gyász. A bizonyíték pedig ott hevert a földön, kettejük között."},
+  {"type": "find", "text": "Dalí egyetlen tárgyra tapadt rá a két alak között. Melyik az?", "spots": [
+   {"title": "A kosár", "text": "Krumplis vesszőkosár a lábuknál, olyan sötét, hogy szinte beleolvad a földbe. Dalí kitartott mellette: itt először egy gyermekkoporsó volt, amelyet Millet átfestett."}
+  ]},
+  {"type": "text", "text": "1963-ban Dalí unszolására a Louvre megröntgenezte a vásznat. A kosár alatt tényleg előkerült egy korábbi, doboz alakú forma, amelyet Millet lefestett. Koporsó, vagy csak a kosár első próbája? Senki sem tudja megmondani. A kép hallgat, és a vonzereje részben épp ebben rejlik."},
+  {"type": "fact", "text": "1932-ben a Louvre egyik látogatója késsel támadt rá, és felhasította a vásznat. Kijavították. Ma az Orsay Múzeumban látható."},
+  {"type": "key", "text": "Szinte semmit sem mutat: két ember, egy szántóföld, egy szünet. Az ereje abban van, ami nem látható: egy harang hangjában és két árnyékba borult arc gondolataiban."}
+ ],
+ "quiz": [
+  {"question": "Mi az Angelus?", "options": ["Harangszóra, naponta háromszor mondott ima", "Aratás végi falusi ünnep", "A háttérben látható falu neve"], "explanation": "Katolikus imádság: reggel, délben és alkonyatkor."},
+  {"question": "Mit festett hozzá Millet, miután amerikai megrendelője nem jött a képért?", "options": ["A talicskát", "A második alakot", "A templomtornyot a látóhatárra"], "explanation": "Odafestette a tornyot, és Angelusra változtatta a címet."},
+  {"question": "Miért olyan nehéz kivenni az arcokat?", "options": ["Megfakult a festék", "A fény az alakok mögül jön", "Fátylat viselnek"], "explanation": "Ellenfény: a pár sötét formává válik a világos ég előtt."},
+  {"question": "Salvador Dalí szerint mi rejtőzött a kosár alatt?", "options": ["Egy gyermekkoporsó", "Egy második villa", "A festő aláírása"], "explanation": "Meg volt győződve, hogy Millet először egy kis koporsót festett oda."},
+  {"question": "Mihez járultak hozzá Franciaországban az Angelus óriási újraeladási árai?", "options": ["A művek külföldi eladásának tilalmához", "Az ingyenes belépéshez a Louvre-ba", "Egy törvényhez, amely részt ad a művésznek és örököseinek"], "explanation": "1920-as törvény: minden újraeladásból kis rész jár a művésznek és örököseinek."}
+ ],
+ "facts": [
+  {"text": "Millet meggazdagodott az Angelus rekordáron való eladásából.", "explanation": "1875-ben meghalt, jóval az 1889-es árverés előtt, a családja pedig szegény maradt."},
+  {"text": "A képen a férfi egyenesen a földbe szúrta a villáját.", "explanation": "A villa ott áll a földben, ahol abbahagyta az ásást."},
+  {"text": "Az Angelus óriási festmény, körülbelül három méter széles.", "explanation": "Csak mintegy 55 x 66 cm."}
+ ]
+}
