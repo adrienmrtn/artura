@@ -1,0 +1,37 @@
+{
+ "teaser": "Una montaña pintada y dibujada más de sesenta veces, y aquí con un pino plantado justo en medio.",
+ "lesson": [
+  {"type": "text", "text": "Más de sesenta: esas son, aproximadamente, las veces que Paul Cézanne volvió a esta montaña caliza, al óleo y a la acuarela. La Sainte-Victoire mide unos 1000 metros de altura y se alza al este de Aix-en-Provence, la ciudad donde él nació y donde murió."},
+  {"type": "text", "text": "Esta es una de las primeras versiones, de la primera mitad de la década de 1880. Cézanne plantó el caballete en una colina de Montbriand, una finca que el marido de su hermana había comprado hacía poco, y miró al este, a través del valle del río Arc. La montaña se ve todavía lejana, pálida y rosada, a la izquierda, y no domina. En las últimas versiones se adueña del lienzo."},
+  {"type": "fact", "text": "La primera vez que Cézanne escribió sobre esta vista fue tras verla desde un tren. En 1878 contó a su amigo de la infancia, el novelista Émile Zola, que la montaña había aparecido al pasar el tren por aquí y que él pensó: qué hermoso motivo. «Motivo» era su palabra para un tema digno de pintarse."},
+  {"type": "text", "text": "Ese ferrocarril está en el cuadro. A menudo se imagina a Cézanne como un pintor de la naturaleza eterna, pero metió en medio de su valle una obra de ingeniería casi nueva. Eso sí, es fácil tomarla por algo mucho más antiguo."},
+  {"type": "find", "text": "Un largo puente de arcos lleva el tren de un lado a otro del valle. ¿Dónde está?", "spots": [
+   {"title": "El viaducto", "text": "Una franja clara sobre una hilera de pequeños arcos, que llega hasta el borde derecho. Tenía apenas unos años y por él pasaba la línea de Aix a Marsella. Sin embargo, se asienta en el valle como un acueducto romano."}
+  ]},
+  {"type": "text", "text": "Ese aire sereno y antiguo no es casualidad. Cézanne admiraba los paisajes clásicos del siglo XVII, donde cada colina y cada templo ocupan su lugar exacto. Quería unir el color fresco de los impresionistas, que pintaban deprisa y al aire libre, con la solidez de aquellos cuadros. Por eso ordenó la vista en torno a unas pocas líneas firmes."},
+  {"type": "lines", "text": "Un valle organizado como un edificio.", "lines": [
+   {"label": "El pino", "text": "Un tronco desnudo sube casi por toda la altura del lienzo y parte la vista en dos. Muchos pintores se habrían echado a un lado. Cézanne convirtió el obstáculo en su pilar central."},
+   {"label": "El viaducto", "text": "Una línea larga, casi horizontal, cruza el tronco en ángulo recto. Árbol vertical, puente horizontal: el cuadro cuelga de esta cruz."},
+   {"label": "El camino", "text": "Un camino claro atraviesa los campos en diagonal y pasa por detrás del tronco. Te lleva desde el primer plano hasta el interior del valle."},
+   {"label": "La cresta", "text": "El perfil de la montaña sube hasta la cima y luego baja en una larga pendiente hacia la derecha, pasando por detrás del pino."}
+  ]},
+  {"type": "text", "text": "Ahora fíjate en lo que llena los huecos entre esas líneas. Los campos son pequeñas manchas verdes, ocres y naranjas, puestas con pinceladas cortas y paralelas, casi todas inclinadas en la misma dirección. El cielo está pintado con un toque parecido. Lo cercano y lo lejano están tejidos con el mismo hilo, y por eso la montaña parece a la vez distante y aplastada contra la superficie."},
+  {"type": "key", "text": "Cézanne no copió una vista: la reconstruyó pincelada a pincelada. Así, el cuadro se sostiene a la vez como una composición plana y como un espacio profundo."},
+  {"type": "fact", "text": "El lienzo lo compraron los Havemeyer, una familia de Nueva York enriquecida con el refinado de azúcar y una de las primeras de Estados Unidos en coleccionar a Cézanne. Llegó al Museo Metropolitano con su legado en 1929."},
+  {"type": "text", "text": "La fila de troncos de la izquierda funciona como el telón descorrido de un teatro. Detrás, diminutas casas de campo en forma de cubo salpican la llanura, cada una hecha con un par de toques crema y naranja. Unos veinticinco años después, jóvenes pintores de París miraron casas como estas y llevaron la idea mucho más lejos. Su estilo recibió el nombre de cubismo."},
+  {"type": "text", "text": "Cézanne siguió volviendo a la montaña dos décadas más, con la pincelada cada vez más suelta, hasta que las últimas versiones son casi mosaicos de azules y verdes. En octubre de 1906 lo sorprendió una tormenta mientras pintaba al aire libre y se desplomó de camino a casa. Murió más o menos una semana después."},
+  {"type": "fact", "text": "El nombre significa «Montaña de la Santa Victoria». Una tradición local lo relaciona con un general romano que derrotó a unas tribus invasoras en la llanura que hay a sus pies, unos cien años antes de nuestra era."}
+ ],
+ "quiz": [
+  {"question": "¿Cuántas veces, más o menos, pintó o dibujó Cézanne la montaña Sainte-Victoire?", "options": ["Unas cinco", "Más de sesenta", "Exactamente doce"], "explanation": "Volvió a la montaña en más de sesenta óleos y acuarelas."},
+  {"question": "¿Qué es la larga construcción con arcos que hay en el valle?", "options": ["Un viaducto de ferrocarril con solo unos años", "Un acueducto romano", "Una muralla medieval"], "explanation": "Por él pasaba la línea de tren entre Aix y Marsella."},
+  {"question": "¿Qué hizo Cézanne con el pino que se alzaba en medio de la vista?", "options": ["Lo dejó fuera", "Lo desplazó hasta el borde", "Lo convirtió en el pilar central del cuadro"], "explanation": "El tronco parte el lienzo y cruza el viaducto en ángulo recto."},
+  {"question": "¿Cómo están pintados los campos?", "options": ["Con pinceladas cortas y paralelas, casi todas inclinadas igual", "Con un difuminado liso e invisible", "Con puntos de color puro"], "explanation": "Los campos y el cielo reciben un toque inclinado parecido."},
+  {"question": "¿Qué quería decir Cézanne con la palabra «motivo»?", "options": ["Una cenefa decorativa", "Un tema digno de pintarse", "Una melodía musical"], "explanation": "Usaba esa palabra para una vista o un tema que quería pintar."}
+ ],
+ "facts": [
+  {"text": "La primera vez que Cézanne describió esta vista fue tras verla desde un tren.", "explanation": "En 1878 escribió a su amigo Zola para contárselo."},
+  {"text": "En esta versión temprana, la montaña llena todo el lienzo.", "explanation": "Aquí se ve lejana y pálida; solo se adueña del cuadro en las últimas versiones."},
+  {"text": "El cuadro llegó al Museo Metropolitano gracias a la familia Havemeyer.", "explanation": "Llegó con el legado de los Havemeyer en 1929."}
+ ]
+}
