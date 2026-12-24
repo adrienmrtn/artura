@@ -1,0 +1,35 @@
+{
+ "teaser": "Fuglen i tittelen fyller mindre enn en tusendel av lerretet.",
+ "lesson": [
+  {"type": "text", "text": "Mindre enn en tusendel. Omtrent så liten del av lerretet har lerken fått, fuglen som maleriet er oppkalt etter. Resten går til en åker, en himmel og en barbeint jente som har stanset opp."},
+  {"type": "find", "text": "Lerken er med i bildet, og den synger. Kan du få øye på den?", "spots": [
+   {"title": "Lerken", "text": "En mørk liten flekk med to vinger, høyt på den bleke himmelen. Sanglerker synger mens de stiger, ofte så høyt at du hører dem lenge før du ser dem. Breton lar deg lete, slik jenta gjør."}
+  ]},
+  {"type": "text", "text": "Det egentlige motivet er altså det å lytte. Jules Breton sto overfor et problem ingen maler kan løse direkte: en lyd. Løsningen hans var å male en som hører den, og gjøre reaksjonen så tydelig at du selv legger til sangen."},
+  {"type": "tour", "title": "Slik maler du en lyd", "text": "Tre steder der Breton viser hva sangen gjør, i stedet for selve sangen.", "spots": [
+   {"title": "Ansiktet", "text": "Haken er løftet, leppene atskilt, blikket vendt opp og til siden. Det ser ut som om hun holder pusten for å høre."},
+   {"title": "Sigden", "text": "Det krumme bladet henger glemt i høyre hånd. Det forteller hvor hun skulle: for å skjære korn for hånd, krumbøyd hele dagen."},
+   {"title": "Bare føtter", "text": "De står plantet på jordstien, den ene foran den andre, fanget midt i et skritt. Lerkene synger ved daggry, så hun er på vei til arbeidet, ikke på vei hjem."}
+  ]},
+  {"type": "text", "text": "Dermed leser du den røde skiven i horisonten på en ny måte: Det er en soloppgang. Lyset kommer bakfra, og derfor ligger ansiktet og blusen i skygge mens himmelen gløder oransje. Malere kaller denne effekten contre-jour, fransk for «mot dagslyset»."},
+  {"type": "fact", "text": "Breton både malte og skrev dikt. Han ga ut flere diktsamlinger, og senere i livet en erindringsbok om oppveksten på bygda, den samme bygda han aldri sluttet å male."},
+  {"type": "text", "text": "Han vokste opp i Courrières, en jordbrukslandsby nord i Frankrike, og malte folkene der i flere tiår. Men sammenlignet med malere som ga et hardere bilde av bygdelivet, er arbeiderne hans ikke knekket av slitet. Denne jenta er sterk og rank, nesten som en statue. Beundrerne syntes det var edelt, kritikerne at det var for pent til å være sant."},
+  {"type": "fact", "text": "I 1880 gikk en ung og ukjent Vincent van Gogh i dagevis gjennom Nord-Frankrike for å se stedet der Breton, som han beundret, bodde og arbeidet. Han kom fram til landsbyen, så teglsteinsmuren rundt malerens flotte nye atelier, mistet motet og gikk tilbake."},
+  {"type": "key", "text": "Breton hører til realismen på grunn av motivet: vanlige gårdsarbeidere. Men han maler dem med den verdigheten eldre kunst forbeholdt helgener og gudinner."},
+  {"type": "text", "text": "Bildet forlot snart Frankrike og havnet hos en samler i Chicago, og Amerika tok det til seg. I 1915 lånte forfatteren Willa Cather tittelen, The Song of the Lark, til en roman om en småbyjente som blir operasanger. I 1934 kåret en avis det til landets mest elskede maleri, og førstedame Eleanor Roosevelt presenterte det på verdensutstillingen i Chicago."},
+  {"type": "fact", "text": "Da hadde smaken i museene gått videre. Den moderne kunsten hadde kommet, og for mange eksperter virket en bondejente i morgengryet sentimental og gammeldags. Publikum stemte på henne likevel."},
+  {"type": "text", "text": "Skuespilleren Bill Murray har fortalt at han som ung mann i Chicago ruslet inn på museet etter en katastrofal kveld på scenen, med en følelse av at han ikke hadde noe igjen. Han ble stående foran denne jenta og tenkte: Hun har heller ikke de store utsiktene, men solen står opp, og hun får en ny sjanse. Så gikk han ut derfra og sto på videre."}
+ ],
+ "quiz": [
+  {"question": "Hvordan maler Breton lyden av lerken?", "options": ["Med noter på himmelen", "Ved å vise en som stanser for å lytte", "Ved å male fuglen kjempestor"], "explanation": "Han maler reaksjonen til den som lytter, og lar deg forestille deg sangen."},
+  {"question": "Når på dagen er det?", "options": ["Soloppgang", "Midt på dagen", "Solnedgang, etter arbeidet"], "explanation": "Lerkene synger ved daggry, og hun er på vei til arbeidet."},
+  {"question": "Hva holder jenta i hånden?", "options": ["En kurv med hvete", "En vannkrukke", "En sigd"], "explanation": "Et krumt blad til å skjære korn for hånd."},
+  {"question": "Hvilken berømt maler gikk i dagevis til Bretons landsby og så snudde?", "options": ["Claude Monet", "Vincent van Gogh", "Paul Gauguin"], "explanation": "Van Gogh kom fram til muren rundt Bretons atelier i 1880 og mistet motet."},
+  {"question": "Hva skjedde med maleriet i 1934?", "options": ["Det ble kåret til Amerikas mest elskede maleri", "Det ble stjålet fra museet", "Det ble solgt til en fransk samler"], "explanation": "Det vant en avisavstemning, og Eleanor Roosevelt presenterte det for publikum."}
+ ],
+ "facts": [
+  {"text": "Jentas ansikt blir belyst forfra av solen.", "explanation": "Solen står bak henne, så ansiktet ligger i skygge mot en glødende himmel."},
+  {"text": "Jules Breton ga også ut dikt.", "explanation": "Han utga flere diktsamlinger i tillegg til å male."},
+  {"text": "Maleriet har fått tittelen sin fra Willa Cathers roman The Song of the Lark.", "explanation": "Det var omvendt: Cather tok tittelen på romanen fra 1915 fra Bretons maleri fra 1884."}
+ ]
+}
