@@ -1,0 +1,38 @@
+{
+  "teaser": "Nel 1869 la giuria del Salon la respinse, probabilmente per colpa del colore delle ombre.",
+  "lesson": [
+    {"type": "text", "text": "Primavera del 1869. La giuria del Salon di Parigi guarda questo paesaggio innevato e dice no. Il Salon era l'enorme esposizione ufficiale dove si decidevano le carriere: restarne fuori voleva dire trovare pochi compratori. Monet aveva 28 anni, un figlio e un mare di debiti. E su questa tela ci contava."},
+    {"type": "text", "text": "L'aveva dipinta pochi mesi prima vicino a Étretat, sulla costa della Normandia. Lì Louis Gaudibert, un mecenate di Le Havre, lo aveva aiutato ad affittare una casa per l'inverno. Per una volta Monet aveva un tetto caldo, con la compagna Camille e il loro figlioletto. E fuori, neve alta sotto un sole basso."},
+    {"type": "text", "text": "Per un paesaggio fatto di così poco, il quadro è grande: 89 per 130 centimetri per un campo, una staccionata, qualche albero e un tetto. E una sola creatura viva, che dà il titolo al dipinto."},
+    {"type": "find", "text": "Il titolo promette una gazza, che però occupa pochissimo spazio. Dove si è posata?", "spots": [
+      {"title": "La gazza", "text": "Un uccello nero con un tocco di blu, sulla sbarra più alta di un rozzo cancello di legno. Sembra una piccola nota scura su un pentagramma, le cinque righe su cui si scrive la musica."}
+    ]},
+    {"type": "text", "text": "Tutto il resto si dispone intorno a quella piccola virgola nera. Prova a toglierla con l'immaginazione: la scena ammutolisce e si appiattisce. Con la gazza, invece, il bianco ha qualcosa che, per contrasto, lo fa risaltare. E senti il freddo immobile di una mattina in cui perfino un uccello resta fermo."},
+    {"type": "fact", "text": "Due inverni prima, a Honfleur, un giornalista si era imbattuto in Monet che dipingeva all'aperto nella neve. Raccontò di uno scaldapiedi, di un cavalletto e di un uomo avvolto in tre cappotti, con i guanti e il viso mezzo gelato."},
+    {"type": "text", "text": "E ora le ombre. Allora ai pittori si insegnava che l'ombra è il colore dell'oggetto reso più scuro aggiungendo marrone, grigio o nero. Monet, in mezzo alla neve, vide un'altra cosa. Segui la luce da un capo all'altro del quadro e prova a nominare i colori che vedi davvero."},
+    {"type": "tour", "title": "Non un solo bianco", "text": "Il sole è basso, dietro la staccionata, e allunga le ombre verso di te.", "spots": [
+      {"title": "Ombre blu", "text": "La lunga ombra della staccionata è blu e viola, non grigia. La neve in ombra riflette il cielo che ha sopra, e Monet ha dipinto proprio questo."},
+      {"title": "Neve al sole", "text": "Dove arriva il sole il bianco si scalda: è mescolato con del color crema e un po' di giallo, e steso in strati spessi."},
+      {"title": "Un cielo giallino", "text": "Vicino all'orizzonte il cielo non è affatto azzurro, ma giallo pallido e grigio. Quella luce calda fa sembrare le ombre blu ancora più blu."},
+      {"title": "Muro rosa, camini rossi", "text": "Il muro della casa è di un beige rosato, e due camini aggiungono macchioline rosso mattone: sono i colori più caldi della scena."}
+    ]},
+    {"type": "key", "text": "Le ombre hanno un colore. Il giallo del sole e il blu dell'ombra sono opposti che si esaltano a vicenda: con quella coppia Monet ha costruito un intero paesaggio bianco."},
+    {"type": "text", "text": "A occhi abituati alle ombre scure, tutto questo doveva sembrare sbagliato, perfino trascurato: chiaro, gessoso, senza quei toni cupi che davano profondità a un quadro come si deve. Neanche le pennellate aiutavano: Monet lasciava ovunque tocchi ben visibili. Nel 1869 pareva un abbozzo, non un'opera finita."},
+    {"type": "text", "text": "Monet non cambiò strada. Quel rifiuto e altri di quegli anni spinsero lui e i suoi amici verso un'idea che prese forma cinque anni dopo: esporre le proprie opere per conto loro, senza nessuna giuria. Quella prima mostra indipendente, nel 1874, diede il nome agli impressionisti."},
+    {"type": "fact", "text": "Nella sua vita Monet dipinse circa 140 scene di neve. Questa, che è tra le prime, è la più grande di tutte."},
+    {"type": "text", "text": "Il quadro respinto rimase in mani private per più di un secolo ed entrò nelle collezioni nazionali francesi soltanto nel 1984. Oggi si trova al Museo d'Orsay, ed è uno dei dipinti più amati di tutto il museo."},
+    {"type": "text", "text": "La prossima volta che esci in una luminosa mattina d'inverno, guarda bene le ombre sulla neve. Vedrai che aveva torto la giuria e ragione il pittore della gazza."}
+  ],
+  "quiz": [
+    {"question": "Che cosa successe quando Monet presentò La gazza al Salon del 1869?", "options": ["Vinse una medaglia", "La giuria la respinse", "La comprò lo Stato"], "explanation": "La giuria la respinse: un duro colpo per un pittore pieno di debiti."},
+    {"question": "Di che colore sono le ombre sulla neve?", "options": ["Blu e viola", "Marroni e nere", "Di un grigio puro"], "explanation": "Monet le dipinse blu perché la neve in ombra riflette il cielo."},
+    {"question": "Dov'è posata la gazza?", "options": ["Su un camino", "Su un ramo del grande albero", "Sulla sbarra più alta di un cancello di legno"], "explanation": "Sta sul cancello a sinistra, una piccola macchia scura contro la neve."},
+    {"question": "Dove dipinse Monet questa scena?", "options": ["A Parigi", "Vicino a Étretat, in Normandia", "Sulle Alpi"], "explanation": "Un mecenate lo aveva aiutato ad affittare una casa vicino a Étretat per l'inverno tra il 1868 e il 1869."},
+    {"question": "Quando entrò il quadro nelle collezioni nazionali francesi?", "options": ["Nel 1869", "Nel 1900", "Nel 1984"], "explanation": "Prima era rimasto in mani private per oltre un secolo."}
+  ],
+  "facts": [
+    {"text": "I colori più caldi della scena si trovano sulla casa e sui suoi camini rossi.", "explanation": "Quasi tutto il resto è bianco, blu, viola o giallo pallido."},
+    {"text": "Nel 1869 ai pittori si insegnava di solito a dipingere blu le ombre.", "explanation": "Si insegnava invece a scurire le ombre con il marrone, il grigio o il nero."},
+    {"text": "La gazza è la più grande tra le molte scene di neve di Monet.", "explanation": "Ne dipinse circa 140, e questa, tra le prime, è la più grande."}
+  ]
+}

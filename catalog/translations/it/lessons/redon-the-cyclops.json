@@ -1,0 +1,36 @@
+{
+  "teaser": "Da dietro un monte, un gigante con un occhio solo guarda una ninfa addormentata, e pare più timido che pericoloso.",
+  "lesson": [
+    {"type": "text", "text": "Tutto è immobile. Un gigante ha alzato la testa oltre la cresta di un monte e, per quest'unico istante, si limita a guardare. Sotto di lui, in una conca piena di fiori, una donna nuda dorme con un braccio piegato intorno alla testa. Lei non l'ha visto. Lui non ha fatto il minimo rumore."},
+    {"type": "text", "text": "Il gigante è Polifemo, un ciclope, uno dei mostri con un occhio solo del mito greco. La donna addormentata è Galatea, una ninfa del mare. Nell'antico poema di Ovidio lui ama lei, e lei ama un pastore di nome Aci. Quando Polifemo sorprende i due insieme, schiaccia Aci sotto un masso."},
+    {"type": "text", "text": "Odilon Redon non dipinge niente di tutto questo: nessun rivale, nessun masso che precipita, nessuna furia. Sceglie il momento prima che succeda qualcosa, quando il mostro è ancora soltanto uno che ama senza essere amato."},
+    {"type": "find", "text": "In mezzo a tanto colore è facile non vedere Galatea. Dov'è distesa?", "spots": [
+      {"title": "Galatea", "text": "Giace in diagonale in un nido di piante, con la testa verso l'alto a destra e un braccio piegato intorno al capo. Redon le dà quasi gli stessi toni dei fiori, come se fosse cresciuta lì."}
+    ]},
+    {"type": "text", "text": "Galatea quasi si confonde con il pendio. Intorno a lei la pittura è una crosta di tocchi viola, ruggine, verdi e rosa: fiori, corallo, muschio? Redon amava questo dubbio. Voleva forme che suggerissero più cose insieme e ti lasciassero il compito di completarle."},
+    {"type": "fact", "text": "Da giovane, a Bordeaux, Redon fu amico di un botanico, Armand Clavaud, che gli mostrava al microscopio piante e minuscoli organismi. Le strane forme che crescono nei suoi quadri, metà piante e metà animali, devono molto a quelle ore."},
+    {"type": "text", "text": "Ora risali il pendio fino al gigante. Un ciclope dovrebbe fare paura, e Redon ha dovuto decidere che cosa potesse esprimere un unico, enorme occhio."},
+    {"type": "tour", "title": "Il gigante", "text": "Tre tappe, dall'occhio giù fino alla roccia che lo nasconde.", "spots": [
+      {"title": "L'occhio", "text": "Un occhio enorme con la pupilla scura riempie il centro del volto. La testa si sporge sul pendio dove lei dorme. Non c'è rabbia: l'occhio è spalancato, con un'aria un po' preoccupata."},
+      {"title": "La bocca", "text": "Sotto l'occhio, una curva rossa. Può essere un sorriso timido o una bocca tenuta chiusa. In ogni caso è il viso di chi cerca di non svegliarla."},
+      {"title": "Spalla o roccia?", "text": "La spalla e il braccio si allungano sulla cresta e vi si confondono. La pelle bruna diventa pietra bruna: il gigante sembra un pezzo della montagna."}
+    ]},
+    {"type": "key", "text": "Redon fa del mostro la creatura gentile. Il quadro parla di un desiderio vissuto da lontano, non di un'aggressione."},
+    {"type": "text", "text": "Gli occhi ossessionavano Redon da decenni. Fin verso i cinquant'anni lavorò quasi solo in nero, con disegni a carboncino e litografie, stampe tratte da una pietra, che chiamava i suoi «noirs», i suoi neri. Uno dei più famosi, del 1882, mostra un gigantesco bulbo oculare che sale in cielo come una mongolfiera."},
+    {"type": "text", "text": "Poi, negli anni Novanta dell'Ottocento, il colore irruppe. Quando dipinse questo quadro aveva passato i settant'anni e lavorava a pastello e a olio con le tinte più accese che riusciva a trovare. L'occhio c'è ancora, ma l'incubo che lo circondava è diventato un giardino."},
+    {"type": "fact", "text": "Nel 1913, circa un anno prima di questo quadro, le opere di Redon furono esposte all'Armory Show di New York, la mostra che fece conoscere l'arte moderna all'America. Redon vi aveva più opere di qualunque altro artista, più di Cézanne, Picasso e Matisse."},
+    {"type": "text", "text": "Redon disse di voler mettere la logica del visibile al servizio dell'invisibile. Morì nel 1916. Pochi anni dopo i surrealisti, artisti che dipingevano i sogni di proposito, lo avrebbero rivendicato come un precursore."},
+    {"type": "text", "text": "Torna a quell'istante sospeso. L'occhio è aperto, la ninfa dorme. Redon non ci dice mai che cosa farà Polifemo. Lascia il gigante dalla sua parte del monte: guarda, e non osa."}
+  ],
+  "quiz": [
+    {"question": "Quale momento del mito sceglie Redon?", "options": ["Polifemo che schiaccia Aci con un masso", "Il gigante silenzioso sopra Galatea addormentata", "Galatea che fugge in mare"], "explanation": "Dipinge l'istante quieto prima che succeda qualcosa."},
+    {"question": "Che cos'erano i «noirs» di Redon?", "options": ["I suoi disegni a carboncino e le litografie in nero", "I suoi paesaggi notturni a olio", "Le sue sculture in bronzo scuro"], "explanation": "Fin verso i cinquant'anni lavorò quasi solo in nero."},
+    {"question": "Chi fece scoprire al giovane Redon la vita al microscopio?", "options": ["Il poeta Ovidio", "Il pittore Cézanne", "Il botanico Armand Clavaud"], "explanation": "Clavaud era un amico botanico di Bordeaux."},
+    {"question": "Come presenta Redon il ciclope?", "options": ["Come un aggressore furioso", "Come un gigante timido e gentile", "Come un gigante addormentato"], "explanation": "L'occhio e la bocca appaiono timidi, non arrabbiati."}
+  ],
+  "facts": [
+    {"text": "Nel quadro compare Aci, l'uomo amato da Galatea.", "explanation": "Redon elimina del tutto il rivale e la violenza."},
+    {"text": "All'Armory Show del 1913 Redon aveva più opere di qualunque altro artista.", "explanation": "Nessuno era rappresentato meglio di lui in quella mostra."},
+    {"text": "Redon usò colori vivaci per tutta la carriera.", "explanation": "Per decenni lavorò quasi solo in nero."}
+  ]
+}
