@@ -1,0 +1,530 @@
+{
+ "notes": [
+  "Entry for plans/meta: Summer, Giuseppe Arcimboldo, year_label 1563, Kunsthistorisches Museum, Vienna (follow the glossary).",
+  "Thread: one picture, two readings (a man, a harvest); a compliment disguised as a joke.",
+  "The head is in profile, turned to the RIGHT. Everything stays ambiguous between plant and face part: name the plant first, then what it plays.",
+  "\"Maize\" = corn, the American plant. \"Wheat ear\" and \"oats\" are cereals: do not mix them up with maize. \"Ear\" (body) and \"ear\" (wheat) must not be confused in your language.",
+  "\"Panel\" = wooden board. \"Fecit\" stays in Latin, explained. \"Elements\" = earth, air, fire, water.",
+  "The pictures were painted in 1563 and given to the emperor in 1569: do not say they were painted for New Year."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "a face built from a market stall"
+  ],
+  "ends_on": "with the painter's name woven into the collar",
+  "chars": 80
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook, the object",
+    "points": [
+     "start with the object: a board of limewood, about 67 cm tall and 51 wide",
+     "wood, not canvas: a smooth, hard surface on which a fine brush can draw the bristles of a wheat ear one by one"
+    ],
+    "ends_on": "on that board Giuseppe Arcimboldo painted a man without a single piece of human flesh",
+    "chars": 322
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the double picture",
+    "points": [
+     "from across a room you see a profile turned to the right: nose, cheek, a smiling mouth, a high collar, a coat",
+     "walk closer and the person falls apart into a harvest",
+     "step back and he returns"
+    ],
+    "ends_on": "your brain cannot hold both readings at once, and that flicker is the whole pleasure of the picture",
+    "chars": 297
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "who he was",
+    "points": [
+     "Arcimboldo came from Milan, where he had designed stained glass and tapestries for churches",
+     "in 1562 he moved to Vienna as a painter at the court of the Habsburgs, the family that ruled the Holy Roman Empire",
+     "the next year he painted four heads, one for each season"
+    ],
+    "ends_on": "in this one he made sure nobody could miss who had painted it, and when",
+    "chars": 314
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "the year of the painting is hidden in the straw coat, woven in like a basket pattern",
+     "where?"
+    ],
+    "chars": 89
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "1563"
+     },
+     "text": {
+      "points": [
+       "the four digits are plaited into the shoulder, as if a weaver had worked them into the straw",
+       "painters usually sign in a corner",
+       "Arcimboldo makes his date part of the costume"
+      ],
+      "chars": 175
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the name",
+    "points": [
+     "the collar just above does the same with his name: GIUSEPPE ARCIMBOLDO, then an F for the Latin \"fecit\", \"made this\"",
+     "the coat is woven straw, with ripe wheat ears bristling at the neck"
+    ],
+    "ends_on": "Summer wears the grain harvest the way a nobleman wears a ruff",
+    "chars": 295
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the gift",
+    "points": [
+     "on New Year's Day 1569 the four Seasons were presented to Emperor Maximilian II, together with four heads of the Elements: Earth, Air, Fire and Water"
+    ],
+    "ends_on": "a poem came with them, explaining that the pictures praised the emperor",
+    "chars": 220
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the logic of the praise",
+    "points": [
+     "praised him how? an emperor rules people, and through them the land and all that grows on it",
+     "if a season itself takes a human face and wears a courtier's coat, then nature looks like an orderly subject of the crown"
+    ],
+    "ends_on": "it was a joke and a compliment, and the court got both",
+    "chars": 306
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "believable pieces",
+    "points": [
+     "the compliment only works if every piece is believable",
+     "Arcimboldo painted each fruit like a careful portrait from life, at a court that kept gardens and collected rare plants"
+    ],
+    "ends_on": "then he had to choose which fruit could play which part of a face",
+    "chars": 241
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Casting the face"
+   },
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "almost every feature is played by something from the summer garden",
+     "see how well the shapes are cast"
+    ],
+    "chars": 92
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The nose"
+     },
+     "text": {
+      "points": [
+       "a warty cucumber, green and yellowish, hangs in exactly the curve of a long nose"
+      ],
+      "chars": 104
+     }
+    },
+    {
+     "title": {
+      "means": "The cheek"
+     },
+     "text": {
+      "points": [
+       "a peach, with its soft blush and natural crease, makes a round, sunburned cheek",
+       "even its fuzz reads as skin"
+      ],
+      "chars": 115
+     }
+    },
+    {
+     "title": {
+      "means": "The eye"
+     },
+     "text": {
+      "points": [
+       "a dark cherry sits in the socket and catches a point of light, like a pupil",
+       "small pears make the eyelids, and an ear of wheat arches above as the eyebrow"
+      ],
+      "chars": 160
+     }
+    },
+    {
+     "title": {
+      "means": "The smile"
+     },
+     "text": {
+      "points": [
+       "the mouth is an open pea pod, and the row of peas makes the teeth",
+       "cherries stand in for the lips"
+      ],
+      "chars": 105
+     }
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "a composite head is a portrait put together from objects"
+    ],
+    "ends_on": "Arcimboldo's rule: each object stays exactly itself and still lands in the right place to be read as a face",
+    "chars": 166
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the novelties",
+    "points": [
+     "there is something else in that head that a visitor in 1563 could have noticed before the smile: two of the plants were novelties",
+     "behind the cheek stands an ear of maize, a crop from the Americas that Europeans had known for only a few decades",
+     "near it hangs a dark eggplant, a plant that came from Asia"
+    ],
+    "ends_on": "Summer also shows how far the emperor's reach went",
+    "chars": 350
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the set today",
+    "points": [
+     "the original set did not stay together",
+     "Vienna still has Summer and Winter from 1563, Spring ended up in Madrid, and the first Autumn is lost"
+    ],
+    "ends_on": "the four in the Louvre are a later set, painted by Arcimboldo himself in 1573",
+    "chars": 238
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "Mannerism",
+    "points": [
+     "this kind of invention has a name, Mannerism: a style of the 1500s that prized cleverness, artifice and surprise over calm, natural balance",
+     "courts loved riddles, mechanical toys and cabinets of curiosities, rooms full of shells, fossils and rare seeds"
+    ],
+    "ends_on": "Arcimboldo's heads are such a cabinet squeezed into a face",
+    "chars": 330
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "forgotten and found",
+    "points": [
+     "he served three emperors, designed costumes for their festivals and pageants, and went home to Milan with a noble title",
+     "after his death in 1593 he was largely forgotten, filed away as a maker of curiosities"
+    ],
+    "ends_on": "in the 20th century the Surrealists, artists such as Salvador Dalí who loved double images, claimed him as an ancestor",
+    "chars": 323
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the trick lives on",
+    "points": [
+     "the trick outlived the court"
+    ],
+    "ends_on": "children's books, posters and animated films still build faces out of vegetables, and Arcimboldo is the painter everyone thinks of when they see one",
+    "chars": 209
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing, over to you",
+    "points": [
+     "the harvest is yours now",
+     "wander through it"
+    ],
+    "ends_on": "see how many crops you can name before the face pulls itself together again",
+    "chars": 124
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "Maize"
+     },
+     "text": {
+      "points": [
+       "a corn cob in its pale husk, with dark red kernels showing",
+       "in the 1560s this was still a newcomer from the other side of the ocean"
+      ],
+      "chars": 117
+     }
+    },
+    {
+     "title": {
+      "means": "Eggplant"
+     },
+     "text": {
+      "points": [
+       "the glossy purple eggplant hangs at the back of the head, below the ear, like a heavy earring"
+      ],
+      "chars": 77
+     }
+    },
+    {
+     "title": {
+      "means": "An artichoke"
+     },
+     "text": {
+      "points": [
+       "it sprouts from the chest like a flower pinned to a lapel",
+       "artichokes were a fashionable luxury on rich tables"
+      ],
+      "chars": 124
+     }
+    },
+    {
+     "title": {
+      "means": "The chin"
+     },
+     "text": {
+      "points": [
+       "two pears, one pale and one golden, round off the chin and jaw"
+      ],
+      "chars": 63
+     }
+    },
+    {
+     "title": {
+      "means": "Garlic and onions"
+     },
+     "text": {
+      "points": [
+       "white bulbs with papery skins fill the hollow behind the jaw, between cheek and neck"
+      ],
+      "chars": 85
+     }
+    },
+    {
+     "title": {
+      "means": "The hat"
+     },
+     "text": {
+      "points": [
+       "plums, cherries, berries and leaves pile up into a headdress",
+       "a melon sits at the back of the head"
+      ],
+      "chars": 99
+     }
+    },
+    {
+     "title": {
+      "means": "Oats"
+     },
+     "text": {
+      "points": [
+       "drooping stalks of oats spring from the back of the head, like a plume on a hat"
+      ],
+      "chars": 79
+     }
+    },
+    {
+     "title": {
+      "means": "The signature"
+     },
+     "text": {
+      "points": [
+       "follow the letters woven around the collar: GIUSEPPE ARCIMBOLDO F.",
+       "the F stands for \"fecit\", Latin for \"made this\""
+      ],
+      "chars": 115
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what Summer is painted on"
+   },
+   "options": [
+    {
+     "says": "a stretched canvas"
+    },
+    {
+     "says": "a sheet of copper"
+    },
+    {
+     "says": "a limewood panel"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the smooth wood let Arcimboldo paint very fine detail"
+    ],
+    "chars": 54
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "where Arcimboldo put the date 1563"
+   },
+   "options": [
+    {
+     "says": "woven into the straw shoulder of the coat"
+    },
+    {
+     "says": "on a paper label in the corner"
+    },
+    {
+     "says": "carved into the peach"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the digits are plaited into the coat, and his name is in the collar"
+    ],
+    "chars": 68
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what forms the teeth"
+   },
+   "options": [
+    {
+     "says": "kernels of corn"
+    },
+    {
+     "says": "peas in an open pod"
+    },
+    {
+     "says": "cloves of garlic"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the mouth is an open pea pod, with the peas as teeth"
+    ],
+    "chars": 53
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "why the maize could have struck a viewer in 1563"
+   },
+   "options": [
+    {
+     "says": "it was a recent arrival from the Americas"
+    },
+    {
+     "says": "it was a symbol of winter"
+    },
+    {
+     "says": "it was forbidden at court"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Europeans had known it for only a few decades"
+    ],
+    "chars": 48
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "which 20th-century artists rediscovered Arcimboldo"
+   },
+   "options": [
+    {
+     "says": "the Impressionists"
+    },
+    {
+     "says": "the Cubists"
+    },
+    {
+     "says": "the Surrealists"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Surrealists such as Dalí loved his double images"
+    ],
+    "chars": 49
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "the Seasons were given to Emperor Maximilian II as a New Year's present"
+   },
+   "explanation": {
+    "points": [
+     "they were presented on New Year's Day 1569, with the four Elements"
+    ],
+    "chars": 66
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "the nose of Summer is a carrot"
+   },
+   "explanation": {
+    "points": [
+     "it is a warty cucumber"
+    ],
+    "chars": 29
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "all four panels of the original 1563 set are still together in Vienna"
+   },
+   "explanation": {
+    "points": [
+     "Vienna keeps only Summer and Winter",
+     "Spring is in Madrid and Autumn is lost"
+    ],
+    "chars": 76
+   },
+   "truth": false
+  }
+ ]
+}
