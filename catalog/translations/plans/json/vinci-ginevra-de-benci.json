@@ -1,0 +1,383 @@
+{
+ "notes": [
+  "Entry for plans/meta: Ginevra de' Benci, Leonardo da Vinci, year_label 1474, National Gallery of Art, Washington (follow the glossary).",
+  "Leonardo, Verrocchio, Mona Lisa, tempera: as in your other Leonardo lessons. ginepro (Italian for juniper): keep, the pun needs it. Lorenzo di Credi, Bernardo Bembo: usual forms. Metric only.",
+  "\"Perhaps\", \"many scholars think\", \"may have ordered\": keep. The missing part is \"perhaps a third\".",
+  "DELIBERATE CHANGE from the English: the teaser says \"perhaps a third\" of the picture is missing.",
+  "Thread: what is left when the hands are gone."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "a teenager's face, a bush that spells her name"
+  ],
+  "ends_on": "and a missing piece, perhaps a third of the picture",
+  "chars": 83
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "in a museum in New York hangs a small portrait by Lorenzo di Credi: a pale young woman in dark clothes stands before a spiky bush, holding a ring; it looks like a memory of the picture in front of you, repainted by someone who had it in his head"
+    ],
+    "ends_on": "Credi trained in the same Florentine workshop as Leonardo",
+    "chars": 305
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the missing hands",
+    "points": [
+     "that echo matters because it has something this painting lacks: hands; Leonardo's panel is almost square today, about 38 by 37 centimetres, smaller than a sheet of newspaper; it was once taller"
+    ],
+    "ends_on": "at some point the bottom was sawn off, perhaps because of damage, and her arms went with it",
+    "chars": 294
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the drawing",
+    "points": [
+     "a drawing by Leonardo in the British royal collection at Windsor shows a woman's hands, one resting near her chest"
+    ],
+    "ends_on": "many scholars think it records what the lost lower part of this portrait looked like",
+    "chars": 201
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the sitter",
+    "points": [
+     "the sitter is Ginevra de' Benci, daughter of a wealthy Florentine banking family; she was about 16 and probably just married, in 1474; Leonardo was 22, still working under his master Verrocchio"
+    ],
+    "ends_on": "this is his first known portrait, and already he hides a riddle in it",
+    "chars": 265
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "her name is written in this picture without a single letter"
+    ],
+    "ends_on": "tap what you think spells \"Ginevra\"",
+    "chars": 97
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The juniper"
+     },
+     "text": {
+      "points": [
+       "the dark bush with needle-sharp leaves is a juniper, ginepro in Italian; ginepro, Ginevra: a pun that her friends would catch at once"
+      ],
+      "ends_on": "juniper was also a symbol of a woman's virtue",
+      "chars": 181
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the bush's second job",
+    "points": [
+     "the bush does a second job: it wraps her head in darkness, so her skin seems to give off light; and it lets Leonardo break a rule: Florentine women were normally painted in strict profile, indoors, like faces on coins"
+    ],
+    "ends_on": "Ginevra is outside, turned three-quarters toward us",
+    "chars": 271
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "this is one of the first Italian portraits to turn a woman toward the viewer and set her in open air"
+    ],
+    "ends_on": "thirty years later Leonardo used the same idea for the Mona Lisa",
+    "chars": 167
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the material",
+    "points": [
+     "he could try this because of a new material: most Florentines still painted with tempera, pigment mixed with egg, which dries in minutes; Leonardo used oil, the technique of painters from the Netherlands"
+    ],
+    "ends_on": "oil stays wet for days, so tones can be blended until no brushmark remains",
+    "chars": 280
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the fingerprints",
+    "points": [
+     "Leonardo blended with more than brushes: in the sky near the juniper, museum conservators have found his fingerprints"
+    ],
+    "ends_on": "pressed into the wet paint where he softened it with his hand",
+    "chars": 181
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "What oil paint allows"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three places"
+    ],
+    "ends_on": "where the slow-drying paint shows what it can do",
+    "chars": 62
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Porcelain skin"
+     },
+     "text": {
+      "points": [
+       "no line marks the edge of the nose or the hollow of the cheek: light slides into shadow without a step"
+      ],
+      "ends_on": "her heavy lids and closed mouth give nothing away",
+      "chars": 154
+     }
+    },
+    {
+     "title": {
+      "means": "Ringlets"
+     },
+     "text": {
+      "points": [
+       "each curl is a tiny spiral with its own highlight, painted hair by hair"
+      ],
+      "ends_on": "Leonardo loved spirals all his life: he drew whirlpools of water the same way",
+      "chars": 148
+     }
+    },
+    {
+     "title": {
+      "means": "Blue distance"
+     },
+     "text": {
+      "points": [
+       "trees, still water and two thin spires melt into a blue haze; distant things look paler and bluer through air"
+      ],
+      "ends_on": "Leonardo is already painting the atmosphere itself",
+      "chars": 162
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the mood",
+    "points": [
+     "the haze, the plain brown dress, the unsmiling mouth: people have read sadness into her for centuries; we know little for sure; she wrote poetry, and exactly one line survives: \"I ask your forgiveness and I am a mountain tiger\""
+    ],
+    "ends_on": "it suits that face rather well",
+    "chars": 260
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the back",
+    "points": [
+     "the back of the panel is painted too: a sprig of juniper sits inside a wreath of laurel and palm, with a Latin motto meaning \"Beauty adorns virtue\""
+    ],
+    "ends_on": "infrared study found another motto underneath, that of Bernardo Bembo, a Venetian ambassador who admired Ginevra and may have ordered the picture",
+    "chars": 295
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the price",
+    "points": [
+     "the National Gallery of Art bought the portrait from the princes of Liechtenstein in 1967 for about five million dollars, then the highest price ever paid for a painting"
+    ],
+    "ends_on": "it remains the only painting by Leonardo on public view in the Americas",
+    "chars": 243
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "go back to Credi's woman with her ring and her hands: she is easier to like and easier to forget; Ginevra, cut off at the chest, gives you only a face and a stare"
+    ],
+    "ends_on": "would the picture hold you this way if the rest had survived?",
+    "chars": 225
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what the juniper bush is doing behind her"
+   },
+   "options": [
+    {
+     "says": "it was her family's coat of arms"
+    },
+    {
+     "says": "its Italian name, ginepro, plays on \"Ginevra\""
+    },
+    {
+     "says": "Leonardo painted her in his own garden"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "ginepro and Ginevra sound alike, and juniper also stood for virtue"
+    ],
+    "chars": 67
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what is missing from the painting today"
+   },
+   "options": [
+    {
+     "says": "the landscape"
+    },
+    {
+     "says": "the signature"
+    },
+    {
+     "says": "the lower part, with her hands"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the bottom of the panel was cut off at some point"
+    ],
+    "chars": 50
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "how Florentine women were usually painted before this"
+   },
+   "options": [
+    {
+     "says": "in strict profile, indoors"
+    },
+    {
+     "says": "smiling, facing the viewer"
+    },
+    {
+     "says": "full length, in gardens"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Leonardo broke the habit by turning her three-quarters and placing her outside"
+    ],
+    "chars": 79
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what trace of Leonardo conservators have found in the paint"
+   },
+   "options": [
+    {
+     "says": "a hidden date"
+    },
+    {
+     "says": "his fingerprints"
+    },
+    {
+     "says": "a sketch of the Mona Lisa"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "he softened wet oil paint with his fingers and left prints in the sky"
+    ],
+    "chars": 70
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what in oil paint helped Leonardo blend tones so smoothly"
+   },
+   "options": [
+    {
+     "says": "it is cheaper than tempera"
+    },
+    {
+     "says": "it is always transparent"
+    },
+    {
+     "says": "it dries slowly"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "oil stays wet for days, unlike egg tempera, which dries in minutes"
+    ],
+    "chars": 67
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "the back of the panel is painted with a wreath and a motto"
+   },
+   "explanation": {
+    "points": [
+     "it shows juniper inside laurel and palm, with a motto meaning \"Beauty adorns virtue\""
+    ],
+    "chars": 85
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Leonardo painted Ginevra de' Benci late in life, after the Mona Lisa"
+   },
+   "explanation": {
+    "points": [
+     "he was about 22; the Mona Lisa came some thirty years later"
+    ],
+    "chars": 60
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "several paintings by Leonardo are on public view in American museums"
+   },
+   "explanation": {
+    "points": [
+     "this is the only one on public view in the Americas"
+    ],
+    "chars": 52
+   },
+   "truth": false
+  }
+ ]
+}
