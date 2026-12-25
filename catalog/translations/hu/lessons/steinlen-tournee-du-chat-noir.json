@@ -1,0 +1,37 @@
+{
+ "teaser": "A világ leghíresebb macskája egy kabarét reklámozott, amelynek már csak egy éve volt hátra.",
+ "lesson": [
+  {"type": "text", "text": "Tizenhat: ennyi évig létezett a Chat Noir kabaré, 1881-től 1897-ig. Ez a plakát 1896-ból való, vagyis a macska egy olyan hely jövőjét harsogta, amelynek nagyjából egy éve maradt. A kabaré rég eltűnt, a macska pedig ott virít a hűtőmágneseken Párizs minden ajándékboltjában."},
+  {"type": "text", "text": "A Le Chat Noir, vagyis „A fekete macska”, zajos, zsúfolt hely volt a Montmartre-on. Ebben a dombtetőn fekvő párizsi negyedben olcsó volt a lakbér, ezért tódultak ide festők, költők és zenészek. Az ember inni járt ide, kormányt gúnyoló dalokat hallgatni, meg azért, hogy művészek társaságában mutatkozzon. Gyakran nevezik az első modern kabarénak."},
+  {"type": "fact", "text": "A tulajdonos, Rodolphe Salis, állítólag sértésekkel fogadta a vendégeket, pincéreit pedig a Francia Akadémia zöld hímzésű egyenruhájába bújtatta, pedig az Akadémia az ország egyik legünnepélyesebb intézménye. A közönség külön fizetett ezért a kiváltságért."},
+  {"type": "text", "text": "1896-ban Salis turnéra vitte a műsorát, és plakátra volt szüksége: a „Tournée” szó turnét jelent. De te kezdd a jobb felső sarokban álló kis szóval: „Prochainement”, azaz hamarosan. Ez az ígéret azért került a lapra, hogy minden város hozzáírhassa a saját időpontjait."},
+  {"type": "text", "text": "A művész Théophile Steinlen volt, svájci születésű illusztrátor, aki 1881-ben, épp a kabaré megnyitásának évében költözött a Montmartre-ra, és hamar törzsvendég lett. Salis macskáját úgy ábrázolta, ahogy a festők általában csak a szenteket szokták. A dicsfénybe pedig még írt is valamit."},
+  {"type": "find", "text": "Vannak ezen a plakáton szavak, amelyeket a legtöbben sosem olvasnak el. Hol vannak?", "spots": [
+   {"title": "A dicsfény", "text": "A vörös korong körül ez fut: „Montjoye Montmartre”. A középkori francia királyok csatakiáltását, a „Montjoie Saint-Denis!”-t forgatja ki. Így lesz a macska a negyed megkoronázott védőszentje."}
+  ]},
+  {"type": "text", "text": "Szent kóbormacska királyi csatakiáltással: egyetlen képben ott a Chat Noir humora. Semmi sem volt szent, és mindent rezzenéstelen arccal műveltek. Most nézd meg, milyen kevés elég volt ehhez Steinlennek, mert a plakát igazi leckéje ez a takarékosság."},
+  {"type": "tour", "title": "Szinte semmiből", "text": "Fekete, vörös és a papír színe. Ennyi szinte az egész recept.", "spots": [
+   {"title": "A meredt nézés", "text": "Két halvány szem hasítékpupillával, egyenesen rád szegezve, lapos fekete álarcban, néhány vékony vonallal. A bajuszszálak antennaként lövellnek túl a dicsfényen."},
+   {"title": "Sziluett világos szegéllyel", "text": "A test egyetlen fekete folt. Csak egy vékony, világos körvonal választja el a mellkast, a combot és a farkat, ott cakkosan, ahol felborzolódik a szőr. Steinlen cikcakkokkal érzékelteti a borzasságot."},
+   {"title": "A mancsok", "text": "A mellső mancsok a vörös tömb tetején nyugszanak, mintha egy falon volnának. A feliratos mezőből olyan hely lesz, amelyre a macska letelepedhet."},
+   {"title": "Farok és betű", "text": "A farok belóg a vörös mezőbe, és felkunkorodik a „Rodolphe” név előtt, a d betű egy részét eltakarva. Állatot és ábécét ugyanaz a kéz rajzolt, hát össze is gabalyodnak."}
+  ]},
+  {"type": "text", "text": "A betűk is megérnek egy második pillantást. Itt semmit sem nyomdai betűkből szedtek: Steinlen minden jelet kézzel rajzolt, kissé imbolygósan, és akár egy szón belül is váltott feketéről vörösre. A plakátot az utca túloldaláról, menet közben kellett elolvasni. Erre a nagy, lapos formák és néhány harsány szín alkalmasabb volt bármilyen aprólékos festménynél."},
+  {"type": "fact", "text": "Steinlen a macskák megszállottja volt: rajzok százain ólálkodnak. Montmartre-i otthonát pedig a jövő-menő kóbor cicák miatt állítólag „Cat's Cottage” néven, azaz macskalakként emlegették."},
+  {"type": "text", "text": "A plakát legnagyobb változata körülbelül 136 cm magas, majdnem akkora, mint egy gyerek. A falról a macska lenézett rád. Steinlen olcsó újságoknak is rajzolt, és egész pályáján Párizs szegényeit ábrázolta: mosónőket, bányászokat, sztrájkolókat. Ez a gőgös, kissé fenyegető utcamacska az ő világukba tartozik, nem egy díszpárnára."},
+  {"type": "fact", "text": "A Chat Noirban kereste a kenyerét többek között egy Erik Satie nevű fiatal zongorista is, aki később Franciaország egyik legeredetibb zeneszerzője lett."},
+  {"type": "key", "text": "Salis 1897-ben meghalt, és vele együtt a kabaréja is bezárt. A reklám túlélte, amit reklámozott, mert egy erős sziluettre könnyebb emlékezni, mint bármelyik estére."}
+ ],
+ "quiz": [
+  {"question": "Mit jelent a plakát tetején a „Prochainement” szó?", "options": ["Elfogyott", "Hamarosan", "Ingyenes belépés"], "explanation": "A plakát a városba hamarosan érkező turnét hirdette."},
+  {"question": "Mi volt a Le Chat Noir?", "options": ["Kabaré a Montmartre-on", "Egy tintamárka", "Párizsi újság macskatartóknak"], "explanation": "Montmartre-i kabaré volt, 1881-től 1897-ig működött."},
+  {"question": "Mi olvasható a macska dicsfényében?", "options": ["A művész neve", "A jegy ára", "„Montjoye Montmartre”"], "explanation": "A mondat egy királyi csatakiáltást fordít a Montmartre köszöntésévé."},
+  {"question": "Hogyan készítette Steinlen a feliratokat?", "options": ["Fém nyomdabetűkkel", "Minden betűt kézzel rajzolt", "A nyomdásztól vett sablonokkal"], "explanation": "Minden betű kézi rajz, és a színük egy szón belül is változik."},
+  {"question": "Ki volt Rodolphe Salis?", "options": ["A kabaré tulajdonosa", "A nyomdász", "A macska igazi neve"], "explanation": "Salis vezette a Chat Noirt, és ő vitte turnéra a műsorát."}
+ ],
+ "facts": [
+  {"text": "A macska bundáját szálanként festették meg.", "explanation": "A test egyetlen lapos fekete folt, vékony világos körvonallal."},
+  {"text": "A Chat Noir kabaré körülbelül egy évvel a plakát elkészülte után zárt be.", "explanation": "A plakát 1896-os, a kabaré pedig 1897-ben, Salis halálával bezárt."},
+  {"text": "Steinlen Svájcban született.", "explanation": "Svájci születésű volt, és 1881-ben költözött a Montmartre-ra."}
+ ]
+}
