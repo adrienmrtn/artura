@@ -1,0 +1,41 @@
+{
+ "teaser": "En sam blisk, tiger, ki se pravkar stiska k tlom. Toda kdo je tu pravzaprav presenečen?",
+ "lesson": [
+  {"type": "text", "text": "Zagrmi. Za delček sekunde vsa džungla pobeli in v tem blisku zagledaš tigra v visoki travi: hrbet ima usločen, oči izbuljene, zobe razgaljene. Takoj zatem bo spet tema. Henri Rousseau naslika ta delček sekunde in nič drugega."},
+  {"type": "text", "text": "Nevihta je na vrhuncu. Veter vleče veje na eno stran, dež lije v curkih. Preden si ogledaš žival, poglej na nebo. Tisto, kar je povzročilo blisk, je še vedno tam zgoraj, le da je Rousseau to narisal tako tanko, da ga veliko ljudi spregleda."},
+  {"type": "find", "text": "Kje je strela?", "spots": [
+   {"title": "Strela", "text": "Kot las tanka bela črta se v cikcaku spušča za temnimi listi zgoraj desno, njen drugi krak pa teče nižje, proti sredini. Strela pove, kdaj smo: vse se dogaja prav zdaj."}
+  ]},
+  {"type": "text", "text": "Zdaj ima naslov več smisla. Rousseau je sliko leta 1891 v Parizu razstavil kot „Surpris !“, s klicajem. Le kdo je tu presenečen? Tiger, ki se je zdrznil ob gromu? Ali nekdo onkraj desnega roba, ki ga bo tiger vsak hip presenetil? Francoska beseda dopušča oboje."},
+  {"type": "fact", "text": "Leta pozneje je Rousseau zadevo razrešil po svoje: povedal je, da se tiger pripravlja na skok na skupino raziskovalcev. Na platnu jih ni nikjer. Žrtve je pustil zunaj okvira."},
+  {"type": "text", "text": "Da bi ti pričaral vreme, je poskusil nekaj, kar zanj ni bilo običajno. Čez dokončano džunglo je potegnil dolge poševne poteze redke, prosojne sive barve. Slikarji taki plasti pravijo lazura. Ves prizor zato gledaš skozi dež."},
+  {"type": "lines", "text": "Na sliki se križa več sil.", "lines": [
+   {"label": "Dež", "text": "Blede poteze padajo poševno čez vso sliko. Ko jih enkrat opaziš, jih najdeš povsod: tečejo čez liste, čez debla in tudi čez nebo."},
+   {"label": "Veter", "text": "Velike veje se od debel v širokih zamahih ženejo proti desnemu robu. Tako se veter in dež med seboj križata."},
+   {"label": "Tiger", "text": "Hrbet se boči, nato se telo spusti proti glavi. Tiger se giblje z vetrom, v desno, proti temu, kar čaka zunaj platna."}
+  ]},
+  {"type": "text", "text": "To je bila Rousseaujeva prva džungla. Imel je 47 let in je bil še vedno carinik, ki slika v prostem času. Ljudi je puščal v veri, da je take gozdove videl kot vojak v Mehiki, a to ni bilo res. Francije ni nikoli zapustil, njegova tropska narava izvira iz rastlinjakov pariškega botaničnega vrta."},
+  {"type": "text", "text": "Ko to veš, se izvor hitro razkrije: vrtno listje in lončnice je povečal do velikosti dreves. In tiger? Tog je kakor žival, prerisana z grafike ali po nagačenem primerku, ne po živi mački."},
+  {"type": "tour", "title": "Žival od blizu", "text": "Trije detajli, ki so se kritikom leta 1891 zdeli smešni, poznejše slikarje pa so navdušili.", "spots": [
+   {"title": "Glava", "text": "Okroglo oko, sploščeni uhlji, vsak brk narisan posebej, rdeče žrelo, polno zob. Napol renčanje in napol strah, zato se naslov bere v obe smeri."},
+   {"title": "Rep", "text": "V temnih in svetlih kolobarjih štrli iz trave daleč na levi, kot progasta kača. Pove ti, kako dolgo mora biti napol skrito telo."},
+   {"title": "Rdeče drevo", "text": "Šop škrlatnih listov v svetu zelene in okra. Stoji natanko tam, kamor je namenjen tiger: kot signalna raketa sredi nevihte."}
+  ]},
+  {"type": "text", "text": "Večina ocenjevalcev se je sliki posmehovala, češ da je otročja. Mladi švicarski slikar Félix Vallotton pa je zapisal nasprotno: tiger, ki preseneti svoj plen, je nekaj, česar ne gre zamuditi, „to je alfa in omega slikarstva“. Resna pohvala v tisku je bila za Rousseauja redka reč."},
+  {"type": "fact", "text": "Pohvali ni sledila vrsta džungel, vsaj ne takoj. Rousseau je z naslednjim tropskim gozdom počakal približno trinajst let. Skoraj vse njegove slavne džungle so nastale v zadnjih šestih letih življenja."},
+  {"type": "text", "text": "Platno, veliko približno 130 krat 162 cm, je bilo desetletja v zasebni lasti. Leta 1972 ga je kupila Narodna galerija v Londonu."},
+  {"type": "key", "text": "Rousseau je svojo džunglo izumil iz rastlin iz rastlinjakov in domišljije, nato pa jo je ustavil natanko v hipu bliska. Kdo se bo tu ustrašil, naslov prepušča tebi."}
+ ],
+ "quiz": [
+  {"question": "Kateri trenutek ujame slika?", "options": ["tigra, ki spi po nevihti", "hip, ko se zabliska", "sončni vzhod nad džunglo"], "explanation": "Tanka bela strela na nebu pove, da prizor prav v tem hipu osvetljuje blisk."},
+  {"question": "Koga se po Rousseaujevih besedah pripravlja napasti tiger?", "options": ["skupino raziskovalcev zunaj okvira", "kačo v travi", "rdečo ptico"], "explanation": "Pozneje je povedal, da bo tiger skočil na raziskovalce, ki jih na sliki ni."},
+  {"question": "Kako je Rousseau naslikal dež?", "options": ["z debelimi belimi pikami", "tako, da je z nožem praskal po platnu", "s poševnimi potezami redke, prosojne sive barve"], "explanation": "Čez ves prizor je položil lazuro prosojnih sivih potez."},
+  {"question": "Kje je Rousseau preučeval tropske rastline?", "options": ["v Mehiki, kot vojak", "v rastlinjakih pariškega botaničnega vrta", "v Indiji"], "explanation": "Francije ni nikoli zapustil in je delal po rastlinah iz pariških rastlinjakov."},
+  {"question": "Kdo je sliko pohvalil z besedami „alfa in omega slikarstva“?", "options": ["Pablo Picasso", "direktor londonske Narodne galerije", "Félix Vallotton"], "explanation": "Mladi švicarski slikar je to zapisal v oceni iz leta 1891."}
+ ],
+ "facts": [
+  {"text": "To je bila prva slika džungle, ki jo je Rousseau kdaj naslikal.", "explanation": "Naslikal jo je leta 1891 in se k tej temi vrnil šele po približno trinajstih letih."},
+  {"text": "Rousseau je prizor zasnoval po spominih na služenje vojske v Mehiki.", "explanation": "Ljudi je puščal v tej veri, a Francije ni nikoli zapustil."},
+  {"text": "Raziskovalce, ki jih lovi tiger, vidiš ob desnem robu slike.", "explanation": "Na platnu jih sploh ni: Rousseau jih je pustil zunaj okvira."}
+ ]
+}
