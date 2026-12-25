@@ -1,0 +1,387 @@
+{
+ "notes": [
+  "Entry for plans/meta: Portrait of Madame Récamier, Jacques-Louis David, year_label 1800, Louvre, Paris (follow the glossary; usual title in your language).",
+  "Récamier, Gérard, Ingres, Magritte, Pompeii: usual forms. \"frottis\" stays French, glossed. The piece of furniture: \"récamier\" (gloss the word if your language uses another name). Metric only.",
+  "David's reply: French edition may use the traditional French wording; others translate it. The lamp by Ingres is a tradition, never a fact.",
+  "DELIBERATE CHANGE from the English: Magritte repainted the scene \"closely\" (not \"exactly\"); the lamp is the only TALL vertical.",
+  "Thread: a head that turns; a painter who stops."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "the sitter got impatient, the painter got offended"
+  ],
+  "ends_on": "the portrait stayed unfinished",
+  "chars": 83
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "she was looking away, toward the far end of the sofa; then something behind her, you perhaps, made her turn her head"
+    ],
+    "ends_on": "that is all that happens here: a head turning over a shoulder, while the rest of the body stays stretched out in the other direction",
+    "chars": 251
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the sitter",
+    "points": [
+     "her name was Juliette Récamier; in 1800 she was 23, married to a rich Paris banker, and the most talked-about hostess in the city; writers and politicians crowded her drawing room"
+    ],
+    "ends_on": "her style was famous for what it left out: no jewels, no powder, a plain white dress",
+    "chars": 266
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "the simplicity went further than the dress: one thing a lady of 1800 would normally never show in a portrait is in plain view"
+    ],
+    "ends_on": "where is it?",
+    "chars": 143
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Bare feet"
+     },
+     "text": {
+      "points": [
+       "no shoes, no stockings; her feet rest on the cushion as casually as a statue's"
+      ],
+      "ends_on": "the model she is imitating is not a Parisian lady but a woman of ancient Rome",
+      "chars": 158
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the fashion",
+    "points": [
+     "ancient Rome was the fashion: the buried city of Pompeii had been dug up during the previous century, and its wall paintings set the taste: high-waisted white gowns, curls held by a band, slim furniture with curved ends"
+    ],
+    "ends_on": "David, leader of the Neoclassical style, which looked to antiquity for its models, had such furniture built for his studio",
+    "chars": 344
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the word",
+    "points": [
+     "the portrait named a piece of furniture"
+    ],
+    "ends_on": "in French, a backless daybed with two raised scrolled ends is still called a \"récamier\"",
+    "chars": 129
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "for a canvas about 2.4 metres wide, there is remarkably little in it"
+    ],
+    "ends_on": "three shapes do the work",
+    "chars": 95
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The body"
+     },
+     "text": {
+      "points": [
+       "one slow line from the head, down the back, along the legs to the toes"
+      ],
+      "ends_on": "it runs away to the right while the face comes back to you",
+      "chars": 140
+     }
+    },
+    {
+     "label": {
+      "means": "The lamp"
+     },
+     "text": {
+      "points": [
+       "a single thin upright, a bronze stand carrying an oil lamp"
+      ],
+      "ends_on": "the only tall vertical in the room, it stops the long horizontal from drifting off the left side",
+      "chars": 158
+     }
+    },
+    {
+     "label": {
+      "means": "The emptiness"
+     },
+     "text": {
+      "points": [
+       "nearly half the picture is bare wall"
+      ],
+      "ends_on": "all that space makes her seem smaller, more distant, a little alone",
+      "chars": 106
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the wait",
+    "points": [
+     "that bare wall is also a clue: the sittings dragged on; David worked slowly and was unhappy with the light in the room"
+    ],
+    "ends_on": "Juliette, tired of waiting, quietly asked one of his former pupils, François Gérard, for another portrait",
+    "chars": 226
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the reply",
+    "points": [
+     "David found out; when she came back to pose, he told her: \"Women have their whims, and so do artists. Allow me to satisfy mine: I will keep your portrait in its present state.\"; he stopped there"
+    ],
+    "ends_on": "the traces of that decision are all over the surface",
+    "chars": 248
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Where he stopped"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "compare three areas"
+    ],
+    "ends_on": "from the least worked to the most",
+    "chars": 55
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The wall"
+     },
+     "text": {
+      "points": [
+       "the background is a web of short, scrubbed brown strokes going in every direction, thin enough to let the light ground show through"
+      ],
+      "ends_on": "this was meant to be covered later",
+      "chars": 168
+     }
+    },
+    {
+     "title": {
+      "means": "The floor and stool"
+     },
+     "text": {
+      "points": [
+       "the footstool and the floor are brushed in loosely, with soft edges"
+      ],
+      "ends_on": "the fallen hem of the dress beside them is only a little more defined",
+      "chars": 139
+     }
+    },
+    {
+     "title": {
+      "means": "The head"
+     },
+     "text": {
+      "points": [
+       "here the paint is the smoothest: dark curls, a black band, a cool, direct gaze"
+      ],
+      "ends_on": "even so, David considered the face unfinished",
+      "chars": 126
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "key idea, frottis",
+    "points": [
+     "that thin, rubbed first layer has a studio name, frottis, from the French word for rubbing; painters laid it down as a base, then built smoother layers on top; in a finished David you never see it"
+    ],
+    "ends_on": "here the scaffolding is left standing, which is why the picture feels so airy, and so modern",
+    "chars": 291
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Ingres",
+    "points": [
+     "according to a long-standing tradition, the tall lamp on the left was painted by a 20-year-old assistant in David's studio: Jean-Auguste-Dominique Ingres"
+    ],
+    "ends_on": "who would become the most famous French portraitist of the next generation",
+    "chars": 230
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the afterlife",
+    "points": [
+     "Juliette never owned the picture: it stayed in David's studio until he died in 1825, and the Louvre bought it the following year; she lived until 1849"
+    ],
+    "ends_on": "long enough to see her abandoned portrait become better known than the finished one by Gérard",
+    "chars": 246
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "closing, Magritte",
+    "points": [
+     "in 1951 the Belgian Surrealist René Magritte repainted the scene closely, sofa, lamp and trailing white cloth, with one change"
+    ],
+    "ends_on": "in place of Juliette, a wooden coffin sits up on the daybed, bent at the waist",
+    "chars": 207
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "why David left the portrait unfinished"
+   },
+   "options": [
+    {
+     "says": "he ran out of money"
+    },
+    {
+     "says": "he was offended that the sitter had turned to another painter"
+    },
+    {
+     "says": "Madame Récamier died"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "she commissioned Gérard, and David refused to continue"
+    ],
+    "chars": 55
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what detail shows she is dressed in the antique fashion"
+   },
+   "options": [
+    {
+     "says": "her bare feet"
+    },
+    {
+     "says": "a crown of laurel"
+    },
+    {
+     "says": "a Roman coin in her hand"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "bare feet, a plain white gown and a hair band imitate ancient Rome"
+    ],
+    "chars": 67
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what \"frottis\" is"
+   },
+   "options": [
+    {
+     "says": "a type of sofa"
+    },
+    {
+     "says": "a varnish"
+    },
+    {
+     "says": "a thin, rubbed first layer of paint"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it is the base layer, visible here in the scrubbed background"
+    ],
+    "chars": 62
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what the large empty wall does to the figure"
+   },
+   "options": [
+    {
+     "says": "it makes her seem distant and a little alone"
+    },
+    {
+     "says": "it makes her look taller"
+    },
+    {
+     "says": "it hides a second figure"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the emptiness isolates her in the room"
+    ],
+    "chars": 39
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Madame Récamier hung this portrait in her drawing room"
+   },
+   "explanation": {
+    "points": [
+     "it stayed in David's studio until his death, then went to the Louvre"
+    ],
+    "chars": 69
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "a type of daybed is named after her"
+   },
+   "explanation": {
+    "points": [
+     "the backless sofa with scrolled ends is called a récamier"
+    ],
+    "chars": 58
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Magritte painted a version of this picture with a coffin in her place"
+   },
+   "explanation": {
+    "points": [
+     "he did so in 1951, keeping the sofa and the lamp"
+    ],
+    "chars": 49
+   },
+   "truth": true
+  }
+ ]
+}
