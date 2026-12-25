@@ -1,0 +1,35 @@
+{
+  "teaser": "Ce tableau, Titien ne l'a jamais vendu : il est resté chez lui jusqu'au jour de sa mort.",
+  "lesson": [
+    {"type": "text", "text": "Vers 1555, Titien a autour de 65 ans : même lui restait vague sur son année de naissance. C'est le peintre le plus célèbre d'Europe, des rois et un empereur sont ses clients, et pourtant l'argent liquide lui manque. La cour d'Espagne lui doit des années de pensions, et cette année-là il marie sa fille Lavinia avec une belle dot. Il envoie lettre sur lettre pour être payé."},
+    {"type": "text", "text": "Au milieu de tout cela, il peint une Vénus qu'il ne vend à personne et qu'il garde chez lui, à Venise, pendant ses vingt dernières années. Pour comprendre pourquoi, regarde d'abord comment elle a été faite, car la toile cache un secret que seuls les rayons X ont révélé."},
+    {"type": "fact", "text": "Sous Vénus se trouve une autre peinture. Les radiographies montrent que Titien avait d'abord posé la toile en largeur, pour un double portrait d'un homme et d'une femme. Il l'a abandonné, a tourné la toile d'un quart de tour et a peint la déesse par-dessus."},
+    {"type": "text", "text": "Mais il n'a pas tout recouvert. Un morceau du tableau abandonné était trop beau pour disparaître : il l'a intégré au nouveau. On le voit encore, tout comme l'idée antique qui a dicté la pose de Vénus."},
+    {"type": "tour", "title": "Du neuf avec l'ancien", "text": "Trois emprunts à l'ancien : statue, vêtement, couronne.", "spots": [
+      {"title": "La main sur la poitrine", "text": "Une main sur le sein, l'autre dans son giron : le geste vient des marbres antiques de la « Vénus pudique », qui se couvre comme si on la surprenait au bain. Titien change la pierre froide en peau tiède."},
+      {"title": "L'étoffe rouge", "text": "Du velours lie-de-vin, doublé de fourrure et bordé de broderies d'or et d'argent : c'était la veste de l'homme du portrait caché. Titien l'a gardée et l'a drapée autour des hanches de la déesse."},
+      {"title": "La couronne", "text": "Un enfant, l'un des petits Amours qui servent Vénus, lève un cercle de feuilles et de fleurs pour la couronner, sa petite main posée sur l'épaule de la déesse. Elle ne tourne même pas la tête."}
+    ]},
+    {"type": "text", "text": "Alors, que regarde-t-elle ? Un second enfant, ailé, qui te tourne le dos, peine à soulever un lourd miroir au cadre sombre. On s'attendrait à y voir Vénus en train de s'admirer. Titien a eu une meilleure idée."},
+    {"type": "find", "text": "Dans le miroir, il y a un regard, et il ne vise pas Vénus. Trouve-le.", "spots": [
+      {"title": "Un seul œil", "text": "La glace ne montre qu'un fragment d'elle : une joue floue, une perle à l'oreille, une épaule et un seul œil, sombre et net. Une femme qui s'observe ne se verrait pas ainsi. Cet œil semble te viser."}
+    ]},
+    {"type": "text", "text": "C'est une plaisanterie discrète sur le regard : tu es là pour contempler la déesse de la beauté, et le miroir te prend sur le fait. Compare aussi les deux visages : le sien est lisse et achevé, son reflet tient en quelques touches libres et heurtées. Dans ses dernières années, Titien a peint de plus en plus comme ce reflet."},
+    {"type": "fact", "text": "Le tableau était encore chez Titien à sa mort, en 1576, pendant une épidémie de peste. Cinq ans plus tard, son fils Pomponio a vendu la maison et son contenu, peintures comprises, à un noble vénitien nommé Barbarigo, dont la famille a gardé la Vénus près de 270 ans."},
+    {"type": "text", "text": "Pourquoi l'avoir conservée ? Sans doute pour les affaires. Son atelier a multiplié les variantes de cette Vénus pour des collectionneurs de toute l'Europe, et une version de référence au mur offrait le modèle idéal. Le peintre qui réclamait ses pensions impayées avait trouvé une formule qui n'arrêtait pas de rapporter."},
+    {"type": "fact", "text": "En 1850, le tsar de Russie l'achète pour l'Ermitage, à Saint-Pétersbourg. En 1931, le gouvernement soviétique, avide de devises, le vend discrètement avec d'autres trésors au banquier américain Andrew Mellon, qui l'offre à la toute nouvelle National Gallery of Art de Washington."},
+    {"type": "key", "text": "Une toile recyclée, une pose empruntée à la statuaire, une formule répétée pendant des années : ce tableau montre un grand artiste en homme pratique. Et le plus surprenant, c'est cet œil unique dans la glace."}
+  ],
+  "quiz": [
+    {"question": "Qu'ont révélé les rayons X sous la peinture ?", "options": ["Un paysage de Venise", "Un double portrait abandonné d'un homme et d'une femme", "Une esquisse du miroir"], "explanation": "Titien a tourné la toile d'un quart de tour et peint Vénus sur un portrait inachevé."},
+    {"question": "D'où vient l'étoffe rouge doublée de fourrure ?", "options": ["C'était la veste de l'homme du portrait caché", "Un restaurateur l'a ajoutée plus tard", "Elle est copiée d'une statue antique"], "explanation": "Titien a gardé la veste peinte dans le premier tableau et l'a drapée autour de Vénus."},
+    {"question": "Que montre le miroir ?", "options": ["Le peintre à son chevalet", "Rien du tout", "Une partie de son visage, avec un œil tourné vers nous"], "explanation": "Le reflet montre une joue, une boucle d'oreille et un œil net qui nous regarde."},
+    {"question": "Qu'est devenu le tableau du vivant de Titien ?", "options": ["Il l'a gardé chez lui jusqu'à sa mort", "Il l'a vendu au roi d'Espagne", "Il l'a donné en dot à sa fille"], "explanation": "Il était encore dans sa maison à sa mort, en 1576."},
+    {"question": "Qui l'a vendu à Andrew Mellon en 1931 ?", "options": ["La famille Barbarigo", "Le gouvernement soviétique", "Les Offices"], "explanation": "L'État soviétique l'a sorti de l'Ermitage et vendu pour obtenir des devises."}
+  ],
+  "facts": [
+    {"text": "Titien a peint cette Vénus sur une toile neuve.", "explanation": "Il a réutilisé une toile sur laquelle il avait commencé un double portrait."},
+    {"text": "La pose, une main sur la poitrine, reprend un type de statue antique.", "explanation": "Elle vient de la « Vénus pudique », qui se couvre comme si on la surprenait."},
+    {"text": "En 1555, Titien avait beaucoup d'argent liquide et la cour d'Espagne le payait bien.", "explanation": "La cour d'Espagne lui devait des années de pensions, et il écrivait sans cesse pour les réclamer."}
+  ]
+}
