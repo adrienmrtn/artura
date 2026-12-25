@@ -1,0 +1,41 @@
+{
+ "teaser": "Jeden záblesk, jeden tiger prikrčený v polovici pohybu. Kto tu však koho prekvapil?",
+ "lesson": [
+  {"type": "text", "text": "Zarachotí hrom. Na zlomok sekundy celá džungľa zbelie a v tom svetle zbadáš vo vysokej tráve tigra: chrbát vyklenutý, oči vypúlené, zuby vycerené. O chvíľu bude zasa tma. Henri Rousseau namaľoval práve ten zlomok sekundy a nič iné."},
+  {"type": "text", "text": "Búrka práve vrcholí. Vietor ťahá konáre na jednu stranu a dážď sa valí v celých závesoch. Skôr než si prezrieš zviera, pozri sa na oblohu. Príčina toho záblesku je tam stále, lenže Rousseau ju nakreslil tak tenko, že si ju mnohí vôbec nevšimnú."},
+  {"type": "find", "text": "Kde je blesk?", "spots": [
+   {"title": "Blesk", "text": "Biela čiara tenká ako vlas sa vpravo hore kľukatí za tmavými listami. Druhá vetva blesku vedie nižšie, smerom k stredu. Blesk prezrádza, kedy sa to deje: práve teraz."}
+  ]},
+  {"type": "text", "text": "Teraz už je názov zrozumiteľnejší. Rousseau v roku 1891 vystavil obraz v Paríži ako „Surpris !“, teda „prekvapený“, s výkričníkom. Kto je však prekvapený? Tiger, ktorého vyľakal hrom? Alebo niekto za pravým okrajom, koho sa tiger chystá zaskočiť? Francúzština pripúšťa oboje."},
+  {"type": "fact", "text": "Po rokoch Rousseau otázku rozhodol po svojom: tiger sa vraj chystá skočiť na skupinu prieskumníkov. Na plátne ich však nenájdeš. Obete nechal za rámom."},
+  {"type": "text", "text": "Aby bolo to počasie naozaj cítiť, skúsil niečo, čo uňho nebolo zvyčajné. Cez hotovú džungľu natiahol dlhé šikmé pásy riedkej, priesvitnej sivej farby. Maliari takej vrstve hovoria lazúra. Celý výjav tak vidíš cez dážď."},
+  {"type": "lines", "text": "Na obraze sa križuje viacero síl.", "lines": [
+   {"label": "Dážď", "text": "Bledé pásy dažďa padajú šikmo cez celý obraz. Keď si ich raz všimneš, začneš ich objavovať všade: bežia cez listy, cez kmene aj cez oblohu."},
+   {"label": "Vietor", "text": "Veľké konáre sa od kmeňov ohýbajú smerom k pravému okraju obrazu. Vietor a šikmý dážď si tak navzájom križujú cestu."},
+   {"label": "Tiger", "text": "Chrbát sa mu dvíha do oblúka a potom telo klesá k hlave. Ženie sa s vetrom doprava, k tomu, čo čaká mimo plátna."}
+  ]},
+  {"type": "text", "text": "Toto bola Rousseauova prvá džungľa. Mal 47 rokov, stále pracoval ako colník a maľoval vo voľnom čase. Ľudí nechával v presvedčení, že takéto pralesy videl ako vojak v Mexiku. Nebola to pravda. Francúzsko nikdy neopustil a jeho trópy pochádzali zo skleníkov parížskej botanickej záhrady."},
+  {"type": "text", "text": "Keď o tomto pôvode vieš, na obraze ho vidno. Záhradné listy a rastliny z kvetináčov tu narástli do veľkosti stromov. A tiger je akýsi meravý, ako zviera odkreslené z grafického listu alebo podľa vypchatého exemplára, nie podľa živej šelmy."},
+  {"type": "tour", "title": "Zviera zblízka", "text": "Tri detaily, ktoré kritikom v roku 1891 pripadali smiešne a neskorším maliarom vzrušujúce.", "spots": [
+   {"title": "Tvár", "text": "Guľaté oko, pritisnuté uši, fúzy kreslené po jednom a červená papuľa plná zubov. Napoly zúri, napoly sa bojí. Preto sa názov dá čítať oboma spôsobmi."},
+   {"title": "Chvost", "text": "S tmavými a svetlými pruhmi trčí z trávy ďaleko vľavo ako pásikavý had. Podľa neho tušíš, aké dlhé musí byť napoly skryté telo."},
+   {"title": "Červený strom", "text": "Uprostred zelenej a okrovej zažiari trs šarlátových listov. Stojí presne tam, kam tiger smeruje, ako výstražná svetlica v búrke."}
+  ]},
+  {"type": "text", "text": "Väčšina recenzentov sa obrazu vysmiala, že je detinský. Mladý švajčiarsky maliar Félix Vallotton napísal pravý opak: tigra, ktorý prekvapí korisť, si vraj netreba nechať ujsť, „je to alfa a omega maliarstva“. Vážna pochvala v tlači bola pre Rousseaua vzácnosťou."},
+  {"type": "fact", "text": "Po pochvale neprišla séria džunglí, aspoň nie hneď. Ďalší tropický les namaľoval Rousseau až asi o trinásť rokov. Takmer všetky jeho slávne džungle pochádzajú z posledných šiestich rokov života."},
+  {"type": "text", "text": "Plátno s rozmermi približne 130 na 162 cm zostalo desaťročia v súkromných rukách. National Gallery v Londýne ho kúpila v roku 1972."},
+  {"type": "key", "text": "Rousseau si vymyslel džungľu zo skleníkových rastlín a fantázie a potom ju zastavil presne vo chvíli záblesku. Kto sa tu vlastne zľakol? To už názov necháva na teba."}
+ ],
+ "quiz": [
+  {"question": "Aký okamih obraz zachytáva?", "options": ["Tigra spiaceho po búrke", "Chvíľu, keď sa zablyskne", "Východ slnka nad džungľou"], "explanation": "Tenký biely blesk na oblohe prezrádza, že práve v tej sekunde je výjav osvetlený bleskom."},
+  {"question": "Na koho sa podľa Rousseaua tiger chystá zaútočiť?", "options": ["Na prieskumníkov za rámom", "Na hada v tráve", "Na červeného vtáka"], "explanation": "Neskôr povedal, že tiger sa chystá skočiť na prieskumníkov, ktorých na obraze nevidno."},
+  {"question": "Ako Rousseau namaľoval dážď?", "options": ["Hustými bielymi bodkami", "Vyškriabal ho do plátna nožom", "Šikmými pásmi priesvitnej sivej farby"], "explanation": "Cez celý výjav natiahol lazúru z priesvitných sivých pásov."},
+  {"question": "Kde Rousseau študoval tropické rastliny?", "options": ["V Mexiku počas vojenskej služby", "V skleníkoch parížskej botanickej záhrady", "V Indii"], "explanation": "Francúzsko nikdy neopustil a vychádzal zo skleníkových rastlín v Paríži."},
+  {"question": "Kto o obraze napísal, že je to „alfa a omega maliarstva“?", "options": ["Pablo Picasso", "Riaditeľ National Gallery", "Félix Vallotton"], "explanation": "Mladý švajčiarsky maliar to napísal v recenzii v roku 1891."}
+ ],
+ "facts": [
+  {"text": "Toto bola úplne prvá džungľa, akú Rousseau namaľoval.", "explanation": "Namaľoval ju v roku 1891 a k tejto téme sa vrátil až asi o trinásť rokov."},
+  {"text": "Rousseau pri obraze vychádzal zo spomienok na vojenskú službu v Mexiku.", "explanation": "Ľudí síce nechával v tomto presvedčení, ale Francúzsko nikdy neopustil."},
+  {"text": "Prieskumníkov, na ktorých tiger poľuje, vidno pri pravom okraji.", "explanation": "Na plátne ich vôbec nenájdeš. Rousseau ich nechal mimo, za rámom."}
+ ]
+}
