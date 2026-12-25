@@ -1,0 +1,41 @@
+{
+ "teaser": "Egy villám, egy ugrásra lapuló tigris. De pontosan ki is itt a meglepett?",
+ "lesson": [
+  {"type": "text", "text": "Reccsen a mennydörgés. A dzsungel egy szempillantásra kifehéredik, és a villanásban meglátsz a magas fűben egy tigrist: a háta ívbe feszül, a szeme kimered, a fogát vicsorítja. Mindjárt újra sötét lesz. Henri Rousseau ezt a szempillantást festi meg, és semmi mást."},
+  {"type": "text", "text": "A vihar a tetőpontján jár: a szél egy irányba rángatja az ágakat, az eső függönyként zuhog. Mielőtt az állatot vizsgálnád, nézz fel az égre. A villanás okozója még ott van, bár Rousseau olyan vékonyra rajzolta, hogy sokaknak fel sem tűnik."},
+  {"type": "find", "text": "Hol a villám?", "spots": [
+   {"title": "A villámcsapás", "text": "Hajszálvékony fehér vonal cikázik le a sötét levelek mögött jobbra fent, egy második ága pedig lejjebb, a közép felé fut. Ebből tudod, hogy mindez éppen most, ebben a pillanatban történik."}
+  ]},
+  {"type": "text", "text": "Most már a cím is érthetőbb. Rousseau 1891-ben Párizsban állította ki a képet „Surpris !” címmel, felkiáltójellel a végén. Ez annyit tesz: „meglepve!”. De ki lepődött meg? A tigris, akit megriasztott a mennydörgés? Vagy valami a jobb szélen túl, amit a tigris mindjárt megriaszt? A francia cím mindkét olvasatot megengedi."},
+  {"type": "fact", "text": "Évekkel később Rousseau a maga módján döntötte el a kérdést: azt mondta, a tigris éppen egy csapat felfedezőre készül rávetni magát. A vásznon viszont sehol sincsenek. Az áldozatokat a kereten kívül hagyta."},
+  {"type": "text", "text": "Hogy az időjárást is érezd, olyasmit próbált ki, ami nála szokatlan volt. A kész dzsungelt hosszú, ferde csíkokkal vonta be, híg, áttetsző szürke festékkel. A festők az ilyen réteget lazúrnak hívják. Így az egész jelenetet esőn át látod."},
+  {"type": "lines", "text": "Több erő is keresztezi egymást a képen.", "lines": [
+   {"label": "Az eső", "text": "A halvány csíkok ferdén hullanak. Ha egyszer észrevetted őket, mindenütt megtalálod: átszaladnak a leveleken, a törzseken és az égen egyaránt."},
+   {"label": "A szél", "text": "A nagy ágak a törzsektől mind a kép jobb széle felé lendülnek. A szél és az eső egymást keresztezve söpör át a képen."},
+   {"label": "A tigris", "text": "A háta felpúposodik, aztán a teste a feje felé lejt. A széllel együtt halad jobbra, afelé, ami a vásznon túl várja."}
+  ]},
+  {"type": "text", "text": "Ez volt Rousseau első dzsungele. Negyvenhét éves volt, és még mindig vámhivatalnokként dolgozott, csak a szabadidejében festett. Hagyta, hogy azt higgyék, ilyen erdőket mexikói katonáskodása idején látott, pedig nem így volt. Soha nem hagyta el Franciaországot: trópusi világát a párizsi botanikus kert üvegházaiból merítette."},
+  {"type": "text", "text": "Ha ezt tudod, rögtön szemet is szúr: fányira nagyított kerti levelek és cserepes növények. A tigris pedig olyan merev, mintha egy metszetről vagy egy kitömött példányról másolták volna, nem pedig eleven nagymacskáról."},
+  {"type": "tour", "title": "Az állat közelről", "text": "Három részlet, amelyet az 1891-es kritikusok nevetségesnek, a későbbi festők izgalmasnak találtak.", "spots": [
+   {"title": "A pofa", "text": "Kerek szem, lelapított fülek, egyenként megrajzolt bajuszszálak, fogakkal teli vörös száj. Félig vicsorgás, félig rémület, ezért érthető a cím kétféleképpen is."},
+   {"title": "A farok", "text": "Sötét és világos gyűrűivel messze balra bukkan ki a fűből, mint egy csíkos kígyó. Ebből látszik, milyen hosszú lehet a félig rejtett test."},
+   {"title": "A vörös fa", "text": "Skarlátvörös levelek lobbannak fel a zöld és okkersárga világban. Pontosan ott áll, amerre a tigris tart: figyelmeztető jelzőfény a viharban."}
+  ]},
+  {"type": "text", "text": "A legtöbb kritikus gyerekesnek gúnyolta a képet. Egy fiatal svájci festő, Félix Vallotton viszont az ellenkezőjét írta: a zsákmányát meglepő tigrist nem szabad kihagyni, „ez a festészet alfája és ómegája”. Rousseau ritkán olvashatott magáról ilyen komoly dicséretet."},
+  {"type": "fact", "text": "A dicséretből mégsem lett dzsungelsorozat, legalábbis nem azonnal. Rousseau nagyjából tizenhárom évet várt, mielőtt megfestette a következő trópusi erdőt. Híres dzsungelei szinte mind élete utolsó hat évében születtek."},
+  {"type": "text", "text": "A körülbelül 130 × 162 centiméteres vászon évtizedekig magántulajdonban volt. A londoni National Gallery 1972-ben vásárolta meg."},
+  {"type": "key", "text": "Rousseau üvegházi növényekből és képzeletből találta ki a dzsungelét, aztán pontosan a villám pillanatában merevítette ki. Hogy ki ijed meg, azt a cím rád bízza."}
+ ],
+ "quiz": [
+  {"question": "Melyik pillanatot örökíti meg a festmény?", "options": ["Egy tigris vihar utáni álmát", "A villám felvillanásának pillanatát", "A dzsungel fölötti napfelkeltét"], "explanation": "A vékony fehér villám mutatja, hogy a jelenetet épp abban a pillanatban világítja meg a villámfény."},
+  {"question": "Rousseau szerint mire készül rátámadni a tigris?", "options": ["Egy csapat felfedezőre a kereten kívül", "Egy kígyóra a fűben", "Egy vörös madárra"], "explanation": "Később azt mondta, hogy a tigris felfedezőkre készül rávetni magát, akik nem látszanak."},
+  {"question": "Hogyan festette meg Rousseau az esőt?", "options": ["Vastag fehér pöttyökkel", "Késsel a vászonba karcolva", "Híg, áttetsző szürke festék ferde csíkjaival"], "explanation": "Az egész jelenetre áttetsző szürke csíkokból álló lazúrt húzott."},
+  {"question": "Hol tanulmányozta Rousseau a trópusi növényeket?", "options": ["Mexikóban, katonaként", "A párizsi botanikus kert üvegházaiban", "Indiában"], "explanation": "Sosem hagyta el Franciaországot, párizsi üvegházak növényei után dolgozott."},
+  {"question": "Ki írta a festményről, hogy „ez a festészet alfája és ómegája”?", "options": ["Pablo Picasso", "A National Gallery igazgatója", "Félix Vallotton"], "explanation": "A fiatal svájci festő egy 1891-es kritikájában írta ezt."}
+ ],
+ "facts": [
+  {"text": "Ez volt az első dzsungelkép, amelyet Rousseau valaha festett.", "explanation": "1891-ben festette, és nagyjából tizenhárom évig nem tért vissza a témához."},
+  {"text": "Rousseau mexikói katonai szolgálatának emlékeiből merítette a jelenetet.", "explanation": "Hagyta, hogy ezt higgyék, de soha nem hagyta el Franciaországot."},
+  {"text": "A felfedezők, akikre a tigris vadászik, a jobb szélen láthatók.", "explanation": "Egyáltalán nincsenek a vásznon: Rousseau a kereten kívül hagyta őket."}
+ ]
+}
