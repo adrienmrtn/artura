@@ -1,0 +1,34 @@
+{
+ "teaser": "Solo una donna poteva dipingere questo autoritratto. E Artemisia lo sapeva.",
+ "lesson": [
+  {"type": "text", "text": "Nel 1639 Artemisia Gentileschi ha circa quarantacinque anni ed è molto lontana da casa. Ha lasciato Napoli per Londra, una fredda capitale protestante di cui probabilmente parla a stento la lingua. Suo padre Orazio, pittore di corte di re Carlo I, è vecchio e malandato. Muore quell'inverno, e lei si ferma ancora per un po', al servizio della corona inglese."},
+  {"type": "text", "text": "Non è un viaggio di piacere. Le sue lettere di questi anni traboccano di problemi di soldi: pagamenti in ritardo, committenti che tirano sul prezzo, una figlia a cui serve una dote. La corte reale, per lei, era un lavoro. In questa situazione dipinge un quadro sull'unica cosa su cui può contare: la propria bravura."},
+  {"type": "fact", "text": "I pittori del tempo usavano un manuale di simboli scritto da Cesare Ripa. Diceva che la Pittura va raffigurata come una bella donna con i capelli scomposti, una veste dai colori cangianti e una catena d'oro da cui pende una maschera."},
+  {"type": "text", "text": "Ecco allora la sua idea. L'arte della Pittura è sempre stata immaginata come una donna. Un pittore poteva ritrarsi accanto a lei, da ospite. Artemisia può semplicemente essere lei. Questa tela è insieme un autoritratto e un'allegoria, cioè una figura che rappresenta un'idea, in un corpo solo. C'è anche la catena di Ripa, sebbene il ciondolo quasi non si veda."},
+  {"type": "find", "text": "Dalla catena d'oro pende un piccolo ciondolo. Riesci a scovarlo?", "spots": [
+   {"title": "La maschera", "text": "In fondo alla catena, scura contro il bruno, penzola una minuscola maschera: imita un volto, come la pittura imita la vita. Artemisia la lascia dondolare libera, perché è tutta protesa nel lavoro."}
+  ]},
+  {"type": "text", "text": "Il ciondolo oscilla perché tutto il corpo è in movimento. Di solito, nei ritratti, chi dipinge siede con calma, ci guarda e tiene con garbo il pennello alzato. Artemisia, invece, non ci guarda affatto. Il mestiere, qui, è fatica fisica."},
+  {"type": "lines", "text": "Segui il corpo, teso attraverso tutta la tela.", "lines": [
+   {"label": "Dal pennello alla tavolozza", "text": "Una lunga curva parte dalla mano che alza il pennello, scende lungo il braccio, attraversa il petto e arriva alla mano che in basso regge la tavolozza. Ai due capi, i due attrezzi del mestiere."},
+   {"label": "Gli occhi", "text": "Guarda verso il pennello e verso ciò che sta per toccare, fuori campo, a sinistra. Noi la vediamo di fianco, un'angolazione da cui un solo specchio non ti permette di vederti."},
+   {"label": "La luce", "text": "La luce scende dall'alto a sinistra sulla fronte e sul petto. La mente e il cuore di chi dipinge sono i due punti più luminosi del quadro."}
+  ]},
+  {"type": "text", "text": "Quella veduta di lato è un'impresa tecnica: per vedersi così, probabilmente dispose due specchi ad angolo e dipinse il riflesso di un riflesso. La manica di seta verde, che nelle pieghe lampeggia di viola, è la veste cangiante di Ripa, e anche un pezzo di bravura del pennello."},
+  {"type": "fact", "text": "Ripa voleva anche che la Pittura avesse la bocca coperta da una fascia, perché i quadri non parlano. Il bavaglio, Artemisia l'ha omesso."},
+  {"type": "text", "text": "Il quadro appartenne a re Carlo I. Dopo l'esecuzione del sovrano, nel 1649, la sua collezione fu venduta, e anche questa tela se ne andò. Fu recuperata al ritorno della monarchia, nel 1660, e da allora fa parte della collezione reale britannica. In basso, nell'ombra, sul bordo del tavolo, lei ha lasciato tre lettere: A.G.F., cioè Artemisia Gentileschi fecit, «lo fece»."},
+  {"type": "text", "text": "E il bruno rossiccio e uniforme alle sue spalle? Forse è un muro. O forse è una tela preparata e ancora nuda: il prossimo quadro, non ancora cominciato."},
+  {"type": "key", "text": "Fondendo il proprio ritratto con la figura femminile della Pittura, Artemisia rivendica ciò che nessun collega uomo poteva: lei non serve l'arte, lei è l'arte."}
+ ],
+ "quiz": [
+  {"question": "Perché Artemisia si trovava a Londra intorno al 1639?", "options": ["Fuggiva da un processo", "Aveva raggiunto il padre alla corte di Carlo I", "Studiava la ritrattistica inglese"], "explanation": "Il padre Orazio era pittore di corte del re, e lei andò a lavorare alla stessa corte."},
+  {"question": "Perché un uomo non avrebbe potuto fare un autoritratto esattamente così?", "options": ["Agli uomini erano vietati gli specchi", "In Inghilterra gli autoritratti erano proibiti", "L'arte della Pittura era sempre raffigurata come una donna"], "explanation": "L'allegoria era femminile: solo una donna poteva essere insieme l'artista e la Pittura."},
+  {"question": "Che cosa pende in fondo alla catena d'oro?", "options": ["Una piccola maschera", "Una croce", "Una chiave"], "explanation": "La maschera sta per l'imitazione: la pittura imita la vita."},
+  {"question": "Quale elemento della ricetta tradizionale ha omesso Artemisia?", "options": ["I capelli scomposti", "Il bavaglio sulla bocca", "La veste colorata"], "explanation": "Il manuale chiedeva la bocca imbavagliata perché la pittura è muta: lei non l'ha fatto."}
+ ],
+ "facts": [
+  {"text": "In questo autoritratto Artemisia guarda dritto verso chi osserva.", "explanation": "Guarda a sinistra, verso il pennello e il lavoro."},
+  {"text": "Il dipinto è appartenuto a re Carlo I d'Inghilterra.", "explanation": "Era nella sua collezione: fu venduto dopo la sua esecuzione e poi recuperato dalla Corona."},
+  {"text": "Probabilmente le servirono due specchi per vedersi da questa angolazione.", "explanation": "Un solo specchio non ti mostra di fianco mentre guardi altrove."}
+ ]
+}
