@@ -1,0 +1,36 @@
+{
+ "teaser": "Um homem acorda com a morte agachada sobre ele. A cidade de Genebra mandou tirar o quadro da parede.",
+ "lesson": [
+  {"type": "text", "text": "Em 1890, Ferdinand Hodler tinha 37 anos, morava em Genebra e estava quase sem um tostão. Pintava letreiros e entrava em todo concurso que desse prêmio em dinheiro. Tinha um filho de três anos com uma mulher, Augustine Dupin, e acabava de se casar com outra, Bertha Stucki, num casamento que não duraria dois anos."},
+  {"type": "text", "text": "Acima de tudo, tinha medo. A tuberculose havia matado o pai, depois a mãe, depois todos os irmãos e irmãs. Aos trinta e poucos anos, ele era o último da família. Disse uma vez que em sua casa havia um morrer generalizado, como se sempre houvesse um morto ali dentro."},
+  {"type": "text", "text": "Então ele pôs tudo numa só tela de três metros de largura (116 por 299 cm): o medo, a si mesmo e, conta-se, as duas mulheres de sua vida. Pintou pessoas dormindo no chão nu, sob cobertas escuras. Seis descansam em paz. A sétima figura, não."},
+  {"type": "find", "text": "Só uma pessoa neste quadro está de olhos abertos. Encontre-a.", "spots": [
+   {"title": "O homem que acorda", "text": "No centro, um homem barbudo ergue a cabeça num sobressalto, de olhos arregalados: o rosto é o do próprio Hodler. Ele acordou e deu com alguma coisa em cima dele."}
+  ]},
+  {"type": "text", "text": "É uma figura envolta em pano preto da cabeça aos pés, agachada sobre ele, sem rosto visível. O homem a empurra com as duas mãos, e dá para ver cada músculo dos braços se retesar. Hodler desenhou esse corpo a partir de modelo vivo, com um contorno duro, de escultura, como tinha aprendido."},
+  {"type": "fact", "text": "Na moldura original, Hodler escreveu uma frase em francês. Ela diz, mais ou menos, que mais de uma pessoa que se deita tranquila à noite não acordará na manhã seguinte."},
+  {"type": "text", "text": "A forma negra é, portanto, a morte, ou o pavor de vê-la chegar durante a noite. Mas repare como Hodler dispõe as pessoas ao redor do pesadelo. Elas não formam uma cena natural: estão arrumadas em fileiras, quase como num padrão."},
+  {"type": "lines", "text": "Siga a disposição de quem dorme.", "lines": [
+   {"label": "Fileira de cima", "text": "Um casal à esquerda e um homem só à direita descansam na mesma altura, com os corpos estendidos na horizontal. Pele clara, pano escuro, chão claro: os mesmos três tons se repetem."},
+   {"label": "Fileira de baixo", "text": "Uma segunda faixa de adormecidos corre pela base: uma figura encolhida à esquerda, um casal à direita. Os corpos deitados dizem repouso, silêncio, calma."},
+   {"label": "A massa negra", "text": "No meio de tantas horizontais, ergue-se um bloco escuro e vertical. Ele quebra o padrão como um grito quebra o silêncio."}
+  ]},
+  {"type": "text", "text": "Mais tarde, Hodler deu um nome a esse método: Paralelismo. Era a repetição de formas parecidas, lado a lado, para reforçar uma emoção, assim como uma fileira de árvores iguais ou um coro de vozes impressiona mais do que uma só. A Noite é o primeiro quadro em que ele o experimentou por inteiro."},
+  {"type": "text", "text": "Ele inscreveu a tela na exposição municipal de Genebra, em fevereiro de 1891. Dias antes da abertura, as autoridades da cidade mandaram retirá-la: casais nus deitados juntos foram considerados indecentes. A morte, pelo visto, não incomodou ninguém."},
+  {"type": "fact", "text": "Hodler respondeu alugando um salão ali perto e cobrando um franco na porta para mostrar o quadro proibido. O escândalo fez a propaganda. Ele ganhou bem mais de mil francos, o suficiente para despachar a enorme tela para Paris."},
+  {"type": "text", "text": "Em Paris, ela foi exposta numa grande mostra naquele mesmo ano, e um dos organizadores fez questão de elogiá-la: Pierre Puvis de Chavannes, o venerável mestre da pintura mural francesa. Para um pintor suíço em apuros, essa aprovação foi uma virada: vieram convites de Munique, Berlim e Viena."},
+  {"type": "key", "text": "A Noite transforma um medo íntimo num desenho rigoroso. São as fileiras de adormecidos serenos que tornam tão assustador o único homem acordado."}
+ ],
+ "quiz": [
+  {"question": "Que rosto Hodler deu ao homem apavorado no centro?", "options": ["O do pai", "O dele mesmo", "O de um modelo contratado"], "explanation": "O homem que acorda é um autorretrato."},
+  {"question": "Por que Genebra retirou o quadro da exposição em 1891?", "options": ["Os casais nus foram considerados indecentes", "Era grande demais para a sala", "Insultava o prefeito"], "explanation": "As autoridades não aceitaram casais nus deitados juntos."},
+  {"question": "O que Hodler fez depois da proibição?", "options": ["Destruiu a tela", "Repintou as figuras com roupas", "Mostrou o quadro num salão alugado, a um franco a entrada"], "explanation": "A exibição por conta própria pagou a viagem do quadro a Paris."},
+  {"question": "O que significa o termo Paralelismo, de Hodler?", "options": ["Pintar duas telas ao mesmo tempo", "Repetir formas parecidas lado a lado para reforçar uma emoção", "Usar apenas pinceladas paralelas"], "explanation": "Ele repetiu formas, aqui as fileiras de adormecidos, para intensificar o clima."},
+  {"question": "Que pintor francês elogiou A Noite em Paris?", "options": ["Pierre Puvis de Chavannes", "Édouard Manet", "Paul Cézanne"], "explanation": "Puvis de Chavannes fez questão de elogiar o quadro."}
+ ],
+ "facts": [
+  {"text": "Hodler perdeu os pais e todos os irmãos para a tuberculose.", "explanation": "Aos trinta e poucos anos, ele era o único sobrevivente da família."},
+  {"text": "Todas as figuras de A Noite estão dormindo.", "explanation": "O homem no centro acordou apavorado."},
+  {"text": "A figura negra no centro tem um rosto pintado com clareza.", "explanation": "Ela está toda envolta em pano preto, sem rosto visível."}
+ ]
+}

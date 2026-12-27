@@ -1,0 +1,37 @@
+{
+ "teaser": "Uma mulher, uma parede, uma vasilha de porcelana. Quase nada acontece, e é impossível parar de olhar.",
+ "lesson": [
+  {"type": "text", "text": "Esta tela mede uns 61 por 51 centímetros: não é maior que uma almofada de sofá. A tinta é quase toda de uma mesma família: cinza, preto, um pouco de marrom, um pouco de branco. Vilhelm Hammershøi trabalhava com tão poucos tubos que quem visitava seu ateliê se espantava com a paleta tão vazia."},
+  {"type": "text", "text": "A sala existe. Fica no apartamento da Strandgade 30, em Copenhague, onde o pintor morou com a esposa, Ida, de 1898 a 1909. A mulher é ela. Nesses cômodos, ele a pintou dezenas de vezes, e muitas delas assim: de costas."},
+  {"type": "fact", "text": "Para ter salas como esta, Hammershøi fazia uma espécie de edição na própria casa. Mandou pintar paredes e esquadrias em cinzas claros e brancos. E, antes de pintar, tirava móveis do cômodo até sobrarem poucas coisas."},
+  {"type": "text", "text": "Com tão pouco no quadro, cada linha tem um peso enorme. Antes de continuar, tente adivinhar: qual é a única linha da pintura que se recusa a ficar em pé ou deitada?"},
+  {"type": "lines", "text": "A imagem é uma grade silenciosa. Com uma exceção.", "lines": [
+   {"label": "A horizontal", "text": "O tampo do aparador e as molduras da parede correm retos, abaixo da metade da tela. Como um horizonte, eles firmam o quadro inteiro."},
+   {"label": "A vertical", "text": "A moldura clara do painel da parede sobe junto à borda direita. Com o porta-retrato no alto, à esquerda, ela encaixota Ida entre retângulos."},
+   {"label": "A inclinada", "text": "A bandeja sob o braço é a única diagonal forte. Numa sala de ângulos retos, é a única coisa que parece flagrada no meio de um movimento."}
+  ]},
+  {"type": "text", "text": "A bandeja inclinada mostra que Ida não está posando como uma estátua. Ela levava alguma coisa e parou. Por quê? A pintura não responde, e nisso está todo o método: um instante sem a explicação."},
+  {"type": "key", "text": "Hammershøi vira a modelo de costas para que não se possa ler um rosto. Sem uma expressão que diga o que sentir, é você quem preenche o silêncio."},
+  {"type": "text", "text": "Então de onde vem a emoção, se não vem de um rosto? De dois pequenos pontos onde o cinza cede: alguns centímetros de pele e uma vasilha de porcelana azul e branca."},
+  {"type": "tour", "title": "Dois pontos claros", "text": "Numa pintura tão contida, o olho corre para o que é claro.", "spots": [
+   {"title": "A nuca", "text": "A cor mais quente da tela é este pedaço de pescoço entre o cabelo escuro e o vestido preto. Alguns fios soltos escapam acima dele. É o mais perto dela que você pode chegar."},
+   {"title": "A poncheira", "text": "Uma vasilha de porcelana com tampa, que o casal tinha de verdade. Repare na junção sob a tampa: ela não encaixa direito. A poncheira é redonda e decorada, tudo o que a sala não é."},
+   {"title": "A luz do dia", "text": "Um bloco suave de luz pousa na parede, à direita. A janela nunca aparece. Nesses interiores, a luz é a única visita."}
+  ]},
+  {"type": "text", "text": "Hammershøi não era um ermitão copiando um estilo antigo. Conhecia os holandeses do século 17, sobretudo Vermeer, que também punha mulheres sós em salas quietas. Mas as mulheres de Vermeer servem leite ou leem cartas. Ida não faz nada que se possa nomear, e por isso o quadro parecia estranhamente moderno em 1904."},
+  {"type": "fact", "text": "O poeta Rainer Maria Rilke ficou tão impressionado com essas pinturas que viajou a Copenhague em 1904, o ano deste quadro, para conhecer o artista, e planejou um ensaio sobre ele. Mas Hammershøi era famoso por economizar palavras, e o ensaio nunca foi escrito."},
+  {"type": "text", "text": "Depois da morte do pintor, em 1916, o gosto se voltou para uma arte mais ruidosa, e a Dinamarca quase o esqueceu. O silêncio voltou à moda no fim do século 20. Em 2005, o ator e viajante britânico Michael Palin chegou a fazer um filme para a televisão sobre seu fascínio por essas salas cinzentas."},
+  {"type": "text", "text": "Pare diante do quadro, ou deixe-o aberto no celular, e repare em quanto tempo você se demora nele: uma pintura do tamanho de uma almofada, poucas cores, umas costas, uma vasilha. O que você acha que essa mulher está olhando?"}
+ ],
+ "quiz": [
+  {"question": "Quem é a mulher vista de costas?", "options": ["Uma modelo contratada", "Ida, a esposa do pintor", "A irmã do pintor"], "explanation": "Hammershøi pintou a esposa, Ida, dezenas de vezes no apartamento do casal."},
+  {"question": "Que objeto forma a única diagonal forte do quadro?", "options": ["A bandeja sob o braço", "O porta-retrato", "A beirada do aparador"], "explanation": "O resto segue horizontais e verticais retas; só a bandeja se inclina."},
+  {"question": "Como Hammershøi preparava as salas antes de pintá-las?", "options": ["Acrescentava flores e tapetes", "Pendurava cortinas coloridas", "Tirava móveis e mantinha as paredes claras"], "explanation": "Ele esvaziava o cômodo até sobrarem poucas coisas."},
+  {"question": "Que pintor mais antigo de interiores silenciosos ele conhecia bem?", "options": ["Vermeer", "Rubens", "Goya"], "explanation": "As salas quietas de Vermeer, com mulheres sós, foram um modelo importante."}
+ ],
+ "facts": [
+  {"text": "A pintura é mais alta que uma pessoa.", "explanation": "Ela mede uns 61 por 51 cm, mais ou menos como uma almofada de sofá."},
+  {"text": "A cor mais quente da tela está no pequeno trecho do pescoço da mulher.", "explanation": "Quase todo o resto é cinza, preto, marrom ou branco."},
+  {"text": "O poeta Rilke publicou um longo ensaio sobre Hammershøi depois de visitá-lo.", "explanation": "Rilke viajou em 1904 e planejou o ensaio, mas nunca o escreveu."}
+ ]
+}

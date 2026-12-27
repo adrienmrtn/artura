@@ -1,0 +1,37 @@
+{
+ "teaser": "Um tronco tapa a sua visão de propósito. E o céu ficou vermelho.",
+ "lesson": [
+  {"type": "text", "text": "Quando esta estampa chegou às lojas de Edo, no fim de 1857, o público deu o veredito mais simples que existe: comprou. A série de que ela faz parte, Cem Vistas Famosas de Edo, vendia tão bem que o editor a deixou passar com folga dos cem desenhos."},
+  {"type": "text", "text": "Os primeiros compradores eram gente comum da cidade que hoje se chama Tóquio. Uma folha custava mais ou menos o mesmo que uma tigela de macarrão. E eles conheciam este jardim: o parque das ameixeiras de Kameido, na borda leste da cidade. No fim do inverno, multidões iam até lá para ver e cheirar as primeiras flores do ano."},
+  {"type": "fact", "text": "A estrela do jardim era uma árvore velha, apelidada de Ameixeira do Dragão Adormecido. Seus galhos se curvavam até o chão, criavam raízes e subiam de novo. Assim, ela parecia rastejar pela terra como um dragão."},
+  {"type": "text", "text": "Quem comprava esperava, então, uma bela vista de uma árvore famosa. O que Hiroshige entregou é estranho: ele faz você encostar o nariz na casca. A árvore está tão perto que não se vê onde começa nem onde termina."},
+  {"type": "tour", "title": "Perto, depois longe", "text": "Enorme, depois minúsculo, e quase nada no meio.", "spots": [
+   {"title": "Perto demais", "text": "Um tronco escuro e retorcido enche a metade de baixo e escapa pelas bordas. Primeiro se vê uma forma chapada, só depois uma árvore."},
+   {"title": "As flores", "text": "Pétalas brancas de miolo amarelo, em brotos finos que sobem retos da madeira velha. As flores da ameixeira abrem antes das folhas, por isso os galhos estão nus."},
+   {"title": "Os visitantes", "text": "Num vão do tronco, pessoas minúsculas passeiam atrás de uma cerca baixa. Elas dão a escala e são o único sinal de que este é um jardim público movimentado."}
+  ]},
+  {"type": "text", "text": "O truque é esse salto do enorme ao minúsculo. Os pintores europeus da época levavam o olho para dentro do quadro passo a passo, com um plano intermediário para atravessar. Hiroshige apaga o meio. Sobra algo bem na frente do seu rosto e algo lá longe, como numa espiada de verdade entre os galhos."},
+  {"type": "key", "text": "Um objeto grande e cortado em primeiro plano faz uma folha de papel chapada parecer funda. Fotógrafos e cineastas ainda usam esse recurso todos os dias."},
+  {"type": "text", "text": "Agora, o céu. Nenhum pôr do sol é assim: um vermelho duro no alto, que se desmancha em rosa e depois em puro branco atrás do pomar. O impressor esfumava a cor à mão no bloco de madeira, de modo que ela fosse sumindo aos poucos, técnica chamada bokashi. O vermelho está ali pelo calor e pela atmosfera, não para ser fiel à realidade."},
+  {"type": "lines", "text": "Todo o desenho se apoia em poucos traços ousados.", "lines": [
+   {"label": "O grande galho", "text": "A borda de cima do galho escuro atravessa toda a largura, subindo para a direita. Ela divide a imagem numa metade quente, em cima, e numa verde e fresca, embaixo."},
+   {"label": "A vertical", "text": "Um ramo cinzento dispara pelo céu vermelho e sai pelo alto. Ele amarra a massa de baixo às flores e não deixa a grande diagonal escapar."},
+   {"label": "A linha calma", "text": "Lá no fundo, a cerca e a fila de visitantes seguem perfeitamente niveladas. Essa horizontal tranquila é o que faz as curvas da frente parecerem tão selvagens."}
+  ]},
+  {"type": "text", "text": "Trinta anos depois, este mesmo desenho estava em Paris, na coleção de Vincent van Gogh. Em 1887, ele o copiou a óleo, deixando o vermelho mais quente e o tronco ainda mais escuro. Estava aprendendo sozinho o que um quadro podia fazer sem sombras e sem um comportado plano intermediário."},
+  {"type": "fact", "text": "O jardim não existe mais. Em 1910, uma enchente arruinou o parque das ameixeiras, e o Dragão Adormecido não sobreviveu. A estampa durou mais que seu modelo."},
+  {"type": "text", "text": "Daí vem um pensamento curioso: os primeiros compradores levaram a folha para casa como lembrança de uma árvore que podiam visitar em qualquer primavera. Hoje, a árvore é só memória, e é a folha que as pessoas viajam para ver."}
+ ],
+ "quiz": [
+  {"question": "Como o público de Edo reagiu à série desta estampa?", "options": ["Não deu a menor atenção", "Comprou tanto que ela passou dos cem desenhos", "Protestou contra o céu vermelho"], "explanation": "As vendas foram tão boas que o editor ampliou a série."},
+  {"question": "Por que a árvore se chamava Ameixeira do Dragão Adormecido?", "options": ["Os galhos desciam ao chão, criavam raízes e subiam de novo", "Havia a estátua de um dragão sob ela", "Ela só florescia à noite"], "explanation": "Os galhos rastejantes, que voltavam a enraizar, lembravam um dragão."},
+  {"question": "O que Hiroshige deixa de fora para criar profundidade?", "options": ["O céu", "O primeiro plano", "O plano intermediário"], "explanation": "Ele salta direto do tronco enorme para figuras minúsculas e distantes."},
+  {"question": "O que é bokashi?", "options": ["Uma cor passada à mão no bloco, que vai sumindo aos poucos", "Um tipo de flor de ameixeira", "Um carimbo do editor"], "explanation": "O céu que vai do vermelho ao branco é um degradê feito à mão."},
+  {"question": "O que aconteceu com o parque das ameixeiras?", "options": ["Hoje é um museu", "Van Gogh o comprou", "Uma enchente o arruinou em 1910"], "explanation": "O jardim e sua árvore famosa se perderam com a enchente de 1910."}
+ ],
+ "facts": [
+  {"text": "As ameixeiras florescem antes de as folhas aparecerem.", "explanation": "Por isso as flores da estampa estão em galhos nus."},
+  {"text": "O céu vermelho registra um pôr do sol exato que Hiroshige observou.", "explanation": "O vermelho é um degradê impresso, escolhido pela atmosfera e não pela fidelidade."},
+  {"text": "Vincent van Gogh fez uma cópia a óleo desta estampa.", "explanation": "Ele a copiou em Paris, em 1887."}
+ ]
+}
