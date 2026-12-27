@@ -1,0 +1,42 @@
+{
+ "teaser": "Los compradores decían que sus últimos cuadros parecían sin terminar. Este les responde sin decir palabra.",
+ "lesson": [
+  {"type": "text", "text": "En sus últimos años, quienes visitaban el taller de Rembrandt solían acercarse tanto a los lienzos que casi tocaban la pintura con la nariz. Según un biógrafo de la época, él los apartaba diciendo que el olor de los colores les iba a molestar. Sus cuadros no estaban hechos para examinarlos como joyas."},
+  {"type": "text", "text": "Muchos compradores de Ámsterdam no pensaban igual. En la década de 1660 la moda pedía superficies lisas y pulidas, sin rastro de pincel, y sus obras tardías les parecían toscas, incluso inacabadas. Un chiste decía que en un retrato suyo había tanta pintura que se podía levantar el cuadro agarrándolo por la nariz."},
+  {"type": "text", "text": "Este es el hombre del que hablaban, con casi sesenta años, pintándose en plena faena. Lleva una bata ribeteada de piel y un sencillo gorro de lino blanco, sin cadena de oro ni sombrero elegante. Está de pie, frente a ti, con las herramientas de su oficio."},
+  {"type": "find", "text": "Sostiene todos sus útiles en un solo manojo. ¿Dónde está?", "spots": [
+   {"title": "Paleta, pinceles y tiento", "text": "Una paleta plana de madera, un puñado de pinceles y un largo tiento, la varilla en la que los pintores apoyan la mano para afirmar la muñeca. La mano que los sostiene es un borrón de pocos trazos pardos."}
+  ]},
+  {"type": "text", "text": "Que la mano apenas exista es una decisión. Rembrandt pintaba dedos mejor que casi cualquiera de su tiempo, pero aquí los reduce a una mancha: una mano nítida te arrastraría la mirada hacia abajo, lejos de la cara. Al elegir qué acaba, elige qué miras."},
+  {"type": "fact", "text": "Los rayos X muestran que empezó de otra manera: con un brazo en alto, pintando. Además, al principio puso las herramientas en la otra mano, tal como se las mostraba el espejo, y luego las cambió para no parecer zurdo."},
+  {"type": "text", "text": "Ahora, la pared del fondo. La mayoría de los retratos de entonces usaba un fondo oscuro y vacío. Rembrandt pintó una superficie clara y, sobre ella, dos enormes curvas que se salen del lienzo."},
+  {"type": "lines", "text": "Ningún círculo está completo. Sigue lo que se ve.", "lines": [
+   {"label": "El círculo derecho", "text": "Un gran arco trazado con pintura fina y oscura, cortado por el borde del lienzo. Se ve tan firme que parece hecho de un solo movimiento del brazo."},
+   {"label": "El círculo izquierdo", "text": "Solo sobrevive un tramo corto sobre el gorro; luego su propia cabeza tapa el resto. Él está delante de los círculos, entre uno y otro."}
+  ]},
+  {"type": "text", "text": "Nadie sabe con certeza qué son. Hay quien piensa en los mapamundis de dos hemisferios redondos que colgaban en las casas holandesas. Otros recuerdan una historia del pintor italiano Giotto, que demostró su talento a un enviado del papa dibujando a mano alzada un círculo perfecto. Rembrandt no dejó ninguna explicación."},
+  {"type": "key", "text": "Si la lectura de Giotto es acertada, los círculos son un alarde silencioso: un pintor acusado de descuidado se planta ante la forma más difícil de dibujar a mano."},
+  {"type": "text", "text": "La aspereza que molestaba a sus críticos está por todas partes, y es a propósito. A la distancia de un brazo, la superficie es un revoltijo de toques; desde el otro lado de la sala se convierte en carne, tela y pelo. Te está pidiendo que retrocedas, igual que se lo pedía a sus visitas."},
+  {"type": "tour", "title": "Tosco a propósito", "text": "Tres lugares donde se ve cómo se aplicó la pintura.", "spots": [
+   {"title": "El gorro", "text": "Unas pocas pinceladas gruesas de blanco, casi esculpidas. Puedes seguir el recorrido del pincel al arrastrar la pintura."},
+   {"title": "La cara", "text": "La zona más trabajada del lienzo. Capas de rosa, amarillo y gris forman la piel caída, con un ojo más hundido en la sombra que el otro."},
+   {"title": "La camisa", "text": "En el lino blanco bajo la barbilla hay líneas finas como alambres, arañadas en la pintura fresca, muy probablemente con el mango de madera del pincel."}
+  ]},
+  {"type": "fact", "text": "El cuadro no tiene firma ni fecha, algo raro en Rembrandt. Eso, y la mitad inferior apenas abocetada, han llevado a algunos especialistas a preguntarse si él lo daba por terminado."},
+  {"type": "text", "text": "Su vida entonces era dura. En 1656 había quebrado y perdido su gran casa y su colección de arte, y en 1663 murió su compañera, Hendrickje Stoffels. Vivía de alquiler en un barrio modesto de Ámsterdam. Seguía pintando y seguía teniendo alumnos."},
+  {"type": "text", "text": "Dos siglos después, aquella aspereza se había convertido en el gran atractivo. Los pintores del siglo XIX que querían dejar visible la pincelada veían en sus lienzos tardíos la prueba de que era posible. Hoy el retrato cuelga en Kenwood House, en Londres, dentro de una colección legada al público en 1927."},
+  {"type": "text", "text": "Entonces, ¿contestaba a sus críticos o solo pintaba lo que el espejo le daba aquel día? Aléjate de la cara, luego acércate a la mano, y decide a qué distancia quería él que te quedaras."}
+ ],
+ "quiz": [
+  {"question": "¿Qué pensaban muchos compradores de Ámsterdam del estilo tardío de Rembrandt en la década de 1660?", "options": ["Que era demasiado liso y frío", "Que era tosco, incluso inacabado", "Que tenía demasiados colores"], "explanation": "La moda pedía superficies pulidas, y sus pinceladas gruesas y visibles parecían sin terminar."},
+  {"question": "¿Qué es un tiento?", "options": ["Una varilla en la que se apoya el pintor para afirmar la muñeca", "Un cuchillo para mezclar pintura", "Un palo para dibujar círculos"], "explanation": "Es la varilla larga que sostiene junto con la paleta y los pinceles."},
+  {"question": "Según una teoría, ¿la historia de qué pintor recuerdan los círculos?", "options": ["Leonardo", "Vermeer", "Giotto"], "explanation": "Se contaba que Giotto demostró su talento dibujando a mano alzada un círculo perfecto."},
+  {"question": "¿Cómo pintó Rembrandt la mano que sostiene las herramientas?", "options": ["Con mucho detalle, nudillo a nudillo", "La escondió detrás de la bata", "Como un borrón de pocos trazos"], "explanation": "La dejó imprecisa para que la atención se quede en la cara."},
+  {"question": "¿Qué revelaron los rayos X sobre la primera versión?", "options": ["Que aparecía pintando, con un brazo en alto", "Que llevaba una cadena de oro", "Que no había círculos"], "explanation": "Empezó con un brazo levantado y luego pasó a la pose quieta que vemos."}
+ ],
+ "facts": [
+  {"text": "El cuadro tiene una firma clara y la fecha de 1665.", "explanation": "No tiene firma ni fecha, algo raro en Rembrandt."},
+  {"text": "Rembrandt había quebrado unos diez años antes de pintar este retrato.", "explanation": "Quebró en 1656 y perdió su casa y su colección."},
+  {"text": "Los dos círculos de la pared están completos.", "explanation": "El derecho lo corta el borde del lienzo; el izquierdo está casi todo tapado u omitido."}
+ ]
+}
