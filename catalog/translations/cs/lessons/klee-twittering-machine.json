@@ -1,0 +1,43 @@
+{
+ "teaser": "Čtyři ptáci, drát a klika: zatoč s ní a rozhodni, jestli slyšíš zpěv, nebo křik.",
+ "lesson": [
+  {"type": "text", "text": "Výmar, 1922. Paul Klee učí na Bauhausu, nové německé škole se smělým plánem: spojit umělce a stroje a navrhnout moderní svět. Kolegové kolem něj kreslí lampy, židle a továrny. Všechno má být k užitku."},
+  {"type": "text", "text": "Klee odpovídá tímto malým listem. Stroj nakreslil i on: tenký jako vlas, vratký a s jedinou pohyblivou součástí. Než se pustíš dál, zkus přijít na to, jak by se zapínal."},
+  {"type": "find", "text": "Tenhle stroj nemá tlačítko ani motor. Kam položíš ruku, aby se rozběhl?", "spots": [
+   {"title": "Klika", "text": "Držadlo na zahnuté tyčce, jako u hrací skříňky nebo flašinetu. Je to nejpevnější a nejvíc stínovaná věc v celé kresbě. Všechno ostatní na ní závisí."}
+  ]},
+  {"type": "text", "text": "Pohon jsi tedy ty. Zatoč klikou a zvlněný drát by se měl roztočit i se vším, co je na něm uchycené. Sleduj ho doleva a narazíš na cestující: čtyři stvoření, která se ho drží tenkýma nožkama."},
+  {"type": "tour", "title": "Čtyři zpěváci", "text": "Čtyři ptáci, čtyři povahy. Seznam se s nimi zleva doprava.", "spots": [
+   {"title": "Vykřičník", "text": "Nejvyšší pták zaklání hlavu přímo vzhůru a ze zobáku mu vystřeluje černý tvar, jako vytištěný vykřičník. Tón, který je vidět."},
+   {"title": "Unavený", "text": "Tahle hlava visí dolů, zobákem k zemi, a pod ní je chomáč jakoby z peříček. Ne každému ptákovi ve sboru se chce zpívat."},
+   {"title": "Vytřeštěné oko", "text": "Obrovské kulaté oko a otevřený zobák se spirálkou uvnitř. Krk je stočená pružina, napůl zvíře, napůl náhradní díl."},
+   {"title": "Šíp", "text": "Poslední pták vysílá ze zobáku čáru s ostny, jako šíp. Ze zpěvu se stalo něco ostrého."}
+  ]},
+  {"type": "text", "text": "Jsou to živí ptáci přikovaní k přístroji, nebo mechanické hračky, které předstírají, že žijí? Klee to za tebe nerozhodne. Německý název Die Zwitscher-Maschine slepuje veselé slovo, ptačí švitoření, s chladným slovem „stroj“ a nechává je tak, slepená k sobě."},
+  {"type": "fact", "text": "Klee byl školený houslista, jako mladík dost dobrý na to, aby hrál v orchestru svého rodného Bernu. Cvičil téměř každý den po celý život a obrazy často stavěl tak, jako skladatel staví partituru."},
+  {"type": "text", "text": "Čáry působí škrábavě a trochu přerývaně, a to schválně. Klee si vymyslel vlastní způsob obkreslování: list natřel černou olejovou barvou, položil ho lícem na čistý papír a kresbu nahoře obtáhl jehlou. Protiskla se čára. A nejen ona."},
+  {"type": "tour", "title": "Stopy po ruce", "text": "Při obkreslování vznikly náhodné stopy a Klee si je všechny ponechal.", "spots": [
+   {"title": "Šmouhy", "text": "Kde se jeho ruka opírala o list, protlačila se černá barva jako měkký obláček. Díky těmhle skvrnám je vzduch zašpiněný a má hloubku."},
+   {"title": "Modrý a růžový vzduch", "text": "Po obtažení přetřel list akvarelem: uprostřed chladná modř, nahoře růžový opar. Mohlo by to být svítání, kdy se ptáci probouzejí ke zpěvu."},
+   {"title": "Název", "text": "Název napsal Klee nahoře vlastní rukou, staromódním německým písmem: Zwitscher-Maschine."}
+  ]},
+  {"type": "text", "text": "Teď se podívej pod drát. Celé to zařízení se vznáší nad růžovým obdélníkem na tenkých nožkách. Někdo v něm vidí malé jeviště, jiný jámu, kde jsou ptáci návnadou a klika pastí. Tatáž kresba může být v poledne legrační a v noci děsivá."},
+  {"type": "key", "text": "Klee ukazuje, že čára dokáže nést náladu úplně sama. Roztřesený drát a čtyři zobáky stačí, aby se ti v hlavě ozval zvuk a s ním otázka, jestli je radostný, nebo zoufalý."},
+  {"type": "text", "text": "List koupila ve dvacátých letech německá národní galerie v Berlíně. Pak se dostali k moci nacisté. Moderní umění nenáviděli, říkali mu „zvrhlé“, tedy nemocné či zkažené, a z německých muzeí odstranili tisíce děl. Tohle bylo mezi nimi."},
+  {"type": "fact", "text": "Nacistický stát zabavenou kresbu prodal prostřednictvím obchodníka s uměním do zahraničí. Roku 1939 ji koupilo Museum of Modern Art v New Yorku a od té doby tam zůstává."},
+  {"type": "text", "text": "Kresba nedala pokoj hudebníkům. Několik skladatelů napsalo skladby pojmenované po ní a zkusilo zahrát to, co obraz jen kreslí. Nejznámější je od Američana Gunthera Schullera, který roku 1959 zhudebnil sedm Kleeových obrazů."},
+  {"type": "text", "text": "Vraťme se na chvíli na Bauhaus. Škola, která věřila v užitečné stroje, měla mezi učiteli člověka, jenž nakreslil stroj k ničemu. Možná se tím Klee ptal kolegů i nás: co se stane s písní, když ji lze vyrábět točením kliky?"}
+ ],
+ "quiz": [
+  {"question": "Jak se Švitořící stroj spouští?", "options": ["Sešlápnutím pedálu", "Točením ruční klikou", "Natažením klíčku v zádech ptáka"], "explanation": "Ruční klika vpravo je jediné ovládání stroje."},
+  {"question": "Kde Klee působil, když kresbu vytvořil?", "options": ["Na škole Bauhaus ve Výmaru", "V pařížském ateliéru", "V Museum of Modern Art"], "explanation": "Učil na Bauhausu, škole, která chtěla spojit umění s průmyslem."},
+  {"question": "Proč jsou čáry přerývané a umazané?", "options": ["Papír poškodil oheň", "Klee kreslil levou rukou", "Obtáhl kresbu přes list natřený černou olejovou barvou"], "explanation": "Olejový přetisk přenesl na papír čáru i místa, na která přitlačila jeho ruka."},
+  {"question": "Co s dílem udělala nacistická vláda?", "options": ["Pověsila ho v Hitlerově pracovně", "Odstranila ho z berlínského muzea a prodala do zahraničí", "Veřejně ho spálila"], "explanation": "Zabavila ho jako „zvrhlé“ a prodala, roku 1939 ho koupilo MoMA."},
+  {"question": "Kterému dalšímu umění se Klee vážně věnoval?", "options": ["Hře na housle", "Baletu", "Architektuře"], "explanation": "Byl školený houslista a hrál téměř denně."}
+ ],
+ "facts": [
+  {"text": "Stroj na obraze pohání malý parní motor.", "explanation": "Jediným zdrojem síly je ruční klika."},
+  {"text": "Skladatelé napsali hudbu inspirovanou touto kresbou.", "explanation": "Bylo jich několik, mezi nimi roku 1959 Gunther Schuller."},
+  {"text": "Klee namaloval Švitořící stroj hustou olejovou barvou na velké plátno.", "explanation": "Je to malá práce na papíře: přetištěné olejové linky, inkoust a akvarel."}
+ ]
+}
