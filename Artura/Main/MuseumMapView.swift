@@ -176,7 +176,7 @@ final class MuseumFinder: NSObject, ObservableObject, CLLocationManagerDelegate 
     }
 
     private static func museums(around center: CLLocationCoordinate2D, radius: CLLocationDistance) async throws -> [MKMapItem] {
-        let request = MKLocalPointsOfInterestRequest(center: center, radius: min(radius, MKPointsOfInterestRequestMaxRadius))
+        let request = MKLocalPointsOfInterestRequest(center: center, radius: min(radius, MKLocalPointsOfInterestRequest.maxRadius))
         request.pointOfInterestFilter = MKPointOfInterestFilter(including: [.museum])
         do {
             return try await MKLocalSearch(request: request).start().mapItems
