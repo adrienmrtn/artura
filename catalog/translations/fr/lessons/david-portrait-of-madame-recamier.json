@@ -1,0 +1,144 @@
+{
+ "teaser": "Le modèle s'impatienta, le peintre se vexa, et le portrait resta inachevé.",
+ "lesson": [
+  {
+   "type": "text",
+   "text": "Elle regardait ailleurs, vers l'autre bout du lit de repos. Puis quelque chose derrière elle, toi peut-être, lui a fait tourner la tête. Il ne se passe rien d'autre ici : une tête qui pivote par-dessus l'épaule, tandis que le reste du corps demeure allongé dans l'autre sens."
+  },
+  {
+   "type": "text",
+   "text": "Elle s'appelait Juliette Récamier. En 1800, elle a 23 ans, un riche banquier parisien pour mari et le salon le plus en vue de la ville, où se pressent écrivains et hommes politiques. Son style était célèbre pour tout ce qu'il écartait : ni bijoux ni poudre, une simple robe blanche."
+  },
+  {
+   "type": "find",
+   "text": "La simplicité va plus loin que la robe. Ce qu'une dame de 1800 ne montrerait d'ordinaire jamais sur un portrait se voit ici sans détour. Où est-ce ?",
+   "spots": [
+    {
+     "title": "Les pieds nus",
+     "text": "Ni souliers ni bas : ses pieds reposent sur le coussin avec le naturel de ceux d'une statue. C'est qu'elle n'imite pas une Parisienne, mais une femme de la Rome antique."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "La Rome antique était à la mode. Au siècle précédent, on avait exhumé la ville ensevelie de Pompéi, et ses peintures murales donnaient le ton : robes blanches à taille haute, boucles retenues par un bandeau, meubles élancés aux extrémités courbes. David, chef de file du néoclassicisme, qui prenait l'Antiquité pour modèle, avait fait fabriquer de tels meubles pour son atelier."
+  },
+  {
+   "type": "fact",
+   "text": "Le portrait a donné son nom à un meuble : en français, on appelle toujours « récamier » un lit de repos sans dossier, aux deux extrémités relevées et enroulées."
+  },
+  {
+   "type": "lines",
+   "text": "La toile mesure environ 2,4 mètres de large, et il s'y trouve remarquablement peu de choses. Trois formes font tout le travail.",
+   "lines": [
+    {
+     "label": "Le corps",
+     "text": "Une seule ligne lente part de la tête, descend le dos et suit les jambes jusqu'aux orteils. Elle file vers la droite, tandis que le visage revient vers toi."
+    },
+    {
+     "label": "La lampe",
+     "text": "Un mince support de bronze portant une lampe à huile. Seule haute verticale de la pièce, il empêche la longue horizontale de s'échapper par la gauche."
+    },
+    {
+     "label": "Le vide",
+     "text": "Près de la moitié du tableau n'est qu'un mur nu. Tout cet espace la fait paraître plus petite, plus lointaine, un peu seule."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Ce mur nu est aussi un indice. Les séances de pose s'éternisaient : David travaillait lentement et la lumière de la pièce ne le satisfaisait pas. Lasse d'attendre, Juliette demanda discrètement un autre portrait à l'un des anciens élèves du maître, François Gérard."
+  },
+  {
+   "type": "text",
+   "text": "David l'apprit. Quand elle revint poser, il lui déclara : « Les dames ont leurs caprices, les peintres en ont aussi ; permettez que je satisfasse le mien. Je garderai votre portrait dans l'état où il est. » Et il s'arrêta là. Les traces de cette décision couvrent toute la surface."
+  },
+  {
+   "type": "tour",
+   "title": "Là où il s'est arrêté",
+   "text": "Compare trois zones, de la moins travaillée à la plus finie.",
+   "spots": [
+    {
+     "title": "Le mur",
+     "text": "Le fond est un lacis de petites touches brunes, frottées en tous sens, assez minces pour laisser transparaître la préparation claire. Tout cela devait être recouvert plus tard."
+    },
+    {
+     "title": "Le sol et le tabouret",
+     "text": "Le tabouret et le sol sont brossés librement, aux contours flous. Le pan de robe qui tombe à côté n'est guère plus précis."
+    },
+    {
+     "title": "La tête",
+     "text": "Ici, la peinture est la plus lisse : boucles sombres, bandeau noir, regard direct et posé. Pourtant, David jugeait ce visage inachevé."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Cette première couche mince et frottée porte un nom d'atelier : le frottis. Les peintres la posaient comme base, puis montaient par-dessus des couches plus lisses. Dans un David terminé, on ne la voit jamais. Ici, l'échafaudage reste debout : voilà pourquoi le tableau paraît si aéré, et si moderne."
+  },
+  {
+   "type": "fact",
+   "text": "Selon une tradition ancienne, la haute lampe de gauche serait l'œuvre d'un assistant de 20 ans dans l'atelier de David : Jean-Auguste-Dominique Ingres, futur portraitiste le plus célèbre de la génération suivante."
+  },
+  {
+   "type": "text",
+   "text": "Juliette n'a jamais possédé ce tableau. Il resta dans l'atelier de David jusqu'à la mort du peintre, en 1825, et le Louvre l'acheta l'année suivante. Juliette, elle, vécut jusqu'en 1849, assez longtemps pour voir son portrait abandonné devenir plus célèbre que celui, achevé, de Gérard."
+  },
+  {
+   "type": "fact",
+   "text": "En 1951, le surréaliste belge René Magritte a repeint fidèlement la scène, avec le lit de repos, la lampe et l'étoffe blanche qui traîne. Un seul changement : à la place de Juliette, un cercueil en bois, plié à la taille, se tient assis."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Pourquoi David a-t-il laissé le portrait inachevé ?",
+   "options": [
+    "Il n'avait plus d'argent",
+    "Il était vexé que son modèle se soit adressé à un autre peintre",
+    "Madame Récamier est morte"
+   ],
+   "explanation": "Elle avait commandé un portrait à Gérard, et David refusa de continuer."
+  },
+  {
+   "question": "Quel détail montre qu'elle est mise à l'antique ?",
+   "options": [
+    "Ses pieds nus",
+    "Une couronne de laurier",
+    "Une monnaie romaine dans sa main"
+   ],
+   "explanation": "Pieds nus, simple robe blanche et bandeau imitent la Rome antique."
+  },
+  {
+   "question": "Qu'est-ce que le frottis ?",
+   "options": [
+    "Un type de canapé",
+    "Un vernis",
+    "Une première couche de peinture mince et frottée"
+   ],
+   "explanation": "C'est la couche de base, visible ici dans le fond brossé."
+  },
+  {
+   "question": "Quel effet le grand mur vide produit-il sur la figure ?",
+   "options": [
+    "Il la fait paraître lointaine et un peu seule",
+    "Il la fait paraître plus grande",
+    "Il dissimule un second personnage"
+   ],
+   "explanation": "Le vide l'isole dans la pièce."
+  }
+ ],
+ "facts": [
+  {
+   "text": "Madame Récamier a accroché ce portrait dans son salon.",
+   "explanation": "Il est resté dans l'atelier de David jusqu'à la mort du peintre, puis il est entré au Louvre."
+  },
+  {
+   "text": "Un type de lit de repos porte son nom.",
+   "explanation": "On appelle « récamier » ce siège sans dossier aux extrémités enroulées."
+  },
+  {
+   "text": "Magritte a peint une version de ce tableau avec un cercueil à la place du modèle.",
+   "explanation": "Il l'a fait en 1951, en gardant le lit de repos et la lampe."
+  }
+ ]
+}
