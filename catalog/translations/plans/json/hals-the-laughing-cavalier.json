@@ -1,0 +1,554 @@
+{
+ "notes": [
+  "Entry for plans/meta: The Laughing Cavalier, Frans Hals, year_label 1624, Wallace Collection, London (follow the glossary; established title in your language).",
+  "\"Cavalier\" = a dashing horseman/royalist soldier: the closing and quiz 6 play on the title; use the word of your own title. Inscription exactly: AETA SVAE 26, A° 1624. Roosterman: only a proposal. Metric only.",
+  "DELIBERATE CHANGES from the English: the jacket is \"one of the most expensive\" (not \"the most expensive ever\"); the orange patch under the pommel is \"orange cloth\", not a sash.",
+  "Thread: who is he? not laughing, not a cavalier."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "he is not laughing and he is not a cavalier"
+  ],
+  "ends_on": "so who is the man in the lace collar?",
+  "chars": 82
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "Haarlem, 1624: Frans Hals is a little over forty; his first wife has been dead nine years, he has remarried, and the house keeps filling with children; the town's records follow him through life for small unpaid bills"
+    ],
+    "ends_on": "he has one thing to sell, and nobody in the Dutch Republic sells it better: a face that seems alive",
+    "chars": 319
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the client",
+    "points": [
+     "eight years earlier a huge group portrait of the city's militia officers at a banquet had made his name; Haarlem was rich from linen and beer, and its merchants wanted their likeness on the wall; that year a young man came to the studio in one of the most expensive jackets Hals ever painted"
+    ],
+    "ends_on": "Hals noted two facts about him on the canvas",
+    "chars": 346
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "the sitter's age and the year are written on the painting"
+    ],
+    "ends_on": "where?",
+    "chars": 65
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Top right corner"
+     },
+     "text": {
+      "points": [
+       "in thin dark letters: AETA SVAE 26, A° 1624, abbreviated Latin for \"aged 26, in the year 1624\""
+      ],
+      "ends_on": "an age, a date, and no name",
+      "chars": 130
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the name",
+    "points": [
+     "so we know he was twenty-six, and for a long time that was all; one recent proposal names Tieleman Roosterman, a wealthy Haarlem cloth merchant whom Hals painted again ten years later; it fits the clothes, but nothing proves it"
+    ],
+    "ends_on": "what the picture does give us is his attitude, and that comes from the pose",
+    "chars": 305
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "Hals builds the swagger out of slanting lines"
+    ],
+    "ends_on": "nothing here is level",
+    "chars": 69
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The hat"
+     },
+     "text": {
+      "points": [
+       "the wide black brim tips up to the right like a raised eyebrow"
+      ],
+      "ends_on": "it frames the face in a dark halo against the grey wall",
+      "chars": 120
+     }
+    },
+    {
+     "label": {
+      "means": "Head to elbow"
+     },
+     "text": {
+      "points": [
+       "his body turns away from you while his head turns back"
+      ],
+      "ends_on": "the long slope from eyes to elbow gives the portrait its twist",
+      "chars": 119
+     }
+    },
+    {
+     "label": {
+      "means": "Arm on hip"
+     },
+     "text": {
+      "points": [
+       "hand planted on the hip, elbow pushed out toward the edge of the canvas"
+      ],
+      "ends_on": "in portraits of the time, the stance of a man sure of himself",
+      "chars": 143
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the gaze",
+    "points": [
+     "one more trick: Hals paints him from slightly below; you see the underside of his chin, and his eyes come down to you over the moustache; because he looks straight at the painter, the gaze appears to follow you around the room"
+    ],
+    "ends_on": "visitors to the gallery in London test it every day",
+    "chars": 279
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "before Hals, portraits tended to look posed and still"
+    ],
+    "ends_on": "he made a sitter seem caught in passing, just turning toward you, about to speak",
+    "chars": 136
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the jacket",
+    "points": [
+     "now the jacket: from a distance the sleeve is a glitter of gold on black, but the embroidery is not just leaves and swirls"
+    ],
+    "ends_on": "it is a set of small pictures, emblems that an educated viewer of 1624 could read like words",
+    "chars": 225
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Reading a sleeve"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "the silk is stitched in gold, white and red thread"
+    ],
+    "ends_on": "three emblems to pick out",
+    "chars": 78
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "Mercury's staff"
+     },
+     "text": {
+      "points": [
+       "a rod with a winged cap on top; it belongs to Mercury, the Roman god of trade and good luck"
+      ],
+      "ends_on": "a fitting badge for a merchant",
+      "chars": 124
+     }
+    },
+    {
+     "title": {
+      "means": "Lovers' knot"
+     },
+     "text": {
+      "points": [
+       "looped gold cord tied into a four-leaf knot, a sign of faithful love"
+      ],
+      "ends_on": "several of these are scattered over the sleeve",
+      "chars": 117
+     }
+    },
+    {
+     "title": {
+      "means": "Flames and arrows"
+     },
+     "text": {
+      "points": [
+       "tongues of fire, and nearby thin arrows"
+      ],
+      "ends_on": "burning hearts and Cupid's arrows were the standard vocabulary of love",
+      "chars": 112
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "love and money",
+    "points": [
+     "love and luck, then; some historians have wondered whether the picture marked an engagement, but no matching portrait of a bride is known; what is certain is the message of money"
+    ],
+    "ends_on": "silk, gold thread and that much lace cost a fortune, and he shows them off at the nearest point to your eye",
+    "chars": 288
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the blacks",
+    "points": [
+     "Vincent van Gogh studied Hals closely two and a half centuries later, and wrote to his brother that Frans Hals must have had twenty-seven different blacks"
+    ],
+    "ends_on": "the cloak slung around this sitter's waist shows what he meant",
+    "chars": 218
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the brush",
+    "points": [
+     "Hals worked fast, laying wet paint into wet paint without waiting for layers to dry; he was also shrewd about where to be careful: the emblems are neat because the client paid for them to be read, and elsewhere the brush runs free"
+    ],
+    "ends_on": "wander over the surface and compare",
+    "chars": 264
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The mustache"
+     },
+     "text": {
+      "points": [
+       "waxed tips sweep up toward the eyes; the lips beneath are closed"
+      ],
+      "ends_on": "most of the famous smile is really this upward curve of hair",
+      "chars": 127
+     }
+    },
+    {
+     "title": {
+      "means": "The eyes"
+     },
+     "text": {
+      "points": [
+       "slightly narrowed, with heavy lids, looking down at you"
+      ],
+      "ends_on": "the calmest, most carefully painted part of the picture",
+      "chars": 122
+     }
+    },
+    {
+     "title": {
+      "means": "The collar"
+     },
+     "text": {
+      "points": [
+       "a soft, drooping lace collar, a recent fashion in 1624"
+      ],
+      "ends_on": "its frothy edge is made of short dabs of white and grey",
+      "chars": 112
+     }
+    },
+    {
+     "title": {
+      "means": "The cuff"
+     },
+     "text": {
+      "points": [
+       "lace again, at the wrist"
+      ],
+      "ends_on": "here Hals does spell out the pattern, circle by circle, in white on black",
+      "chars": 100
+     }
+    },
+    {
+     "title": {
+      "means": "A golden knob"
+     },
+     "text": {
+      "points": [
+       "tucked into the crook of his arm is the pommel of a rapier, the rounded end of the sword's handle"
+      ],
+      "ends_on": "he is armed, like any gentleman",
+      "chars": 123
+     }
+    },
+    {
+     "title": {
+      "means": "The orange cloth"
+     },
+     "text": {
+      "points": [
+       "a few broad swipes of orange and brown under the pommel"
+      ],
+      "ends_on": "no detail at all, and yet you read it as folded silk",
+      "chars": 93
+     }
+    },
+    {
+     "title": {
+      "means": "His shadow"
+     },
+     "text": {
+      "points": [
+       "a soft shadow falls on the wall to the right"
+      ],
+      "ends_on": "it tells you the light comes from the left, and pushes him forward, off the background",
+      "chars": 132
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "out of fashion",
+    "points": [
+     "Hals kept painting into his eighties and died in 1666, living on a small allowance from the city; then taste turned against him"
+    ],
+    "ends_on": "for two centuries his quick brushwork looked careless to collectors who liked a polished finish, and his pictures sold for very little",
+    "chars": 264
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the duel",
+    "points": [
+     "this portrait reversed that in one afternoon: at a Paris auction in 1865 the English collector Lord Hertford and the banker James de Rothschild both wanted it, and Hertford won at 51,000 francs, more than six times the estimate"
+    ],
+    "ends_on": "the duel made headlines, and the painter with them",
+    "chars": 277
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "modern",
+    "points": [
+     "suddenly Hals was modern: young painters such as Édouard Manet looked to him for proof that visible, rapid strokes could be the main event; when Hertford's collection was shown in a working-class district of London in the 1870s, crowds lined up in front of the unnamed young man"
+    ],
+    "ends_on": "he has stayed in London ever since, at the Wallace Collection",
+    "chars": 342
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "closing",
+    "points": [
+     "he got his nickname there: the canvas had been listed simply as a portrait of a man; Victorian visitors and journalists began calling him the Laughing Cavalier, and by 1888 the title was official"
+    ],
+    "ends_on": "both words are wrong: his mouth is shut, and nothing says he ever rode to war",
+    "chars": 278
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what the inscription in the top right corner tells us"
+   },
+   "options": [
+    {
+     "says": "the sitter's name"
+    },
+    {
+     "says": "the sitter's age and the year"
+    },
+    {
+     "says": "the price of the portrait"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it reads \"aged 26, in the year 1624\", with no name"
+    ],
+    "chars": 51
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what the emblems on the sleeve mostly refer to"
+   },
+   "options": [
+    {
+     "says": "love and good fortune"
+    },
+    {
+     "says": "battles he fought"
+    },
+    {
+     "says": "his family's coat of arms"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Mercury's staff, lovers' knots, flames and arrows speak of luck and love"
+    ],
+    "chars": 73
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "why his eyes seem to follow you"
+   },
+   "options": [
+    {
+     "says": "Hals used a mirror"
+    },
+    {
+     "says": "the eyes were repainted later"
+    },
+    {
+     "says": "he looks straight out at the painter"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "a sitter who looks directly out seems to meet your eye from any position"
+    ],
+    "chars": 73
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what Van Gogh said about Hals"
+   },
+   "options": [
+    {
+     "says": "that he painted too slowly"
+    },
+    {
+     "says": "that he must have had twenty-seven blacks"
+    },
+    {
+     "says": "that he never used black"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Van Gogh admired the variety of blacks in Hals's paintings"
+    ],
+    "chars": 59
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what happened at the Paris auction of 1865"
+   },
+   "options": [
+    {
+     "says": "two collectors fought over it and the price soared"
+    },
+    {
+     "says": "nobody bid on it"
+    },
+    {
+     "says": "it was stolen before the sale"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Lord Hertford outbid James de Rothschild at more than six times the estimate"
+    ],
+    "chars": 77
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "why the famous title is misleading"
+   },
+   "options": [
+    {
+     "says": "he is a king, not a cavalier"
+    },
+    {
+     "says": "the painting is not by Hals"
+    },
+    {
+     "says": "he smiles with closed lips, and nothing shows he was a soldier"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the Victorian nickname is wrong on both counts"
+    ],
+    "chars": 47
+   },
+   "answer": 2
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "Hals gave the painting the title \"The Laughing Cavalier\""
+   },
+   "explanation": {
+    "points": [
+     "the name was invented in Victorian London, more than two centuries later"
+    ],
+    "chars": 69
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "we know the sitter was 26 years old"
+   },
+   "explanation": {
+    "points": [
+     "Hals wrote his age and the year 1624 on the canvas"
+    ],
+    "chars": 51
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Hals's reputation stayed high without interruption after his death"
+   },
+   "explanation": {
+    "points": [
+     "for about two centuries his loose brushwork was out of favour and his prices were low"
+    ],
+    "chars": 85
+   },
+   "truth": false
+  }
+ ]
+}
