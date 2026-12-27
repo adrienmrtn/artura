@@ -162,6 +162,13 @@ jobs:
           shootApp 63_library 5 -feedSheet library
           shootApp 64_history 5 -feedSheet history
           shootApp 65_explore 5 -appTab explore
+          shootApp 65b_exploreMuseums 5 -appTab explore -exploreFilter Museums
+          # Carte des musées : à Paris, puis sans autorisation de localisation.
+          xcrun simctl privacy "$DEVICE" grant location $BUNDLE
+          xcrun simctl location "$DEVICE" set 48.8606,2.3376
+          shootApp 65c_museumMap 20 -appTab explore -museumMap YES
+          xcrun simctl privacy "$DEVICE" revoke location $BUNDLE
+          shootApp 65d_museumMapDenied 12 -appTab explore -museumMap YES
           shootApp 66_review 5 -appTab review
           shootApp 67_practice 5 -appTab review -reviewMode practice
           shootApp 68_session 6 -appTab review -reviewSession YES
