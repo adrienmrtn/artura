@@ -1,5 +1,8 @@
 package com.vikstudios.artura.widget
 
+import com.vikstudios.artura.main.LessonLink
+import androidx.glance.appwidget.action.actionStartActivity
+import androidx.glance.LocalContext
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Bitmap
@@ -105,7 +108,11 @@ private fun WidgetContent(artwork: DailyArtwork?, picture: Bitmap?, texts: Widge
         else -> DailyWidgetStyle.Large
     }
     val root = GlanceModifier.fillMaxSize().cornerRadius(24.dp).background(Color.White)
-        .clickable(actionStartActivity<MainActivity>())
+        .clickable(
+            if (artwork == null) actionStartActivity<MainActivity>()
+            // Its lesson.
+            else actionStartActivity(LessonLink.intent(LocalContext.current, artwork.id))
+        )
 
     if (artwork == null) {
         Box(root.padding(14.dp), contentAlignment = Alignment.Center) {

@@ -1,5 +1,6 @@
 package com.vikstudios.artura.main
 
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.fadeIn
@@ -191,6 +192,10 @@ fun CourseFlow(artwork: Artwork, onDismiss: () -> Unit) {
     var attempt by remember { mutableIntStateOf(0) }
 
     LaunchedEffect(Unit) { Haptics.press() }
+    DisposableEffect(Unit) {
+        LessonLink.open.add(artwork.id)
+        onDispose { LessonLink.open.remove(artwork.id) }
+    }
     LaunchedEffect(attempt) {
         if (ready != null) return@LaunchedEffect
         failed = false

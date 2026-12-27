@@ -179,6 +179,9 @@ jobs:
           shootApp 75_paywallPlans 6 -paywall plans
           shootApp 76_paywallQuiz 6 -paywall quiz
           shootApp 77_paywallLesson 6 -paywall lesson
+          # Le widget touché : sa leçon s'ouvre, depuis un onglet puis par-dessus un écran déjà ouvert.
+          shootApp 81_widgetLesson 8 -appTab games -openArtwork perle
+          shootApp 81b_widgetLessonOver 8 -paywall plans -openArtwork ruisdael-the-windmill-at-wijk-bij-duurstede -AppleLanguages '(fr)'
           # Le tableau plein écran, en anglais puis en arabe (droite à gauche) : même cadrage, mêmes repères.
           for L in en ar he; do
             shootApp 78_studioTour_$L 6 -studio tour -studioStep 2 -AppleLanguages "($L)"

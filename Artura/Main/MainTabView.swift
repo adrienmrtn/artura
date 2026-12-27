@@ -106,9 +106,11 @@ struct CourseFlow: View {
     @State private var ready: Artwork?
     @State private var failed = false
     @State private var attempt = 0
+    @StateObject private var opened: OpenLesson
 
     init(artwork: Artwork) {
         self.artwork = artwork
+        _opened = StateObject(wrappedValue: OpenLesson(artwork.id))
         _ready = State(initialValue: artwork.lesson.isEmpty ? nil : artwork)
     }
 

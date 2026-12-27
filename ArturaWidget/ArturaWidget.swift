@@ -51,6 +51,7 @@ struct DailyEntryView: View {
             .containerBackground(for: .widget) {
                 DailyWidgetBackground(artwork: entry.artwork, style: style)
             }
+            .widgetURL(entry.artwork.flatMap { WidgetLink.url($0.id) })
     }
 }
 

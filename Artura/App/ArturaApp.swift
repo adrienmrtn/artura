@@ -24,7 +24,13 @@ struct ArturaApp: App {
                 .onAppear { appearance.apply() }
                 .onChange(of: appearance) { _, chosen in chosen.apply() }
                 .tint(Palette.blue)
-                .onOpenURL { url in Task { await RevenueCatBridge.redeem(url) } }
+                .onOpenURL { url in
+                    if let id = WidgetLink.artwork(in: url) {
+                        LessonLink.shared.request(id)
+                    } else {
+                        Task { await RevenueCatBridge.redeem(url) }
+                    }
+                }
                 .environment(\.locale, Locale(identifier: language))
                 .environment(\.layoutDirection, AppLanguage.isRightToLeft ? .rightToLeft : .leftToRight)
                 .environment(\.appLanguage, language)
@@ -55,6 +61,8 @@ struct RootView: View {
     @EnvironmentObject private var content: ContentStore
     @EnvironmentObject private var pro: ProStore
     @ObservedObject private var promo = PromoCenter.shared
+    @ObservedObject private var link = LessonLink.shared
+    @AppStorage(Appearance.key) private var appearance: Appearance = .light
     @Environment(\.appLanguage) private var language
     @Environment(\.scenePhase) private var scenePhase
     @State private var splash = !OnboardingDebug.flag("noSplash")
@@ -92,6 +100,12 @@ struct RootView: View {
             try? await Task.sleep(nanoseconds: 2_400_000_000)
             withAnimation(.easeInOut(duration: 0.45)) { splash = false }
         }
+        // The widget was tapped: its lesson, as soon as the app can show it.
+        .onAppear(perform: openLinkedLesson)
+        .onChange(of: link.requested) { _, _ in openLinkedLesson() }
+        .onChange(of: splash) { _, _ in openLinkedLesson() }
+        .onChange(of: user.profile.onboarded) { _, _ in openLinkedLesson() }
+        .onChange(of: content.artworks.count) { _, _ in openLinkedLesson() }
         .task {
             // Special offers (Christmas…), from the Supabase table promo_campaigns.
             await PromoCenter.shared.load(pro: pro)
@@ -101,6 +115,24 @@ struct RootView: View {
                 .environmentObject(pro)
                 // See-through: the gift appears over the app, dimmed.
                 .presentationBackground(.clear)
+        }
+    }
+
+    private func openLinkedLesson() {
+        guard link.requested != nil, !splash, user.profile.onboarded else { return }
+        // Once the main app has appeared and loaded the saved catalog.
+        DispatchQueue.main.async {
+            link.open(from: content) { artwork in
+                CourseFlow(artwork: artwork)
+                    .environmentObject(content)
+                    .environmentObject(user)
+                    .environmentObject(pro)
+                    .preferredColorScheme(appearance.colorScheme)
+                    .tint(Palette.blue)
+                    .environment(\.locale, Locale(identifier: language))
+                    .environment(\.layoutDirection, AppLanguage.isRightToLeft ? .rightToLeft : .leftToRight)
+                    .environment(\.appLanguage, language)
+            }
         }
     }
 

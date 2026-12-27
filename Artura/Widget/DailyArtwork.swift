@@ -14,6 +14,24 @@ struct DailyArtwork: Codable, Hashable {
     let teaser: String
 }
 
+/// Address carried by the widget: a tap opens the lesson of the artwork it shows (`LessonLink`).
+/// iOS gives it to the app directly, the scheme does not need to be declared.
+enum WidgetLink {
+    static func url(_ id: String) -> URL? {
+        var link = URLComponents()
+        link.scheme = "artura"
+        link.host = "artwork"
+        link.path = "/" + id
+        return link.url
+    }
+
+    static func artwork(in url: URL) -> String? {
+        guard url.scheme == "artura", url.host == "artwork" else { return nil }
+        let id = url.lastPathComponent
+        return id.isEmpty || id == "/" ? nil : id
+    }
+}
+
 /// Dates of the artwork of the day, on the phone's clock.
 enum DailyRule {
     /// Always Gregorian, whatever the calendar chosen on the phone: the dates are those of the online calendar.

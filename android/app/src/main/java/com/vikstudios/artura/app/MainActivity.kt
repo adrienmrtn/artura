@@ -1,5 +1,7 @@
 package com.vikstudios.artura.app
 
+import com.vikstudios.artura.main.LinkedLesson
+import com.vikstudios.artura.main.LessonLink
 import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -95,6 +97,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onNewIntent(intent: android.content.Intent) {
         super.onNewIntent(intent)
+        LessonLink.read(intent)
         RevenueCatBridge.redeem(intent)
     }
 
@@ -110,6 +113,8 @@ class MainActivity : ComponentActivity() {
             AppGraph.user.applyDebug { OnboardingDebug.prepare(AppDebug.prepare(it)) }
             // A web purchase link that opened the app (not again when the screen is recreated).
             RevenueCatBridge.redeem(intent)
+            // The widget was tapped: its lesson.
+            LessonLink.read(intent)
         }
         val graph = AppGraph
         ProcessLifecycleOwner.get().lifecycle.addObserver(LifecycleEventObserver { _, event ->
@@ -219,6 +224,7 @@ fun RootView() {
                 ) { onboarded ->
                     if (onboarded) MainTabView() else OnboardingFlow()
                 }
+                LinkedLesson(ready = !splash && user.profile.onboarded)
                 CoverLayer(host)
             }
             AnimatedVisibility(splash, enter = fadeIn(), exit = fadeOut(tween(450, easing = FastOutSlowInEasing))) {
