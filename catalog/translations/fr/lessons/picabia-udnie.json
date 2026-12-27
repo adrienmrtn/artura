@@ -1,0 +1,36 @@
+{
+ "teaser": "Une danseuse sur un paquebot, New York vu pour la première fois, et aucune forme reconnaissable.",
+ "lesson": [
+  {"type": "text", "text": "Janvier 1913. Francis Picabia, peintre parisien d'une petite trentaine d'années, débarque d'un paquebot à New York, enthousiasmé. Des tours d'acier, des enseignes électriques, des trains au-dessus des rues, des foules pressées ! Aux journalistes, il dit que c'est la seule ville vraiment moderne, le lieu rêvé pour l'art de demain. Il a l'impression d'être entré dans le futur."},
+  {"type": "text", "text": "Il est venu pour l'Armory Show, une exposition géante qui présente l'art moderne européen à un public américain abasourdi. Il est l'un des très rares artistes européens exposés à avoir fait le voyage, et les journaux le traitent en porte-parole de toute l'aventure. Riche, drôle, fou de voitures rapides, il en savoure chaque minute."},
+  {"type": "text", "text": "Pendant la traversée, autre chose a attiré son regard : une danseuse, Stacia Napierkowska, qui répétait à bord. De retour à Paris quelques mois plus tard, il fond ces deux souvenirs, la danseuse et la ville, dans une toile haute comme les murs d'une chambre, d'environ 2,9 mètres sur 3. Puis il y inscrit un mot inventé."},
+  {"type": "find", "text": "Picabia a écrit le titre sur le tableau même. Où ça ?", "spots": [
+   {"title": "UDNIE", "text": "En capitales, le long du bord supérieur. Personne ne sait au juste ce que cela veut dire. Une hypothèse : un clin d'œil déformé à Jean d'Udine, un auteur qui comparait la peinture à la musique. D'autres entendent « Ondine », un esprit des eaux."}
+  ]},
+  {"type": "text", "text": "Un mot sans sens clair pour un tableau sans sujet clair : l'accord est voulu. Cherche la danseuse, tu ne trouveras ni visage, ni bras, ni jambe. Picabia disait ne plus peindre ce que voyaient ses yeux, mais ce qui restait ensuite dans son esprit. C'est l'abstraction, un art qui ne représente pas de choses reconnaissables. En 1913, elle avait à peine quelques années."},
+  {"type": "fact", "text": "La tournée américaine de Napierkowska a mal tourné : sa danse a été jugée indécente et elle a été arrêtée à New York. Picabia a donné à son tableau un sous-titre qui garde sa trace : « Jeune fille américaine ; La danse »."},
+  {"type": "text", "text": "Comment peindre une danse sans personne qui danse ? Avec ce dont une danse est faite : l'élan, le rythme, la rotation, les arrêts brusques. Les formes se replient les unes sur les autres comme une étoffe en mouvement, et quelques longs traits promènent ton regard tout autour du carré."},
+  {"type": "lines", "text": "Quatre mouvements à suivre.", "lines": [
+   {"label": "Un grand geste", "text": "Une ligne noire fouette le haut de la toile, comme un bras lancé ou un ruban. Elle déclenche le mouvement de gauche à droite."},
+   {"label": "Un temps fort", "text": "À gauche, des barres roses et droites descendent, raides comme des baguettes de tambour. Parmi tant de courbes, elles tombent comme un coup bien marqué."},
+   {"label": "Une glissade", "text": "Une bande rose pâle file vers le bord inférieur. Elle semble entraîner tout l'amas avec elle, comme un pied qui glisse sur un plancher."},
+   {"label": "Un cœur", "text": "Les blancs les plus vifs se massent au centre, enroulés comme des coquillages. Autour, les formes s'assombrissent et des plans gris s'ouvrent vers les coins, comme si le tableau jaillissait de son cœur."}
+  ]},
+  {"type": "text", "text": "Peu de couleurs : des gris, du blanc et du noir, puis des taches de vert, de bleu, de rose chair et d'orange rouillé. Les gris évoquent l'acier et la pierre ; les roses et les orangés sont la seule chaleur, dernière trace d'un corps. Un ami poète, Guillaume Apollinaire, avait donné un nom à la peinture bâtie avec des couleurs et des rythmes, comme la musique avec des notes : l'orphisme, d'après Orphée, le musicien du mythe grec."},
+  {"type": "key", "text": "Udnie ne te montre pas une danseuse. Le tableau essaie de te mettre dans l'état de quelqu'un qui la regarde."},
+  {"type": "text", "text": "Paris n'était pas prêt. Quand Picabia accroche la toile au Salon d'Automne de 1913, la grande exposition de la saison, la plupart des critiques restent perplexes ou hostiles. Il hausse les épaules. Moins de deux ans après, il est de retour à New York, déjà las de l'abstraction pure, et dessine des bougies d'allumage et des appareils photo en guise de portraits de ses amis. Il est en route vers Dada, le mouvement qui fit du non-sens une arme."},
+  {"type": "fact", "text": "Picabia changeait de style comme de voiture, et on raconte qu'il en a possédé plus d'une centaine. L'une de ses formules : « Si vous voulez avoir des idées propres, changez-en comme de chemise. »"}
+ ],
+ "quiz": [
+  {"question": "Pourquoi Picabia s'est-il rendu à New York en 1913 ?", "options": ["Pour étudier auprès de peintres américains", "Pour l'Armory Show, une immense exposition d'art moderne", "Pour fuir un scandale à Paris"], "explanation": "Il fut l'un des rares artistes européens à venir en personne à l'Armory Show."},
+  {"question": "Quels sont les deux souvenirs réunis dans Udnie ?", "options": ["Une danseuse vue à bord et la ville de New York", "Une course automobile et un concert", "Une tempête en mer et un cabaret parisien"], "explanation": "Picabia a fondu la danseuse Napierkowska et ses impressions de New York."},
+  {"question": "Que veut dire « abstraction » ?", "options": ["Une peinture uniquement en gris", "Une peinture de très grand format", "Un art qui ne représente pas de choses reconnaissables"], "explanation": "Ni visage ni corps à trouver : seulement des formes, des couleurs et du mouvement."},
+  {"question": "Où le titre est-il écrit ?", "options": ["Au dos de la toile seulement", "Le long du bord supérieur du tableau", "Dans la forme blanche du centre"], "explanation": "UDNIE est inscrit en capitales en haut."},
+  {"question": "Comment Apollinaire a-t-il appelé la peinture de couleurs et de rythmes, proche de la musique ?", "options": ["L'orphisme", "Le dadaïsme", "Le néoclassicisme"], "explanation": "Le nom vient d'Orphée, le musicien du mythe grec."}
+ ],
+ "facts": [
+  {"text": "Le sens du mot « Udnie » est bien établi.", "explanation": "Personne n'en est sûr ; les historiens n'ont que des hypothèses."},
+  {"text": "Udnie est haut comme les murs d'une chambre, près de trois mètres.", "explanation": "La toile mesure environ 2,9 mètres sur 3."},
+  {"text": "Picabia a peint Udnie à New York, devant la danseuse.", "explanation": "Il l'a peint de mémoire, après son retour à Paris."}
+ ]
+}
