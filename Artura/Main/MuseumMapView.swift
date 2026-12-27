@@ -64,14 +64,17 @@ final class MuseumFinder: NSObject, ObservableObject, CLLocationManagerDelegate 
 
     private let manager = CLLocationManager()
     private var userLocation: CLLocation?
+    private var isLocating = false
     private var lastArea: MKCoordinateRegion?
     private var search: Task<Void, Never>?
 
-    /// Asks for the location the first time. iOS answers in `locationManagerDidChangeAuthorization`, also at launch.
+    /// Asks for the location the first time.
     func start() {
         guard manager.delegate == nil else { return }
         manager.desiredAccuracy = kCLLocationAccuracyHundredMeters
         manager.delegate = self
+        // iOS only calls the delegate for the current status when the manager is created, before it is set here.
+        updateAuthorization()
     }
 
     func stop() {
@@ -92,10 +95,16 @@ final class MuseumFinder: NSObject, ObservableObject, CLLocationManagerDelegate 
 
     private func locate() {
         phase = .loading
+        guard !isLocating else { return }
+        isLocating = true
         manager.requestLocation()
     }
 
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+        updateAuthorization()
+    }
+
+    private func updateAuthorization() {
         switch manager.authorizationStatus {
         case .notDetermined:
             manager.requestWhenInUseAuthorization()
@@ -110,12 +119,14 @@ final class MuseumFinder: NSObject, ObservableObject, CLLocationManagerDelegate 
     }
 
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+        isLocating = false
         guard let location = locations.last else { return }
         userLocation = location
         searchAroundUser()
     }
 
     func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+        isLocating = false
         guard userLocation == nil, isAuthorized, isAroundUser else { return }
         phase = .noLocation
     }
@@ -256,6 +267,8 @@ struct MuseumMapView: View {
             if finder.isAuthorized { MapUserLocationButton() }
             MapCompass()
         }
+        // The panel's rounded top overlaps the map: keeps Apple's logo and legal link above it.
+        .safeAreaPadding(.bottom, 20)
         .onMapCameraChange(frequency: .onEnd) { context in
             visible = context.region
             if searched == nil { searched = context.region }
