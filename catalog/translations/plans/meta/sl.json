@@ -1,337 +1,2042 @@
 {
- "riace-bronzes": {"title": "Bronasta kipa iz Riaceja", "artist": "Neznani avtor (Grčija)", "year_label": "460 pr. n. št.", "museum": "Narodni arheološki muzej, Reggio Calabria"},
- "michelangelo-the-last-judgment": {"title": "Poslednja sodba", "artist": "Michelangelo", "year_label": "1541", "museum": "Sikstinska kapela, Vatikan"},
- "manet-a-bar-at-the-folies-bergere": {"title": "Bar v Folies-Bergère", "artist": "Édouard Manet", "year_label": "1882", "museum": "Galerija Courtauld, London"},
- "millet-the-angelus": {"title": "Angelovo češčenje", "artist": "Jean-François Millet", "year_label": "1859", "museum": "Musée d'Orsay, Pariz"},
- "gogh-self-portrait-with-bandaged-ear": {"title": "Avtoportret z obvezanim ušesom", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Galerija Courtauld, London"},
- "marc-the-yellow-cow": {"title": "Rumena krava", "artist": "Franz Marc", "year_label": "1911", "museum": "Muzej Solomona R. Guggenheima, New York"},
- "younger-portrait-of-henry-viii": {"title": "Portret Henrika VIII.", "artist": "Hans Holbein mlajši", "year_label": "1537", "museum": "Muzej Thyssen-Bornemisza, Madrid"},
- "heda-still-life-with-a-gilt-cup": {"title": "Tihožitje s pozlačenim pokalom", "artist": "Willem Claesz. Heda", "year_label": "1635", "museum": "Rijksmuseum, Amsterdam"},
- "boucher-madame-de-pompadour": {"title": "Madame de Pompadour", "artist": "François Boucher", "year_label": "1756", "museum": "Stara pinakoteka, München"},
- "gan-night-shining-white": {"title": "Belec, ki sije v noči", "artist": "Han Gan", "year_label": "750", "museum": "Metropolitanski muzej umetnosti, New York"},
- "stella-brooklyn-bridge": {"title": "Brooklynski most", "artist": "Joseph Stella", "year_label": "1920", "museum": "Umetnostna galerija Univerze Yale, New Haven"},
- "vermeer-young-woman-with-a-water-pitcher": {"title": "Mlada ženska z vrčem za vodo", "artist": "Johannes Vermeer", "year_label": "1662", "museum": "Metropolitanski muzej umetnosti, New York"},
- "equestrian-statue-of-marcus-aurelius": {"title": "Konjeniški kip Marka Avrelija", "artist": "Neznani avtor (Rim)", "year_label": "175", "museum": "Kapitolski muzeji, Rim"},
- "wilton-diptych": {"title": "Wiltonski diptih", "artist": "Neznani avtor", "year_label": "1397", "museum": "Narodna galerija, London"},
- "goes-portinari-altarpiece": {"title": "Portinarijev oltar", "artist": "Hugo van der Goes", "year_label": "1475", "museum": "Uffizi, Firence"},
- "hiroshige-naruto-whirlpool-awa-province": {"title": "Vrtinec Naruto, provinca Awa", "artist": "Utagawa Hiroshige", "year_label": "1855", "museum": "Metropolitanski muzej umetnosti, New York"},
- "ingres-the-turkish-bath": {"title": "Turška kopel", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1862", "museum": "Louvre, Pariz"},
- "monet-bridge-over-a-pond-of-water-lilies": {"title": "Most čez ribnik z lokvanji", "artist": "Claude Monet", "year_label": "1899", "museum": "Metropolitanski muzej umetnosti, New York"},
- "delacroix-women-of-algiers-in-their-apartment": {"title": "Alžirke v svojih prostorih", "artist": "Eugène Delacroix", "year_label": "1834", "museum": "Louvre, Pariz"},
- "turner-the-slave-ship": {"title": "Suženjska ladja", "artist": "J. M. W. Turner", "year_label": "1840", "museum": "Muzej lepih umetnosti, Boston"},
- "angelico-the-annunciation": {"title": "Oznanjenje", "artist": "Fra Angelico", "year_label": "1443", "museum": "Muzej San Marco, Firence"},
- "malevich-suprematist-composition-white-on-white": {"title": "Suprematistična kompozicija: belo na belem", "artist": "Kazimir Maljevič", "year_label": "1918", "museum": "Muzej moderne umetnosti, New York"},
- "xi-old-trees-level-distance": {"title": "Stara drevesa, ravna daljava", "artist": "Guo Xi", "year_label": "1080", "museum": "Metropolitanski muzej umetnosti, New York"},
- "cezanne-boy-in-a-red-waistcoat": {"title": "Deček v rdečem telovniku", "artist": "Paul Cézanne", "year_label": "1890", "museum": "Narodna galerija umetnosti, Washington"},
- "delaroche-the-execution-of-lady-jane-grey": {"title": "Usmrtitev lady Jane Grey", "artist": "Paul Delaroche", "year_label": "1833", "museum": "Narodna galerija, London"},
- "duccio-madonna-and-child": {"title": "Madona z detetom", "artist": "Duccio di Buoninsegna", "year_label": "1300", "museum": "Metropolitanski muzej umetnosti, New York"},
- "mondrian-the-gray-tree": {"title": "Sivo drevo", "artist": "Piet Mondrian", "year_label": "1911", "museum": "Kunstmuseum, Haag"},
- "asselijn-the-threatened-swan": {"title": "Ogroženi labod", "artist": "Jan Asselijn", "year_label": "1650", "museum": "Rijksmuseum, Amsterdam"},
- "bastien-lepage-joan-of-arc": {"title": "Ivana Orleanska", "artist": "Jules Bastien-Lepage", "year_label": "1879", "museum": "Metropolitanski muzej umetnosti, New York"},
- "blake-newton": {"title": "Newton", "artist": "William Blake", "year_label": "1795", "museum": "Tate Britain, London"},
- "klimt-judith-and-the-head-of-holofernes": {"title": "Judita s Holofernovo glavo", "artist": "Gustav Klimt", "year_label": "1901", "museum": "Belvedere, Dunaj"},
- "raphael-the-transfiguration": {"title": "Spremenitev na gori", "artist": "Rafael", "year_label": "1520", "museum": "Vatikanski muzeji, Vatikan"},
- "rodin-the-kiss": {"title": "Poljub", "artist": "Auguste Rodin", "year_label": "1889", "museum": "Musée Rodin, Pariz"},
- "botticelli-primavera": {"title": "Pomlad", "artist": "Sandro Botticelli", "year_label": "1482", "museum": "Uffizi, Firence"},
- "courbet-sleep": {"title": "Spanec", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Petit Palais, Pariz"},
- "courbet-young-ladies-on-the-banks-of-the-seine": {"title": "Gospodični na bregu Sene", "artist": "Gustave Courbet", "year_label": "1857", "museum": "Petit Palais, Pariz"},
- "david-the-death-of-socrates": {"title": "Smrt Sokrata", "artist": "Jacques-Louis David", "year_label": "1787", "museum": "Metropolitanski muzej umetnosti, New York"},
- "gogh-almond-blossom": {"title": "Cvetoči mandljevec", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Van Goghov muzej, Amsterdam"},
- "monet-poppy-field": {"title": "Makovo polje", "artist": "Claude Monet", "year_label": "1873", "museum": "Musée d'Orsay, Pariz"},
- "pissarro-boulevard-montmartre-at-night": {"title": "Bulvar Montmartre ponoči", "artist": "Camille Pissarro", "year_label": "1897", "museum": "Narodna galerija, London"},
- "schiele-seated-woman-with-bent-knee": {"title": "Sedeča ženska s pokrčenim kolenom", "artist": "Egon Schiele", "year_label": "1917", "museum": "Narodna galerija, Praga"},
- "veronese-the-wedding-at-cana": {"title": "Svatba v Kani Galilejski", "artist": "Paolo Veronese", "year_label": "1563", "museum": "Louvre, Pariz"},
- "aivazovsky-the-ninth-wave": {"title": "Deveti val", "artist": "Ivan Ajvazovski", "year_label": "1850", "museum": "Ruski muzej, Sankt Peterburg"},
- "alma-tadema-the-roses-of-heliogabalus": {"title": "Heliogabalove vrtnice", "artist": "Lawrence Alma-Tadema", "year_label": "1888", "museum": "Zbirka Péreza Simóna, Mehika"},
- "altdorfer-the-battle-of-alexander-at-issus": {"title": "Aleksandrova bitka pri Isu", "artist": "Albrecht Altdorfer", "year_label": "1529", "museum": "Stara pinakoteka, München"},
- "athenodoros-laocoon-and-his-sons": {"title": "Laokoontova skupina", "artist": "Agesander, Atenodor in Polidor", "year_label": "30 pr. n. št.", "museum": "Vatikanski muzeji, Vatikan"},
- "bosch-ship-of-fools": {"title": "Ladja norcev", "artist": "Hieronymus Bosch", "year_label": "1500", "museum": "Louvre, Pariz"},
- "bronzino-portrait-of-a-young-man": {"title": "Portret mladeniča", "artist": "Bronzino", "year_label": "1535", "museum": "Metropolitanski muzej umetnosti, New York"},
- "bronzino-venus-cupid-folly-and-time": {"title": "Venera, Amor, Norost in Čas", "artist": "Bronzino", "year_label": "1545", "museum": "Narodna galerija, London"},
- "cot-springtime": {"title": "Pomlad", "artist": "Pierre-Auguste Cot", "year_label": "1873", "museum": "Metropolitanski muzej umetnosti, New York"},
- "elder-landscape-with-the-fall-of-icarus": {"title": "Pokrajina z Ikarjevim padcem", "artist": "Pieter Bruegel starejši (pripisano)", "year_label": "1560", "museum": "Kraljevi muzeji lepih umetnosti Belgije, Bruselj"},
- "friedrich-the-monk-by-the-sea": {"title": "Menih ob morju", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Stara narodna galerija, Berlin"},
- "gogh-irises": {"title": "Perunike", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Muzej J. Paula Gettyja, Los Angeles"},
- "gogh-self-portrait-1887": {"title": "Avtoportret (1887)", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Rijksmuseum, Amsterdam"},
- "goya-saturn-devouring-his-son": {"title": "Saturn požira svojega sina", "artist": "Francisco Goya", "year_label": "1823", "museum": "Prado, Madrid"},
- "hiroshige-night-snow-at-kambara": {"title": "Nočni sneg v Kambari", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitanski muzej umetnosti, New York"},
- "klimt-mada-primavesi": {"title": "Mäda Primavesi", "artist": "Gustav Klimt", "year_label": "1912", "museum": "Metropolitanski muzej umetnosti, New York"},
- "leochares-apollo-belvedere": {"title": "Belvederski Apolon", "artist": "Po Leoharju", "year_label": "130", "museum": "Vatikanski muzeji, Vatikan"},
- "modigliani-jeanne-hebuterne": {"title": "Jeanne Hébuterne", "artist": "Amedeo Modigliani", "year_label": "1919", "museum": "Metropolitanski muzej umetnosti, New York"},
- "monet-the-japanese-footbridge": {"title": "Japonska brv", "artist": "Claude Monet", "year_label": "1899", "museum": "Narodna galerija umetnosti, Washington"},
- "monet-the-magpie": {"title": "Sraka", "artist": "Claude Monet", "year_label": "1869", "museum": "Musée d'Orsay, Pariz"},
- "monet-water-lilies-agapanthus": {"title": "Lokvanji (Agapant)", "artist": "Claude Monet", "year_label": "1920", "museum": "Umetnostni muzej, Cleveland"},
- "redon-the-cyclops": {"title": "Kiklop", "artist": "Odilon Redon", "year_label": "1914", "museum": "Muzej Kröller-Müller, Otterlo"},
- "rembrandt-the-storm-on-the-sea-of-galilee": {"title": "Vihar na Galilejskem jezeru", "artist": "Rembrandt", "year_label": "1633", "museum": "Muzej Isabelle Stewart Gardner, Boston"},
- "whistler-nocturne-in-black-and-gold-the-falling-rocket": {"title": "Nokturno v črni in zlati: Padajoča raketa", "artist": "James McNeill Whistler", "year_label": "1875", "museum": "Umetnostni inštitut, Detroit"},
- "arcimboldo-summer": {"title": "Poletje", "artist": "Giuseppe Arcimboldo", "year_label": "1563", "museum": "Kunsthistorisches Museum, Dunaj"},
- "bamberg-horseman": {"title": "Bamberški jezdec", "artist": "Neznani avtor (Nemčija)", "year_label": "1235", "museum": "Bamberška stolnica"},
- "bernini-david": {"title": "David", "artist": "Gian Lorenzo Bernini", "year_label": "1624", "museum": "Galleria Borghese, Rim"},
- "boccioni-states-of-mind-i-the-farewells": {"title": "Duševna stanja I: Slovo", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Muzej moderne umetnosti, New York"},
- "breton-the-song-of-the-lark": {"title": "Škrjančeva pesem", "artist": "Jules Breton", "year_label": "1884", "museum": "Umetnostni inštitut, Chicago"},
- "caillebotte-the-floor-scrapers": {"title": "Strgalci parketa", "artist": "Gustave Caillebotte", "year_label": "1875", "museum": "Musée d'Orsay, Pariz"},
- "cassatt-the-child-s-bath": {"title": "Otrokova kopel", "artist": "Mary Cassatt", "year_label": "1893", "museum": "Umetnostni inštitut, Chicago"},
- "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {"title": "Mont Sainte-Victoire in viadukt v dolini reke Arc", "artist": "Paul Cézanne", "year_label": "1885", "museum": "Metropolitanski muzej umetnosti, New York"},
- "degas-little-dancer-aged-fourteen": {"title": "Mala štirinajstletna plesalka", "artist": "Edgar Degas", "year_label": "1881", "museum": "Narodna galerija umetnosti, Washington"},
- "degas-the-star-l-etoile": {"title": "Zvezdnica", "artist": "Edgar Degas", "year_label": "1877", "museum": "Musée d'Orsay, Pariz"},
- "durer-knight-death-and-the-devil": {"title": "Vitez, smrt in hudič", "artist": "Albrecht Dürer", "year_label": "1513", "museum": "Metropolitanski muzej umetnosti, New York"},
- "durer-melencolia-i": {"title": "Melencolia I", "artist": "Albrecht Dürer", "year_label": "1514", "museum": "Metropolitanski muzej umetnosti, New York"},
- "eakins-the-gross-clinic": {"title": "Grossova klinika", "artist": "Thomas Eakins", "year_label": "1875", "museum": "Umetnostni muzej, Filadelfija"},
- "elder-the-peasant-wedding": {"title": "Kmečka svatba", "artist": "Pieter Bruegel starejši", "year_label": "1567", "museum": "Kunsthistorisches Museum, Dunaj"},
- "fabriano-adoration-of-the-magi": {"title": "Poklon svetih treh kraljev", "artist": "Gentile da Fabriano", "year_label": "1423", "museum": "Uffizi, Firence"},
- "friedrich-the-abbey-in-the-oakwood": {"title": "Opatija v hrastovem gozdu", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Stara narodna galerija, Berlin"},
- "fuseli-the-nightmare": {"title": "Nočna mora", "artist": "Henry Fuseli", "year_label": "1781", "museum": "Umetnostni inštitut, Detroit"},
- "gauguin-tahitian-women-on-the-beach": {"title": "Tahitijki na plaži", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Musée d'Orsay, Pariz"},
- "gogh-cafe-terrace-at-night": {"title": "Terasa kavarne ponoči", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Muzej Kröller-Müller, Otterlo"},
- "gogh-self-portrait-with-a-straw-hat": {"title": "Avtoportret s slamnikom", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Metropolitanski muzej umetnosti, New York"},
- "gogh-the-night-cafe": {"title": "Nočna kavarna", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Umetnostna galerija Univerze Yale, New Haven"},
- "gogh-the-potato-eaters": {"title": "Jedci krompirja", "artist": "Vincent van Gogh", "year_label": "1885", "museum": "Van Goghov muzej, Amsterdam"},
- "gogh-wheatfield-with-crows": {"title": "Žitno polje z vranami", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Van Goghov muzej, Amsterdam"},
- "heem-still-life-with-flowers-in-a-glass-vase": {"title": "Tihožitje s cvetjem v stekleni vazi", "artist": "Jan Davidsz. de Heem", "year_label": "1665", "museum": "Rijksmuseum, Amsterdam"},
- "hunt-the-awakening-conscience": {"title": "Prebujena vest", "artist": "William Holman Hunt", "year_label": "1853", "museum": "Tate Britain, London"},
- "kirchner-self-portrait-as-a-soldier": {"title": "Avtoportret kot vojak", "artist": "Ernst Ludwig Kirchner", "year_label": "1915", "museum": "Allen Memorial Art Museum, Oberlin"},
- "klimt-beethoven-frieze": {"title": "Beethovnov friz", "artist": "Gustav Klimt", "year_label": "1902", "museum": "Stavba Secesije, Dunaj"},
- "klimt-death-and-life": {"title": "Smrt in življenje", "artist": "Gustav Klimt", "year_label": "1915", "museum": "Leopold Museum, Dunaj"},
- "kollwitz-woman-with-dead-child": {"title": "Ženska z mrtvim otrokom", "artist": "Käthe Kollwitz", "year_label": "1903", "museum": "Jedkanica (v več zbirkah)"},
- "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {"title": "Čarovnica Takiyasha in okostnjaška prikazen", "artist": "Utagawa Kuniyoshi", "year_label": "1844", "museum": "Muzej Viktorije in Alberta, London"},
- "leighton-flaming-june": {"title": "Žareči junij", "artist": "Frederic Leighton", "year_label": "1895", "museum": "Museo de Arte de Ponce, Portoriko"},
- "leighton-the-accolade": {"title": "Viteški udarec", "artist": "Edmund Blair Leighton", "year_label": "1901", "museum": "Zasebna zbirka"},
- "mantegna-lamentation-over-the-dead-christ": {"title": "Objokovanje mrtvega Kristusa", "artist": "Andrea Mantegna", "year_label": "1480", "museum": "Pinacoteca di Brera, Milano"},
- "masaccio-holy-trinity": {"title": "Sveta Trojica", "artist": "Masaccio", "year_label": "1427", "museum": "Santa Maria Novella, Firence"},
- "monet-la-grenouillere": {"title": "La Grenouillère", "artist": "Claude Monet", "year_label": "1869", "museum": "Metropolitanski muzej umetnosti, New York"},
- "monet-rouen-cathedral-west-facade-sunlight": {"title": "Rouenska katedrala, zahodno pročelje, sončna svetloba", "artist": "Claude Monet", "year_label": "1894", "museum": "Narodna galerija umetnosti, Washington"},
- "mucha-the-seasons": {"title": "Letni časi", "artist": "Alfons Mucha", "year_label": "1896", "museum": "Serija plakatov (v več zbirkah)"},
- "renoir-two-sisters-on-the-terrace": {"title": "Dve sestri (Na terasi)", "artist": "Pierre-Auguste Renoir", "year_label": "1881", "museum": "Umetnostni inštitut, Chicago"},
- "sargent-el-jaleo": {"title": "El Jaleo", "artist": "John Singer Sargent", "year_label": "1882", "museum": "Muzej Isabelle Stewart Gardner, Boston"},
- "schiele-the-embrace": {"title": "Objem", "artist": "Egon Schiele", "year_label": "1917", "museum": "Belvedere, Dunaj"},
- "sphinx-of-hatshepsut": {"title": "Hatšepsutina sfinga", "artist": "Neznani avtor (Egipt)", "year_label": "1470 pr. n. št.", "museum": "Metropolitanski muzej umetnosti, New York"},
- "stella-battle-of-lights-coney-island-mardi-gras": {"title": "Bitka luči, Coney Island, Mardi Gras", "artist": "Joseph Stella", "year_label": "1914", "museum": "Umetnostna galerija Univerze Yale, New Haven"},
- "tohaku-pine-trees": {"title": "Borovci", "artist": "Hasegawa Tōhaku", "year_label": "1595", "museum": "Tokijski narodni muzej"},
- "waterhouse-hylas-and-the-nymphs": {"title": "Hilas in nimfe", "artist": "John William Waterhouse", "year_label": "1896", "museum": "Umetnostna galerija Manchester"},
- "watts-hope": {"title": "Upanje", "artist": "George Frederic Watts", "year_label": "1886", "museum": "Tate Britain, London"},
- "zurbaran-agnus-dei": {"title": "Agnus Dei", "artist": "Francisco de Zurbarán", "year_label": "1640", "museum": "Prado, Madrid"},
- "avercamp-winter-landscape-with-ice-skaters": {"title": "Zimska pokrajina z drsalci", "artist": "Hendrick Avercamp", "year_label": "1608", "museum": "Rijksmuseum, Amsterdam"},
- "bernini-the-rape-of-proserpina": {"title": "Ugrabitev Prozerpine", "artist": "Gian Lorenzo Bernini", "year_label": "1622", "museum": "Galleria Borghese, Rim"},
- "bierstadt-the-rocky-mountains-lander-s-peak": {"title": "Skalno gorovje, Landerjev vrh", "artist": "Albert Bierstadt", "year_label": "1863", "museum": "Metropolitanski muzej umetnosti, New York"},
- "bingham-fur-traders-descending-the-missouri": {"title": "Trgovci s krznom se spuščajo po Misuriju", "artist": "George Caleb Bingham", "year_label": "1845", "museum": "Metropolitanski muzej umetnosti, New York"},
- "bouguereau-the-birth-of-venus": {"title": "Rojstvo Venere", "artist": "William-Adolphe Bouguereau", "year_label": "1879", "museum": "Musée d'Orsay, Pariz"},
- "brun-marie-antoinette-and-her-children": {"title": "Marija Antoaneta z otroki", "artist": "Élisabeth Vigée Le Brun", "year_label": "1787", "museum": "Versajska palača"},
- "caillebotte-paris-street-rainy-day": {"title": "Pariška ulica, deževen dan", "artist": "Gustave Caillebotte", "year_label": "1877", "museum": "Umetnostni inštitut, Chicago"},
- "caravaggio-judith-beheading-holofernes": {"title": "Judita obglavi Holoferna", "artist": "Caravaggio", "year_label": "1599", "museum": "Palazzo Barberini, Rim"},
- "caravaggio-medusa": {"title": "Meduza", "artist": "Caravaggio", "year_label": "1597", "museum": "Uffizi, Firence"},
- "caravaggio-supper-at-emmaus": {"title": "Večerja v Emavsu", "artist": "Caravaggio", "year_label": "1601", "museum": "Narodna galerija, London"},
- "cezanne-the-basket-of-apples": {"title": "Košara jabolk", "artist": "Paul Cézanne", "year_label": "1893", "museum": "Umetnostni inštitut, Chicago"},
- "chardin-the-ray": {"title": "Raža", "artist": "Jean Siméon Chardin", "year_label": "1728", "museum": "Louvre, Pariz"},
- "church-niagara": {"title": "Niagara", "artist": "Frederic Edwin Church", "year_label": "1857", "museum": "Narodna galerija umetnosti, Washington"},
- "cot-the-storm": {"title": "Nevihta", "artist": "Pierre-Auguste Cot", "year_label": "1880", "museum": "Metropolitanski muzej umetnosti, New York"},
- "courbet-the-painter-s-studio": {"title": "Slikarjev atelje", "artist": "Gustave Courbet", "year_label": "1855", "museum": "Musée d'Orsay, Pariz"},
- "courbet-the-stone-breakers": {"title": "Tolkača kamenja", "artist": "Gustave Courbet", "year_label": "1849", "museum": "Uničena leta 1945 (prej v Dresdnu)"},
- "courbet-woman-with-a-parrot": {"title": "Ženska s papigo", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Metropolitanski muzej umetnosti, New York"},
- "cross-the-evening-air": {"title": "Večerni zrak", "artist": "Henri-Edmond Cross", "year_label": "1893", "museum": "Musée d'Orsay, Pariz"},
- "david-antoine-laurent-lavoisier-and-his-wife": {"title": "Antoine-Laurent Lavoisier in njegova žena", "artist": "Jacques-Louis David", "year_label": "1788", "museum": "Metropolitanski muzej umetnosti, New York"},
- "david-the-coronation-of-napoleon": {"title": "Kronanje Napoleona", "artist": "Jacques-Louis David", "year_label": "1807", "museum": "Louvre, Pariz"},
- "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {"title": "Cesar Napoleon v delovni sobi v Tuilerijah", "artist": "Jacques-Louis David", "year_label": "1812", "museum": "Narodna galerija umetnosti, Washington"},
- "degas-the-millinery-shop": {"title": "Modistični salon", "artist": "Edgar Degas", "year_label": "1885", "museum": "Umetnostni inštitut, Chicago"},
- "donatello-david": {"title": "David", "artist": "Donatello", "year_label": "1440", "museum": "Bargello, Firence"},
- "duccio-maesta": {"title": "Maestà", "artist": "Duccio di Buoninsegna", "year_label": "1311", "museum": "Museo dell'Opera del Duomo, Siena"},
- "durer-praying-hands": {"title": "Moleče roke", "artist": "Albrecht Dürer", "year_label": "1508", "museum": "Albertina, Dunaj"},
- "dying-gaul": {"title": "Umirajoči Galec", "artist": "Neznani avtor (rimska kopija)", "year_label": "220 pr. n. št.", "museum": "Kapitolski muzeji, Rim"},
- "elder-adam-and-eve": {"title": "Adam in Eva", "artist": "Lucas Cranach starejši", "year_label": "1526", "museum": "Galerija Courtauld, London"},
- "elder-the-triumph-of-death": {"title": "Zmagoslavje smrti", "artist": "Pieter Bruegel starejši", "year_label": "1562", "museum": "Prado, Madrid"},
- "fragonard-the-love-letter": {"title": "Ljubezensko pismo", "artist": "Jean-Honoré Fragonard", "year_label": "1770", "museum": "Metropolitanski muzej umetnosti, New York"},
- "friedrich-the-sea-of-ice": {"title": "Ledeno morje", "artist": "Caspar David Friedrich", "year_label": "1824", "museum": "Hamburger Kunsthalle"},
- "gainsborough-mr-and-mrs-andrews": {"title": "Gospod in gospa Andrews", "artist": "Thomas Gainsborough", "year_label": "1750", "museum": "Narodna galerija, London"},
- "gauguin-ia-orana-maria-hail-mary": {"title": "Ia Orana Maria (Zdrava Marija)", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Metropolitanski muzej umetnosti, New York"},
- "gauguin-the-yellow-christ": {"title": "Rumeni Kristus", "artist": "Paul Gauguin", "year_label": "1889", "museum": "Umetnostni muzej Buffalo AKG, Buffalo"},
- "gerard-portrait-of-juliette-recamier": {"title": "Portret Juliette Récamier", "artist": "François Gérard", "year_label": "1805", "museum": "Musée Carnavalet, Pariz"},
- "ghiberti-gates-of-paradise": {"title": "Rajska vrata", "artist": "Lorenzo Ghiberti", "year_label": "1452", "museum": "Museo dell'Opera del Duomo, Firence"},
- "giotto-ognissanti-madonna": {"title": "Madona Ognissanti", "artist": "Giotto", "year_label": "1310", "museum": "Uffizi, Firence"},
- "gogh-the-bedroom": {"title": "Spalnica", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Umetnostni inštitut, Chicago"},
- "gogh-wheat-field-with-cypresses": {"title": "Žitno polje s cipresami", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Metropolitanski muzej umetnosti, New York"},
- "goya-manuel-osorio-manrique-de-zuniga": {"title": "Manuel Osorio Manrique de Zúñiga", "artist": "Francisco Goya", "year_label": "1788", "museum": "Metropolitanski muzej umetnosti, New York"},
- "goya-the-dog": {"title": "Pes", "artist": "Francisco Goya", "year_label": "1823", "museum": "Prado, Madrid"},
- "hippopotamus-william": {"title": "Povodni konj „William“", "artist": "Neznani avtor (Egipt)", "year_label": "1900 pr. n. št.", "museum": "Metropolitanski muzej umetnosti, New York"},
- "hiroshige-shono-driving-rain": {"title": "Naliv v Shonu", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitanski muzej umetnosti, New York"},
- "ingres-napoleon-i-on-his-imperial-throne": {"title": "Napoleon I. na cesarskem prestolu", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1806", "museum": "Musée de l'Armée, Pariz"},
- "kandinsky-composition-vii": {"title": "Kompozicija VII", "artist": "Vasilij Kandinski", "year_label": "1913", "museum": "Tretjakovska galerija, Moskva"},
- "kirchner-potsdamer-platz": {"title": "Potsdamer Platz", "artist": "Ernst Ludwig Kirchner", "year_label": "1914", "museum": "Neue Nationalgalerie, Berlin"},
- "klimt-danae": {"title": "Danaja", "artist": "Gustav Klimt", "year_label": "1907", "museum": "Zasebna zbirka"},
- "klimt-the-tree-of-life-stoclet-frieze": {"title": "Drevo življenja (Stocletov friz)", "artist": "Gustav Klimt", "year_label": "1909", "museum": "MAK, Dunaj"},
- "klint-the-swan-no-17": {"title": "Labod, št. 17", "artist": "Hilma af Klint", "year_label": "1915", "museum": "Fundacija Hilme af Klint, Stockholm"},
- "leger-the-city": {"title": "Mesto", "artist": "Fernand Léger", "year_label": "1919", "museum": "Umetnostni muzej, Filadelfija"},
- "martorell-saint-george-and-the-dragon": {"title": "Sveti Jurij in zmaj", "artist": "Bernat Martorell", "year_label": "1435", "museum": "Umetnostni inštitut, Chicago"},
- "masaccio-the-tribute-money": {"title": "Davčni novčič", "artist": "Masaccio", "year_label": "1425", "museum": "Kapela Brancacci, Firence"},
- "matisse-goldfish": {"title": "Zlate ribice", "artist": "Henri Matisse", "year_label": "1912", "museum": "Puškinov muzej, Moskva"},
- "michelangelo-doni-tondo": {"title": "Tondo Doni", "artist": "Michelangelo", "year_label": "1507", "museum": "Uffizi, Firence"},
- "michelangelo-dying-slave": {"title": "Umirajoči suženj", "artist": "Michelangelo", "year_label": "1516", "museum": "Louvre, Pariz"},
- "michelangelo-moses": {"title": "Mojzes", "artist": "Michelangelo", "year_label": "1515", "museum": "San Pietro in Vincoli, Rim"},
- "monet-garden-at-sainte-adresse": {"title": "Vrt v Sainte-Adresse", "artist": "Claude Monet", "year_label": "1867", "museum": "Metropolitanski muzej umetnosti, New York"},
- "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {"title": "Sončni zahod na Seni pri Lavacourtu, zimski učinek", "artist": "Claude Monet", "year_label": "1880", "museum": "Petit Palais, Pariz"},
- "monet-the-houses-of-parliament-sunset": {"title": "Parlament v Londonu, sončni zahod", "artist": "Claude Monet", "year_label": "1903", "museum": "Narodna galerija umetnosti, Washington"},
- "moreau-the-apparition": {"title": "Prikazen", "artist": "Gustave Moreau", "year_label": "1876", "museum": "Musée d'Orsay, Pariz"},
- "morisot-summer-s-day": {"title": "Poletni dan", "artist": "Berthe Morisot", "year_label": "1879", "museum": "Narodna galerija, London"},
- "moronobu-beauty-looking-back": {"title": "Lepotica, ki se ozira", "artist": "Hishikawa Moronobu", "year_label": "1690", "museum": "Tokijski narodni muzej"},
- "mucha-job": {"title": "JOB", "artist": "Alfons Mucha", "year_label": "1896", "museum": "Plakat (v več zbirkah)"},
- "munch-madonna": {"title": "Madona", "artist": "Edvard Munch", "year_label": "1894", "museum": "Munchov muzej, Oslo"},
- "munch-the-sick-child": {"title": "Bolni otrok", "artist": "Edvard Munch", "year_label": "1886", "museum": "Nacionalni muzej, Oslo"},
- "murillo-the-young-beggar": {"title": "Mladi berač", "artist": "Bartolomé Esteban Murillo", "year_label": "1650", "museum": "Louvre, Pariz"},
- "myron-discobolus-lancellotti": {"title": "Diskobol Lancellotti", "artist": "Po Mironu", "year_label": "140", "museum": "Palazzo Massimo alle Terme, Rim"},
- "raphael-the-alba-madonna": {"title": "Madona Alba", "artist": "Rafael", "year_label": "1510", "museum": "Narodna galerija umetnosti, Washington"},
- "repin-ivan-the-terrible-and-his-son-ivan": {"title": "Ivan Grozni in njegov sin Ivan", "artist": "Ilja Repin", "year_label": "1885", "museum": "Tretjakovska galerija, Moskva"},
- "rossetti-lady-lilith": {"title": "Lady Lilith", "artist": "Dante Gabriel Rossetti", "year_label": "1868", "museum": "Umetnostni muzej Delaware, Wilmington"},
- "rousseau-surprised-tiger-in-a-tropical-storm": {"title": "Presenečenje! (Tiger v tropski nevihti)", "artist": "Henri Rousseau", "year_label": "1891", "museum": "Narodna galerija, London"},
- "rubens-daniel-in-the-lions-den": {"title": "Daniel v levnjaku", "artist": "Peter Paul Rubens", "year_label": "1615", "museum": "Narodna galerija umetnosti, Washington"},
- "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {"title": "Marseljeza (Odhod prostovoljcev leta 1792)", "artist": "François Rude", "year_label": "1836", "museum": "Slavolok zmage, Pariz"},
- "sargent-the-daughters-of-edward-darley-boit": {"title": "Hčere Edwarda Darleyja Boita", "artist": "John Singer Sargent", "year_label": "1882", "museum": "Muzej lepih umetnosti, Boston"},
- "sharaku-otani-oniji-iii-as-yakko-edobei": {"title": "Ōtani Oniji III. v vlogi Edobeija", "artist": "Tōshūsai Sharaku", "year_label": "1794", "museum": "Metropolitanski muzej umetnosti, New York"},
- "simberg-the-wounded-angel": {"title": "Ranjeni angel", "artist": "Hugo Simberg", "year_label": "1903", "museum": "Ateneum, Helsinki"},
- "sluter-well-of-moses": {"title": "Mojzesov vodnjak", "artist": "Claus Sluter", "year_label": "1405", "museum": "Kartuzija Champmol, Dijon"},
- "steen-the-merry-family": {"title": "Vesela družina", "artist": "Jan Steen", "year_label": "1668", "museum": "Rijksmuseum, Amsterdam"},
- "steinlen-tournee-du-chat-noir": {"title": "Tournée du Chat Noir", "artist": "Théophile Steinlen", "year_label": "1896", "museum": "Plakat (v več zbirkah)"},
- "the-seated-scribe": {"title": "Sedeči pisar", "artist": "Neznani avtor (Egipt)", "year_label": "2500 pr. n. št.", "museum": "Louvre, Pariz"},
- "titian-assumption-of-the-virgin": {"title": "Marijino vnebovzetje", "artist": "Tizian", "year_label": "1518", "museum": "Bazilika dei Frari, Benetke"},
- "titian-venus-with-a-mirror": {"title": "Venera z ogledalom", "artist": "Tizian", "year_label": "1555", "museum": "Narodna galerija umetnosti, Washington"},
- "turner-rain-steam-and-speed": {"title": "Dež, para in hitrost", "artist": "J. M. W. Turner", "year_label": "1844", "museum": "Narodna galerija, London"},
- "turner-the-burning-of-the-houses-of-lords-and-commons": {"title": "Požar lordske in spodnje zbornice", "artist": "J. M. W. Turner", "year_label": "1835", "museum": "Umetnostni muzej, Cleveland"},
- "uccello-the-battle-of-san-romano": {"title": "Bitka pri San Romanu", "artist": "Paolo Uccello", "year_label": "1438", "museum": "Narodna galerija, London"},
- "vinci-lady-with-an-ermine": {"title": "Dama s hermelinom", "artist": "Leonardo da Vinci", "year_label": "1490", "museum": "Muzej Czartoryskih, Krakov"},
- "vinci-the-virgin-of-the-rocks": {"title": "Madona v votlini", "artist": "Leonardo da Vinci", "year_label": "1486", "museum": "Louvre, Pariz"},
- "vrubel-the-demon-seated": {"title": "Sedeči demon", "artist": "Mihail Vrubelj", "year_label": "1890", "museum": "Tretjakovska galerija, Moskva"},
- "xi-early-spring": {"title": "Zgodnja pomlad", "artist": "Guo Xi", "year_label": "1072", "museum": "Narodni muzej palače, Tajpej"},
- "augustus-of-prima-porta": {"title": "Avgust iz Prima Porte", "artist": "Neznani avtor (Rim)", "year_label": "20", "museum": "Vatikanski muzeji, Vatikan"},
- "beardsley-the-peacock-skirt": {"title": "Pavja obleka", "artist": "Aubrey Beardsley", "year_label": "1893", "museum": "Ilustracija za dramo Saloma (v več zbirkah)"},
- "bellini-doge-leonardo-loredan": {"title": "Dož Leonardo Loredan", "artist": "Giovanni Bellini", "year_label": "1501", "museum": "Narodna galerija, London"},
- "bellini-the-feast-of-the-gods": {"title": "Gostija bogov", "artist": "Giovanni Bellini in Tizian", "year_label": "1514", "museum": "Narodna galerija umetnosti, Washington"},
- "blake-the-ancient-of-days": {"title": "Staroletni", "artist": "William Blake", "year_label": "1794", "museum": "Britanski muzej, London"},
- "boccioni-the-street-enters-the-house": {"title": "Ulica vstopi v hišo", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Sprengel Museum, Hannover"},
- "bonheur-ploughing-in-the-nivernais": {"title": "Oranje v Nivernaisu", "artist": "Rosa Bonheur", "year_label": "1849", "museum": "Musée d'Orsay, Pariz"},
- "bonheur-the-horse-fair": {"title": "Konjski sejem", "artist": "Rosa Bonheur", "year_label": "1853", "museum": "Metropolitanski muzej umetnosti, New York"},
- "boucher-the-toilette-of-venus": {"title": "Venera pri lepotičenju", "artist": "François Boucher", "year_label": "1751", "museum": "Metropolitanski muzej umetnosti, New York"},
- "bouguereau-nymphs-and-satyr": {"title": "Nimfe in satir", "artist": "William-Adolphe Bouguereau", "year_label": "1873", "museum": "Clark Art Institute, Williamstown"},
- "bryullov-the-last-day-of-pompeii": {"title": "Zadnji dan Pompejev", "artist": "Karl Brjullov", "year_label": "1833", "museum": "Ruski muzej, Sankt Peterburg"},
- "burne-jones-the-golden-stairs": {"title": "Zlate stopnice", "artist": "Edward Burne-Jones", "year_label": "1880", "museum": "Tate Britain, London"},
- "burne-jones-the-love-song": {"title": "Ljubezenska pesem", "artist": "Edward Burne-Jones", "year_label": "1877", "museum": "Metropolitanski muzej umetnosti, New York"},
- "campin-merode-altarpiece": {"title": "Oltar Mérode", "artist": "Robert Campin (delavnica)", "year_label": "1428", "museum": "Metropolitanski muzej umetnosti (The Cloisters), New York"},
- "canaletto-piazza-san-marco": {"title": "Trg svetega Marka", "artist": "Canaletto", "year_label": "1728", "museum": "Metropolitanski muzej umetnosti, New York"},
- "canaletto-the-stonemason-s-yard": {"title": "Kamnoseško dvorišče", "artist": "Canaletto", "year_label": "1725", "museum": "Narodna galerija, London"},
- "canova-perseus-with-the-head-of-medusa": {"title": "Perzej z Meduzino glavo", "artist": "Antonio Canova", "year_label": "1806", "museum": "Metropolitanski muzej umetnosti, New York"},
- "canova-the-three-graces": {"title": "Tri gracije", "artist": "Antonio Canova", "year_label": "1816", "museum": "Ermitaž, Sankt Peterburg"},
- "capitoline-wolf": {"title": "Kapitolska volkulja", "artist": "Neznani avtor", "year_label": "450 pr. n. št.", "museum": "Kapitolski muzeji, Rim"},
- "caravaggio-the-crucifixion-of-saint-andrew": {"title": "Križanje svetega Andreja", "artist": "Caravaggio", "year_label": "1607", "museum": "Umetnostni muzej, Cleveland"},
- "caravaggio-the-musicians": {"title": "Glasbeniki", "artist": "Caravaggio", "year_label": "1597", "museum": "Metropolitanski muzej umetnosti, New York"},
- "cassatt-little-girl-in-a-blue-armchair": {"title": "Deklica v modrem naslanjaču", "artist": "Mary Cassatt", "year_label": "1878", "museum": "Narodna galerija umetnosti, Washington"},
- "cellini-perseus-with-the-head-of-medusa": {"title": "Perzej z Meduzino glavo", "artist": "Benvenuto Cellini", "year_label": "1554", "museum": "Loggia dei Lanzi, Firence"},
- "cezanne-portrait-of-ambroise-vollard": {"title": "Portret Ambroisa Vollarda", "artist": "Paul Cézanne", "year_label": "1899", "museum": "Petit Palais, Pariz"},
- "cezanne-the-large-bathers": {"title": "Velike kopalke", "artist": "Paul Cézanne", "year_label": "1906", "museum": "Umetnostni muzej, Filadelfija"},
- "chardin-soap-bubbles": {"title": "Milni mehurčki", "artist": "Jean Siméon Chardin", "year_label": "1733", "museum": "Metropolitanski muzej umetnosti, New York"},
- "charioteer-of-delphi": {"title": "Delfski voznik", "artist": "Neznani avtor (Grčija)", "year_label": "470 pr. n. št.", "museum": "Arheološki muzej, Delfi"},
- "chavannes-the-poor-fisherman": {"title": "Ubogi ribič", "artist": "Pierre Puvis de Chavannes", "year_label": "1881", "museum": "Musée d'Orsay, Pariz"},
- "church-heart-of-the-andes": {"title": "Srce Andov", "artist": "Frederic Edwin Church", "year_label": "1859", "museum": "Metropolitanski muzej umetnosti, New York"},
- "clairin-portrait-of-sarah-bernhardt": {"title": "Portret Sarah Bernhardt", "artist": "Georges Clairin", "year_label": "1876", "museum": "Petit Palais, Pariz"},
- "claudel-the-mature-age": {"title": "Zrela doba", "artist": "Camille Claudel", "year_label": "1899", "museum": "Musée d'Orsay, Pariz"},
- "claudel-the-waltz": {"title": "Valček", "artist": "Camille Claudel", "year_label": "1893", "museum": "Musée Rodin, Pariz"},
- "cole-the-oxbow": {"title": "Okljuk", "artist": "Thomas Cole", "year_label": "1836", "museum": "Metropolitanski muzej umetnosti, New York"},
- "cole-the-voyage-of-life-youth": {"title": "Potovanje skozi življenje: Mladost", "artist": "Thomas Cole", "year_label": "1842", "museum": "Narodna galerija umetnosti, Washington"},
- "constable-the-hay-wain": {"title": "Voz za seno", "artist": "John Constable", "year_label": "1821", "museum": "Narodna galerija, London"},
- "courbet-a-burial-at-ornans": {"title": "Pogreb v Ornansu", "artist": "Gustave Courbet", "year_label": "1850", "museum": "Musée d'Orsay, Pariz"},
- "david-cupid-and-psyche": {"title": "Amor in Psiha", "artist": "Jacques-Louis David", "year_label": "1817", "museum": "Umetnostni muzej, Cleveland"},
- "degas-l-absinthe": {"title": "Absint", "artist": "Edgar Degas", "year_label": "1876", "museum": "Musée d'Orsay, Pariz"},
- "delaunay-simultaneous-windows-on-the-city": {"title": "Simultana okna na mesto", "artist": "Robert Delaunay", "year_label": "1912", "museum": "Hamburger Kunsthalle"},
- "derby-an-experiment-on-a-bird-in-the-air-pump": {"title": "Poskus s ptico v zračni črpalki", "artist": "Joseph Wright iz Derbyja", "year_label": "1768", "museum": "Narodna galerija, London"},
- "doesburg-counter-composition-v": {"title": "Kontrakompozicija V", "artist": "Theo van Doesburg", "year_label": "1924", "museum": "Stedelijk Museum, Amsterdam"},
- "durer-the-rhinoceros": {"title": "Nosorog", "artist": "Albrecht Dürer", "year_label": "1515", "museum": "Metropolitanski muzej umetnosti, New York"},
- "elder-children-s-games": {"title": "Otroške igre", "artist": "Pieter Bruegel starejši", "year_label": "1560", "museum": "Kunsthistorisches Museum, Dunaj"},
- "eyck-ghent-altarpiece": {"title": "Gentski oltar", "artist": "Jan van Eyck", "year_label": "1432", "museum": "Katedrala svetega Bava, Gent"},
- "eyck-madonna-of-chancellor-rolin": {"title": "Madona kanclerja Rolina", "artist": "Jan van Eyck", "year_label": "1435", "museum": "Louvre, Pariz"},
- "eyck-the-annunciation": {"title": "Oznanjenje", "artist": "Jan van Eyck", "year_label": "1435", "museum": "Narodna galerija umetnosti, Washington"},
- "fragonard-young-girl-reading": {"title": "Dekle pri branju", "artist": "Jean-Honoré Fragonard", "year_label": "1769", "museum": "Narodna galerija umetnosti, Washington"},
- "francesca-flagellation-of-christ": {"title": "Bičanje Kristusa", "artist": "Piero della Francesca", "year_label": "1460", "museum": "Narodna galerija dežele Marke, Urbino"},
- "gauguin-mahana-no-atua-day-of-the-god": {"title": "Mahana no atua (Dan boga)", "artist": "Paul Gauguin", "year_label": "1894", "museum": "Umetnostni inštitut, Chicago"},
- "gerome-bashi-bazouk": {"title": "Bašibozuk", "artist": "Jean-Léon Gérôme", "year_label": "1869", "museum": "Metropolitanski muzej umetnosti, New York"},
- "gerome-the-snake-charmer": {"title": "Krotilec kač", "artist": "Jean-Léon Gérôme", "year_label": "1879", "museum": "Clark Art Institute, Williamstown"},
- "giambologna-abduction-of-a-sabine-woman": {"title": "Ugrabitev Sabinke", "artist": "Giambologna", "year_label": "1583", "museum": "Loggia dei Lanzi, Firence"},
- "gogh-the-large-plane-trees-road-menders-at-saint-remy": {"title": "Velike platane (Cestarji v Saint-Rémyju)", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Umetnostni muzej, Cleveland"},
- "goya-charles-iv-of-spain-and-his-family": {"title": "Španski kralj Karel IV. z družino", "artist": "Francisco Goya", "year_label": "1800", "museum": "Prado, Madrid"},
- "goya-la-maja-desnuda": {"title": "Gola maja", "artist": "Francisco Goya", "year_label": "1800", "museum": "Prado, Madrid"},
- "great-buddha-of-kamakura": {"title": "Veliki Buda iz Kamakure", "artist": "Neznani avtor (Japonska)", "year_label": "1252", "museum": "Kōtoku-in, Kamakura"},
- "greco-laocoon": {"title": "Laokoont", "artist": "El Greco", "year_label": "1610", "museum": "Narodna galerija umetnosti, Washington"},
- "greco-the-assumption-of-the-virgin": {"title": "Marijino vnebovzetje", "artist": "El Greco", "year_label": "1577", "museum": "Umetnostni inštitut, Chicago"},
- "gris-man-in-a-cafe": {"title": "Moški v kavarni", "artist": "Juan Gris", "year_label": "1912", "museum": "Filadelfijski muzej umetnosti"},
- "gris-the-sunblind": {"title": "Žaluzija", "artist": "Juan Gris", "year_label": "1914", "museum": "Tate Modern, London"},
- "grunewald-isenheim-altarpiece": {"title": "Isenheimski oltar", "artist": "Matthias Grünewald", "year_label": "1515", "museum": "Muzej Unterlinden, Colmar"},
- "hammersh-i-interior-with-young-woman-seen-from-the-back": {"title": "Notranjost z mlado žensko, videno s hrbta", "artist": "Vilhelm Hammershøi", "year_label": "1904", "museum": "Randers Kunstmuseum"},
- "hiroshige-plum-park-in-kameido": {"title": "Slivov vrt v Kameidu", "artist": "Utagawa Hiroshige", "year_label": "1857", "museum": "Metropolitanski muzej umetnosti, New York"},
- "hobbema-the-avenue-at-middelharnis": {"title": "Drevored v Middelharnisu", "artist": "Meindert Hobbema", "year_label": "1689", "museum": "Narodna galerija, London"},
- "hodler-night": {"title": "Noč", "artist": "Ferdinand Hodler", "year_label": "1890", "museum": "Kunstmuseum Bern"},
- "hogarth-marriage-a-la-mode-the-tete-a-tete": {"title": "Poroka po modi: Tête-à-tête", "artist": "William Hogarth", "year_label": "1743", "museum": "Narodna galerija, London"},
- "hokusai-kajikazawa-in-kai-province": {"title": "Kajikazawa v provinci Kai", "artist": "Katsushika Hokusai", "year_label": "1831", "museum": "Umetnostni inštitut, Chicago"},
- "homer-breezing-up-a-fair-wind": {"title": "Veter se krepi (Ugoden veter)", "artist": "Winslow Homer", "year_label": "1876", "museum": "Narodna galerija umetnosti, Washington"},
- "homer-the-gulf-stream": {"title": "Zalivski tok", "artist": "Winslow Homer", "year_label": "1899", "museum": "Metropolitanski muzej umetnosti, New York"},
- "hooch-the-courtyard-of-a-house-in-delft": {"title": "Dvorišče hiše v Delftu", "artist": "Pieter de Hooch", "year_label": "1658", "museum": "Narodna galerija, London"},
- "human-headed-winged-lion-lamassu": {"title": "Krilati lev s človeško glavo (lamasu)", "artist": "Neznani avtor (Asirija)", "year_label": "870 pr. n. št.", "museum": "Metropolitanski muzej umetnosti, New York"},
- "jawlensky-schokko-with-red-hat": {"title": "Schokko z rdečim klobukom", "artist": "Alexej von Jawlensky", "year_label": "1909", "museum": "Umetnostni muzej, Columbus"},
- "kandinsky-several-circles": {"title": "Več krogov", "artist": "Vasilij Kandinski", "year_label": "1926", "museum": "Muzej Solomona R. Guggenheima, New York"},
- "kandinsky-the-blue-rider": {"title": "Modri jezdec", "artist": "Vasilij Kandinski", "year_label": "1903", "museum": "Zasebna zbirka"},
- "kandinsky-yellow-red-blue": {"title": "Rumeno-rdeče-modro", "artist": "Vasilij Kandinski", "year_label": "1925", "museum": "Center Pompidou, Pariz"},
- "khnopff-i-lock-my-door-upon-myself": {"title": "Zaklepam se za svoja vrata", "artist": "Fernand Khnopff", "year_label": "1891", "museum": "Nova pinakoteka, München"},
- "khnopff-the-caress": {"title": "Ljubkovanje", "artist": "Fernand Khnopff", "year_label": "1896", "museum": "Kraljevi muzeji lepih umetnosti Belgije, Bruselj"},
- "klee-castle-and-sun": {"title": "Grad in sonce", "artist": "Paul Klee", "year_label": "1928", "museum": "Zasebna zbirka"},
- "klint-the-ten-largest-no-7-adulthood": {"title": "Deset največjih, št. 7: Odraslost", "artist": "Hilma af Klint", "year_label": "1907", "museum": "Fundacija Hilme af Klint, Stockholm"},
- "leger-three-women": {"title": "Tri ženske", "artist": "Fernand Léger", "year_label": "1921", "museum": "Muzej moderne umetnosti, New York"},
- "lehmbruck-kneeling-woman": {"title": "Klečeča ženska", "artist": "Wilhelm Lehmbruck", "year_label": "1911", "museum": "Lehmbruckov muzej, Duisburg"},
- "liotard-the-chocolate-girl": {"title": "Dekle s čokolado", "artist": "Jean-Étienne Liotard", "year_label": "1744", "museum": "Galerija starih mojstrov, Dresden"},
- "lissitzky-beat-the-whites-with-the-red-wedge": {"title": "Z rdečim klinom udari bele", "artist": "El Lisicki", "year_label": "1919", "museum": "Plakat (v več zbirkah)"},
- "lorenzetti-the-allegory-of-good-and-bad-government": {"title": "Alegorija dobre in slabe vlade", "artist": "Ambrogio Lorenzetti", "year_label": "1339", "museum": "Palazzo Pubblico, Siena"},
- "lorrain-seaport-with-the-embarkation-of-the-queen-of-sheba": {"title": "Pristanišče z vkrcanjem kraljice iz Sabe", "artist": "Claude Lorrain", "year_label": "1648", "museum": "Narodna galerija, London"},
- "macke-lady-in-a-green-jacket": {"title": "Gospa v zelenem jopiču", "artist": "August Macke", "year_label": "1913", "museum": "Muzej Ludwig, Köln"},
- "manet-the-fifer": {"title": "Piskač", "artist": "Édouard Manet", "year_label": "1866", "museum": "Musée d'Orsay, Pariz"},
- "manet-the-railway": {"title": "Železnica", "artist": "Édouard Manet", "year_label": "1873", "museum": "Narodna galerija umetnosti, Washington"},
- "marble-statue-of-a-kouros": {"title": "Marmorni kip kurosa", "artist": "Neznani avtor (Grčija)", "year_label": "590 pr. n. št.", "museum": "Metropolitanski muzej umetnosti, New York"},
- "marc-fate-of-the-animals": {"title": "Usoda živali", "artist": "Franz Marc", "year_label": "1913", "museum": "Kunstmuseum Basel"},
- "martini-annunciation-with-st-margaret-and-st-ansanus": {"title": "Oznanjenje s sveto Marjeto in svetim Ansanom", "artist": "Simone Martini", "year_label": "1333", "museum": "Uffizi, Firence"},
- "matisse-luxe-calme-et-volupte": {"title": "Luxe, Calme et Volupté", "artist": "Henri Matisse", "year_label": "1904", "museum": "Musée d'Orsay, Pariz"},
- "matisse-the-dessert-harmony-in-red": {"title": "Desert: Harmonija v rdečem", "artist": "Henri Matisse", "year_label": "1908", "museum": "Ermitaž, Sankt Peterburg"},
- "matisse-the-joy-of-life": {"title": "Radost življenja", "artist": "Henri Matisse", "year_label": "1906", "museum": "Fundacija Barnes, Filadelfija"},
- "matisse-the-red-studio": {"title": "Rdeči atelje", "artist": "Henri Matisse", "year_label": "1911", "museum": "Muzej moderne umetnosti, New York"},
- "modigliani-woman-s-head": {"title": "Ženska glava", "artist": "Amedeo Modigliani", "year_label": "1912", "museum": "Metropolitanski muzej umetnosti, New York"},
- "monet-stacks-of-wheat-end-of-summer": {"title": "Kopice pšenice (Konec poletja)", "artist": "Claude Monet", "year_label": "1891", "museum": "Umetnostni inštitut, Chicago"},
- "moreau-oedipus-and-the-sphinx": {"title": "Ojdip in sfinga", "artist": "Gustave Moreau", "year_label": "1864", "museum": "Metropolitanski muzej umetnosti, New York"},
- "mucha-gismonda": {"title": "Gismonda", "artist": "Alfons Mucha", "year_label": "1894", "museum": "Plakat (v več zbirkah)"},
- "picabia-i-see-again-in-memory-my-dear-udnie": {"title": "V spominu spet vidim svojo drago Udnie", "artist": "Francis Picabia", "year_label": "1914", "museum": "Muzej moderne umetnosti, New York"},
- "pissarro-the-boulevard-montmartre-on-a-winter-morning": {"title": "Bulvar Montmartre, zimsko jutro", "artist": "Camille Pissarro", "year_label": "1897", "museum": "Metropolitanski muzej umetnosti, New York"},
- "pontormo-the-deposition-from-the-cross": {"title": "Snemanje s križa", "artist": "Pontormo", "year_label": "1528", "museum": "Santa Felicita, Firence"},
- "queen-mother-pendant-mask-iyoba": {"title": "Obesek z masko kraljice matere (Iyoba)", "artist": "Neznani avtor (Edo, Benin)", "year_label": "1520", "museum": "Metropolitanski muzej umetnosti, New York"},
- "raphael-portrait-of-baldassare-castiglione": {"title": "Portret Baldassareja Castiglioneja", "artist": "Rafael", "year_label": "1515", "museum": "Louvre, Pariz"},
- "raphael-sistine-madonna": {"title": "Sikstinska Madona", "artist": "Rafael", "year_label": "1512", "museum": "Galerija starih mojstrov, Dresden"},
- "redon-ophelia-among-the-flowers": {"title": "Ofelija med cvetjem", "artist": "Odilon Redon", "year_label": "1905", "museum": "Narodna galerija, London"},
- "rembrandt-the-jewish-bride": {"title": "Judovska nevesta", "artist": "Rembrandt", "year_label": "1667", "museum": "Rijksmuseum, Amsterdam"},
- "renoir-a-girl-with-a-watering-can": {"title": "Deklica z zalivalko", "artist": "Pierre-Auguste Renoir", "year_label": "1876", "museum": "Narodna galerija umetnosti, Washington"},
- "renoir-madame-georges-charpentier-and-her-children": {"title": "Gospa Georges Charpentier z otrokoma", "artist": "Pierre-Auguste Renoir", "year_label": "1878", "museum": "Metropolitanski muzej umetnosti, New York"},
- "repin-barge-haulers-on-the-volga": {"title": "Burlaki na Volgi", "artist": "Ilja Repin", "year_label": "1873", "museum": "Ruski muzej, Sankt Peterburg"},
- "rodin-the-gates-of-hell": {"title": "Pekelska vrata", "artist": "Auguste Rodin", "year_label": "1917", "museum": "Musée Rodin, Pariz"},
- "rossetti-proserpine": {"title": "Prozerpina", "artist": "Dante Gabriel Rossetti", "year_label": "1874", "museum": "Tate Britain, London"},
- "rousseau-fight-between-a-tiger-and-a-buffalo": {"title": "Boj med tigrom in bivolom", "artist": "Henri Rousseau", "year_label": "1908", "museum": "Umetnostni muzej, Cleveland"},
- "rubens-the-descent-from-the-cross": {"title": "Snemanje s križa", "artist": "Peter Paul Rubens", "year_label": "1614", "museum": "Stolnica Naše Gospe, Antwerpen"},
- "ruysch-still-life-with-flowers-on-a-marble-tabletop": {"title": "Tihožitje s cvetjem na marmorni mizi", "artist": "Rachel Ruysch", "year_label": "1716", "museum": "Rijksmuseum, Amsterdam"},
- "schiele-death-and-the-maiden": {"title": "Smrt in deklica", "artist": "Egon Schiele", "year_label": "1915", "museum": "Belvedere, Dunaj"},
- "shiva-as-lord-of-dance-nataraja": {"title": "Šiva kot gospodar plesa (Nataradža)", "artist": "Neznani avtor (Čola, Indija)", "year_label": "1050", "museum": "Metropolitanski muzej umetnosti, New York"},
- "signac-the-pine-tree-at-saint-tropez": {"title": "Pinija v Saint-Tropezu", "artist": "Paul Signac", "year_label": "1909", "museum": "Puškinov muzej, Moskva"},
- "sisley-flood-at-port-marly": {"title": "Poplava v Port-Marlyju", "artist": "Alfred Sisley", "year_label": "1876", "museum": "Musée d'Orsay, Pariz"},
- "soutine-carcass-of-beef": {"title": "Goveja polovica", "artist": "Chaïm Soutine", "year_label": "1925", "museum": "Musée de Grenoble"},
- "stuck-the-sin": {"title": "Greh", "artist": "Franz von Stuck", "year_label": "1893", "museum": "Nova pinakoteka, München"},
- "tanguy-mama-papa-is-wounded": {"title": "Mama, očka je ranjen!", "artist": "Yves Tanguy", "year_label": "1927", "museum": "Muzej moderne umetnosti, New York"},
- "tintoretto-miracle-of-the-slave": {"title": "Čudež s sužnjem", "artist": "Tintoretto", "year_label": "1548", "museum": "Gallerie dell'Accademia, Benetke"},
- "tintoretto-the-last-supper": {"title": "Zadnja večerja", "artist": "Tintoretto", "year_label": "1594", "museum": "San Giorgio Maggiore, Benetke"},
- "titian-venus-and-adonis": {"title": "Venera in Adonis", "artist": "Tizian", "year_label": "1555", "museum": "Metropolitanski muzej umetnosti, New York"},
- "toulouse-lautrec-at-the-moulin-rouge": {"title": "V Moulin Rougeu", "artist": "Henri de Toulouse-Lautrec", "year_label": "1895", "museum": "Umetnostni inštitut, Chicago"},
- "toulouse-lautrec-divan-japonais": {"title": "Divan Japonais", "artist": "Henri de Toulouse-Lautrec", "year_label": "1893", "museum": "Metropolitanski muzej umetnosti, New York"},
- "tour-joseph-the-carpenter": {"title": "Sveti Jožef tesar", "artist": "Georges de La Tour", "year_label": "1642", "museum": "Louvre, Pariz"},
- "tour-the-fortune-teller": {"title": "Vedeževalka", "artist": "Georges de La Tour", "year_label": "1632", "museum": "Metropolitanski muzej umetnosti, New York"},
- "tour-the-penitent-magdalen": {"title": "Spokorjena Marija Magdalena", "artist": "Georges de La Tour", "year_label": "1640", "museum": "Metropolitanski muzej umetnosti, New York"},
- "turner-keelmen-heaving-in-coals-by-moonlight": {"title": "Čolnarji nakladajo premog v mesečini", "artist": "J. M. W. Turner", "year_label": "1835", "museum": "Narodna galerija umetnosti, Washington"},
- "utamaro-three-beauties-of-the-present-day": {"title": "Tri lepotice današnjih dni", "artist": "Kitagawa Utamaro", "year_label": "1793", "museum": "Muzej lepih umetnosti, Boston"},
- "velazquez-the-surrender-of-breda": {"title": "Predaja Brede", "artist": "Diego Velázquez", "year_label": "1635", "museum": "Prado, Madrid"},
- "vermeer-the-art-of-painting": {"title": "Slikarska umetnost", "artist": "Johannes Vermeer", "year_label": "1668", "museum": "Kunsthistorisches Museum, Dunaj"},
- "vermeer-the-astronomer": {"title": "Astronom", "artist": "Johannes Vermeer", "year_label": "1668", "museum": "Louvre, Pariz"},
- "vermeer-the-little-street": {"title": "Ulička", "artist": "Johannes Vermeer", "year_label": "1658", "museum": "Rijksmuseum, Amsterdam"}
+ "riace-bronzes": {
+  "title": "Bronasta kipa iz Riaceja",
+  "artist": "Neznani avtor (Grčija)",
+  "year_label": "460 pr. n. št.",
+  "museum": "Narodni arheološki muzej, Reggio Calabria"
+ },
+ "michelangelo-the-last-judgment": {
+  "title": "Poslednja sodba",
+  "artist": "Michelangelo",
+  "year_label": "1541",
+  "museum": "Sikstinska kapela, Vatikan"
+ },
+ "manet-a-bar-at-the-folies-bergere": {
+  "title": "Bar v Folies-Bergère",
+  "artist": "Édouard Manet",
+  "year_label": "1882",
+  "museum": "Galerija Courtauld, London"
+ },
+ "millet-the-angelus": {
+  "title": "Angelovo češčenje",
+  "artist": "Jean-François Millet",
+  "year_label": "1859",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "gogh-self-portrait-with-bandaged-ear": {
+  "title": "Avtoportret z obvezanim ušesom",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Galerija Courtauld, London"
+ },
+ "marc-the-yellow-cow": {
+  "title": "Rumena krava",
+  "artist": "Franz Marc",
+  "year_label": "1911",
+  "museum": "Muzej Solomona R. Guggenheima, New York"
+ },
+ "younger-portrait-of-henry-viii": {
+  "title": "Portret Henrika VIII.",
+  "artist": "Hans Holbein mlajši",
+  "year_label": "1537",
+  "museum": "Muzej Thyssen-Bornemisza, Madrid"
+ },
+ "heda-still-life-with-a-gilt-cup": {
+  "title": "Tihožitje s pozlačenim pokalom",
+  "artist": "Willem Claesz. Heda",
+  "year_label": "1635",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "boucher-madame-de-pompadour": {
+  "title": "Madame de Pompadour",
+  "artist": "François Boucher",
+  "year_label": "1756",
+  "museum": "Stara pinakoteka, München"
+ },
+ "gan-night-shining-white": {
+  "title": "Belec, ki sije v noči",
+  "artist": "Han Gan",
+  "year_label": "750",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "stella-brooklyn-bridge": {
+  "title": "Brooklynski most",
+  "artist": "Joseph Stella",
+  "year_label": "1920",
+  "museum": "Umetnostna galerija Univerze Yale, New Haven"
+ },
+ "vermeer-young-woman-with-a-water-pitcher": {
+  "title": "Mlada ženska z vrčem za vodo",
+  "artist": "Johannes Vermeer",
+  "year_label": "1662",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "equestrian-statue-of-marcus-aurelius": {
+  "title": "Konjeniški kip Marka Avrelija",
+  "artist": "Neznani avtor (Rim)",
+  "year_label": "175",
+  "museum": "Kapitolski muzeji, Rim"
+ },
+ "wilton-diptych": {
+  "title": "Wiltonski diptih",
+  "artist": "Neznani avtor",
+  "year_label": "1397",
+  "museum": "Narodna galerija, London"
+ },
+ "goes-portinari-altarpiece": {
+  "title": "Portinarijev oltar",
+  "artist": "Hugo van der Goes",
+  "year_label": "1475",
+  "museum": "Uffizi, Firence"
+ },
+ "hiroshige-naruto-whirlpool-awa-province": {
+  "title": "Vrtinec Naruto, provinca Awa",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1855",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "ingres-the-turkish-bath": {
+  "title": "Turška kopel",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year_label": "1862",
+  "museum": "Louvre, Pariz"
+ },
+ "monet-bridge-over-a-pond-of-water-lilies": {
+  "title": "Most čez ribnik z lokvanji",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "delacroix-women-of-algiers-in-their-apartment": {
+  "title": "Alžirke v svojih prostorih",
+  "artist": "Eugène Delacroix",
+  "year_label": "1834",
+  "museum": "Louvre, Pariz"
+ },
+ "turner-the-slave-ship": {
+  "title": "Suženjska ladja",
+  "artist": "J. M. W. Turner",
+  "year_label": "1840",
+  "museum": "Muzej lepih umetnosti, Boston"
+ },
+ "angelico-the-annunciation": {
+  "title": "Oznanjenje",
+  "artist": "Fra Angelico",
+  "year_label": "1443",
+  "museum": "Muzej San Marco, Firence"
+ },
+ "malevich-suprematist-composition-white-on-white": {
+  "title": "Suprematistična kompozicija: belo na belem",
+  "artist": "Kazimir Maljevič",
+  "year_label": "1918",
+  "museum": "Muzej moderne umetnosti, New York"
+ },
+ "xi-old-trees-level-distance": {
+  "title": "Stara drevesa, ravna daljava",
+  "artist": "Guo Xi",
+  "year_label": "1080",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "cezanne-boy-in-a-red-waistcoat": {
+  "title": "Deček v rdečem telovniku",
+  "artist": "Paul Cézanne",
+  "year_label": "1890",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "delaroche-the-execution-of-lady-jane-grey": {
+  "title": "Usmrtitev lady Jane Grey",
+  "artist": "Paul Delaroche",
+  "year_label": "1833",
+  "museum": "Narodna galerija, London"
+ },
+ "duccio-madonna-and-child": {
+  "title": "Madona z detetom",
+  "artist": "Duccio di Buoninsegna",
+  "year_label": "1300",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "mondrian-the-gray-tree": {
+  "title": "Sivo drevo",
+  "artist": "Piet Mondrian",
+  "year_label": "1911",
+  "museum": "Kunstmuseum, Haag"
+ },
+ "asselijn-the-threatened-swan": {
+  "title": "Ogroženi labod",
+  "artist": "Jan Asselijn",
+  "year_label": "1650",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "bastien-lepage-joan-of-arc": {
+  "title": "Ivana Orleanska",
+  "artist": "Jules Bastien-Lepage",
+  "year_label": "1879",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "blake-newton": {
+  "title": "Newton",
+  "artist": "William Blake",
+  "year_label": "1795",
+  "museum": "Tate Britain, London"
+ },
+ "klimt-judith-and-the-head-of-holofernes": {
+  "title": "Judita s Holofernovo glavo",
+  "artist": "Gustav Klimt",
+  "year_label": "1901",
+  "museum": "Belvedere, Dunaj"
+ },
+ "raphael-the-transfiguration": {
+  "title": "Spremenitev na gori",
+  "artist": "Rafael",
+  "year_label": "1520",
+  "museum": "Vatikanski muzeji, Vatikan"
+ },
+ "rodin-the-kiss": {
+  "title": "Poljub",
+  "artist": "Auguste Rodin",
+  "year_label": "1889",
+  "museum": "Musée Rodin, Pariz"
+ },
+ "botticelli-primavera": {
+  "title": "Pomlad",
+  "artist": "Sandro Botticelli",
+  "year_label": "1482",
+  "museum": "Uffizi, Firence"
+ },
+ "courbet-sleep": {
+  "title": "Spanec",
+  "artist": "Gustave Courbet",
+  "year_label": "1866",
+  "museum": "Petit Palais, Pariz"
+ },
+ "courbet-young-ladies-on-the-banks-of-the-seine": {
+  "title": "Gospodični na bregu Sene",
+  "artist": "Gustave Courbet",
+  "year_label": "1857",
+  "museum": "Petit Palais, Pariz"
+ },
+ "david-the-death-of-socrates": {
+  "title": "Smrt Sokrata",
+  "artist": "Jacques-Louis David",
+  "year_label": "1787",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "gogh-almond-blossom": {
+  "title": "Cvetoči mandljevec",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Goghov muzej, Amsterdam"
+ },
+ "monet-poppy-field": {
+  "title": "Makovo polje",
+  "artist": "Claude Monet",
+  "year_label": "1873",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "pissarro-boulevard-montmartre-at-night": {
+  "title": "Bulvar Montmartre ponoči",
+  "artist": "Camille Pissarro",
+  "year_label": "1897",
+  "museum": "Narodna galerija, London"
+ },
+ "schiele-seated-woman-with-bent-knee": {
+  "title": "Sedeča ženska s pokrčenim kolenom",
+  "artist": "Egon Schiele",
+  "year_label": "1917",
+  "museum": "Narodna galerija, Praga"
+ },
+ "veronese-the-wedding-at-cana": {
+  "title": "Svatba v Kani Galilejski",
+  "artist": "Paolo Veronese",
+  "year_label": "1563",
+  "museum": "Louvre, Pariz"
+ },
+ "aivazovsky-the-ninth-wave": {
+  "title": "Deveti val",
+  "artist": "Ivan Ajvazovski",
+  "year_label": "1850",
+  "museum": "Ruski muzej, Sankt Peterburg"
+ },
+ "alma-tadema-the-roses-of-heliogabalus": {
+  "title": "Heliogabalove vrtnice",
+  "artist": "Lawrence Alma-Tadema",
+  "year_label": "1888",
+  "museum": "Zbirka Péreza Simóna, Mehika"
+ },
+ "altdorfer-the-battle-of-alexander-at-issus": {
+  "title": "Aleksandrova bitka pri Isu",
+  "artist": "Albrecht Altdorfer",
+  "year_label": "1529",
+  "museum": "Stara pinakoteka, München"
+ },
+ "athenodoros-laocoon-and-his-sons": {
+  "title": "Laokoontova skupina",
+  "artist": "Agesander, Atenodor in Polidor",
+  "year_label": "30 pr. n. št.",
+  "museum": "Vatikanski muzeji, Vatikan"
+ },
+ "bosch-ship-of-fools": {
+  "title": "Ladja norcev",
+  "artist": "Hieronymus Bosch",
+  "year_label": "1500",
+  "museum": "Louvre, Pariz"
+ },
+ "bronzino-portrait-of-a-young-man": {
+  "title": "Portret mladeniča",
+  "artist": "Bronzino",
+  "year_label": "1535",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "bronzino-venus-cupid-folly-and-time": {
+  "title": "Venera, Amor, Norost in Čas",
+  "artist": "Bronzino",
+  "year_label": "1545",
+  "museum": "Narodna galerija, London"
+ },
+ "cot-springtime": {
+  "title": "Pomlad",
+  "artist": "Pierre-Auguste Cot",
+  "year_label": "1873",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "elder-landscape-with-the-fall-of-icarus": {
+  "title": "Pokrajina z Ikarjevim padcem",
+  "artist": "Pieter Bruegel starejši (pripisano)",
+  "year_label": "1560",
+  "museum": "Kraljevi muzeji lepih umetnosti Belgije, Bruselj"
+ },
+ "friedrich-the-monk-by-the-sea": {
+  "title": "Menih ob morju",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Stara narodna galerija, Berlin"
+ },
+ "gogh-irises": {
+  "title": "Perunike",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Muzej J. Paula Gettyja, Los Angeles"
+ },
+ "gogh-self-portrait-1887": {
+  "title": "Avtoportret (1887)",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "goya-saturn-devouring-his-son": {
+  "title": "Saturn požira svojega sina",
+  "artist": "Francisco Goya",
+  "year_label": "1823",
+  "museum": "Prado, Madrid"
+ },
+ "hiroshige-night-snow-at-kambara": {
+  "title": "Nočni sneg v Kambari",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1833",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "klimt-mada-primavesi": {
+  "title": "Mäda Primavesi",
+  "artist": "Gustav Klimt",
+  "year_label": "1912",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "leochares-apollo-belvedere": {
+  "title": "Belvederski Apolon",
+  "artist": "Po Leoharju",
+  "year_label": "130",
+  "museum": "Vatikanski muzeji, Vatikan"
+ },
+ "modigliani-jeanne-hebuterne": {
+  "title": "Jeanne Hébuterne",
+  "artist": "Amedeo Modigliani",
+  "year_label": "1919",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "monet-the-japanese-footbridge": {
+  "title": "Japonska brv",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "monet-the-magpie": {
+  "title": "Sraka",
+  "artist": "Claude Monet",
+  "year_label": "1869",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "monet-water-lilies-agapanthus": {
+  "title": "Lokvanji (Agapant)",
+  "artist": "Claude Monet",
+  "year_label": "1920",
+  "museum": "Umetnostni muzej, Cleveland"
+ },
+ "redon-the-cyclops": {
+  "title": "Kiklop",
+  "artist": "Odilon Redon",
+  "year_label": "1914",
+  "museum": "Muzej Kröller-Müller, Otterlo"
+ },
+ "rembrandt-the-storm-on-the-sea-of-galilee": {
+  "title": "Vihar na Galilejskem jezeru",
+  "artist": "Rembrandt",
+  "year_label": "1633",
+  "museum": "Muzej Isabelle Stewart Gardner, Boston"
+ },
+ "whistler-nocturne-in-black-and-gold-the-falling-rocket": {
+  "title": "Nokturno v črni in zlati: Padajoča raketa",
+  "artist": "James McNeill Whistler",
+  "year_label": "1875",
+  "museum": "Umetnostni inštitut, Detroit"
+ },
+ "arcimboldo-summer": {
+  "title": "Poletje",
+  "artist": "Giuseppe Arcimboldo",
+  "year_label": "1563",
+  "museum": "Kunsthistorisches Museum, Dunaj"
+ },
+ "bamberg-horseman": {
+  "title": "Bamberški jezdec",
+  "artist": "Neznani avtor (Nemčija)",
+  "year_label": "1235",
+  "museum": "Bamberška stolnica"
+ },
+ "bernini-david": {
+  "title": "David",
+  "artist": "Gian Lorenzo Bernini",
+  "year_label": "1624",
+  "museum": "Galleria Borghese, Rim"
+ },
+ "boccioni-states-of-mind-i-the-farewells": {
+  "title": "Duševna stanja I: Slovo",
+  "artist": "Umberto Boccioni",
+  "year_label": "1911",
+  "museum": "Muzej moderne umetnosti, New York"
+ },
+ "breton-the-song-of-the-lark": {
+  "title": "Škrjančeva pesem",
+  "artist": "Jules Breton",
+  "year_label": "1884",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "caillebotte-the-floor-scrapers": {
+  "title": "Strgalci parketa",
+  "artist": "Gustave Caillebotte",
+  "year_label": "1875",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "cassatt-the-child-s-bath": {
+  "title": "Otrokova kopel",
+  "artist": "Mary Cassatt",
+  "year_label": "1893",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {
+  "title": "Mont Sainte-Victoire in viadukt v dolini reke Arc",
+  "artist": "Paul Cézanne",
+  "year_label": "1885",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "degas-little-dancer-aged-fourteen": {
+  "title": "Mala štirinajstletna plesalka",
+  "artist": "Edgar Degas",
+  "year_label": "1881",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "degas-the-star-l-etoile": {
+  "title": "Zvezdnica",
+  "artist": "Edgar Degas",
+  "year_label": "1877",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "durer-knight-death-and-the-devil": {
+  "title": "Vitez, smrt in hudič",
+  "artist": "Albrecht Dürer",
+  "year_label": "1513",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "durer-melencolia-i": {
+  "title": "Melencolia I",
+  "artist": "Albrecht Dürer",
+  "year_label": "1514",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "eakins-the-gross-clinic": {
+  "title": "Grossova klinika",
+  "artist": "Thomas Eakins",
+  "year_label": "1875",
+  "museum": "Umetnostni muzej, Filadelfija"
+ },
+ "elder-the-peasant-wedding": {
+  "title": "Kmečka svatba",
+  "artist": "Pieter Bruegel starejši",
+  "year_label": "1567",
+  "museum": "Kunsthistorisches Museum, Dunaj"
+ },
+ "fabriano-adoration-of-the-magi": {
+  "title": "Poklon svetih treh kraljev",
+  "artist": "Gentile da Fabriano",
+  "year_label": "1423",
+  "museum": "Uffizi, Firence"
+ },
+ "friedrich-the-abbey-in-the-oakwood": {
+  "title": "Opatija v hrastovem gozdu",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Stara narodna galerija, Berlin"
+ },
+ "fuseli-the-nightmare": {
+  "title": "Nočna mora",
+  "artist": "Henry Fuseli",
+  "year_label": "1781",
+  "museum": "Umetnostni inštitut, Detroit"
+ },
+ "gauguin-tahitian-women-on-the-beach": {
+  "title": "Tahitijki na plaži",
+  "artist": "Paul Gauguin",
+  "year_label": "1891",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "gogh-cafe-terrace-at-night": {
+  "title": "Terasa kavarne ponoči",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Muzej Kröller-Müller, Otterlo"
+ },
+ "gogh-self-portrait-with-a-straw-hat": {
+  "title": "Avtoportret s slamnikom",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "gogh-the-night-cafe": {
+  "title": "Nočna kavarna",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Umetnostna galerija Univerze Yale, New Haven"
+ },
+ "gogh-the-potato-eaters": {
+  "title": "Jedci krompirja",
+  "artist": "Vincent van Gogh",
+  "year_label": "1885",
+  "museum": "Van Goghov muzej, Amsterdam"
+ },
+ "gogh-wheatfield-with-crows": {
+  "title": "Žitno polje z vranami",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Goghov muzej, Amsterdam"
+ },
+ "heem-still-life-with-flowers-in-a-glass-vase": {
+  "title": "Tihožitje s cvetjem v stekleni vazi",
+  "artist": "Jan Davidsz. de Heem",
+  "year_label": "1665",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "hunt-the-awakening-conscience": {
+  "title": "Prebujena vest",
+  "artist": "William Holman Hunt",
+  "year_label": "1853",
+  "museum": "Tate Britain, London"
+ },
+ "kirchner-self-portrait-as-a-soldier": {
+  "title": "Avtoportret kot vojak",
+  "artist": "Ernst Ludwig Kirchner",
+  "year_label": "1915",
+  "museum": "Allen Memorial Art Museum, Oberlin"
+ },
+ "klimt-beethoven-frieze": {
+  "title": "Beethovnov friz",
+  "artist": "Gustav Klimt",
+  "year_label": "1902",
+  "museum": "Stavba Secesije, Dunaj"
+ },
+ "klimt-death-and-life": {
+  "title": "Smrt in življenje",
+  "artist": "Gustav Klimt",
+  "year_label": "1915",
+  "museum": "Leopold Museum, Dunaj"
+ },
+ "kollwitz-woman-with-dead-child": {
+  "title": "Ženska z mrtvim otrokom",
+  "artist": "Käthe Kollwitz",
+  "year_label": "1903",
+  "museum": "Jedkanica (v več zbirkah)"
+ },
+ "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {
+  "title": "Čarovnica Takiyasha in okostnjaška prikazen",
+  "artist": "Utagawa Kuniyoshi",
+  "year_label": "1844",
+  "museum": "Muzej Viktorije in Alberta, London"
+ },
+ "leighton-flaming-june": {
+  "title": "Žareči junij",
+  "artist": "Frederic Leighton",
+  "year_label": "1895",
+  "museum": "Museo de Arte de Ponce, Portoriko"
+ },
+ "leighton-the-accolade": {
+  "title": "Viteški udarec",
+  "artist": "Edmund Blair Leighton",
+  "year_label": "1901",
+  "museum": "Zasebna zbirka"
+ },
+ "mantegna-lamentation-over-the-dead-christ": {
+  "title": "Objokovanje mrtvega Kristusa",
+  "artist": "Andrea Mantegna",
+  "year_label": "1480",
+  "museum": "Pinacoteca di Brera, Milano"
+ },
+ "masaccio-holy-trinity": {
+  "title": "Sveta Trojica",
+  "artist": "Masaccio",
+  "year_label": "1427",
+  "museum": "Santa Maria Novella, Firence"
+ },
+ "monet-la-grenouillere": {
+  "title": "La Grenouillère",
+  "artist": "Claude Monet",
+  "year_label": "1869",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "monet-rouen-cathedral-west-facade-sunlight": {
+  "title": "Rouenska katedrala, zahodno pročelje, sončna svetloba",
+  "artist": "Claude Monet",
+  "year_label": "1894",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "mucha-the-seasons": {
+  "title": "Letni časi",
+  "artist": "Alfons Mucha",
+  "year_label": "1896",
+  "museum": "Serija plakatov (v več zbirkah)"
+ },
+ "renoir-two-sisters-on-the-terrace": {
+  "title": "Dve sestri (Na terasi)",
+  "artist": "Pierre-Auguste Renoir",
+  "year_label": "1881",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "sargent-el-jaleo": {
+  "title": "El Jaleo",
+  "artist": "John Singer Sargent",
+  "year_label": "1882",
+  "museum": "Muzej Isabelle Stewart Gardner, Boston"
+ },
+ "schiele-the-embrace": {
+  "title": "Objem",
+  "artist": "Egon Schiele",
+  "year_label": "1917",
+  "museum": "Belvedere, Dunaj"
+ },
+ "sphinx-of-hatshepsut": {
+  "title": "Hatšepsutina sfinga",
+  "artist": "Neznani avtor (Egipt)",
+  "year_label": "1470 pr. n. št.",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "stella-battle-of-lights-coney-island-mardi-gras": {
+  "title": "Bitka luči, Coney Island, Mardi Gras",
+  "artist": "Joseph Stella",
+  "year_label": "1914",
+  "museum": "Umetnostna galerija Univerze Yale, New Haven"
+ },
+ "tohaku-pine-trees": {
+  "title": "Borovci",
+  "artist": "Hasegawa Tōhaku",
+  "year_label": "1595",
+  "museum": "Tokijski narodni muzej"
+ },
+ "waterhouse-hylas-and-the-nymphs": {
+  "title": "Hilas in nimfe",
+  "artist": "John William Waterhouse",
+  "year_label": "1896",
+  "museum": "Umetnostna galerija Manchester"
+ },
+ "watts-hope": {
+  "title": "Upanje",
+  "artist": "George Frederic Watts",
+  "year_label": "1886",
+  "museum": "Tate Britain, London"
+ },
+ "zurbaran-agnus-dei": {
+  "title": "Agnus Dei",
+  "artist": "Francisco de Zurbarán",
+  "year_label": "1640",
+  "museum": "Prado, Madrid"
+ },
+ "avercamp-winter-landscape-with-ice-skaters": {
+  "title": "Zimska pokrajina z drsalci",
+  "artist": "Hendrick Avercamp",
+  "year_label": "1608",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "bernini-the-rape-of-proserpina": {
+  "title": "Ugrabitev Prozerpine",
+  "artist": "Gian Lorenzo Bernini",
+  "year_label": "1622",
+  "museum": "Galleria Borghese, Rim"
+ },
+ "bierstadt-the-rocky-mountains-lander-s-peak": {
+  "title": "Skalno gorovje, Landerjev vrh",
+  "artist": "Albert Bierstadt",
+  "year_label": "1863",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "bingham-fur-traders-descending-the-missouri": {
+  "title": "Trgovci s krznom se spuščajo po Misuriju",
+  "artist": "George Caleb Bingham",
+  "year_label": "1845",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "bouguereau-the-birth-of-venus": {
+  "title": "Rojstvo Venere",
+  "artist": "William-Adolphe Bouguereau",
+  "year_label": "1879",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "brun-marie-antoinette-and-her-children": {
+  "title": "Marija Antoaneta z otroki",
+  "artist": "Élisabeth Vigée Le Brun",
+  "year_label": "1787",
+  "museum": "Versajska palača"
+ },
+ "caillebotte-paris-street-rainy-day": {
+  "title": "Pariška ulica, deževen dan",
+  "artist": "Gustave Caillebotte",
+  "year_label": "1877",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "caravaggio-judith-beheading-holofernes": {
+  "title": "Judita obglavi Holoferna",
+  "artist": "Caravaggio",
+  "year_label": "1599",
+  "museum": "Palazzo Barberini, Rim"
+ },
+ "caravaggio-medusa": {
+  "title": "Meduza",
+  "artist": "Caravaggio",
+  "year_label": "1597",
+  "museum": "Uffizi, Firence"
+ },
+ "caravaggio-supper-at-emmaus": {
+  "title": "Večerja v Emavsu",
+  "artist": "Caravaggio",
+  "year_label": "1601",
+  "museum": "Narodna galerija, London"
+ },
+ "cezanne-the-basket-of-apples": {
+  "title": "Košara jabolk",
+  "artist": "Paul Cézanne",
+  "year_label": "1893",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "chardin-the-ray": {
+  "title": "Raža",
+  "artist": "Jean Siméon Chardin",
+  "year_label": "1728",
+  "museum": "Louvre, Pariz"
+ },
+ "church-niagara": {
+  "title": "Niagara",
+  "artist": "Frederic Edwin Church",
+  "year_label": "1857",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "cot-the-storm": {
+  "title": "Nevihta",
+  "artist": "Pierre-Auguste Cot",
+  "year_label": "1880",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "courbet-the-painter-s-studio": {
+  "title": "Slikarjev atelje",
+  "artist": "Gustave Courbet",
+  "year_label": "1855",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "courbet-the-stone-breakers": {
+  "title": "Tolkača kamenja",
+  "artist": "Gustave Courbet",
+  "year_label": "1849",
+  "museum": "Uničena leta 1945 (prej v Dresdnu)"
+ },
+ "courbet-woman-with-a-parrot": {
+  "title": "Ženska s papigo",
+  "artist": "Gustave Courbet",
+  "year_label": "1866",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "cross-the-evening-air": {
+  "title": "Večerni zrak",
+  "artist": "Henri-Edmond Cross",
+  "year_label": "1893",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "david-antoine-laurent-lavoisier-and-his-wife": {
+  "title": "Antoine-Laurent Lavoisier in njegova žena",
+  "artist": "Jacques-Louis David",
+  "year_label": "1788",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "david-the-coronation-of-napoleon": {
+  "title": "Kronanje Napoleona",
+  "artist": "Jacques-Louis David",
+  "year_label": "1807",
+  "museum": "Louvre, Pariz"
+ },
+ "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {
+  "title": "Cesar Napoleon v delovni sobi v Tuilerijah",
+  "artist": "Jacques-Louis David",
+  "year_label": "1812",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "degas-the-millinery-shop": {
+  "title": "Modistični salon",
+  "artist": "Edgar Degas",
+  "year_label": "1885",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "donatello-david": {
+  "title": "David",
+  "artist": "Donatello",
+  "year_label": "1440",
+  "museum": "Bargello, Firence"
+ },
+ "duccio-maesta": {
+  "title": "Maestà",
+  "artist": "Duccio di Buoninsegna",
+  "year_label": "1311",
+  "museum": "Museo dell'Opera del Duomo, Siena"
+ },
+ "durer-praying-hands": {
+  "title": "Moleče roke",
+  "artist": "Albrecht Dürer",
+  "year_label": "1508",
+  "museum": "Albertina, Dunaj"
+ },
+ "dying-gaul": {
+  "title": "Umirajoči Galec",
+  "artist": "Neznani avtor (rimska kopija)",
+  "year_label": "220 pr. n. št.",
+  "museum": "Kapitolski muzeji, Rim"
+ },
+ "elder-adam-and-eve": {
+  "title": "Adam in Eva",
+  "artist": "Lucas Cranach starejši",
+  "year_label": "1526",
+  "museum": "Galerija Courtauld, London"
+ },
+ "elder-the-triumph-of-death": {
+  "title": "Zmagoslavje smrti",
+  "artist": "Pieter Bruegel starejši",
+  "year_label": "1562",
+  "museum": "Prado, Madrid"
+ },
+ "fragonard-the-love-letter": {
+  "title": "Ljubezensko pismo",
+  "artist": "Jean-Honoré Fragonard",
+  "year_label": "1770",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "friedrich-the-sea-of-ice": {
+  "title": "Ledeno morje",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1824",
+  "museum": "Hamburger Kunsthalle"
+ },
+ "gainsborough-mr-and-mrs-andrews": {
+  "title": "Gospod in gospa Andrews",
+  "artist": "Thomas Gainsborough",
+  "year_label": "1750",
+  "museum": "Narodna galerija, London"
+ },
+ "gauguin-ia-orana-maria-hail-mary": {
+  "title": "Ia Orana Maria (Zdrava Marija)",
+  "artist": "Paul Gauguin",
+  "year_label": "1891",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "gauguin-the-yellow-christ": {
+  "title": "Rumeni Kristus",
+  "artist": "Paul Gauguin",
+  "year_label": "1889",
+  "museum": "Umetnostni muzej Buffalo AKG, Buffalo"
+ },
+ "gerard-portrait-of-juliette-recamier": {
+  "title": "Portret Juliette Récamier",
+  "artist": "François Gérard",
+  "year_label": "1805",
+  "museum": "Musée Carnavalet, Pariz"
+ },
+ "ghiberti-gates-of-paradise": {
+  "title": "Rajska vrata",
+  "artist": "Lorenzo Ghiberti",
+  "year_label": "1452",
+  "museum": "Museo dell'Opera del Duomo, Firence"
+ },
+ "giotto-ognissanti-madonna": {
+  "title": "Madona Ognissanti",
+  "artist": "Giotto",
+  "year_label": "1310",
+  "museum": "Uffizi, Firence"
+ },
+ "gogh-the-bedroom": {
+  "title": "Spalnica",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "gogh-wheat-field-with-cypresses": {
+  "title": "Žitno polje s cipresami",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "goya-manuel-osorio-manrique-de-zuniga": {
+  "title": "Manuel Osorio Manrique de Zúñiga",
+  "artist": "Francisco Goya",
+  "year_label": "1788",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "goya-the-dog": {
+  "title": "Pes",
+  "artist": "Francisco Goya",
+  "year_label": "1823",
+  "museum": "Prado, Madrid"
+ },
+ "hippopotamus-william": {
+  "title": "Povodni konj „William“",
+  "artist": "Neznani avtor (Egipt)",
+  "year_label": "1900 pr. n. št.",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "hiroshige-shono-driving-rain": {
+  "title": "Naliv v Shonu",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1833",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "ingres-napoleon-i-on-his-imperial-throne": {
+  "title": "Napoleon I. na cesarskem prestolu",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year_label": "1806",
+  "museum": "Musée de l'Armée, Pariz"
+ },
+ "kandinsky-composition-vii": {
+  "title": "Kompozicija VII",
+  "artist": "Vasilij Kandinski",
+  "year_label": "1913",
+  "museum": "Tretjakovska galerija, Moskva"
+ },
+ "kirchner-potsdamer-platz": {
+  "title": "Potsdamer Platz",
+  "artist": "Ernst Ludwig Kirchner",
+  "year_label": "1914",
+  "museum": "Neue Nationalgalerie, Berlin"
+ },
+ "klimt-danae": {
+  "title": "Danaja",
+  "artist": "Gustav Klimt",
+  "year_label": "1907",
+  "museum": "Zasebna zbirka"
+ },
+ "klimt-the-tree-of-life-stoclet-frieze": {
+  "title": "Drevo življenja (Stocletov friz)",
+  "artist": "Gustav Klimt",
+  "year_label": "1909",
+  "museum": "MAK, Dunaj"
+ },
+ "klint-the-swan-no-17": {
+  "title": "Labod, št. 17",
+  "artist": "Hilma af Klint",
+  "year_label": "1915",
+  "museum": "Fundacija Hilme af Klint, Stockholm"
+ },
+ "leger-the-city": {
+  "title": "Mesto",
+  "artist": "Fernand Léger",
+  "year_label": "1919",
+  "museum": "Umetnostni muzej, Filadelfija"
+ },
+ "martorell-saint-george-and-the-dragon": {
+  "title": "Sveti Jurij in zmaj",
+  "artist": "Bernat Martorell",
+  "year_label": "1435",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "masaccio-the-tribute-money": {
+  "title": "Davčni novčič",
+  "artist": "Masaccio",
+  "year_label": "1425",
+  "museum": "Kapela Brancacci, Firence"
+ },
+ "matisse-goldfish": {
+  "title": "Zlate ribice",
+  "artist": "Henri Matisse",
+  "year_label": "1912",
+  "museum": "Puškinov muzej, Moskva"
+ },
+ "michelangelo-doni-tondo": {
+  "title": "Tondo Doni",
+  "artist": "Michelangelo",
+  "year_label": "1507",
+  "museum": "Uffizi, Firence"
+ },
+ "michelangelo-dying-slave": {
+  "title": "Umirajoči suženj",
+  "artist": "Michelangelo",
+  "year_label": "1516",
+  "museum": "Louvre, Pariz"
+ },
+ "michelangelo-moses": {
+  "title": "Mojzes",
+  "artist": "Michelangelo",
+  "year_label": "1515",
+  "museum": "San Pietro in Vincoli, Rim"
+ },
+ "monet-garden-at-sainte-adresse": {
+  "title": "Vrt v Sainte-Adresse",
+  "artist": "Claude Monet",
+  "year_label": "1867",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {
+  "title": "Sončni zahod na Seni pri Lavacourtu, zimski učinek",
+  "artist": "Claude Monet",
+  "year_label": "1880",
+  "museum": "Petit Palais, Pariz"
+ },
+ "monet-the-houses-of-parliament-sunset": {
+  "title": "Parlament v Londonu, sončni zahod",
+  "artist": "Claude Monet",
+  "year_label": "1903",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "moreau-the-apparition": {
+  "title": "Prikazen",
+  "artist": "Gustave Moreau",
+  "year_label": "1876",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "morisot-summer-s-day": {
+  "title": "Poletni dan",
+  "artist": "Berthe Morisot",
+  "year_label": "1879",
+  "museum": "Narodna galerija, London"
+ },
+ "moronobu-beauty-looking-back": {
+  "title": "Lepotica, ki se ozira",
+  "artist": "Hishikawa Moronobu",
+  "year_label": "1690",
+  "museum": "Tokijski narodni muzej"
+ },
+ "mucha-job": {
+  "title": "JOB",
+  "artist": "Alfons Mucha",
+  "year_label": "1896",
+  "museum": "Plakat (v več zbirkah)"
+ },
+ "munch-madonna": {
+  "title": "Madona",
+  "artist": "Edvard Munch",
+  "year_label": "1894",
+  "museum": "Munchov muzej, Oslo"
+ },
+ "munch-the-sick-child": {
+  "title": "Bolni otrok",
+  "artist": "Edvard Munch",
+  "year_label": "1886",
+  "museum": "Nacionalni muzej, Oslo"
+ },
+ "murillo-the-young-beggar": {
+  "title": "Mladi berač",
+  "artist": "Bartolomé Esteban Murillo",
+  "year_label": "1650",
+  "museum": "Louvre, Pariz"
+ },
+ "myron-discobolus-lancellotti": {
+  "title": "Diskobol Lancellotti",
+  "artist": "Po Mironu",
+  "year_label": "140",
+  "museum": "Palazzo Massimo alle Terme, Rim"
+ },
+ "raphael-the-alba-madonna": {
+  "title": "Madona Alba",
+  "artist": "Rafael",
+  "year_label": "1510",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "repin-ivan-the-terrible-and-his-son-ivan": {
+  "title": "Ivan Grozni in njegov sin Ivan",
+  "artist": "Ilja Repin",
+  "year_label": "1885",
+  "museum": "Tretjakovska galerija, Moskva"
+ },
+ "rossetti-lady-lilith": {
+  "title": "Lady Lilith",
+  "artist": "Dante Gabriel Rossetti",
+  "year_label": "1868",
+  "museum": "Umetnostni muzej Delaware, Wilmington"
+ },
+ "rousseau-surprised-tiger-in-a-tropical-storm": {
+  "title": "Presenečenje! (Tiger v tropski nevihti)",
+  "artist": "Henri Rousseau",
+  "year_label": "1891",
+  "museum": "Narodna galerija, London"
+ },
+ "rubens-daniel-in-the-lions-den": {
+  "title": "Daniel v levnjaku",
+  "artist": "Peter Paul Rubens",
+  "year_label": "1615",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {
+  "title": "Marseljeza (Odhod prostovoljcev leta 1792)",
+  "artist": "François Rude",
+  "year_label": "1836",
+  "museum": "Slavolok zmage, Pariz"
+ },
+ "sargent-the-daughters-of-edward-darley-boit": {
+  "title": "Hčere Edwarda Darleyja Boita",
+  "artist": "John Singer Sargent",
+  "year_label": "1882",
+  "museum": "Muzej lepih umetnosti, Boston"
+ },
+ "sharaku-otani-oniji-iii-as-yakko-edobei": {
+  "title": "Ōtani Oniji III. v vlogi Edobeija",
+  "artist": "Tōshūsai Sharaku",
+  "year_label": "1794",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "simberg-the-wounded-angel": {
+  "title": "Ranjeni angel",
+  "artist": "Hugo Simberg",
+  "year_label": "1903",
+  "museum": "Ateneum, Helsinki"
+ },
+ "sluter-well-of-moses": {
+  "title": "Mojzesov vodnjak",
+  "artist": "Claus Sluter",
+  "year_label": "1405",
+  "museum": "Kartuzija Champmol, Dijon"
+ },
+ "steen-the-merry-family": {
+  "title": "Vesela družina",
+  "artist": "Jan Steen",
+  "year_label": "1668",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "steinlen-tournee-du-chat-noir": {
+  "title": "Tournée du Chat Noir",
+  "artist": "Théophile Steinlen",
+  "year_label": "1896",
+  "museum": "Plakat (v več zbirkah)"
+ },
+ "the-seated-scribe": {
+  "title": "Sedeči pisar",
+  "artist": "Neznani avtor (Egipt)",
+  "year_label": "2500 pr. n. št.",
+  "museum": "Louvre, Pariz"
+ },
+ "titian-assumption-of-the-virgin": {
+  "title": "Marijino vnebovzetje",
+  "artist": "Tizian",
+  "year_label": "1518",
+  "museum": "Bazilika dei Frari, Benetke"
+ },
+ "titian-venus-with-a-mirror": {
+  "title": "Venera z ogledalom",
+  "artist": "Tizian",
+  "year_label": "1555",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "turner-rain-steam-and-speed": {
+  "title": "Dež, para in hitrost",
+  "artist": "J. M. W. Turner",
+  "year_label": "1844",
+  "museum": "Narodna galerija, London"
+ },
+ "turner-the-burning-of-the-houses-of-lords-and-commons": {
+  "title": "Požar lordske in spodnje zbornice",
+  "artist": "J. M. W. Turner",
+  "year_label": "1835",
+  "museum": "Umetnostni muzej, Cleveland"
+ },
+ "uccello-the-battle-of-san-romano": {
+  "title": "Bitka pri San Romanu",
+  "artist": "Paolo Uccello",
+  "year_label": "1438",
+  "museum": "Narodna galerija, London"
+ },
+ "vinci-lady-with-an-ermine": {
+  "title": "Dama s hermelinom",
+  "artist": "Leonardo da Vinci",
+  "year_label": "1490",
+  "museum": "Muzej Czartoryskih, Krakov"
+ },
+ "vinci-the-virgin-of-the-rocks": {
+  "title": "Madona v votlini",
+  "artist": "Leonardo da Vinci",
+  "year_label": "1486",
+  "museum": "Louvre, Pariz"
+ },
+ "vrubel-the-demon-seated": {
+  "title": "Sedeči demon",
+  "artist": "Mihail Vrubelj",
+  "year_label": "1890",
+  "museum": "Tretjakovska galerija, Moskva"
+ },
+ "xi-early-spring": {
+  "title": "Zgodnja pomlad",
+  "artist": "Guo Xi",
+  "year_label": "1072",
+  "museum": "Narodni muzej palače, Tajpej"
+ },
+ "augustus-of-prima-porta": {
+  "title": "Avgust iz Prima Porte",
+  "artist": "Neznani avtor (Rim)",
+  "year_label": "20",
+  "museum": "Vatikanski muzeji, Vatikan"
+ },
+ "beardsley-the-peacock-skirt": {
+  "title": "Pavja obleka",
+  "artist": "Aubrey Beardsley",
+  "year_label": "1893",
+  "museum": "Ilustracija za dramo Saloma (v več zbirkah)"
+ },
+ "bellini-doge-leonardo-loredan": {
+  "title": "Dož Leonardo Loredan",
+  "artist": "Giovanni Bellini",
+  "year_label": "1501",
+  "museum": "Narodna galerija, London"
+ },
+ "bellini-the-feast-of-the-gods": {
+  "title": "Gostija bogov",
+  "artist": "Giovanni Bellini in Tizian",
+  "year_label": "1514",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "blake-the-ancient-of-days": {
+  "title": "Staroletni",
+  "artist": "William Blake",
+  "year_label": "1794",
+  "museum": "Britanski muzej, London"
+ },
+ "boccioni-the-street-enters-the-house": {
+  "title": "Ulica vstopi v hišo",
+  "artist": "Umberto Boccioni",
+  "year_label": "1911",
+  "museum": "Sprengel Museum, Hannover"
+ },
+ "bonheur-ploughing-in-the-nivernais": {
+  "title": "Oranje v Nivernaisu",
+  "artist": "Rosa Bonheur",
+  "year_label": "1849",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "bonheur-the-horse-fair": {
+  "title": "Konjski sejem",
+  "artist": "Rosa Bonheur",
+  "year_label": "1853",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "boucher-the-toilette-of-venus": {
+  "title": "Venera pri lepotičenju",
+  "artist": "François Boucher",
+  "year_label": "1751",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "bouguereau-nymphs-and-satyr": {
+  "title": "Nimfe in satir",
+  "artist": "William-Adolphe Bouguereau",
+  "year_label": "1873",
+  "museum": "Clark Art Institute, Williamstown"
+ },
+ "bryullov-the-last-day-of-pompeii": {
+  "title": "Zadnji dan Pompejev",
+  "artist": "Karl Brjullov",
+  "year_label": "1833",
+  "museum": "Ruski muzej, Sankt Peterburg"
+ },
+ "burne-jones-the-golden-stairs": {
+  "title": "Zlate stopnice",
+  "artist": "Edward Burne-Jones",
+  "year_label": "1880",
+  "museum": "Tate Britain, London"
+ },
+ "burne-jones-the-love-song": {
+  "title": "Ljubezenska pesem",
+  "artist": "Edward Burne-Jones",
+  "year_label": "1877",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "campin-merode-altarpiece": {
+  "title": "Oltar Mérode",
+  "artist": "Robert Campin (delavnica)",
+  "year_label": "1428",
+  "museum": "Metropolitanski muzej umetnosti (The Cloisters), New York"
+ },
+ "canaletto-piazza-san-marco": {
+  "title": "Trg svetega Marka",
+  "artist": "Canaletto",
+  "year_label": "1728",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "canaletto-the-stonemason-s-yard": {
+  "title": "Kamnoseško dvorišče",
+  "artist": "Canaletto",
+  "year_label": "1725",
+  "museum": "Narodna galerija, London"
+ },
+ "canova-perseus-with-the-head-of-medusa": {
+  "title": "Perzej z Meduzino glavo",
+  "artist": "Antonio Canova",
+  "year_label": "1806",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "canova-the-three-graces": {
+  "title": "Tri gracije",
+  "artist": "Antonio Canova",
+  "year_label": "1816",
+  "museum": "Ermitaž, Sankt Peterburg"
+ },
+ "capitoline-wolf": {
+  "title": "Kapitolska volkulja",
+  "artist": "Neznani avtor",
+  "year_label": "450 pr. n. št.",
+  "museum": "Kapitolski muzeji, Rim"
+ },
+ "caravaggio-the-crucifixion-of-saint-andrew": {
+  "title": "Križanje svetega Andreja",
+  "artist": "Caravaggio",
+  "year_label": "1607",
+  "museum": "Umetnostni muzej, Cleveland"
+ },
+ "caravaggio-the-musicians": {
+  "title": "Glasbeniki",
+  "artist": "Caravaggio",
+  "year_label": "1597",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "cassatt-little-girl-in-a-blue-armchair": {
+  "title": "Deklica v modrem naslanjaču",
+  "artist": "Mary Cassatt",
+  "year_label": "1878",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "cellini-perseus-with-the-head-of-medusa": {
+  "title": "Perzej z Meduzino glavo",
+  "artist": "Benvenuto Cellini",
+  "year_label": "1554",
+  "museum": "Loggia dei Lanzi, Firence"
+ },
+ "cezanne-portrait-of-ambroise-vollard": {
+  "title": "Portret Ambroisa Vollarda",
+  "artist": "Paul Cézanne",
+  "year_label": "1899",
+  "museum": "Petit Palais, Pariz"
+ },
+ "cezanne-the-large-bathers": {
+  "title": "Velike kopalke",
+  "artist": "Paul Cézanne",
+  "year_label": "1906",
+  "museum": "Umetnostni muzej, Filadelfija"
+ },
+ "chardin-soap-bubbles": {
+  "title": "Milni mehurčki",
+  "artist": "Jean Siméon Chardin",
+  "year_label": "1733",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "charioteer-of-delphi": {
+  "title": "Delfski voznik",
+  "artist": "Neznani avtor (Grčija)",
+  "year_label": "470 pr. n. št.",
+  "museum": "Arheološki muzej, Delfi"
+ },
+ "chavannes-the-poor-fisherman": {
+  "title": "Ubogi ribič",
+  "artist": "Pierre Puvis de Chavannes",
+  "year_label": "1881",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "church-heart-of-the-andes": {
+  "title": "Srce Andov",
+  "artist": "Frederic Edwin Church",
+  "year_label": "1859",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "clairin-portrait-of-sarah-bernhardt": {
+  "title": "Portret Sarah Bernhardt",
+  "artist": "Georges Clairin",
+  "year_label": "1876",
+  "museum": "Petit Palais, Pariz"
+ },
+ "claudel-the-mature-age": {
+  "title": "Zrela doba",
+  "artist": "Camille Claudel",
+  "year_label": "1899",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "claudel-the-waltz": {
+  "title": "Valček",
+  "artist": "Camille Claudel",
+  "year_label": "1893",
+  "museum": "Musée Rodin, Pariz"
+ },
+ "cole-the-oxbow": {
+  "title": "Okljuk",
+  "artist": "Thomas Cole",
+  "year_label": "1836",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "cole-the-voyage-of-life-youth": {
+  "title": "Potovanje skozi življenje: Mladost",
+  "artist": "Thomas Cole",
+  "year_label": "1842",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "constable-the-hay-wain": {
+  "title": "Voz za seno",
+  "artist": "John Constable",
+  "year_label": "1821",
+  "museum": "Narodna galerija, London"
+ },
+ "courbet-a-burial-at-ornans": {
+  "title": "Pogreb v Ornansu",
+  "artist": "Gustave Courbet",
+  "year_label": "1850",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "david-cupid-and-psyche": {
+  "title": "Amor in Psiha",
+  "artist": "Jacques-Louis David",
+  "year_label": "1817",
+  "museum": "Umetnostni muzej, Cleveland"
+ },
+ "degas-l-absinthe": {
+  "title": "Absint",
+  "artist": "Edgar Degas",
+  "year_label": "1876",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "delaunay-simultaneous-windows-on-the-city": {
+  "title": "Simultana okna na mesto",
+  "artist": "Robert Delaunay",
+  "year_label": "1912",
+  "museum": "Hamburger Kunsthalle"
+ },
+ "derby-an-experiment-on-a-bird-in-the-air-pump": {
+  "title": "Poskus s ptico v zračni črpalki",
+  "artist": "Joseph Wright iz Derbyja",
+  "year_label": "1768",
+  "museum": "Narodna galerija, London"
+ },
+ "doesburg-counter-composition-v": {
+  "title": "Kontrakompozicija V",
+  "artist": "Theo van Doesburg",
+  "year_label": "1924",
+  "museum": "Stedelijk Museum, Amsterdam"
+ },
+ "durer-the-rhinoceros": {
+  "title": "Nosorog",
+  "artist": "Albrecht Dürer",
+  "year_label": "1515",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "elder-children-s-games": {
+  "title": "Otroške igre",
+  "artist": "Pieter Bruegel starejši",
+  "year_label": "1560",
+  "museum": "Kunsthistorisches Museum, Dunaj"
+ },
+ "eyck-ghent-altarpiece": {
+  "title": "Gentski oltar",
+  "artist": "Jan van Eyck",
+  "year_label": "1432",
+  "museum": "Katedrala svetega Bava, Gent"
+ },
+ "eyck-madonna-of-chancellor-rolin": {
+  "title": "Madona kanclerja Rolina",
+  "artist": "Jan van Eyck",
+  "year_label": "1435",
+  "museum": "Louvre, Pariz"
+ },
+ "eyck-the-annunciation": {
+  "title": "Oznanjenje",
+  "artist": "Jan van Eyck",
+  "year_label": "1435",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "fragonard-young-girl-reading": {
+  "title": "Dekle pri branju",
+  "artist": "Jean-Honoré Fragonard",
+  "year_label": "1769",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "francesca-flagellation-of-christ": {
+  "title": "Bičanje Kristusa",
+  "artist": "Piero della Francesca",
+  "year_label": "1460",
+  "museum": "Narodna galerija dežele Marke, Urbino"
+ },
+ "gauguin-mahana-no-atua-day-of-the-god": {
+  "title": "Mahana no atua (Dan boga)",
+  "artist": "Paul Gauguin",
+  "year_label": "1894",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "gerome-bashi-bazouk": {
+  "title": "Bašibozuk",
+  "artist": "Jean-Léon Gérôme",
+  "year_label": "1869",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "gerome-the-snake-charmer": {
+  "title": "Krotilec kač",
+  "artist": "Jean-Léon Gérôme",
+  "year_label": "1879",
+  "museum": "Clark Art Institute, Williamstown"
+ },
+ "giambologna-abduction-of-a-sabine-woman": {
+  "title": "Ugrabitev Sabinke",
+  "artist": "Giambologna",
+  "year_label": "1583",
+  "museum": "Loggia dei Lanzi, Firence"
+ },
+ "gogh-the-large-plane-trees-road-menders-at-saint-remy": {
+  "title": "Velike platane (Cestarji v Saint-Rémyju)",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Umetnostni muzej, Cleveland"
+ },
+ "goya-charles-iv-of-spain-and-his-family": {
+  "title": "Španski kralj Karel IV. z družino",
+  "artist": "Francisco Goya",
+  "year_label": "1800",
+  "museum": "Prado, Madrid"
+ },
+ "goya-la-maja-desnuda": {
+  "title": "Gola maja",
+  "artist": "Francisco Goya",
+  "year_label": "1800",
+  "museum": "Prado, Madrid"
+ },
+ "great-buddha-of-kamakura": {
+  "title": "Veliki Buda iz Kamakure",
+  "artist": "Neznani avtor (Japonska)",
+  "year_label": "1252",
+  "museum": "Kōtoku-in, Kamakura"
+ },
+ "greco-laocoon": {
+  "title": "Laokoont",
+  "artist": "El Greco",
+  "year_label": "1610",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "greco-the-assumption-of-the-virgin": {
+  "title": "Marijino vnebovzetje",
+  "artist": "El Greco",
+  "year_label": "1577",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "gris-man-in-a-cafe": {
+  "title": "Moški v kavarni",
+  "artist": "Juan Gris",
+  "year_label": "1912",
+  "museum": "Filadelfijski muzej umetnosti"
+ },
+ "gris-the-sunblind": {
+  "title": "Žaluzija",
+  "artist": "Juan Gris",
+  "year_label": "1914",
+  "museum": "Tate Modern, London"
+ },
+ "grunewald-isenheim-altarpiece": {
+  "title": "Isenheimski oltar",
+  "artist": "Matthias Grünewald",
+  "year_label": "1515",
+  "museum": "Muzej Unterlinden, Colmar"
+ },
+ "hammersh-i-interior-with-young-woman-seen-from-the-back": {
+  "title": "Notranjost z mlado žensko, videno s hrbta",
+  "artist": "Vilhelm Hammershøi",
+  "year_label": "1904",
+  "museum": "Randers Kunstmuseum"
+ },
+ "hiroshige-plum-park-in-kameido": {
+  "title": "Slivov vrt v Kameidu",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1857",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "hobbema-the-avenue-at-middelharnis": {
+  "title": "Drevored v Middelharnisu",
+  "artist": "Meindert Hobbema",
+  "year_label": "1689",
+  "museum": "Narodna galerija, London"
+ },
+ "hodler-night": {
+  "title": "Noč",
+  "artist": "Ferdinand Hodler",
+  "year_label": "1890",
+  "museum": "Kunstmuseum Bern"
+ },
+ "hogarth-marriage-a-la-mode-the-tete-a-tete": {
+  "title": "Poroka po modi: Tête-à-tête",
+  "artist": "William Hogarth",
+  "year_label": "1743",
+  "museum": "Narodna galerija, London"
+ },
+ "hokusai-kajikazawa-in-kai-province": {
+  "title": "Kajikazawa v provinci Kai",
+  "artist": "Katsushika Hokusai",
+  "year_label": "1831",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "homer-breezing-up-a-fair-wind": {
+  "title": "Veter se krepi (Ugoden veter)",
+  "artist": "Winslow Homer",
+  "year_label": "1876",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "homer-the-gulf-stream": {
+  "title": "Zalivski tok",
+  "artist": "Winslow Homer",
+  "year_label": "1899",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "hooch-the-courtyard-of-a-house-in-delft": {
+  "title": "Dvorišče hiše v Delftu",
+  "artist": "Pieter de Hooch",
+  "year_label": "1658",
+  "museum": "Narodna galerija, London"
+ },
+ "human-headed-winged-lion-lamassu": {
+  "title": "Krilati lev s človeško glavo (lamasu)",
+  "artist": "Neznani avtor (Asirija)",
+  "year_label": "870 pr. n. št.",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "jawlensky-schokko-with-red-hat": {
+  "title": "Schokko z rdečim klobukom",
+  "artist": "Alexej von Jawlensky",
+  "year_label": "1909",
+  "museum": "Umetnostni muzej, Columbus"
+ },
+ "kandinsky-several-circles": {
+  "title": "Več krogov",
+  "artist": "Vasilij Kandinski",
+  "year_label": "1926",
+  "museum": "Muzej Solomona R. Guggenheima, New York"
+ },
+ "kandinsky-the-blue-rider": {
+  "title": "Modri jezdec",
+  "artist": "Vasilij Kandinski",
+  "year_label": "1903",
+  "museum": "Zasebna zbirka"
+ },
+ "kandinsky-yellow-red-blue": {
+  "title": "Rumeno-rdeče-modro",
+  "artist": "Vasilij Kandinski",
+  "year_label": "1925",
+  "museum": "Center Pompidou, Pariz"
+ },
+ "khnopff-i-lock-my-door-upon-myself": {
+  "title": "Zaklepam se za svoja vrata",
+  "artist": "Fernand Khnopff",
+  "year_label": "1891",
+  "museum": "Nova pinakoteka, München"
+ },
+ "khnopff-the-caress": {
+  "title": "Ljubkovanje",
+  "artist": "Fernand Khnopff",
+  "year_label": "1896",
+  "museum": "Kraljevi muzeji lepih umetnosti Belgije, Bruselj"
+ },
+ "klee-castle-and-sun": {
+  "title": "Grad in sonce",
+  "artist": "Paul Klee",
+  "year_label": "1928",
+  "museum": "Zasebna zbirka"
+ },
+ "klint-the-ten-largest-no-7-adulthood": {
+  "title": "Deset največjih, št. 7: Odraslost",
+  "artist": "Hilma af Klint",
+  "year_label": "1907",
+  "museum": "Fundacija Hilme af Klint, Stockholm"
+ },
+ "leger-three-women": {
+  "title": "Tri ženske",
+  "artist": "Fernand Léger",
+  "year_label": "1921",
+  "museum": "Muzej moderne umetnosti, New York"
+ },
+ "lehmbruck-kneeling-woman": {
+  "title": "Klečeča ženska",
+  "artist": "Wilhelm Lehmbruck",
+  "year_label": "1911",
+  "museum": "Lehmbruckov muzej, Duisburg"
+ },
+ "liotard-the-chocolate-girl": {
+  "title": "Dekle s čokolado",
+  "artist": "Jean-Étienne Liotard",
+  "year_label": "1744",
+  "museum": "Galerija starih mojstrov, Dresden"
+ },
+ "lissitzky-beat-the-whites-with-the-red-wedge": {
+  "title": "Z rdečim klinom udari bele",
+  "artist": "El Lisicki",
+  "year_label": "1919",
+  "museum": "Plakat (v več zbirkah)"
+ },
+ "lorenzetti-the-allegory-of-good-and-bad-government": {
+  "title": "Alegorija dobre in slabe vlade",
+  "artist": "Ambrogio Lorenzetti",
+  "year_label": "1339",
+  "museum": "Palazzo Pubblico, Siena"
+ },
+ "lorrain-seaport-with-the-embarkation-of-the-queen-of-sheba": {
+  "title": "Pristanišče z vkrcanjem kraljice iz Sabe",
+  "artist": "Claude Lorrain",
+  "year_label": "1648",
+  "museum": "Narodna galerija, London"
+ },
+ "macke-lady-in-a-green-jacket": {
+  "title": "Gospa v zelenem jopiču",
+  "artist": "August Macke",
+  "year_label": "1913",
+  "museum": "Muzej Ludwig, Köln"
+ },
+ "manet-the-fifer": {
+  "title": "Piskač",
+  "artist": "Édouard Manet",
+  "year_label": "1866",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "manet-the-railway": {
+  "title": "Železnica",
+  "artist": "Édouard Manet",
+  "year_label": "1873",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "marble-statue-of-a-kouros": {
+  "title": "Marmorni kip kurosa",
+  "artist": "Neznani avtor (Grčija)",
+  "year_label": "590 pr. n. št.",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "marc-fate-of-the-animals": {
+  "title": "Usoda živali",
+  "artist": "Franz Marc",
+  "year_label": "1913",
+  "museum": "Kunstmuseum Basel"
+ },
+ "martini-annunciation-with-st-margaret-and-st-ansanus": {
+  "title": "Oznanjenje s sveto Marjeto in svetim Ansanom",
+  "artist": "Simone Martini",
+  "year_label": "1333",
+  "museum": "Uffizi, Firence"
+ },
+ "matisse-luxe-calme-et-volupte": {
+  "title": "Luxe, Calme et Volupté",
+  "artist": "Henri Matisse",
+  "year_label": "1904",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "matisse-the-dessert-harmony-in-red": {
+  "title": "Desert: Harmonija v rdečem",
+  "artist": "Henri Matisse",
+  "year_label": "1908",
+  "museum": "Ermitaž, Sankt Peterburg"
+ },
+ "matisse-the-joy-of-life": {
+  "title": "Radost življenja",
+  "artist": "Henri Matisse",
+  "year_label": "1906",
+  "museum": "Fundacija Barnes, Filadelfija"
+ },
+ "matisse-the-red-studio": {
+  "title": "Rdeči atelje",
+  "artist": "Henri Matisse",
+  "year_label": "1911",
+  "museum": "Muzej moderne umetnosti, New York"
+ },
+ "modigliani-woman-s-head": {
+  "title": "Ženska glava",
+  "artist": "Amedeo Modigliani",
+  "year_label": "1912",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "monet-stacks-of-wheat-end-of-summer": {
+  "title": "Kopice pšenice (Konec poletja)",
+  "artist": "Claude Monet",
+  "year_label": "1891",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "moreau-oedipus-and-the-sphinx": {
+  "title": "Ojdip in sfinga",
+  "artist": "Gustave Moreau",
+  "year_label": "1864",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "mucha-gismonda": {
+  "title": "Gismonda",
+  "artist": "Alfons Mucha",
+  "year_label": "1894",
+  "museum": "Plakat (v več zbirkah)"
+ },
+ "picabia-i-see-again-in-memory-my-dear-udnie": {
+  "title": "V spominu spet vidim svojo drago Udnie",
+  "artist": "Francis Picabia",
+  "year_label": "1914",
+  "museum": "Muzej moderne umetnosti, New York"
+ },
+ "pissarro-the-boulevard-montmartre-on-a-winter-morning": {
+  "title": "Bulvar Montmartre, zimsko jutro",
+  "artist": "Camille Pissarro",
+  "year_label": "1897",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "pontormo-the-deposition-from-the-cross": {
+  "title": "Snemanje s križa",
+  "artist": "Pontormo",
+  "year_label": "1528",
+  "museum": "Santa Felicita, Firence"
+ },
+ "queen-mother-pendant-mask-iyoba": {
+  "title": "Obesek z masko kraljice matere (Iyoba)",
+  "artist": "Neznani avtor (Edo, Benin)",
+  "year_label": "1520",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "raphael-portrait-of-baldassare-castiglione": {
+  "title": "Portret Baldassareja Castiglioneja",
+  "artist": "Rafael",
+  "year_label": "1515",
+  "museum": "Louvre, Pariz"
+ },
+ "raphael-sistine-madonna": {
+  "title": "Sikstinska Madona",
+  "artist": "Rafael",
+  "year_label": "1512",
+  "museum": "Galerija starih mojstrov, Dresden"
+ },
+ "redon-ophelia-among-the-flowers": {
+  "title": "Ofelija med cvetjem",
+  "artist": "Odilon Redon",
+  "year_label": "1905",
+  "museum": "Narodna galerija, London"
+ },
+ "rembrandt-the-jewish-bride": {
+  "title": "Judovska nevesta",
+  "artist": "Rembrandt",
+  "year_label": "1667",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "renoir-a-girl-with-a-watering-can": {
+  "title": "Deklica z zalivalko",
+  "artist": "Pierre-Auguste Renoir",
+  "year_label": "1876",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "renoir-madame-georges-charpentier-and-her-children": {
+  "title": "Gospa Georges Charpentier z otrokoma",
+  "artist": "Pierre-Auguste Renoir",
+  "year_label": "1878",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "repin-barge-haulers-on-the-volga": {
+  "title": "Burlaki na Volgi",
+  "artist": "Ilja Repin",
+  "year_label": "1873",
+  "museum": "Ruski muzej, Sankt Peterburg"
+ },
+ "rodin-the-gates-of-hell": {
+  "title": "Pekelska vrata",
+  "artist": "Auguste Rodin",
+  "year_label": "1917",
+  "museum": "Musée Rodin, Pariz"
+ },
+ "rossetti-proserpine": {
+  "title": "Prozerpina",
+  "artist": "Dante Gabriel Rossetti",
+  "year_label": "1874",
+  "museum": "Tate Britain, London"
+ },
+ "rousseau-fight-between-a-tiger-and-a-buffalo": {
+  "title": "Boj med tigrom in bivolom",
+  "artist": "Henri Rousseau",
+  "year_label": "1908",
+  "museum": "Umetnostni muzej, Cleveland"
+ },
+ "rubens-the-descent-from-the-cross": {
+  "title": "Snemanje s križa",
+  "artist": "Peter Paul Rubens",
+  "year_label": "1614",
+  "museum": "Stolnica Naše Gospe, Antwerpen"
+ },
+ "ruysch-still-life-with-flowers-on-a-marble-tabletop": {
+  "title": "Tihožitje s cvetjem na marmorni mizi",
+  "artist": "Rachel Ruysch",
+  "year_label": "1716",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "schiele-death-and-the-maiden": {
+  "title": "Smrt in deklica",
+  "artist": "Egon Schiele",
+  "year_label": "1915",
+  "museum": "Belvedere, Dunaj"
+ },
+ "shiva-as-lord-of-dance-nataraja": {
+  "title": "Šiva kot gospodar plesa (Nataradža)",
+  "artist": "Neznani avtor (Čola, Indija)",
+  "year_label": "1050",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "signac-the-pine-tree-at-saint-tropez": {
+  "title": "Pinija v Saint-Tropezu",
+  "artist": "Paul Signac",
+  "year_label": "1909",
+  "museum": "Puškinov muzej, Moskva"
+ },
+ "sisley-flood-at-port-marly": {
+  "title": "Poplava v Port-Marlyju",
+  "artist": "Alfred Sisley",
+  "year_label": "1876",
+  "museum": "Musée d'Orsay, Pariz"
+ },
+ "soutine-carcass-of-beef": {
+  "title": "Goveja polovica",
+  "artist": "Chaïm Soutine",
+  "year_label": "1925",
+  "museum": "Musée de Grenoble"
+ },
+ "stuck-the-sin": {
+  "title": "Greh",
+  "artist": "Franz von Stuck",
+  "year_label": "1893",
+  "museum": "Nova pinakoteka, München"
+ },
+ "tanguy-mama-papa-is-wounded": {
+  "title": "Mama, očka je ranjen!",
+  "artist": "Yves Tanguy",
+  "year_label": "1927",
+  "museum": "Muzej moderne umetnosti, New York"
+ },
+ "tintoretto-miracle-of-the-slave": {
+  "title": "Čudež s sužnjem",
+  "artist": "Tintoretto",
+  "year_label": "1548",
+  "museum": "Gallerie dell'Accademia, Benetke"
+ },
+ "tintoretto-the-last-supper": {
+  "title": "Zadnja večerja",
+  "artist": "Tintoretto",
+  "year_label": "1594",
+  "museum": "San Giorgio Maggiore, Benetke"
+ },
+ "titian-venus-and-adonis": {
+  "title": "Venera in Adonis",
+  "artist": "Tizian",
+  "year_label": "1555",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "toulouse-lautrec-at-the-moulin-rouge": {
+  "title": "V Moulin Rougeu",
+  "artist": "Henri de Toulouse-Lautrec",
+  "year_label": "1895",
+  "museum": "Umetnostni inštitut, Chicago"
+ },
+ "toulouse-lautrec-divan-japonais": {
+  "title": "Divan Japonais",
+  "artist": "Henri de Toulouse-Lautrec",
+  "year_label": "1893",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "tour-joseph-the-carpenter": {
+  "title": "Sveti Jožef tesar",
+  "artist": "Georges de La Tour",
+  "year_label": "1642",
+  "museum": "Louvre, Pariz"
+ },
+ "tour-the-fortune-teller": {
+  "title": "Vedeževalka",
+  "artist": "Georges de La Tour",
+  "year_label": "1632",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "tour-the-penitent-magdalen": {
+  "title": "Spokorjena Marija Magdalena",
+  "artist": "Georges de La Tour",
+  "year_label": "1640",
+  "museum": "Metropolitanski muzej umetnosti, New York"
+ },
+ "turner-keelmen-heaving-in-coals-by-moonlight": {
+  "title": "Čolnarji nakladajo premog v mesečini",
+  "artist": "J. M. W. Turner",
+  "year_label": "1835",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "utamaro-three-beauties-of-the-present-day": {
+  "title": "Tri lepotice današnjih dni",
+  "artist": "Kitagawa Utamaro",
+  "year_label": "1793",
+  "museum": "Muzej lepih umetnosti, Boston"
+ },
+ "velazquez-the-surrender-of-breda": {
+  "title": "Predaja Brede",
+  "artist": "Diego Velázquez",
+  "year_label": "1635",
+  "museum": "Prado, Madrid"
+ },
+ "vermeer-the-art-of-painting": {
+  "title": "Slikarska umetnost",
+  "artist": "Johannes Vermeer",
+  "year_label": "1668",
+  "museum": "Kunsthistorisches Museum, Dunaj"
+ },
+ "vermeer-the-astronomer": {
+  "title": "Astronom",
+  "artist": "Johannes Vermeer",
+  "year_label": "1668",
+  "museum": "Louvre, Pariz"
+ },
+ "vermeer-the-little-street": {
+  "title": "Ulička",
+  "artist": "Johannes Vermeer",
+  "year_label": "1658",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "vermeer-the-love-letter": {
+  "title": "Ljubezensko pismo",
+  "artist": "Johannes Vermeer",
+  "year_label": "1669",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "vermeer-woman-holding-a-balance": {
+  "title": "Ženska s tehtnico",
+  "artist": "Johannes Vermeer",
+  "year_label": "1664",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "vinci-ginevra-de-benci": {
+  "title": "Ginevra de' Benci",
+  "artist": "Leonardo da Vinci",
+  "year_label": "1474",
+  "museum": "Narodna galerija umetnosti, Washington"
+ },
+ "watteau-pierrot-gilles": {
+  "title": "Pierrot (Gilles)",
+  "artist": "Antoine Watteau",
+  "year_label": "1719",
+  "museum": "Louvre, Pariz"
+ },
+ "whistler-symphony-in-white-no-1-the-white-girl": {
+  "title": "Simfonija v belem št. 1: Belo dekle",
+  "artist": "James McNeill Whistler",
+  "year_label": "1862",
+  "museum": "Narodna galerija umetnosti, Washington"
+ }
 }
