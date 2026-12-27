@@ -1,0 +1,41 @@
+{
+ "teaser": "Nagni mrežo za 45 stopinj in lahko izgubiš najboljšega zaveznika. Van Doesburg ga je izgubil.",
+ "lesson": [
+  {"type": "text", "text": "Petinštirideset: za toliko stopinj je Theo van Doesburg leta 1924 zavrtel svojo mrežo. Sliši se kot malenkost. A v letu dni je to pomagalo razklati najbolj disciplinirano umetniško skupino v Evropi in ga stalo najtesnejšega sopotnika."},
+  {"type": "text", "text": "Skupini je bilo ime De Stijl, kar v nizozemščini pomeni „slog“. Van Doesburg je leta 1917 začel izdajati njeno revijo, ob njem je bil Piet Mondrian. Skupno pravilo je bilo strogo: ravne črte, pravi koti, osnovne barve in samo dve smeri, pokončna in vodoravna."},
+  {"type": "text", "text": "Mondrianu sta bili ti smeri skoraj sveti. Vodoravnica in navpičnica sta zanj pomenili temeljni nasprotji sveta v mirnem ravnovesju. Poševna črta je bila po njegovem zgolj osebna muha, ki ta mir razbije."},
+  {"type": "text", "text": "Van Doesburg pa je postal nemiren. Sodobnega življenja, je trdil, ne doživljamo kot mirno ravnovesje: ulice, stroji in telesa se gibljejo. Hotel je sliko, ki se upira steni, na kateri visi, in za to je našel najpreprostejšo možno pot."},
+  {"type": "lines", "text": "Platno je kvadrat z meter dolgimi stranicami in vsak rob v njem poteka poševno.", "lines": [
+   {"label": "Prva diagonala", "text": "En sam neprekinjen rob pada od leve strani do spodnjega roba. Nad njim sta rdeča in nato bela, pod njim svetel trikotnik in nato črna. Nikjer se ne prelomi."},
+   {"label": "Druga diagonala", "text": "Drugi rob seka prvega pod pravim kotom. Mrežo torej še vedno sestavljajo popolni pravi koti, le zasukana je."},
+   {"label": "Rdeči kvadrat", "text": "Rdeča je velik kvadrat, postavljen na konico. Rob platna odreže njegov zgornji vogal, zato se lik zdi večji od slike, ki ga drži."}
+  ]},
+  {"type": "key", "text": "„Kontra“ v naslovu pomeni proti. Kompozicija nasprotuje navpičnim in vodoravnim robovom platna in sobe okoli njega."},
+  {"type": "text", "text": "To je ves trik in tvoje oko mu je že sledilo: nič na sliki ni poravnano z okvirom. Rdeči kvadrat bi rad drsel naprej, črna spodaj levo vleče navzdol, modra se na desni vzpenja. Obesi sliko v sobo, polno vrat in oken, in prepirala se bo z vsemi."},
+  {"type": "fact", "text": "Mondrian je že prej slikal platna, obrnjena na konico kot karo, a so njegove črte v njih ostale strogo pokončne in vodoravne. Van Doesburg je naredil obratno: platno je pustil naravnost in zasukal vse v njem."},
+  {"type": "text", "text": "Mondrian je čutil, da je pravilo prekršil prav tisti, ki ga je pomagal napisati, in je leta 1925 nehal sodelovati pri De Stijlu. Van Doesburg je svoji novi smeri dal ime elementarizem in šel naprej."},
+  {"type": "text", "text": "Še eno razliko od Mondrianovih najbolj znanih slik hitro spregledaš: črnih črt ni, barvne ploskve se stikajo rob ob rob. Črna je vseeno tu, kot trden lik s pravo težo v spodnjem levem kotu."},
+  {"type": "fact", "text": "Theo van Doesburg ni bilo njegovo rojstno ime. Leta 1883 se je v Utrechtu rodil kot Christian Emil Marie Küpper. Ko je začel slikati, je prevzel očimov priimek."},
+  {"type": "text", "text": "Barve sledijo receptu De Stijla: rdeča, rumena, modra, črna, bela. Ali skoraj. Ena majhna ploskev na sliki je očitno temnejša od bele in ne sodi med osnovne barve."},
+  {"type": "find", "text": "Ena ploskev ni ne osnovne barve, ne črna, ne bela. Jo najdeš?", "spots": [
+   {"title": "Sivi trikotnik", "text": "Majhen siv klin, stisnjen v spodnji desni kot. Ob modri in svetlo beli deluje skoraj kot senca in temu kotu da tišji zaključek, kakršnega trda bela ne bi."}
+  ]},
+  {"type": "text", "text": "Siva je bila v De Stijlu dovoljena kot „nebarva“, stopnja med belo in črno. Tu omehča kot, v katerem oko končno zapusti sliko, potem ko ga je rdeča pošteno premetavala."},
+  {"type": "fact", "text": "Na začetku 20. let se je Van Doesburg preselil v Weimar, kjer je takrat delovala slavna oblikovalska šola Bauhaus. Šola ga ni zaposlila. Zato je v bližini odprl lasten tečaj in študenti Bauhausa so ga vseeno hodili poslušat."},
+  {"type": "text", "text": "Kmalu je diagonalo snel s platna. V Aubette, zabaviščnem središču v Strasbourgu, dokončanem leta 1928, je stene in strop kina in plesne dvorane prekril z ogromnimi poševnimi barvnimi polji. Občinstvo jih ni sprejelo in v približno desetih letih so jih prekrili. Obnovili so jih šele desetletja pozneje."},
+  {"type": "text", "text": "Van Doesburg je leta 1931 umrl v Davosu v Švici, star 47 let. Z Mondrianom sta se pobotala malo pred tem. Njunega spora, ali naj slika miruje ali se giblje, pa nihče ni zares razrešil."}
+ ],
+ "quiz": [
+  {"question": "Kaj je Van Doesburg spremenil leta 1924?", "options": ["Dodal je krivulje.", "Mrežo je zavrtel za 45 stopinj.", "Odpovedal se je barvi."], "explanation": "Zasukal je vso mrežo, tako da vsi robovi potekajo diagonalno."},
+  {"question": "Kaj v naslovu pomeni „kontra“?", "options": ["Kopijo zgodnejšega dela", "Število ploskev", "Nasprotovanje robovom platna in sobe"], "explanation": "Kompozicija nasprotuje navpičnicam in vodoravnicam v svoji okolici."},
+  {"question": "Kako se je Mondrian odzval na diagonalo?", "options": ["Leta 1925 je nehal sodelovati pri De Stijlu.", "Takoj jo je posnel.", "Sliko je kupil."], "explanation": "Menil je, da je bilo pravilo skupine prekršeno, in se umaknil."},
+  {"question": "Česa tu ni v primerjavi z Mondrianovimi najbolj znanimi slikami?", "options": ["Rdeče barve", "Pravih kotov", "Črnih črt med ploskvami"], "explanation": "Barvne ploskve se stikajo rob ob rob, brez črnih črt."},
+  {"question": "Katera barva se skriva v spodnjem desnem kotu?", "options": ["Zelena", "Siva", "Oranžna"], "explanation": "V spodnjem desnem kotu je majhen siv trikotnik."},
+  {"question": "Kje je Van Doesburg uporabil velikanske diagonale na stenah in stropu?", "options": ["V Aubette v Strasbourgu", "V Bauhausu v Weimarju", "V Stedelijk Museumu"], "explanation": "Oblikoval je kino in plesno dvorano v Aubette, dokončanem leta 1928."}
+ ],
+ "facts": [
+  {"text": "Mreže na tej sliki ne sestavljajo več pravi koti.", "explanation": "Koti so še vedno pravi, mreža je le zasukana za 45 stopinj."},
+  {"text": "Theo van Doesburg se je rodil z drugim imenom.", "explanation": "Rodil se je kot Christian Emil Marie Küpper in prevzel očimov priimek."},
+  {"text": "Rdeči kvadrat je v celoti znotraj platna.", "explanation": "Zgornji rob platna odreže njegov zgornji vogal."}
+ ]
+}
