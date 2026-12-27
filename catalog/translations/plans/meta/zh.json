@@ -1,237 +1,1442 @@
 {
-  "riace-bronzes": {"title": "里亚切青铜武士像", "artist": "佚名（古希腊）", "year_label": "公元前460年", "museum": "大希腊国家考古博物馆，雷焦卡拉布里亚"},
-  "michelangelo-the-last-judgment": {"title": "最后的审判", "artist": "米开朗基罗", "year_label": "1541年", "museum": "西斯廷礼拜堂，梵蒂冈"},
-  "manet-a-bar-at-the-folies-bergere": {"title": "女神游乐厅的吧台", "artist": "爱德华·马奈", "year_label": "1882年", "museum": "考陶尔德美术馆，伦敦"},
-  "millet-the-angelus": {"title": "晚钟", "artist": "让-弗朗索瓦·米勒", "year_label": "1859年", "museum": "奥赛博物馆，巴黎"},
-  "gogh-self-portrait-with-bandaged-ear": {"title": "耳朵缠绷带的自画像", "artist": "文森特·梵高", "year_label": "1889年", "museum": "考陶尔德美术馆，伦敦"},
-  "marc-the-yellow-cow": {"title": "黄色的母牛", "artist": "弗朗茨·马尔克", "year_label": "1911年", "museum": "所罗门·R·古根海姆博物馆，纽约"},
-  "younger-portrait-of-henry-viii": {"title": "亨利八世肖像", "artist": "小汉斯·荷尔拜因", "year_label": "1537年", "museum": "提森-博内米萨博物馆，马德里"},
-  "heda-still-life-with-a-gilt-cup": {"title": "有镀金杯的静物", "artist": "威廉·克拉斯·赫达", "year_label": "1635年", "museum": "荷兰国家博物馆，阿姆斯特丹"},
-  "boucher-madame-de-pompadour": {"title": "蓬帕杜夫人像", "artist": "弗朗索瓦·布歇", "year_label": "1756年", "museum": "老绘画陈列馆，慕尼黑"},
-  "gan-night-shining-white": {"title": "照夜白图", "artist": "韩干", "year_label": "750年", "museum": "大都会艺术博物馆，纽约"},
-  "stella-brooklyn-bridge": {"title": "布鲁克林大桥", "artist": "约瑟夫·斯特拉", "year_label": "1920年", "museum": "耶鲁大学美术馆，纽黑文"},
-  "vermeer-young-woman-with-a-water-pitcher": {"title": "持水壶的年轻女子", "artist": "约翰内斯·维米尔", "year_label": "1662年", "museum": "大都会艺术博物馆，纽约"},
-  "equestrian-statue-of-marcus-aurelius": {"title": "马可·奥勒留骑马像", "artist": "佚名（古罗马）", "year_label": "175年", "museum": "卡比托利欧博物馆，罗马"},
-  "wilton-diptych": {"title": "威尔顿双联画", "artist": "佚名", "year_label": "1397年", "museum": "英国国家美术馆，伦敦"},
-  "goes-portinari-altarpiece": {"title": "波尔蒂纳里祭坛画", "artist": "雨果·凡·德·古斯", "year_label": "1475年", "museum": "乌菲兹美术馆，佛罗伦萨"},
-  "hiroshige-naruto-whirlpool-awa-province": {"title": "阿波国鸣门漩涡", "artist": "歌川广重", "year_label": "1855年", "museum": "大都会艺术博物馆，纽约"},
-  "ingres-the-turkish-bath": {"title": "土耳其浴室", "artist": "让-奥古斯特-多米尼克·安格尔", "year_label": "1862年", "museum": "卢浮宫，巴黎"},
-  "monet-bridge-over-a-pond-of-water-lilies": {"title": "睡莲池上的桥", "artist": "克劳德·莫奈", "year_label": "1899年", "museum": "大都会艺术博物馆，纽约"},
-  "delacroix-women-of-algiers-in-their-apartment": {"title": "房间里的阿尔及尔女人", "artist": "欧仁·德拉克洛瓦", "year_label": "1834年", "museum": "卢浮宫，巴黎"},
-  "turner-the-slave-ship": {"title": "贩奴船", "artist": "J. M. W. 透纳", "year_label": "1840年", "museum": "波士顿美术馆"},
-  "angelico-the-annunciation": {"title": "天使报喜", "artist": "弗拉·安杰利科", "year_label": "1443年", "museum": "圣马可博物馆，佛罗伦萨"},
-  "malevich-suprematist-composition-white-on-white": {"title": "至上主义构图：白上白", "artist": "卡济米尔·马列维奇", "year_label": "1918年", "museum": "现代艺术博物馆，纽约"},
-  "xi-old-trees-level-distance": {"title": "树色平远图", "artist": "郭熙", "year_label": "1080年", "museum": "大都会艺术博物馆，纽约"},
-  "cezanne-boy-in-a-red-waistcoat": {"title": "穿红背心的男孩", "artist": "保罗·塞尚", "year_label": "1890年", "museum": "美国国家美术馆，华盛顿"},
-  "delaroche-the-execution-of-lady-jane-grey": {"title": "简·格雷夫人的处决", "artist": "保罗·德拉罗什", "year_label": "1833年", "museum": "英国国家美术馆，伦敦"},
-  "duccio-madonna-and-child": {"title": "圣母与圣子", "artist": "杜乔·迪·博尼塞尼亚", "year_label": "1300年", "museum": "大都会艺术博物馆，纽约"},
-  "mondrian-the-gray-tree": {"title": "灰色的树", "artist": "皮特·蒙德里安", "year_label": "1911年", "museum": "海牙美术馆"},
-  "asselijn-the-threatened-swan": {"title": "受威胁的天鹅", "artist": "扬·阿塞莱恩", "year_label": "1650年", "museum": "荷兰国家博物馆，阿姆斯特丹"},
-  "bastien-lepage-joan-of-arc": {"title": "圣女贞德", "artist": "朱尔·巴斯蒂安-勒帕热", "year_label": "1879年", "museum": "大都会艺术博物馆，纽约"},
-  "blake-newton": {"title": "牛顿", "artist": "威廉·布莱克", "year_label": "1795年", "museum": "泰特不列颠美术馆，伦敦"},
-  "klimt-judith-and-the-head-of-holofernes": {"title": "朱迪斯与赫罗弗尼斯的头颅", "artist": "古斯塔夫·克里姆特", "year_label": "1901年", "museum": "美景宫，维也纳"},
-  "raphael-the-transfiguration": {"title": "基督变容", "artist": "拉斐尔", "year_label": "1520年", "museum": "梵蒂冈博物馆，梵蒂冈"},
-  "rodin-the-kiss": {"title": "吻", "artist": "奥古斯特·罗丹", "year_label": "1889年", "museum": "罗丹博物馆，巴黎"},
-  "botticelli-primavera": {"title": "春", "artist": "桑德罗·波提切利", "year_label": "1482年", "museum": "乌菲兹美术馆，佛罗伦萨"},
-  "courbet-sleep": {"title": "沉睡", "artist": "古斯塔夫·库尔贝", "year_label": "1866年", "museum": "小皇宫美术馆，巴黎"},
-  "courbet-young-ladies-on-the-banks-of-the-seine": {"title": "塞纳河畔的小姐们", "artist": "古斯塔夫·库尔贝", "year_label": "1857年", "museum": "小皇宫美术馆，巴黎"},
-  "david-the-death-of-socrates": {"title": "苏格拉底之死", "artist": "雅克-路易·大卫", "year_label": "1787年", "museum": "大都会艺术博物馆，纽约"},
-  "gogh-almond-blossom": {"title": "盛开的杏花", "artist": "文森特·梵高", "year_label": "1890年", "museum": "梵高博物馆，阿姆斯特丹"},
-  "monet-poppy-field": {"title": "罂粟花田", "artist": "克劳德·莫奈", "year_label": "1873年", "museum": "奥赛博物馆，巴黎"},
-  "pissarro-boulevard-montmartre-at-night": {"title": "蒙马特大街夜景", "artist": "卡米耶·毕沙罗", "year_label": "1897年", "museum": "英国国家美术馆，伦敦"},
-  "schiele-seated-woman-with-bent-knee": {"title": "屈膝而坐的女人", "artist": "埃贡·席勒", "year_label": "1917年", "museum": "布拉格国家美术馆"},
-  "veronese-the-wedding-at-cana": {"title": "迦拿的婚礼", "artist": "保罗·委罗内塞", "year_label": "1563年", "museum": "卢浮宫，巴黎"},
-  "aivazovsky-the-ninth-wave": {"title": "九级浪", "artist": "伊凡·艾瓦佐夫斯基", "year_label": "1850年", "museum": "俄罗斯博物馆，圣彼得堡"},
-  "alma-tadema-the-roses-of-heliogabalus": {"title": "赫利奥加巴卢斯的玫瑰", "artist": "劳伦斯·阿尔玛-塔德玛", "year_label": "1888年", "museum": "佩雷斯·西蒙收藏，墨西哥"},
-  "altdorfer-the-battle-of-alexander-at-issus": {"title": "伊苏斯之战", "artist": "阿尔布雷希特·阿尔特多费尔", "year_label": "1529年", "museum": "老绘画陈列馆，慕尼黑"},
-  "athenodoros-laocoon-and-his-sons": {"title": "拉奥孔和他的儿子们", "artist": "阿格桑德罗斯、阿塔诺多罗斯与波吕多罗斯", "year_label": "公元前30年", "museum": "梵蒂冈博物馆，梵蒂冈"},
-  "bosch-ship-of-fools": {"title": "愚人船", "artist": "希罗尼穆斯·博斯", "year_label": "1500年", "museum": "卢浮宫，巴黎"},
-  "bronzino-portrait-of-a-young-man": {"title": "年轻男子肖像", "artist": "阿尼奥洛·布龙齐诺", "year_label": "1535年", "museum": "大都会艺术博物馆，纽约"},
-  "bronzino-venus-cupid-folly-and-time": {"title": "维纳斯、丘比特、愚妄与时间", "artist": "阿尼奥洛·布龙齐诺", "year_label": "1545年", "museum": "英国国家美术馆，伦敦"},
-  "cot-springtime": {"title": "春天", "artist": "皮埃尔-奥古斯特·科特", "year_label": "1873年", "museum": "大都会艺术博物馆，纽约"},
-  "elder-landscape-with-the-fall-of-icarus": {"title": "伊卡洛斯坠落的风景", "artist": "老彼得·勃鲁盖尔（传）", "year_label": "1560年", "museum": "比利时皇家美术博物馆，布鲁塞尔"},
-  "friedrich-the-monk-by-the-sea": {"title": "海边修士", "artist": "卡斯帕·大卫·弗里德里希", "year_label": "1810年", "museum": "旧国家美术馆，柏林"},
-  "gogh-irises": {"title": "鸢尾花", "artist": "文森特·梵高", "year_label": "1889年", "museum": "J·保罗·盖蒂博物馆，洛杉矶"},
-  "gogh-self-portrait-1887": {"title": "自画像（1887）", "artist": "文森特·梵高", "year_label": "1887年", "museum": "荷兰国家博物馆，阿姆斯特丹"},
-  "goya-saturn-devouring-his-son": {"title": "农神吞噬其子", "artist": "弗朗西斯科·戈雅", "year_label": "1823年", "museum": "普拉多博物馆，马德里"},
-  "hiroshige-night-snow-at-kambara": {"title": "蒲原夜之雪", "artist": "歌川广重", "year_label": "1833年", "museum": "大都会艺术博物馆，纽约"},
-  "klimt-mada-primavesi": {"title": "梅达·普里马韦西", "artist": "古斯塔夫·克里姆特", "year_label": "1912年", "museum": "大都会艺术博物馆，纽约"},
-  "leochares-apollo-belvedere": {"title": "观景殿的阿波罗", "artist": "仿莱奥卡雷斯", "year_label": "130年", "museum": "梵蒂冈博物馆，梵蒂冈"},
-  "modigliani-jeanne-hebuterne": {"title": "珍妮·赫布特尼", "artist": "阿梅代奥·莫迪利亚尼", "year_label": "1919年", "museum": "大都会艺术博物馆，纽约"},
-  "monet-the-japanese-footbridge": {"title": "日本步行桥", "artist": "克劳德·莫奈", "year_label": "1899年", "museum": "美国国家美术馆，华盛顿"},
-  "monet-the-magpie": {"title": "喜鹊", "artist": "克劳德·莫奈", "year_label": "1869年", "museum": "奥赛博物馆，巴黎"},
-  "monet-water-lilies-agapanthus": {"title": "睡莲（百子莲）", "artist": "克劳德·莫奈", "year_label": "1920年", "museum": "克利夫兰艺术博物馆"},
-  "redon-the-cyclops": {"title": "独眼巨人", "artist": "奥迪隆·雷东", "year_label": "1914年", "museum": "库勒-穆勒博物馆，奥特洛"},
-  "rembrandt-the-storm-on-the-sea-of-galilee": {"title": "加利利海上的风暴", "artist": "伦勃朗", "year_label": "1633年", "museum": "伊莎贝拉·斯图尔特·加德纳博物馆，波士顿"},
-  "whistler-nocturne-in-black-and-gold-the-falling-rocket": {"title": "黑与金的夜曲：坠落的烟花", "artist": "詹姆斯·麦克尼尔·惠斯勒", "year_label": "1875年", "museum": "底特律美术馆"},
-  "arcimboldo-summer": {"title": "夏", "artist": "朱塞佩·阿尔钦博托", "year_label": "1563年", "museum": "艺术史博物馆，维也纳"},
-  "bamberg-horseman": {"title": "班贝格骑士", "artist": "佚名", "year_label": "1235年", "museum": "班贝格大教堂"},
-  "bernini-david": {"title": "大卫", "artist": "吉安·洛伦佐·贝尼尼", "year_label": "1624年", "museum": "博尔盖塞美术馆，罗马"},
-  "boccioni-states-of-mind-i-the-farewells": {"title": "心境 I：告别", "artist": "翁贝托·波丘尼", "year_label": "1911年", "museum": "现代艺术博物馆，纽约"},
-  "breton-the-song-of-the-lark": {"title": "云雀之歌", "artist": "朱尔·布雷东", "year_label": "1884年", "museum": "芝加哥艺术博物馆"},
-  "caillebotte-the-floor-scrapers": {"title": "刨地板的工人", "artist": "古斯塔夫·卡耶博特", "year_label": "1875年", "museum": "奥赛博物馆，巴黎"},
-  "cassatt-the-child-s-bath": {"title": "孩子的沐浴", "artist": "玛丽·卡萨特", "year_label": "1893年", "museum": "芝加哥艺术博物馆"},
-  "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {"title": "圣维克多山与阿尔克河谷高架桥", "artist": "保罗·塞尚", "year_label": "1885年", "museum": "大都会艺术博物馆，纽约"},
-  "degas-little-dancer-aged-fourteen": {"title": "十四岁的小舞者", "artist": "埃德加·德加", "year_label": "1881年", "museum": "美国国家美术馆，华盛顿"},
-  "degas-the-star-l-etoile": {"title": "明星", "artist": "埃德加·德加", "year_label": "1877年", "museum": "奥赛博物馆，巴黎"},
-  "durer-knight-death-and-the-devil": {"title": "骑士、死神与魔鬼", "artist": "阿尔布雷希特·丢勒", "year_label": "1513年", "museum": "大都会艺术博物馆，纽约"},
-  "durer-melencolia-i": {"title": "忧郁 I", "artist": "阿尔布雷希特·丢勒", "year_label": "1514年", "museum": "大都会艺术博物馆，纽约"},
-  "eakins-the-gross-clinic": {"title": "格罗斯诊所", "artist": "托马斯·伊肯斯", "year_label": "1875年", "museum": "费城艺术博物馆"},
-  "elder-the-peasant-wedding": {"title": "农民婚礼", "artist": "老彼得·勃鲁盖尔", "year_label": "1567年", "museum": "艺术史博物馆，维也纳"},
-  "fabriano-adoration-of-the-magi": {"title": "三王来朝", "artist": "真蒂莱·达·法布里亚诺", "year_label": "1423年", "museum": "乌菲兹美术馆，佛罗伦萨"},
-  "friedrich-the-abbey-in-the-oakwood": {"title": "橡树林中的修道院", "artist": "卡斯帕·大卫·弗里德里希", "year_label": "1810年", "museum": "旧国家美术馆，柏林"},
-  "fuseli-the-nightmare": {"title": "梦魇", "artist": "亨利·富塞利", "year_label": "1781年", "museum": "底特律美术馆"},
-  "gauguin-tahitian-women-on-the-beach": {"title": "海滩上的塔希提女人", "artist": "保罗·高更", "year_label": "1891年", "museum": "奥赛博物馆，巴黎"},
-  "gogh-cafe-terrace-at-night": {"title": "夜间露天咖啡座", "artist": "文森特·梵高", "year_label": "1888年", "museum": "库勒-穆勒博物馆，奥特洛"},
-  "gogh-self-portrait-with-a-straw-hat": {"title": "戴草帽的自画像", "artist": "文森特·梵高", "year_label": "1887年", "museum": "大都会艺术博物馆，纽约"},
-  "gogh-the-night-cafe": {"title": "夜间咖啡馆", "artist": "文森特·梵高", "year_label": "1888年", "museum": "耶鲁大学美术馆，纽黑文"},
-  "gogh-the-potato-eaters": {"title": "吃土豆的人", "artist": "文森特·梵高", "year_label": "1885年", "museum": "梵高博物馆，阿姆斯特丹"},
-  "gogh-wheatfield-with-crows": {"title": "麦田群鸦", "artist": "文森特·梵高", "year_label": "1890年", "museum": "梵高博物馆，阿姆斯特丹"},
-  "heem-still-life-with-flowers-in-a-glass-vase": {"title": "玻璃花瓶中的花卉静物", "artist": "扬·达维茨·德·黑姆", "year_label": "1665年", "museum": "荷兰国家博物馆，阿姆斯特丹"},
-  "hunt-the-awakening-conscience": {"title": "良知觉醒", "artist": "威廉·霍尔曼·亨特", "year_label": "1853年", "museum": "泰特不列颠美术馆，伦敦"},
-  "kirchner-self-portrait-as-a-soldier": {"title": "士兵自画像", "artist": "恩斯特·路德维希·基希纳", "year_label": "1915年", "museum": "艾伦纪念艺术博物馆，奥柏林"},
-  "klimt-beethoven-frieze": {"title": "贝多芬横饰带", "artist": "古斯塔夫·克里姆特", "year_label": "1902年", "museum": "分离派展览馆，维也纳"},
-  "klimt-death-and-life": {"title": "死亡与生命", "artist": "古斯塔夫·克里姆特", "year_label": "1915年", "museum": "利奥波德博物馆，维也纳"},
-  "kollwitz-woman-with-dead-child": {"title": "妇人与死去的孩子", "artist": "凯绥·珂勒惠支", "year_label": "1903年", "museum": "蚀刻版画（多家机构收藏）"},
-  "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {"title": "泷夜叉姬与骷髅妖怪", "artist": "歌川国芳", "year_label": "1844年", "museum": "维多利亚与阿尔伯特博物馆，伦敦"},
-  "leighton-flaming-june": {"title": "炽热的六月", "artist": "弗雷德里克·莱顿", "year_label": "1895年", "museum": "庞塞艺术博物馆，波多黎各"},
-  "leighton-the-accolade": {"title": "册封骑士", "artist": "埃德蒙·布莱尔·莱顿", "year_label": "1901年", "museum": "私人收藏"},
-  "mantegna-lamentation-over-the-dead-christ": {"title": "哀悼死去的基督", "artist": "安德烈亚·曼特尼亚", "year_label": "1480年", "museum": "布雷拉美术馆，米兰"},
-  "masaccio-holy-trinity": {"title": "圣三位一体", "artist": "马萨乔", "year_label": "1427年", "museum": "新圣母大殿，佛罗伦萨"},
-  "monet-la-grenouillere": {"title": "La Grenouillère", "artist": "克劳德·莫奈", "year_label": "1869年", "museum": "大都会艺术博物馆，纽约"},
-  "monet-rouen-cathedral-west-facade-sunlight": {"title": "鲁昂大教堂西立面，阳光", "artist": "克劳德·莫奈", "year_label": "1894年", "museum": "美国国家美术馆，华盛顿"},
-  "mucha-the-seasons": {"title": "四季", "artist": "阿尔丰斯·穆夏", "year_label": "1896年", "museum": "系列海报（多家机构收藏）"},
-  "renoir-two-sisters-on-the-terrace": {"title": "两姐妹（在露台上）", "artist": "皮埃尔-奥古斯特·雷诺阿", "year_label": "1881年", "museum": "芝加哥艺术博物馆"},
-  "sargent-el-jaleo": {"title": "El Jaleo", "artist": "约翰·辛格·萨金特", "year_label": "1882年", "museum": "伊莎贝拉·斯图尔特·加德纳博物馆，波士顿"},
-  "schiele-the-embrace": {"title": "拥抱", "artist": "埃贡·席勒", "year_label": "1917年", "museum": "美景宫，维也纳"},
-  "sphinx-of-hatshepsut": {"title": "哈特谢普苏特狮身人面像", "artist": "佚名（古埃及）", "year_label": "公元前1470年", "museum": "大都会艺术博物馆，纽约"},
-  "stella-battle-of-lights-coney-island-mardi-gras": {"title": "光之战，科尼岛，马迪格拉", "artist": "约瑟夫·斯特拉", "year_label": "1914年", "museum": "耶鲁大学美术馆，纽黑文"},
-  "tohaku-pine-trees": {"title": "松林图屏风", "artist": "长谷川等伯", "year_label": "1595年", "museum": "东京国立博物馆"},
-  "waterhouse-hylas-and-the-nymphs": {"title": "许拉斯与水泽仙女", "artist": "约翰·威廉·沃特豪斯", "year_label": "1896年", "museum": "曼彻斯特美术馆"},
-  "watts-hope": {"title": "希望", "artist": "乔治·弗雷德里克·沃茨", "year_label": "1886年", "museum": "泰特不列颠美术馆，伦敦"},
-  "zurbaran-agnus-dei": {"title": "Agnus Dei", "artist": "弗朗西斯科·德·苏尔瓦兰", "year_label": "1640年", "museum": "普拉多博物馆，马德里"},
-  "avercamp-winter-landscape-with-ice-skaters": {"title": "有溜冰者的冬景", "artist": "亨德里克·阿维坎普", "year_label": "1608年", "museum": "荷兰国家博物馆，阿姆斯特丹"},
-  "bernini-the-rape-of-proserpina": {"title": "普洛塞庇娜被劫", "artist": "吉安·洛伦佐·贝尼尼", "year_label": "1622年", "museum": "博尔盖塞美术馆，罗马"},
-  "bierstadt-the-rocky-mountains-lander-s-peak": {"title": "落基山脉，兰德峰", "artist": "阿尔伯特·比尔施塔特", "year_label": "1863年", "museum": "大都会艺术博物馆，纽约"},
-  "bingham-fur-traders-descending-the-missouri": {"title": "顺密苏里河而下的毛皮商", "artist": "乔治·凯莱布·宾厄姆", "year_label": "1845年", "museum": "大都会艺术博物馆，纽约"},
-  "bouguereau-the-birth-of-venus": {"title": "维纳斯的诞生", "artist": "威廉-阿道夫·布格罗", "year_label": "1879年", "museum": "奥赛博物馆，巴黎"},
-  "brun-marie-antoinette-and-her-children": {"title": "玛丽·安托瓦内特和她的孩子们", "artist": "伊丽莎白·维热-勒布伦", "year_label": "1787年", "museum": "凡尔赛宫"},
-  "caillebotte-paris-street-rainy-day": {"title": "巴黎街道，雨天", "artist": "古斯塔夫·卡耶博特", "year_label": "1877年", "museum": "芝加哥艺术博物馆"},
-  "caravaggio-judith-beheading-holofernes": {"title": "朱迪斯斩杀赫罗弗尼斯", "artist": "卡拉瓦乔", "year_label": "1599年", "museum": "巴贝里尼宫，罗马"},
-  "caravaggio-medusa": {"title": "美杜莎", "artist": "卡拉瓦乔", "year_label": "1597年", "museum": "乌菲兹美术馆，佛罗伦萨"},
-  "caravaggio-supper-at-emmaus": {"title": "以马忤斯的晚餐", "artist": "卡拉瓦乔", "year_label": "1601年", "museum": "英国国家美术馆，伦敦"},
-  "cezanne-the-basket-of-apples": {"title": "一篮苹果", "artist": "保罗·塞尚", "year_label": "1893年", "museum": "芝加哥艺术博物馆"},
-  "chardin-the-ray": {"title": "鳐鱼", "artist": "让·西梅翁·夏尔丹", "year_label": "1728年", "museum": "卢浮宫，巴黎"},
-  "church-niagara": {"title": "尼亚加拉瀑布", "artist": "弗雷德里克·埃德温·丘奇", "year_label": "1857年", "museum": "美国国家美术馆，华盛顿"},
-  "cot-the-storm": {"title": "暴风雨", "artist": "皮埃尔-奥古斯特·科特", "year_label": "1880年", "museum": "大都会艺术博物馆，纽约"},
-  "courbet-the-painter-s-studio": {"title": "画室", "artist": "古斯塔夫·库尔贝", "year_label": "1855年", "museum": "奥赛博物馆，巴黎"},
-  "courbet-the-stone-breakers": {"title": "碎石工", "artist": "古斯塔夫·库尔贝", "year_label": "1849年", "museum": "1945年被毁（原藏德累斯顿）"},
-  "courbet-woman-with-a-parrot": {"title": "女人与鹦鹉", "artist": "古斯塔夫·库尔贝", "year_label": "1866年", "museum": "大都会艺术博物馆，纽约"},
-  "cross-the-evening-air": {"title": "傍晚的空气", "artist": "亨利-埃德蒙·克罗斯", "year_label": "1893年", "museum": "奥赛博物馆，巴黎"},
-  "david-antoine-laurent-lavoisier-and-his-wife": {"title": "拉瓦锡夫妇像", "artist": "雅克-路易·大卫", "year_label": "1788年", "museum": "大都会艺术博物馆，纽约"},
-  "david-the-coronation-of-napoleon": {"title": "拿破仑一世加冕大典", "artist": "雅克-路易·大卫", "year_label": "1807年", "museum": "卢浮宫，巴黎"},
-  "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {"title": "拿破仑在杜伊勒里宫书房", "artist": "雅克-路易·大卫", "year_label": "1812年", "museum": "美国国家美术馆，华盛顿"},
-  "degas-the-millinery-shop": {"title": "女帽店", "artist": "埃德加·德加", "year_label": "1885年", "museum": "芝加哥艺术博物馆"},
-  "donatello-david": {"title": "大卫", "artist": "多纳泰罗", "year_label": "1440年", "museum": "巴杰罗博物馆，佛罗伦萨"},
-  "duccio-maesta": {"title": "庄严圣母", "artist": "杜乔·迪·博尼塞尼亚", "year_label": "1311年", "museum": "大教堂博物馆，锡耶纳"},
-  "durer-praying-hands": {"title": "祈祷的手", "artist": "阿尔布雷希特·丢勒", "year_label": "1508年", "museum": "阿尔贝蒂娜博物馆，维也纳"},
-  "dying-gaul": {"title": "垂死的高卢人", "artist": "佚名（古罗马摹本）", "year_label": "公元前220年", "museum": "卡比托利欧博物馆，罗马"},
-  "elder-adam-and-eve": {"title": "亚当与夏娃", "artist": "老卢卡斯·克拉纳赫", "year_label": "1526年", "museum": "考陶尔德美术馆，伦敦"},
-  "elder-the-triumph-of-death": {"title": "死亡的胜利", "artist": "老彼得·勃鲁盖尔", "year_label": "1562年", "museum": "普拉多博物馆，马德里"},
-  "fragonard-the-love-letter": {"title": "情书", "artist": "让-奥诺雷·弗拉戈纳尔", "year_label": "1770年", "museum": "大都会艺术博物馆，纽约"},
-  "friedrich-the-sea-of-ice": {"title": "冰海", "artist": "卡斯帕·大卫·弗里德里希", "year_label": "1824年", "museum": "汉堡美术馆"},
-  "gainsborough-mr-and-mrs-andrews": {"title": "安德鲁斯夫妇", "artist": "托马斯·庚斯博罗", "year_label": "1750年", "museum": "英国国家美术馆，伦敦"},
-  "gauguin-ia-orana-maria-hail-mary": {"title": "Ia Orana Maria（万福玛利亚）", "artist": "保罗·高更", "year_label": "1891年", "museum": "大都会艺术博物馆，纽约"},
-  "gauguin-the-yellow-christ": {"title": "黄色基督", "artist": "保罗·高更", "year_label": "1889年", "museum": "布法罗AKG艺术博物馆"},
-  "gerard-portrait-of-juliette-recamier": {"title": "雷卡米耶夫人像", "artist": "弗朗索瓦·热拉尔", "year_label": "1805年", "museum": "卡纳瓦雷博物馆，巴黎"},
-  "ghiberti-gates-of-paradise": {"title": "天堂之门", "artist": "洛伦佐·吉贝尔蒂", "year_label": "1452年", "museum": "大教堂博物馆，佛罗伦萨"},
-  "giotto-ognissanti-madonna": {"title": "诸圣教堂圣母像", "artist": "乔托", "year_label": "1310年", "museum": "乌菲兹美术馆，佛罗伦萨"},
-  "gogh-the-bedroom": {"title": "卧室", "artist": "文森特·梵高", "year_label": "1889年", "museum": "芝加哥艺术博物馆"},
-  "gogh-wheat-field-with-cypresses": {"title": "麦田与柏树", "artist": "文森特·梵高", "year_label": "1889年", "museum": "大都会艺术博物馆，纽约"},
-  "goya-manuel-osorio-manrique-de-zuniga": {"title": "曼努埃尔·奥索里奥·曼里克·德·苏尼加", "artist": "弗朗西斯科·戈雅", "year_label": "1788年", "museum": "大都会艺术博物馆，纽约"},
-  "goya-the-dog": {"title": "狗", "artist": "弗朗西斯科·戈雅", "year_label": "1823年", "museum": "普拉多博物馆，马德里"},
-  "hippopotamus-william": {"title": "河马“威廉”", "artist": "佚名（古埃及）", "year_label": "公元前1900年", "museum": "大都会艺术博物馆，纽约"},
-  "hiroshige-shono-driving-rain": {"title": "庄野白雨", "artist": "歌川广重", "year_label": "1833年", "museum": "大都会艺术博物馆，纽约"},
-  "ingres-napoleon-i-on-his-imperial-throne": {"title": "王座上的拿破仑一世", "artist": "让-奥古斯特-多米尼克·安格尔", "year_label": "1806年", "museum": "军事博物馆，巴黎"},
-  "kandinsky-composition-vii": {"title": "构成第七号", "artist": "瓦西里·康定斯基", "year_label": "1913年", "museum": "特列季亚科夫画廊，莫斯科"},
-  "kirchner-potsdamer-platz": {"title": "波茨坦广场", "artist": "恩斯特·路德维希·基希纳", "year_label": "1914年", "museum": "新国家美术馆，柏林"},
-  "klimt-danae": {"title": "达那厄", "artist": "古斯塔夫·克里姆特", "year_label": "1907年", "museum": "私人收藏"},
-  "klimt-the-tree-of-life-stoclet-frieze": {"title": "生命之树（斯托克莱横饰带）", "artist": "古斯塔夫·克里姆特", "year_label": "1909年", "museum": "应用艺术博物馆，维也纳"},
-  "klint-the-swan-no-17": {"title": "天鹅（第17号）", "artist": "希尔玛·阿夫·克林特", "year_label": "1915年", "museum": "希尔玛·阿夫·克林特基金会，斯德哥尔摩"},
-  "leger-the-city": {"title": "城市", "artist": "费尔南·莱热", "year_label": "1919年", "museum": "费城艺术博物馆"},
-  "martorell-saint-george-and-the-dragon": {"title": "圣乔治与龙", "artist": "贝尔纳特·马托雷尔", "year_label": "1435年", "museum": "芝加哥艺术博物馆"},
-  "masaccio-the-tribute-money": {"title": "纳税银", "artist": "马萨乔", "year_label": "1425年", "museum": "布兰卡契礼拜堂，佛罗伦萨"},
-  "matisse-goldfish": {"title": "金鱼", "artist": "亨利·马蒂斯", "year_label": "1912年", "museum": "普希金博物馆，莫斯科"},
-  "michelangelo-doni-tondo": {"title": "多尼圆形画", "artist": "米开朗基罗", "year_label": "1507年", "museum": "乌菲兹美术馆，佛罗伦萨"},
-  "michelangelo-dying-slave": {"title": "垂死的奴隶", "artist": "米开朗基罗", "year_label": "1516年", "museum": "卢浮宫，巴黎"},
-  "michelangelo-moses": {"title": "摩西", "artist": "米开朗基罗", "year_label": "1515年", "museum": "圣彼得镣铐教堂，罗马"},
-  "monet-garden-at-sainte-adresse": {"title": "圣阿德雷斯的花园", "artist": "克劳德·莫奈", "year_label": "1867年", "museum": "大都会艺术博物馆，纽约"},
-  "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {"title": "拉瓦库尔塞纳河上的日落，冬景", "artist": "克劳德·莫奈", "year_label": "1880年", "museum": "小皇宫美术馆，巴黎"},
-  "monet-the-houses-of-parliament-sunset": {"title": "国会大厦，日落", "artist": "克劳德·莫奈", "year_label": "1903年", "museum": "美国国家美术馆，华盛顿"},
-  "moreau-the-apparition": {"title": "显现", "artist": "居斯塔夫·莫罗", "year_label": "1876年", "museum": "奥赛博物馆，巴黎"},
-  "morisot-summer-s-day": {"title": "夏日", "artist": "贝尔特·莫里索", "year_label": "1879年", "museum": "英国国家美术馆，伦敦"},
-  "moronobu-beauty-looking-back": {"title": "回眸美人图", "artist": "菱川师宣", "year_label": "1690年", "museum": "东京国立博物馆"},
-  "mucha-job": {"title": "JOB", "artist": "阿尔丰斯·穆夏", "year_label": "1896年", "museum": "海报（多家机构收藏）"},
-  "munch-madonna": {"title": "圣母", "artist": "爱德华·蒙克", "year_label": "1894年", "museum": "蒙克博物馆，奥斯陆"},
-  "munch-the-sick-child": {"title": "病中的孩子", "artist": "爱德华·蒙克", "year_label": "1886年", "museum": "挪威国家博物馆，奥斯陆"},
-  "murillo-the-young-beggar": {"title": "小乞丐", "artist": "巴托洛梅·埃斯特万·牟利罗", "year_label": "1650年", "museum": "卢浮宫，巴黎"},
-  "myron-discobolus-lancellotti": {"title": "掷铁饼者（兰切洛蒂本）", "artist": "仿米隆", "year_label": "140年", "museum": "罗马国家博物馆马西莫宫，罗马"},
-  "raphael-the-alba-madonna": {"title": "阿尔巴圣母", "artist": "拉斐尔", "year_label": "1510年", "museum": "美国国家美术馆，华盛顿"},
-  "repin-ivan-the-terrible-and-his-son-ivan": {"title": "伊凡雷帝和他的儿子伊凡", "artist": "伊利亚·列宾", "year_label": "1885年", "museum": "特列季亚科夫画廊，莫斯科"},
-  "rossetti-lady-lilith": {"title": "莉莉丝夫人", "artist": "但丁·加布里埃尔·罗塞蒂", "year_label": "1868年", "museum": "特拉华艺术博物馆，威尔明顿"},
-  "rousseau-surprised-tiger-in-a-tropical-storm": {"title": "惊！热带风暴中的老虎", "artist": "亨利·卢梭", "year_label": "1891年", "museum": "英国国家美术馆，伦敦"},
-  "rubens-daniel-in-the-lions-den": {"title": "狮子坑中的但以理", "artist": "彼得·保罗·鲁本斯", "year_label": "1615年", "museum": "美国国家美术馆，华盛顿"},
-  "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {"title": "马赛曲（1792年志愿军出征）", "artist": "弗朗索瓦·吕德", "year_label": "1836年", "museum": "凯旋门，巴黎"},
-  "sargent-the-daughters-of-edward-darley-boit": {"title": "爱德华·达利·博伊特的女儿们", "artist": "约翰·辛格·萨金特", "year_label": "1882年", "museum": "波士顿美术馆"},
-  "sharaku-otani-oniji-iii-as-yakko-edobei": {"title": "三代大谷鬼次之奴江户兵卫", "artist": "东洲斋写乐", "year_label": "1794年", "museum": "大都会艺术博物馆，纽约"},
-  "simberg-the-wounded-angel": {"title": "受伤的天使", "artist": "胡戈·辛贝里", "year_label": "1903年", "museum": "阿黛浓美术馆，赫尔辛基"},
-  "sluter-well-of-moses": {"title": "摩西井", "artist": "克劳斯·斯吕特", "year_label": "1405年", "museum": "尚莫尔修道院，第戎"},
-  "steen-the-merry-family": {"title": "快乐的一家", "artist": "扬·斯滕", "year_label": "1668年", "museum": "荷兰国家博物馆，阿姆斯特丹"},
-  "steinlen-tournee-du-chat-noir": {"title": "黑猫巡演", "artist": "泰奥菲勒·斯坦朗", "year_label": "1896年", "museum": "海报（多家机构收藏）"},
-  "the-seated-scribe": {"title": "书记官坐像", "artist": "佚名（古埃及）", "year_label": "公元前2500年", "museum": "卢浮宫，巴黎"},
-  "titian-assumption-of-the-virgin": {"title": "圣母升天", "artist": "提香", "year_label": "1518年", "museum": "弗拉里荣耀圣母圣殿，威尼斯"},
-  "titian-venus-with-a-mirror": {"title": "镜前的维纳斯", "artist": "提香", "year_label": "1555年", "museum": "美国国家美术馆，华盛顿"},
-  "turner-rain-steam-and-speed": {"title": "雨、蒸汽和速度", "artist": "J. M. W. 透纳", "year_label": "1844年", "museum": "英国国家美术馆，伦敦"},
-  "turner-the-burning-of-the-houses-of-lords-and-commons": {"title": "上议院与下议院的大火", "artist": "J. M. W. 透纳", "year_label": "1835年", "museum": "克利夫兰艺术博物馆"},
-  "uccello-the-battle-of-san-romano": {"title": "圣罗马诺之战", "artist": "保罗·乌切洛", "year_label": "1438年", "museum": "英国国家美术馆，伦敦"},
-  "vinci-lady-with-an-ermine": {"title": "抱银鼠的女子", "artist": "列奥纳多·达·芬奇", "year_label": "1490年", "museum": "恰尔托雷斯基博物馆，克拉科夫"},
-  "vinci-the-virgin-of-the-rocks": {"title": "岩间圣母", "artist": "列奥纳多·达·芬奇", "year_label": "1486年", "museum": "卢浮宫，巴黎"},
-  "vrubel-the-demon-seated": {"title": "坐着的天魔", "artist": "米哈伊尔·弗鲁贝尔", "year_label": "1890年", "museum": "特列季亚科夫画廊，莫斯科"},
-  "xi-early-spring": {"title": "早春图", "artist": "郭熙", "year_label": "1072年", "museum": "台北故宫博物院，台北"},
-  "augustus-of-prima-porta": {"title": "普里马波尔塔的奥古斯都像", "artist": "佚名（古罗马）", "year_label": "20年", "museum": "梵蒂冈博物馆，梵蒂冈"},
-  "beardsley-the-peacock-skirt": {"title": "孔雀裙", "artist": "奥伯利·比亚兹莱", "year_label": "1893年", "museum": "《莎乐美》插图（多家机构收藏）"},
-  "bellini-doge-leonardo-loredan": {"title": "总督莱昂纳多·罗雷丹像", "artist": "乔瓦尼·贝利尼", "year_label": "1501年", "museum": "英国国家美术馆，伦敦"},
-  "bellini-the-feast-of-the-gods": {"title": "诸神的盛宴", "artist": "乔瓦尼·贝利尼和提香", "year_label": "1514年", "museum": "美国国家美术馆，华盛顿"},
-  "blake-the-ancient-of-days": {"title": "亘古常在者", "artist": "威廉·布莱克", "year_label": "1794年", "museum": "大英博物馆，伦敦"},
-  "boccioni-the-street-enters-the-house": {"title": "街道闯入房屋", "artist": "翁贝托·波丘尼", "year_label": "1911年", "museum": "施普伦格尔博物馆，汉诺威"},
-  "bonheur-ploughing-in-the-nivernais": {"title": "尼韦尔内的耕作", "artist": "罗莎·博纳尔", "year_label": "1849年", "museum": "奥赛博物馆，巴黎"},
-  "bonheur-the-horse-fair": {"title": "马市", "artist": "罗莎·博纳尔", "year_label": "1853年", "museum": "大都会艺术博物馆，纽约"},
-  "boucher-the-toilette-of-venus": {"title": "维纳斯的梳妆", "artist": "弗朗索瓦·布歇", "year_label": "1751年", "museum": "大都会艺术博物馆，纽约"},
-  "bouguereau-nymphs-and-satyr": {"title": "宁芙与萨提尔", "artist": "威廉-阿道夫·布格罗", "year_label": "1873年", "museum": "克拉克艺术中心，威廉斯敦"},
-  "bryullov-the-last-day-of-pompeii": {"title": "庞贝城的末日", "artist": "卡尔·布留洛夫", "year_label": "1833年", "museum": "俄罗斯博物馆，圣彼得堡"},
-  "burne-jones-the-golden-stairs": {"title": "金色楼梯", "artist": "爱德华·伯恩-琼斯", "year_label": "1880年", "museum": "泰特不列颠美术馆，伦敦"},
-  "burne-jones-the-love-song": {"title": "爱之歌", "artist": "爱德华·伯恩-琼斯", "year_label": "1877年", "museum": "大都会艺术博物馆，纽约"},
-  "campin-merode-altarpiece": {"title": "梅洛德祭坛画", "artist": "罗伯特·康平工作室", "year_label": "1428年", "museum": "大都会艺术博物馆（修道院分馆），纽约"},
-  "canaletto-piazza-san-marco": {"title": "圣马可广场", "artist": "卡纳莱托", "year_label": "1728年", "museum": "大都会艺术博物馆，纽约"},
-  "canaletto-the-stonemason-s-yard": {"title": "石匠的院子", "artist": "卡纳莱托", "year_label": "1725年", "museum": "英国国家美术馆，伦敦"},
-  "canova-perseus-with-the-head-of-medusa": {"title": "手持美杜莎首级的珀尔修斯", "artist": "安东尼奥·卡诺瓦", "year_label": "1806年", "museum": "大都会艺术博物馆，纽约"},
-  "canova-the-three-graces": {"title": "美惠三女神", "artist": "安东尼奥·卡诺瓦", "year_label": "1816年", "museum": "艾尔米塔什博物馆，圣彼得堡"},
-  "capitoline-wolf": {"title": "卡比托利欧母狼", "artist": "佚名", "year_label": "公元前450年", "museum": "卡比托利欧博物馆，罗马"},
-  "caravaggio-the-crucifixion-of-saint-andrew": {"title": "圣安德烈受难", "artist": "卡拉瓦乔", "year_label": "1607年", "museum": "克利夫兰艺术博物馆"},
-  "caravaggio-the-musicians": {"title": "乐师们", "artist": "卡拉瓦乔", "year_label": "1597年", "museum": "大都会艺术博物馆，纽约"},
-  "cassatt-little-girl-in-a-blue-armchair": {"title": "蓝色扶手椅上的小女孩", "artist": "玛丽·卡萨特", "year_label": "1878年", "museum": "美国国家美术馆，华盛顿"},
-  "cellini-perseus-with-the-head-of-medusa": {"title": "手持美杜莎首级的珀尔修斯", "artist": "本韦努托·切利尼", "year_label": "1554年", "museum": "佣兵凉廊，佛罗伦萨"},
-  "cezanne-portrait-of-ambroise-vollard": {"title": "安布鲁瓦兹·沃拉尔肖像", "artist": "保罗·塞尚", "year_label": "1899年", "museum": "小皇宫美术馆，巴黎"},
-  "cezanne-the-large-bathers": {"title": "大浴女", "artist": "保罗·塞尚", "year_label": "1906年", "museum": "费城艺术博物馆"},
-  "chardin-soap-bubbles": {"title": "肥皂泡", "artist": "让·西梅翁·夏尔丹", "year_label": "1733年", "museum": "大都会艺术博物馆，纽约"},
-  "charioteer-of-delphi": {"title": "德尔斐的御者", "artist": "佚名（古希腊）", "year_label": "公元前470年", "museum": "德尔斐考古博物馆，德尔斐"},
-  "chavannes-the-poor-fisherman": {"title": "贫穷的渔夫", "artist": "皮埃尔·皮维·德·夏凡纳", "year_label": "1881年", "museum": "奥赛博物馆，巴黎"},
-  "church-heart-of-the-andes": {"title": "安第斯之心", "artist": "弗雷德里克·埃德温·丘奇", "year_label": "1859年", "museum": "大都会艺术博物馆，纽约"},
-  "clairin-portrait-of-sarah-bernhardt": {"title": "莎拉·伯恩哈特肖像", "artist": "乔治·克莱兰", "year_label": "1876年", "museum": "小皇宫美术馆，巴黎"},
-  "claudel-the-mature-age": {"title": "成熟年代", "artist": "卡米耶·克洛岱尔", "year_label": "1899年", "museum": "奥赛博物馆，巴黎"},
-  "claudel-the-waltz": {"title": "华尔兹", "artist": "卡米耶·克洛岱尔", "year_label": "1893年", "museum": "罗丹博物馆，巴黎"},
-  "cole-the-oxbow": {"title": "牛轭湖", "artist": "托马斯·科尔", "year_label": "1836年", "museum": "大都会艺术博物馆，纽约"},
-  "cole-the-voyage-of-life-youth": {"title": "人生旅程：青年", "artist": "托马斯·科尔", "year_label": "1842年", "museum": "美国国家美术馆，华盛顿"},
-  "constable-the-hay-wain": {"title": "干草车", "artist": "约翰·康斯特布尔", "year_label": "1821年", "museum": "英国国家美术馆，伦敦"},
-  "courbet-a-burial-at-ornans": {"title": "奥尔南的葬礼", "artist": "古斯塔夫·库尔贝", "year_label": "1850年", "museum": "奥赛博物馆，巴黎"}
+  "riace-bronzes": {
+    "title": "里亚切青铜武士像",
+    "artist": "佚名（古希腊）",
+    "year_label": "公元前460年",
+    "museum": "大希腊国家考古博物馆，雷焦卡拉布里亚"
+  },
+  "michelangelo-the-last-judgment": {
+    "title": "最后的审判",
+    "artist": "米开朗基罗",
+    "year_label": "1541年",
+    "museum": "西斯廷礼拜堂，梵蒂冈"
+  },
+  "manet-a-bar-at-the-folies-bergere": {
+    "title": "女神游乐厅的吧台",
+    "artist": "爱德华·马奈",
+    "year_label": "1882年",
+    "museum": "考陶尔德美术馆，伦敦"
+  },
+  "millet-the-angelus": {
+    "title": "晚钟",
+    "artist": "让-弗朗索瓦·米勒",
+    "year_label": "1859年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "gogh-self-portrait-with-bandaged-ear": {
+    "title": "耳朵缠绷带的自画像",
+    "artist": "文森特·梵高",
+    "year_label": "1889年",
+    "museum": "考陶尔德美术馆，伦敦"
+  },
+  "marc-the-yellow-cow": {
+    "title": "黄色的母牛",
+    "artist": "弗朗茨·马尔克",
+    "year_label": "1911年",
+    "museum": "所罗门·R·古根海姆博物馆，纽约"
+  },
+  "younger-portrait-of-henry-viii": {
+    "title": "亨利八世肖像",
+    "artist": "小汉斯·荷尔拜因",
+    "year_label": "1537年",
+    "museum": "提森-博内米萨博物馆，马德里"
+  },
+  "heda-still-life-with-a-gilt-cup": {
+    "title": "有镀金杯的静物",
+    "artist": "威廉·克拉斯·赫达",
+    "year_label": "1635年",
+    "museum": "荷兰国家博物馆，阿姆斯特丹"
+  },
+  "boucher-madame-de-pompadour": {
+    "title": "蓬帕杜夫人像",
+    "artist": "弗朗索瓦·布歇",
+    "year_label": "1756年",
+    "museum": "老绘画陈列馆，慕尼黑"
+  },
+  "gan-night-shining-white": {
+    "title": "照夜白图",
+    "artist": "韩干",
+    "year_label": "750年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "stella-brooklyn-bridge": {
+    "title": "布鲁克林大桥",
+    "artist": "约瑟夫·斯特拉",
+    "year_label": "1920年",
+    "museum": "耶鲁大学美术馆，纽黑文"
+  },
+  "vermeer-young-woman-with-a-water-pitcher": {
+    "title": "持水壶的年轻女子",
+    "artist": "约翰内斯·维米尔",
+    "year_label": "1662年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "equestrian-statue-of-marcus-aurelius": {
+    "title": "马可·奥勒留骑马像",
+    "artist": "佚名（古罗马）",
+    "year_label": "175年",
+    "museum": "卡比托利欧博物馆，罗马"
+  },
+  "wilton-diptych": {
+    "title": "威尔顿双联画",
+    "artist": "佚名",
+    "year_label": "1397年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "goes-portinari-altarpiece": {
+    "title": "波尔蒂纳里祭坛画",
+    "artist": "雨果·凡·德·古斯",
+    "year_label": "1475年",
+    "museum": "乌菲兹美术馆，佛罗伦萨"
+  },
+  "hiroshige-naruto-whirlpool-awa-province": {
+    "title": "阿波国鸣门漩涡",
+    "artist": "歌川广重",
+    "year_label": "1855年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "ingres-the-turkish-bath": {
+    "title": "土耳其浴室",
+    "artist": "让-奥古斯特-多米尼克·安格尔",
+    "year_label": "1862年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "monet-bridge-over-a-pond-of-water-lilies": {
+    "title": "睡莲池上的桥",
+    "artist": "克劳德·莫奈",
+    "year_label": "1899年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "delacroix-women-of-algiers-in-their-apartment": {
+    "title": "房间里的阿尔及尔女人",
+    "artist": "欧仁·德拉克洛瓦",
+    "year_label": "1834年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "turner-the-slave-ship": {
+    "title": "贩奴船",
+    "artist": "J. M. W. 透纳",
+    "year_label": "1840年",
+    "museum": "波士顿美术馆"
+  },
+  "angelico-the-annunciation": {
+    "title": "天使报喜",
+    "artist": "弗拉·安杰利科",
+    "year_label": "1443年",
+    "museum": "圣马可博物馆，佛罗伦萨"
+  },
+  "malevich-suprematist-composition-white-on-white": {
+    "title": "至上主义构图：白上白",
+    "artist": "卡济米尔·马列维奇",
+    "year_label": "1918年",
+    "museum": "现代艺术博物馆，纽约"
+  },
+  "xi-old-trees-level-distance": {
+    "title": "树色平远图",
+    "artist": "郭熙",
+    "year_label": "1080年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "cezanne-boy-in-a-red-waistcoat": {
+    "title": "穿红背心的男孩",
+    "artist": "保罗·塞尚",
+    "year_label": "1890年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "delaroche-the-execution-of-lady-jane-grey": {
+    "title": "简·格雷夫人的处决",
+    "artist": "保罗·德拉罗什",
+    "year_label": "1833年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "duccio-madonna-and-child": {
+    "title": "圣母与圣子",
+    "artist": "杜乔·迪·博尼塞尼亚",
+    "year_label": "1300年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "mondrian-the-gray-tree": {
+    "title": "灰色的树",
+    "artist": "皮特·蒙德里安",
+    "year_label": "1911年",
+    "museum": "海牙美术馆"
+  },
+  "asselijn-the-threatened-swan": {
+    "title": "受威胁的天鹅",
+    "artist": "扬·阿塞莱恩",
+    "year_label": "1650年",
+    "museum": "荷兰国家博物馆，阿姆斯特丹"
+  },
+  "bastien-lepage-joan-of-arc": {
+    "title": "圣女贞德",
+    "artist": "朱尔·巴斯蒂安-勒帕热",
+    "year_label": "1879年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "blake-newton": {
+    "title": "牛顿",
+    "artist": "威廉·布莱克",
+    "year_label": "1795年",
+    "museum": "泰特不列颠美术馆，伦敦"
+  },
+  "klimt-judith-and-the-head-of-holofernes": {
+    "title": "朱迪斯与赫罗弗尼斯的头颅",
+    "artist": "古斯塔夫·克里姆特",
+    "year_label": "1901年",
+    "museum": "美景宫，维也纳"
+  },
+  "raphael-the-transfiguration": {
+    "title": "基督变容",
+    "artist": "拉斐尔",
+    "year_label": "1520年",
+    "museum": "梵蒂冈博物馆，梵蒂冈"
+  },
+  "rodin-the-kiss": {
+    "title": "吻",
+    "artist": "奥古斯特·罗丹",
+    "year_label": "1889年",
+    "museum": "罗丹博物馆，巴黎"
+  },
+  "botticelli-primavera": {
+    "title": "春",
+    "artist": "桑德罗·波提切利",
+    "year_label": "1482年",
+    "museum": "乌菲兹美术馆，佛罗伦萨"
+  },
+  "courbet-sleep": {
+    "title": "沉睡",
+    "artist": "古斯塔夫·库尔贝",
+    "year_label": "1866年",
+    "museum": "小皇宫美术馆，巴黎"
+  },
+  "courbet-young-ladies-on-the-banks-of-the-seine": {
+    "title": "塞纳河畔的小姐们",
+    "artist": "古斯塔夫·库尔贝",
+    "year_label": "1857年",
+    "museum": "小皇宫美术馆，巴黎"
+  },
+  "david-the-death-of-socrates": {
+    "title": "苏格拉底之死",
+    "artist": "雅克-路易·大卫",
+    "year_label": "1787年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "gogh-almond-blossom": {
+    "title": "盛开的杏花",
+    "artist": "文森特·梵高",
+    "year_label": "1890年",
+    "museum": "梵高博物馆，阿姆斯特丹"
+  },
+  "monet-poppy-field": {
+    "title": "罂粟花田",
+    "artist": "克劳德·莫奈",
+    "year_label": "1873年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "pissarro-boulevard-montmartre-at-night": {
+    "title": "蒙马特大街夜景",
+    "artist": "卡米耶·毕沙罗",
+    "year_label": "1897年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "schiele-seated-woman-with-bent-knee": {
+    "title": "屈膝而坐的女人",
+    "artist": "埃贡·席勒",
+    "year_label": "1917年",
+    "museum": "布拉格国家美术馆"
+  },
+  "veronese-the-wedding-at-cana": {
+    "title": "迦拿的婚礼",
+    "artist": "保罗·委罗内塞",
+    "year_label": "1563年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "aivazovsky-the-ninth-wave": {
+    "title": "九级浪",
+    "artist": "伊凡·艾瓦佐夫斯基",
+    "year_label": "1850年",
+    "museum": "俄罗斯博物馆，圣彼得堡"
+  },
+  "alma-tadema-the-roses-of-heliogabalus": {
+    "title": "赫利奥加巴卢斯的玫瑰",
+    "artist": "劳伦斯·阿尔玛-塔德玛",
+    "year_label": "1888年",
+    "museum": "佩雷斯·西蒙收藏，墨西哥"
+  },
+  "altdorfer-the-battle-of-alexander-at-issus": {
+    "title": "伊苏斯之战",
+    "artist": "阿尔布雷希特·阿尔特多费尔",
+    "year_label": "1529年",
+    "museum": "老绘画陈列馆，慕尼黑"
+  },
+  "athenodoros-laocoon-and-his-sons": {
+    "title": "拉奥孔和他的儿子们",
+    "artist": "阿格桑德罗斯、阿塔诺多罗斯与波吕多罗斯",
+    "year_label": "公元前30年",
+    "museum": "梵蒂冈博物馆，梵蒂冈"
+  },
+  "bosch-ship-of-fools": {
+    "title": "愚人船",
+    "artist": "希罗尼穆斯·博斯",
+    "year_label": "1500年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "bronzino-portrait-of-a-young-man": {
+    "title": "年轻男子肖像",
+    "artist": "阿尼奥洛·布龙齐诺",
+    "year_label": "1535年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "bronzino-venus-cupid-folly-and-time": {
+    "title": "维纳斯、丘比特、愚妄与时间",
+    "artist": "阿尼奥洛·布龙齐诺",
+    "year_label": "1545年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "cot-springtime": {
+    "title": "春天",
+    "artist": "皮埃尔-奥古斯特·科特",
+    "year_label": "1873年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "elder-landscape-with-the-fall-of-icarus": {
+    "title": "伊卡洛斯坠落的风景",
+    "artist": "老彼得·勃鲁盖尔（传）",
+    "year_label": "1560年",
+    "museum": "比利时皇家美术博物馆，布鲁塞尔"
+  },
+  "friedrich-the-monk-by-the-sea": {
+    "title": "海边修士",
+    "artist": "卡斯帕·大卫·弗里德里希",
+    "year_label": "1810年",
+    "museum": "旧国家美术馆，柏林"
+  },
+  "gogh-irises": {
+    "title": "鸢尾花",
+    "artist": "文森特·梵高",
+    "year_label": "1889年",
+    "museum": "J·保罗·盖蒂博物馆，洛杉矶"
+  },
+  "gogh-self-portrait-1887": {
+    "title": "自画像（1887）",
+    "artist": "文森特·梵高",
+    "year_label": "1887年",
+    "museum": "荷兰国家博物馆，阿姆斯特丹"
+  },
+  "goya-saturn-devouring-his-son": {
+    "title": "农神吞噬其子",
+    "artist": "弗朗西斯科·戈雅",
+    "year_label": "1823年",
+    "museum": "普拉多博物馆，马德里"
+  },
+  "hiroshige-night-snow-at-kambara": {
+    "title": "蒲原夜之雪",
+    "artist": "歌川广重",
+    "year_label": "1833年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "klimt-mada-primavesi": {
+    "title": "梅达·普里马韦西",
+    "artist": "古斯塔夫·克里姆特",
+    "year_label": "1912年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "leochares-apollo-belvedere": {
+    "title": "观景殿的阿波罗",
+    "artist": "仿莱奥卡雷斯",
+    "year_label": "130年",
+    "museum": "梵蒂冈博物馆，梵蒂冈"
+  },
+  "modigliani-jeanne-hebuterne": {
+    "title": "珍妮·赫布特尼",
+    "artist": "阿梅代奥·莫迪利亚尼",
+    "year_label": "1919年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "monet-the-japanese-footbridge": {
+    "title": "日本步行桥",
+    "artist": "克劳德·莫奈",
+    "year_label": "1899年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "monet-the-magpie": {
+    "title": "喜鹊",
+    "artist": "克劳德·莫奈",
+    "year_label": "1869年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "monet-water-lilies-agapanthus": {
+    "title": "睡莲（百子莲）",
+    "artist": "克劳德·莫奈",
+    "year_label": "1920年",
+    "museum": "克利夫兰艺术博物馆"
+  },
+  "redon-the-cyclops": {
+    "title": "独眼巨人",
+    "artist": "奥迪隆·雷东",
+    "year_label": "1914年",
+    "museum": "库勒-穆勒博物馆，奥特洛"
+  },
+  "rembrandt-the-storm-on-the-sea-of-galilee": {
+    "title": "加利利海上的风暴",
+    "artist": "伦勃朗",
+    "year_label": "1633年",
+    "museum": "伊莎贝拉·斯图尔特·加德纳博物馆，波士顿"
+  },
+  "whistler-nocturne-in-black-and-gold-the-falling-rocket": {
+    "title": "黑与金的夜曲：坠落的烟花",
+    "artist": "詹姆斯·麦克尼尔·惠斯勒",
+    "year_label": "1875年",
+    "museum": "底特律美术馆"
+  },
+  "arcimboldo-summer": {
+    "title": "夏",
+    "artist": "朱塞佩·阿尔钦博托",
+    "year_label": "1563年",
+    "museum": "艺术史博物馆，维也纳"
+  },
+  "bamberg-horseman": {
+    "title": "班贝格骑士",
+    "artist": "佚名",
+    "year_label": "1235年",
+    "museum": "班贝格大教堂"
+  },
+  "bernini-david": {
+    "title": "大卫",
+    "artist": "吉安·洛伦佐·贝尼尼",
+    "year_label": "1624年",
+    "museum": "博尔盖塞美术馆，罗马"
+  },
+  "boccioni-states-of-mind-i-the-farewells": {
+    "title": "心境 I：告别",
+    "artist": "翁贝托·波丘尼",
+    "year_label": "1911年",
+    "museum": "现代艺术博物馆，纽约"
+  },
+  "breton-the-song-of-the-lark": {
+    "title": "云雀之歌",
+    "artist": "朱尔·布雷东",
+    "year_label": "1884年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "caillebotte-the-floor-scrapers": {
+    "title": "刨地板的工人",
+    "artist": "古斯塔夫·卡耶博特",
+    "year_label": "1875年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "cassatt-the-child-s-bath": {
+    "title": "孩子的沐浴",
+    "artist": "玛丽·卡萨特",
+    "year_label": "1893年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {
+    "title": "圣维克多山与阿尔克河谷高架桥",
+    "artist": "保罗·塞尚",
+    "year_label": "1885年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "degas-little-dancer-aged-fourteen": {
+    "title": "十四岁的小舞者",
+    "artist": "埃德加·德加",
+    "year_label": "1881年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "degas-the-star-l-etoile": {
+    "title": "明星",
+    "artist": "埃德加·德加",
+    "year_label": "1877年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "durer-knight-death-and-the-devil": {
+    "title": "骑士、死神与魔鬼",
+    "artist": "阿尔布雷希特·丢勒",
+    "year_label": "1513年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "durer-melencolia-i": {
+    "title": "忧郁 I",
+    "artist": "阿尔布雷希特·丢勒",
+    "year_label": "1514年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "eakins-the-gross-clinic": {
+    "title": "格罗斯诊所",
+    "artist": "托马斯·伊肯斯",
+    "year_label": "1875年",
+    "museum": "费城艺术博物馆"
+  },
+  "elder-the-peasant-wedding": {
+    "title": "农民婚礼",
+    "artist": "老彼得·勃鲁盖尔",
+    "year_label": "1567年",
+    "museum": "艺术史博物馆，维也纳"
+  },
+  "fabriano-adoration-of-the-magi": {
+    "title": "三王来朝",
+    "artist": "真蒂莱·达·法布里亚诺",
+    "year_label": "1423年",
+    "museum": "乌菲兹美术馆，佛罗伦萨"
+  },
+  "friedrich-the-abbey-in-the-oakwood": {
+    "title": "橡树林中的修道院",
+    "artist": "卡斯帕·大卫·弗里德里希",
+    "year_label": "1810年",
+    "museum": "旧国家美术馆，柏林"
+  },
+  "fuseli-the-nightmare": {
+    "title": "梦魇",
+    "artist": "亨利·富塞利",
+    "year_label": "1781年",
+    "museum": "底特律美术馆"
+  },
+  "gauguin-tahitian-women-on-the-beach": {
+    "title": "海滩上的塔希提女人",
+    "artist": "保罗·高更",
+    "year_label": "1891年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "gogh-cafe-terrace-at-night": {
+    "title": "夜间露天咖啡座",
+    "artist": "文森特·梵高",
+    "year_label": "1888年",
+    "museum": "库勒-穆勒博物馆，奥特洛"
+  },
+  "gogh-self-portrait-with-a-straw-hat": {
+    "title": "戴草帽的自画像",
+    "artist": "文森特·梵高",
+    "year_label": "1887年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "gogh-the-night-cafe": {
+    "title": "夜间咖啡馆",
+    "artist": "文森特·梵高",
+    "year_label": "1888年",
+    "museum": "耶鲁大学美术馆，纽黑文"
+  },
+  "gogh-the-potato-eaters": {
+    "title": "吃土豆的人",
+    "artist": "文森特·梵高",
+    "year_label": "1885年",
+    "museum": "梵高博物馆，阿姆斯特丹"
+  },
+  "gogh-wheatfield-with-crows": {
+    "title": "麦田群鸦",
+    "artist": "文森特·梵高",
+    "year_label": "1890年",
+    "museum": "梵高博物馆，阿姆斯特丹"
+  },
+  "heem-still-life-with-flowers-in-a-glass-vase": {
+    "title": "玻璃花瓶中的花卉静物",
+    "artist": "扬·达维茨·德·黑姆",
+    "year_label": "1665年",
+    "museum": "荷兰国家博物馆，阿姆斯特丹"
+  },
+  "hunt-the-awakening-conscience": {
+    "title": "良知觉醒",
+    "artist": "威廉·霍尔曼·亨特",
+    "year_label": "1853年",
+    "museum": "泰特不列颠美术馆，伦敦"
+  },
+  "kirchner-self-portrait-as-a-soldier": {
+    "title": "士兵自画像",
+    "artist": "恩斯特·路德维希·基希纳",
+    "year_label": "1915年",
+    "museum": "艾伦纪念艺术博物馆，奥柏林"
+  },
+  "klimt-beethoven-frieze": {
+    "title": "贝多芬横饰带",
+    "artist": "古斯塔夫·克里姆特",
+    "year_label": "1902年",
+    "museum": "分离派展览馆，维也纳"
+  },
+  "klimt-death-and-life": {
+    "title": "死亡与生命",
+    "artist": "古斯塔夫·克里姆特",
+    "year_label": "1915年",
+    "museum": "利奥波德博物馆，维也纳"
+  },
+  "kollwitz-woman-with-dead-child": {
+    "title": "妇人与死去的孩子",
+    "artist": "凯绥·珂勒惠支",
+    "year_label": "1903年",
+    "museum": "蚀刻版画（多家机构收藏）"
+  },
+  "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {
+    "title": "泷夜叉姬与骷髅妖怪",
+    "artist": "歌川国芳",
+    "year_label": "1844年",
+    "museum": "维多利亚与阿尔伯特博物馆，伦敦"
+  },
+  "leighton-flaming-june": {
+    "title": "炽热的六月",
+    "artist": "弗雷德里克·莱顿",
+    "year_label": "1895年",
+    "museum": "庞塞艺术博物馆，波多黎各"
+  },
+  "leighton-the-accolade": {
+    "title": "册封骑士",
+    "artist": "埃德蒙·布莱尔·莱顿",
+    "year_label": "1901年",
+    "museum": "私人收藏"
+  },
+  "mantegna-lamentation-over-the-dead-christ": {
+    "title": "哀悼死去的基督",
+    "artist": "安德烈亚·曼特尼亚",
+    "year_label": "1480年",
+    "museum": "布雷拉美术馆，米兰"
+  },
+  "masaccio-holy-trinity": {
+    "title": "圣三位一体",
+    "artist": "马萨乔",
+    "year_label": "1427年",
+    "museum": "新圣母大殿，佛罗伦萨"
+  },
+  "monet-la-grenouillere": {
+    "title": "La Grenouillère",
+    "artist": "克劳德·莫奈",
+    "year_label": "1869年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "monet-rouen-cathedral-west-facade-sunlight": {
+    "title": "鲁昂大教堂西立面，阳光",
+    "artist": "克劳德·莫奈",
+    "year_label": "1894年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "mucha-the-seasons": {
+    "title": "四季",
+    "artist": "阿尔丰斯·穆夏",
+    "year_label": "1896年",
+    "museum": "系列海报（多家机构收藏）"
+  },
+  "renoir-two-sisters-on-the-terrace": {
+    "title": "两姐妹（在露台上）",
+    "artist": "皮埃尔-奥古斯特·雷诺阿",
+    "year_label": "1881年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "sargent-el-jaleo": {
+    "title": "El Jaleo",
+    "artist": "约翰·辛格·萨金特",
+    "year_label": "1882年",
+    "museum": "伊莎贝拉·斯图尔特·加德纳博物馆，波士顿"
+  },
+  "schiele-the-embrace": {
+    "title": "拥抱",
+    "artist": "埃贡·席勒",
+    "year_label": "1917年",
+    "museum": "美景宫，维也纳"
+  },
+  "sphinx-of-hatshepsut": {
+    "title": "哈特谢普苏特狮身人面像",
+    "artist": "佚名（古埃及）",
+    "year_label": "公元前1470年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "stella-battle-of-lights-coney-island-mardi-gras": {
+    "title": "光之战，科尼岛，马迪格拉",
+    "artist": "约瑟夫·斯特拉",
+    "year_label": "1914年",
+    "museum": "耶鲁大学美术馆，纽黑文"
+  },
+  "tohaku-pine-trees": {
+    "title": "松林图屏风",
+    "artist": "长谷川等伯",
+    "year_label": "1595年",
+    "museum": "东京国立博物馆"
+  },
+  "waterhouse-hylas-and-the-nymphs": {
+    "title": "许拉斯与水泽仙女",
+    "artist": "约翰·威廉·沃特豪斯",
+    "year_label": "1896年",
+    "museum": "曼彻斯特美术馆"
+  },
+  "watts-hope": {
+    "title": "希望",
+    "artist": "乔治·弗雷德里克·沃茨",
+    "year_label": "1886年",
+    "museum": "泰特不列颠美术馆，伦敦"
+  },
+  "zurbaran-agnus-dei": {
+    "title": "Agnus Dei",
+    "artist": "弗朗西斯科·德·苏尔瓦兰",
+    "year_label": "1640年",
+    "museum": "普拉多博物馆，马德里"
+  },
+  "avercamp-winter-landscape-with-ice-skaters": {
+    "title": "有溜冰者的冬景",
+    "artist": "亨德里克·阿维坎普",
+    "year_label": "1608年",
+    "museum": "荷兰国家博物馆，阿姆斯特丹"
+  },
+  "bernini-the-rape-of-proserpina": {
+    "title": "普洛塞庇娜被劫",
+    "artist": "吉安·洛伦佐·贝尼尼",
+    "year_label": "1622年",
+    "museum": "博尔盖塞美术馆，罗马"
+  },
+  "bierstadt-the-rocky-mountains-lander-s-peak": {
+    "title": "落基山脉，兰德峰",
+    "artist": "阿尔伯特·比尔施塔特",
+    "year_label": "1863年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "bingham-fur-traders-descending-the-missouri": {
+    "title": "顺密苏里河而下的毛皮商",
+    "artist": "乔治·凯莱布·宾厄姆",
+    "year_label": "1845年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "bouguereau-the-birth-of-venus": {
+    "title": "维纳斯的诞生",
+    "artist": "威廉-阿道夫·布格罗",
+    "year_label": "1879年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "brun-marie-antoinette-and-her-children": {
+    "title": "玛丽·安托瓦内特和她的孩子们",
+    "artist": "伊丽莎白·维热-勒布伦",
+    "year_label": "1787年",
+    "museum": "凡尔赛宫"
+  },
+  "caillebotte-paris-street-rainy-day": {
+    "title": "巴黎街道，雨天",
+    "artist": "古斯塔夫·卡耶博特",
+    "year_label": "1877年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "caravaggio-judith-beheading-holofernes": {
+    "title": "朱迪斯斩杀赫罗弗尼斯",
+    "artist": "卡拉瓦乔",
+    "year_label": "1599年",
+    "museum": "巴贝里尼宫，罗马"
+  },
+  "caravaggio-medusa": {
+    "title": "美杜莎",
+    "artist": "卡拉瓦乔",
+    "year_label": "1597年",
+    "museum": "乌菲兹美术馆，佛罗伦萨"
+  },
+  "caravaggio-supper-at-emmaus": {
+    "title": "以马忤斯的晚餐",
+    "artist": "卡拉瓦乔",
+    "year_label": "1601年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "cezanne-the-basket-of-apples": {
+    "title": "一篮苹果",
+    "artist": "保罗·塞尚",
+    "year_label": "1893年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "chardin-the-ray": {
+    "title": "鳐鱼",
+    "artist": "让·西梅翁·夏尔丹",
+    "year_label": "1728年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "church-niagara": {
+    "title": "尼亚加拉瀑布",
+    "artist": "弗雷德里克·埃德温·丘奇",
+    "year_label": "1857年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "cot-the-storm": {
+    "title": "暴风雨",
+    "artist": "皮埃尔-奥古斯特·科特",
+    "year_label": "1880年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "courbet-the-painter-s-studio": {
+    "title": "画室",
+    "artist": "古斯塔夫·库尔贝",
+    "year_label": "1855年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "courbet-the-stone-breakers": {
+    "title": "碎石工",
+    "artist": "古斯塔夫·库尔贝",
+    "year_label": "1849年",
+    "museum": "1945年被毁（原藏德累斯顿）"
+  },
+  "courbet-woman-with-a-parrot": {
+    "title": "女人与鹦鹉",
+    "artist": "古斯塔夫·库尔贝",
+    "year_label": "1866年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "cross-the-evening-air": {
+    "title": "傍晚的空气",
+    "artist": "亨利-埃德蒙·克罗斯",
+    "year_label": "1893年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "david-antoine-laurent-lavoisier-and-his-wife": {
+    "title": "拉瓦锡夫妇像",
+    "artist": "雅克-路易·大卫",
+    "year_label": "1788年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "david-the-coronation-of-napoleon": {
+    "title": "拿破仑一世加冕大典",
+    "artist": "雅克-路易·大卫",
+    "year_label": "1807年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {
+    "title": "拿破仑在杜伊勒里宫书房",
+    "artist": "雅克-路易·大卫",
+    "year_label": "1812年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "degas-the-millinery-shop": {
+    "title": "女帽店",
+    "artist": "埃德加·德加",
+    "year_label": "1885年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "donatello-david": {
+    "title": "大卫",
+    "artist": "多纳泰罗",
+    "year_label": "1440年",
+    "museum": "巴杰罗博物馆，佛罗伦萨"
+  },
+  "duccio-maesta": {
+    "title": "庄严圣母",
+    "artist": "杜乔·迪·博尼塞尼亚",
+    "year_label": "1311年",
+    "museum": "大教堂博物馆，锡耶纳"
+  },
+  "durer-praying-hands": {
+    "title": "祈祷的手",
+    "artist": "阿尔布雷希特·丢勒",
+    "year_label": "1508年",
+    "museum": "阿尔贝蒂娜博物馆，维也纳"
+  },
+  "dying-gaul": {
+    "title": "垂死的高卢人",
+    "artist": "佚名（古罗马摹本）",
+    "year_label": "公元前220年",
+    "museum": "卡比托利欧博物馆，罗马"
+  },
+  "elder-adam-and-eve": {
+    "title": "亚当与夏娃",
+    "artist": "老卢卡斯·克拉纳赫",
+    "year_label": "1526年",
+    "museum": "考陶尔德美术馆，伦敦"
+  },
+  "elder-the-triumph-of-death": {
+    "title": "死亡的胜利",
+    "artist": "老彼得·勃鲁盖尔",
+    "year_label": "1562年",
+    "museum": "普拉多博物馆，马德里"
+  },
+  "fragonard-the-love-letter": {
+    "title": "情书",
+    "artist": "让-奥诺雷·弗拉戈纳尔",
+    "year_label": "1770年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "friedrich-the-sea-of-ice": {
+    "title": "冰海",
+    "artist": "卡斯帕·大卫·弗里德里希",
+    "year_label": "1824年",
+    "museum": "汉堡美术馆"
+  },
+  "gainsborough-mr-and-mrs-andrews": {
+    "title": "安德鲁斯夫妇",
+    "artist": "托马斯·庚斯博罗",
+    "year_label": "1750年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "gauguin-ia-orana-maria-hail-mary": {
+    "title": "Ia Orana Maria（万福玛利亚）",
+    "artist": "保罗·高更",
+    "year_label": "1891年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "gauguin-the-yellow-christ": {
+    "title": "黄色基督",
+    "artist": "保罗·高更",
+    "year_label": "1889年",
+    "museum": "布法罗AKG艺术博物馆"
+  },
+  "gerard-portrait-of-juliette-recamier": {
+    "title": "雷卡米耶夫人像",
+    "artist": "弗朗索瓦·热拉尔",
+    "year_label": "1805年",
+    "museum": "卡纳瓦雷博物馆，巴黎"
+  },
+  "ghiberti-gates-of-paradise": {
+    "title": "天堂之门",
+    "artist": "洛伦佐·吉贝尔蒂",
+    "year_label": "1452年",
+    "museum": "大教堂博物馆，佛罗伦萨"
+  },
+  "giotto-ognissanti-madonna": {
+    "title": "诸圣教堂圣母像",
+    "artist": "乔托",
+    "year_label": "1310年",
+    "museum": "乌菲兹美术馆，佛罗伦萨"
+  },
+  "gogh-the-bedroom": {
+    "title": "卧室",
+    "artist": "文森特·梵高",
+    "year_label": "1889年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "gogh-wheat-field-with-cypresses": {
+    "title": "麦田与柏树",
+    "artist": "文森特·梵高",
+    "year_label": "1889年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "goya-manuel-osorio-manrique-de-zuniga": {
+    "title": "曼努埃尔·奥索里奥·曼里克·德·苏尼加",
+    "artist": "弗朗西斯科·戈雅",
+    "year_label": "1788年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "goya-the-dog": {
+    "title": "狗",
+    "artist": "弗朗西斯科·戈雅",
+    "year_label": "1823年",
+    "museum": "普拉多博物馆，马德里"
+  },
+  "hippopotamus-william": {
+    "title": "河马“威廉”",
+    "artist": "佚名（古埃及）",
+    "year_label": "公元前1900年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "hiroshige-shono-driving-rain": {
+    "title": "庄野白雨",
+    "artist": "歌川广重",
+    "year_label": "1833年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "ingres-napoleon-i-on-his-imperial-throne": {
+    "title": "王座上的拿破仑一世",
+    "artist": "让-奥古斯特-多米尼克·安格尔",
+    "year_label": "1806年",
+    "museum": "军事博物馆，巴黎"
+  },
+  "kandinsky-composition-vii": {
+    "title": "构成第七号",
+    "artist": "瓦西里·康定斯基",
+    "year_label": "1913年",
+    "museum": "特列季亚科夫画廊，莫斯科"
+  },
+  "kirchner-potsdamer-platz": {
+    "title": "波茨坦广场",
+    "artist": "恩斯特·路德维希·基希纳",
+    "year_label": "1914年",
+    "museum": "新国家美术馆，柏林"
+  },
+  "klimt-danae": {
+    "title": "达那厄",
+    "artist": "古斯塔夫·克里姆特",
+    "year_label": "1907年",
+    "museum": "私人收藏"
+  },
+  "klimt-the-tree-of-life-stoclet-frieze": {
+    "title": "生命之树（斯托克莱横饰带）",
+    "artist": "古斯塔夫·克里姆特",
+    "year_label": "1909年",
+    "museum": "应用艺术博物馆，维也纳"
+  },
+  "klint-the-swan-no-17": {
+    "title": "天鹅（第17号）",
+    "artist": "希尔玛·阿夫·克林特",
+    "year_label": "1915年",
+    "museum": "希尔玛·阿夫·克林特基金会，斯德哥尔摩"
+  },
+  "leger-the-city": {
+    "title": "城市",
+    "artist": "费尔南·莱热",
+    "year_label": "1919年",
+    "museum": "费城艺术博物馆"
+  },
+  "martorell-saint-george-and-the-dragon": {
+    "title": "圣乔治与龙",
+    "artist": "贝尔纳特·马托雷尔",
+    "year_label": "1435年",
+    "museum": "芝加哥艺术博物馆"
+  },
+  "masaccio-the-tribute-money": {
+    "title": "纳税银",
+    "artist": "马萨乔",
+    "year_label": "1425年",
+    "museum": "布兰卡契礼拜堂，佛罗伦萨"
+  },
+  "matisse-goldfish": {
+    "title": "金鱼",
+    "artist": "亨利·马蒂斯",
+    "year_label": "1912年",
+    "museum": "普希金博物馆，莫斯科"
+  },
+  "michelangelo-doni-tondo": {
+    "title": "多尼圆形画",
+    "artist": "米开朗基罗",
+    "year_label": "1507年",
+    "museum": "乌菲兹美术馆，佛罗伦萨"
+  },
+  "michelangelo-dying-slave": {
+    "title": "垂死的奴隶",
+    "artist": "米开朗基罗",
+    "year_label": "1516年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "michelangelo-moses": {
+    "title": "摩西",
+    "artist": "米开朗基罗",
+    "year_label": "1515年",
+    "museum": "圣彼得镣铐教堂，罗马"
+  },
+  "monet-garden-at-sainte-adresse": {
+    "title": "圣阿德雷斯的花园",
+    "artist": "克劳德·莫奈",
+    "year_label": "1867年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {
+    "title": "拉瓦库尔塞纳河上的日落，冬景",
+    "artist": "克劳德·莫奈",
+    "year_label": "1880年",
+    "museum": "小皇宫美术馆，巴黎"
+  },
+  "monet-the-houses-of-parliament-sunset": {
+    "title": "国会大厦，日落",
+    "artist": "克劳德·莫奈",
+    "year_label": "1903年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "moreau-the-apparition": {
+    "title": "显现",
+    "artist": "居斯塔夫·莫罗",
+    "year_label": "1876年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "morisot-summer-s-day": {
+    "title": "夏日",
+    "artist": "贝尔特·莫里索",
+    "year_label": "1879年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "moronobu-beauty-looking-back": {
+    "title": "回眸美人图",
+    "artist": "菱川师宣",
+    "year_label": "1690年",
+    "museum": "东京国立博物馆"
+  },
+  "mucha-job": {
+    "title": "JOB",
+    "artist": "阿尔丰斯·穆夏",
+    "year_label": "1896年",
+    "museum": "海报（多家机构收藏）"
+  },
+  "munch-madonna": {
+    "title": "圣母",
+    "artist": "爱德华·蒙克",
+    "year_label": "1894年",
+    "museum": "蒙克博物馆，奥斯陆"
+  },
+  "munch-the-sick-child": {
+    "title": "病中的孩子",
+    "artist": "爱德华·蒙克",
+    "year_label": "1886年",
+    "museum": "挪威国家博物馆，奥斯陆"
+  },
+  "murillo-the-young-beggar": {
+    "title": "小乞丐",
+    "artist": "巴托洛梅·埃斯特万·牟利罗",
+    "year_label": "1650年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "myron-discobolus-lancellotti": {
+    "title": "掷铁饼者（兰切洛蒂本）",
+    "artist": "仿米隆",
+    "year_label": "140年",
+    "museum": "罗马国家博物馆马西莫宫，罗马"
+  },
+  "raphael-the-alba-madonna": {
+    "title": "阿尔巴圣母",
+    "artist": "拉斐尔",
+    "year_label": "1510年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "repin-ivan-the-terrible-and-his-son-ivan": {
+    "title": "伊凡雷帝和他的儿子伊凡",
+    "artist": "伊利亚·列宾",
+    "year_label": "1885年",
+    "museum": "特列季亚科夫画廊，莫斯科"
+  },
+  "rossetti-lady-lilith": {
+    "title": "莉莉丝夫人",
+    "artist": "但丁·加布里埃尔·罗塞蒂",
+    "year_label": "1868年",
+    "museum": "特拉华艺术博物馆，威尔明顿"
+  },
+  "rousseau-surprised-tiger-in-a-tropical-storm": {
+    "title": "惊！热带风暴中的老虎",
+    "artist": "亨利·卢梭",
+    "year_label": "1891年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "rubens-daniel-in-the-lions-den": {
+    "title": "狮子坑中的但以理",
+    "artist": "彼得·保罗·鲁本斯",
+    "year_label": "1615年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {
+    "title": "马赛曲（1792年志愿军出征）",
+    "artist": "弗朗索瓦·吕德",
+    "year_label": "1836年",
+    "museum": "凯旋门，巴黎"
+  },
+  "sargent-the-daughters-of-edward-darley-boit": {
+    "title": "爱德华·达利·博伊特的女儿们",
+    "artist": "约翰·辛格·萨金特",
+    "year_label": "1882年",
+    "museum": "波士顿美术馆"
+  },
+  "sharaku-otani-oniji-iii-as-yakko-edobei": {
+    "title": "三代大谷鬼次之奴江户兵卫",
+    "artist": "东洲斋写乐",
+    "year_label": "1794年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "simberg-the-wounded-angel": {
+    "title": "受伤的天使",
+    "artist": "胡戈·辛贝里",
+    "year_label": "1903年",
+    "museum": "阿黛浓美术馆，赫尔辛基"
+  },
+  "sluter-well-of-moses": {
+    "title": "摩西井",
+    "artist": "克劳斯·斯吕特",
+    "year_label": "1405年",
+    "museum": "尚莫尔修道院，第戎"
+  },
+  "steen-the-merry-family": {
+    "title": "快乐的一家",
+    "artist": "扬·斯滕",
+    "year_label": "1668年",
+    "museum": "荷兰国家博物馆，阿姆斯特丹"
+  },
+  "steinlen-tournee-du-chat-noir": {
+    "title": "黑猫巡演",
+    "artist": "泰奥菲勒·斯坦朗",
+    "year_label": "1896年",
+    "museum": "海报（多家机构收藏）"
+  },
+  "the-seated-scribe": {
+    "title": "书记官坐像",
+    "artist": "佚名（古埃及）",
+    "year_label": "公元前2500年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "titian-assumption-of-the-virgin": {
+    "title": "圣母升天",
+    "artist": "提香",
+    "year_label": "1518年",
+    "museum": "弗拉里荣耀圣母圣殿，威尼斯"
+  },
+  "titian-venus-with-a-mirror": {
+    "title": "镜前的维纳斯",
+    "artist": "提香",
+    "year_label": "1555年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "turner-rain-steam-and-speed": {
+    "title": "雨、蒸汽和速度",
+    "artist": "J. M. W. 透纳",
+    "year_label": "1844年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "turner-the-burning-of-the-houses-of-lords-and-commons": {
+    "title": "上议院与下议院的大火",
+    "artist": "J. M. W. 透纳",
+    "year_label": "1835年",
+    "museum": "克利夫兰艺术博物馆"
+  },
+  "uccello-the-battle-of-san-romano": {
+    "title": "圣罗马诺之战",
+    "artist": "保罗·乌切洛",
+    "year_label": "1438年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "vinci-lady-with-an-ermine": {
+    "title": "抱银鼠的女子",
+    "artist": "列奥纳多·达·芬奇",
+    "year_label": "1490年",
+    "museum": "恰尔托雷斯基博物馆，克拉科夫"
+  },
+  "vinci-the-virgin-of-the-rocks": {
+    "title": "岩间圣母",
+    "artist": "列奥纳多·达·芬奇",
+    "year_label": "1486年",
+    "museum": "卢浮宫，巴黎"
+  },
+  "vrubel-the-demon-seated": {
+    "title": "坐着的天魔",
+    "artist": "米哈伊尔·弗鲁贝尔",
+    "year_label": "1890年",
+    "museum": "特列季亚科夫画廊，莫斯科"
+  },
+  "xi-early-spring": {
+    "title": "早春图",
+    "artist": "郭熙",
+    "year_label": "1072年",
+    "museum": "台北故宫博物院，台北"
+  },
+  "augustus-of-prima-porta": {
+    "title": "普里马波尔塔的奥古斯都像",
+    "artist": "佚名（古罗马）",
+    "year_label": "20年",
+    "museum": "梵蒂冈博物馆，梵蒂冈"
+  },
+  "beardsley-the-peacock-skirt": {
+    "title": "孔雀裙",
+    "artist": "奥伯利·比亚兹莱",
+    "year_label": "1893年",
+    "museum": "《莎乐美》插图（多家机构收藏）"
+  },
+  "bellini-doge-leonardo-loredan": {
+    "title": "总督莱昂纳多·罗雷丹像",
+    "artist": "乔瓦尼·贝利尼",
+    "year_label": "1501年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "bellini-the-feast-of-the-gods": {
+    "title": "诸神的盛宴",
+    "artist": "乔瓦尼·贝利尼和提香",
+    "year_label": "1514年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "blake-the-ancient-of-days": {
+    "title": "亘古常在者",
+    "artist": "威廉·布莱克",
+    "year_label": "1794年",
+    "museum": "大英博物馆，伦敦"
+  },
+  "boccioni-the-street-enters-the-house": {
+    "title": "街道闯入房屋",
+    "artist": "翁贝托·波丘尼",
+    "year_label": "1911年",
+    "museum": "施普伦格尔博物馆，汉诺威"
+  },
+  "bonheur-ploughing-in-the-nivernais": {
+    "title": "尼韦尔内的耕作",
+    "artist": "罗莎·博纳尔",
+    "year_label": "1849年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "bonheur-the-horse-fair": {
+    "title": "马市",
+    "artist": "罗莎·博纳尔",
+    "year_label": "1853年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "boucher-the-toilette-of-venus": {
+    "title": "维纳斯的梳妆",
+    "artist": "弗朗索瓦·布歇",
+    "year_label": "1751年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "bouguereau-nymphs-and-satyr": {
+    "title": "宁芙与萨提尔",
+    "artist": "威廉-阿道夫·布格罗",
+    "year_label": "1873年",
+    "museum": "克拉克艺术中心，威廉斯敦"
+  },
+  "bryullov-the-last-day-of-pompeii": {
+    "title": "庞贝城的末日",
+    "artist": "卡尔·布留洛夫",
+    "year_label": "1833年",
+    "museum": "俄罗斯博物馆，圣彼得堡"
+  },
+  "burne-jones-the-golden-stairs": {
+    "title": "金色楼梯",
+    "artist": "爱德华·伯恩-琼斯",
+    "year_label": "1880年",
+    "museum": "泰特不列颠美术馆，伦敦"
+  },
+  "burne-jones-the-love-song": {
+    "title": "爱之歌",
+    "artist": "爱德华·伯恩-琼斯",
+    "year_label": "1877年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "campin-merode-altarpiece": {
+    "title": "梅洛德祭坛画",
+    "artist": "罗伯特·康平工作室",
+    "year_label": "1428年",
+    "museum": "大都会艺术博物馆（修道院分馆），纽约"
+  },
+  "canaletto-piazza-san-marco": {
+    "title": "圣马可广场",
+    "artist": "卡纳莱托",
+    "year_label": "1728年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "canaletto-the-stonemason-s-yard": {
+    "title": "石匠的院子",
+    "artist": "卡纳莱托",
+    "year_label": "1725年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "canova-perseus-with-the-head-of-medusa": {
+    "title": "手持美杜莎首级的珀尔修斯",
+    "artist": "安东尼奥·卡诺瓦",
+    "year_label": "1806年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "canova-the-three-graces": {
+    "title": "美惠三女神",
+    "artist": "安东尼奥·卡诺瓦",
+    "year_label": "1816年",
+    "museum": "艾尔米塔什博物馆，圣彼得堡"
+  },
+  "capitoline-wolf": {
+    "title": "卡比托利欧母狼",
+    "artist": "佚名",
+    "year_label": "公元前450年",
+    "museum": "卡比托利欧博物馆，罗马"
+  },
+  "caravaggio-the-crucifixion-of-saint-andrew": {
+    "title": "圣安德烈受难",
+    "artist": "卡拉瓦乔",
+    "year_label": "1607年",
+    "museum": "克利夫兰艺术博物馆"
+  },
+  "caravaggio-the-musicians": {
+    "title": "乐师们",
+    "artist": "卡拉瓦乔",
+    "year_label": "1597年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "cassatt-little-girl-in-a-blue-armchair": {
+    "title": "蓝色扶手椅上的小女孩",
+    "artist": "玛丽·卡萨特",
+    "year_label": "1878年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "cellini-perseus-with-the-head-of-medusa": {
+    "title": "手持美杜莎首级的珀尔修斯",
+    "artist": "本韦努托·切利尼",
+    "year_label": "1554年",
+    "museum": "佣兵凉廊，佛罗伦萨"
+  },
+  "cezanne-portrait-of-ambroise-vollard": {
+    "title": "安布鲁瓦兹·沃拉尔肖像",
+    "artist": "保罗·塞尚",
+    "year_label": "1899年",
+    "museum": "小皇宫美术馆，巴黎"
+  },
+  "cezanne-the-large-bathers": {
+    "title": "大浴女",
+    "artist": "保罗·塞尚",
+    "year_label": "1906年",
+    "museum": "费城艺术博物馆"
+  },
+  "chardin-soap-bubbles": {
+    "title": "肥皂泡",
+    "artist": "让·西梅翁·夏尔丹",
+    "year_label": "1733年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "charioteer-of-delphi": {
+    "title": "德尔斐的御者",
+    "artist": "佚名（古希腊）",
+    "year_label": "公元前470年",
+    "museum": "德尔斐考古博物馆，德尔斐"
+  },
+  "chavannes-the-poor-fisherman": {
+    "title": "贫穷的渔夫",
+    "artist": "皮埃尔·皮维·德·夏凡纳",
+    "year_label": "1881年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "church-heart-of-the-andes": {
+    "title": "安第斯之心",
+    "artist": "弗雷德里克·埃德温·丘奇",
+    "year_label": "1859年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "clairin-portrait-of-sarah-bernhardt": {
+    "title": "莎拉·伯恩哈特肖像",
+    "artist": "乔治·克莱兰",
+    "year_label": "1876年",
+    "museum": "小皇宫美术馆，巴黎"
+  },
+  "claudel-the-mature-age": {
+    "title": "成熟年代",
+    "artist": "卡米耶·克洛岱尔",
+    "year_label": "1899年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "claudel-the-waltz": {
+    "title": "华尔兹",
+    "artist": "卡米耶·克洛岱尔",
+    "year_label": "1893年",
+    "museum": "罗丹博物馆，巴黎"
+  },
+  "cole-the-oxbow": {
+    "title": "牛轭湖",
+    "artist": "托马斯·科尔",
+    "year_label": "1836年",
+    "museum": "大都会艺术博物馆，纽约"
+  },
+  "cole-the-voyage-of-life-youth": {
+    "title": "人生旅程：青年",
+    "artist": "托马斯·科尔",
+    "year_label": "1842年",
+    "museum": "美国国家美术馆，华盛顿"
+  },
+  "constable-the-hay-wain": {
+    "title": "干草车",
+    "artist": "约翰·康斯特布尔",
+    "year_label": "1821年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "courbet-a-burial-at-ornans": {
+    "title": "奥尔南的葬礼",
+    "artist": "古斯塔夫·库尔贝",
+    "year_label": "1850年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "david-cupid-and-psyche": {
+    "title": "丘比特与普绪喀",
+    "artist": "雅克-路易·大卫",
+    "year_label": "1817年",
+    "museum": "克利夫兰艺术博物馆"
+  },
+  "degas-l-absinthe": {
+    "title": "苦艾酒",
+    "artist": "埃德加·德加",
+    "year_label": "1876年",
+    "museum": "奥赛博物馆，巴黎"
+  },
+  "delaunay-simultaneous-windows-on-the-city": {
+    "title": "城市的同时之窗",
+    "artist": "罗贝尔·德劳内",
+    "year_label": "1912年",
+    "museum": "汉堡美术馆"
+  },
+  "derby-an-experiment-on-a-bird-in-the-air-pump": {
+    "title": "气泵里的鸟实验",
+    "artist": "德比的约瑟夫·赖特",
+    "year_label": "1768年",
+    "museum": "英国国家美术馆，伦敦"
+  },
+  "doesburg-counter-composition-v": {
+    "title": "反构成第五号",
+    "artist": "特奥·凡·杜斯堡",
+    "year_label": "1924年",
+    "museum": "市立博物馆，阿姆斯特丹"
+  }
 }
