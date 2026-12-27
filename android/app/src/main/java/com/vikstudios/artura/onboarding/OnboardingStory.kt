@@ -1,5 +1,6 @@
 package com.vikstudios.artura.onboarding
 
+import com.vikstudios.artura.core.PhysicalDirection
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -214,10 +215,11 @@ fun FlashTestScreen(onNext: () -> Unit) {
             }
         }
 
-        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        // Same sides as the swipe: right for "I know it".
+        PhysicalDirection { Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             PillButton(L("I don't know"), Modifier.weight(1f), style = PillStyle.Secondary) { answer(false) }
             PillButton(L("I know it"), Modifier.weight(1f)) { answer(true) }
-        }
+        } }
     }
 }
 

@@ -53,6 +53,7 @@ struct PaintingStudio: View {
                 GeometryReader { geo in
                     canvas(container: geo.size)
                 }
+                .physicalDirection()
                 panel
             }
         }

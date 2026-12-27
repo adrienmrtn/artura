@@ -1,5 +1,6 @@
 package com.vikstudios.artura.learn
 
+import com.vikstudios.artura.core.PhysicalDirection
 import android.app.Activity
 import android.graphics.BitmapFactory
 import androidx.activity.compose.BackHandler
@@ -358,11 +359,14 @@ fun PaintingStudio(artwork: Artwork, block: LessonBlock, onDone: () -> Unit) {
                     } else if (bundledId != 0) {
                         Image(painterResource(bundledId), null, Modifier.fillMaxSize(), contentScale = ContentScale.FillBounds)
                     }
+                    // A painting is never mirrored: in Arabic and Hebrew, `offset` would count from its right side.
+                    PhysicalDirection {
                     StudioOverlay(
                         block = block, spots = spots, lines = lines, swatches = swatches.map { it.image },
                         step = step, zoom = zoom, guess = guess, found = found, selected = selected, pulse = pulse,
                         onFocus = { focus(it) },
                     )
+                    }
                 }
             }
         }

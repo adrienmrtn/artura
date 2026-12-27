@@ -165,6 +165,19 @@ struct OptionRow: View {
     }
 }
 
+// MARK: - Direction
+
+extension View {
+    /// For whatever is placed on a picture or follows a finger: in Arabic and Hebrew, SwiftUI would mirror the
+    /// positions, offsets and zoom anchors, but not the picture itself. Left stays left here.
+    func physicalDirection() -> some View { environment(\.layoutDirection, .leftToRight) }
+
+    /// Back to the direction of the language, for the texts inside a `physicalDirection()` view.
+    func languageDirection() -> some View {
+        environment(\.layoutDirection, AppLanguage.isRightToLeft ? .rightToLeft : .leftToRight)
+    }
+}
+
 // MARK: - Images
 
 /// Artwork or illustration image, filled and cropped, with optional zoom on a point.
@@ -181,6 +194,7 @@ struct ArtImage: View {
                 .frame(width: geo.size.width, height: geo.size.height)
                 .clipped()
         }
+        .physicalDirection()
     }
 
     /// Bundled asset, or picture of the online catalog (a lighter file for small frames).

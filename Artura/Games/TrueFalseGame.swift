@@ -38,6 +38,7 @@ struct TrueFalseGame: View {
                             .scaleEffect(0.94).offset(y: 14)
                     }
                     cardView(card)
+                        .languageDirection()
                         .offset(x: drag.width, y: drag.height * 0.2)
                         .rotationEffect(.degrees(Double(drag.width) / 18))
                         .gesture(
@@ -67,6 +68,7 @@ struct TrueFalseGame: View {
                         .transition(.asymmetric(insertion: .scale(scale: 0.94).combined(with: .opacity), removal: .opacity))
                 }
                 .frame(maxHeight: 430)
+                .physicalDirection()
 
                 Spacer(minLength: 0)
 
@@ -77,6 +79,8 @@ struct TrueFalseGame: View {
                         Button(L("True")) { respond(true) }
                             .buttonStyle(PillButtonStyle(fill: Palette.greenSoft, lip: Color(light: 0xBFE6CD, dark: 0x1E4A32), foreground: Color(light: 0x00663B, dark: 0x7FDCAA)))
                     }
+                    // Same sides as the swipe: right for true.
+                    .physicalDirection()
                     .transition(.opacity)
                 } else {
                     Button(index >= deck.count - 1 ? L("See my score") : L("Next")) { advance() }

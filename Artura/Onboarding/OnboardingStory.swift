@@ -66,6 +66,7 @@ struct FlashTestScreen: View {
                     }
                 }
             }
+            .physicalDirection()
             .padding(.bottom, 34)
             .frame(maxHeight: .infinity)
             .enter(2)
@@ -74,6 +75,8 @@ struct FlashTestScreen: View {
                 Button(L("I don't know")) { answer(false) }.buttonStyle(.secondary)
                 Button(L("I know it")) { answer(true) }.buttonStyle(.primary)
             }
+            // Same sides as the swipe: right for "I know it".
+            .physicalDirection()
         }
         .padding(.horizontal, 24)
         .padding(.top, 12)

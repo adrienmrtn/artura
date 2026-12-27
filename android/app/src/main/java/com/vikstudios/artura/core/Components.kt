@@ -1,5 +1,8 @@
 package com.vikstudios.artura.core
 
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.runtime.CompositionLocalProvider
 import android.annotation.SuppressLint
 import android.os.Build
 import androidx.compose.animation.AnimatedVisibility
@@ -249,6 +252,14 @@ fun OptionRow(title: String, selected: Boolean, subtitle: String? = null, onClic
         AnimatedVisibility(selected, enter = scaleIn() + fadeIn(), exit = scaleOut() + fadeOut()) { CheckBadge() }
     }
 }
+
+/**
+ * For whatever is placed on a picture or follows a finger: in Arabic and Hebrew, Compose would mirror the
+ * offsets, but not the picture itself. Left stays left here.
+ */
+@Composable
+fun PhysicalDirection(content: @Composable () -> Unit) =
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr, content = content)
 
 // MARK: - Images
 

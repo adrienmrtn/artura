@@ -1,5 +1,6 @@
 package com.vikstudios.artura.games
 
+import com.vikstudios.artura.core.PhysicalDirection
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
@@ -148,12 +149,13 @@ fun TrueFalseGame(onFinish: (Int, Int) -> Unit) {
 
         AnimatedContent(answer == null, transitionSpec = { fadeIn() togetherWith fadeOut() }, label = "buttons") { open ->
             if (open) {
-                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                // Same sides as the swipe: right for true.
+                PhysicalDirection { Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     PillButton(L("False"), Modifier.weight(1f), fill = Palette.redSoft, lip = if (Palette.isDark) hexColor(0x5A2622) else hexColor(0xF2C9C5),
                         foreground = if (Palette.isDark) hexColor(0xFFB4AB) else hexColor(0x8C1D18)) { respond(false) }
                     PillButton(L("True"), Modifier.weight(1f), fill = Palette.greenSoft, lip = if (Palette.isDark) hexColor(0x1E4A31) else hexColor(0xBFE6CD),
                         foreground = if (Palette.isDark) hexColor(0x8FE3B5) else hexColor(0x00663B)) { respond(true) }
-                }
+                } }
             } else {
                 PillButton(if (index >= deck.size - 1) L("See my score") else L("Next")) { advance() }
             }
