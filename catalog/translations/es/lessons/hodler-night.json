@@ -1,0 +1,36 @@
+{
+"teaser": "Un hombre despierta con la muerte agazapada encima. La ciudad de Ginebra hizo descolgar el cuadro.",
+"lesson": [
+{"type":"text","text":"En 1890 Ferdinand Hodler tenía 37 años, vivía en Ginebra y andaba casi sin dinero: pintaba letreros y se presentaba a cualquier concurso con premio en metálico. Tenía un hijo de tres años con una mujer, Augustine Dupin, y acababa de casarse con otra, Bertha Stucki. El matrimonio no duraría ni dos años."},
+{"type":"text","text":"Sobre todo, tenía miedo. La tuberculosis había matado a su padre, luego a su madre y después a todos sus hermanos. Con poco más de treinta años, ya era el último de la familia. Una vez dijo que en su hogar había sido un continuo morir, como si en casa siempre hubiera un muerto."},
+{"type":"text","text":"Así que lo volcó todo en un lienzo de tres metros de ancho (116 por 299 cm): su miedo, su propia imagen y, según se cuenta, a las dos mujeres de su vida. Pintó durmientes tendidos en el suelo desnudo bajo mantas oscuras. Seis descansan tranquilos. El séptimo, no."},
+{"type":"find","text":"Solo una persona del cuadro tiene los ojos abiertos. Búscala.","spots":[
+{"title":"El que despierta","text":"En el centro, un hombre con barba alza la cabeza de golpe, con los ojos como platos. Es la cara del propio Hodler. Ha despertado y tiene algo sentado encima."}
+]},
+{"type":"text","text":"Ese algo es una figura envuelta de pies a cabeza en tela negra, acuclillada sobre él, sin rostro visible. El hombre la empuja con las dos manos, y se ven tensarse todos los músculos de sus brazos. Hodler dibujó el cuerpo del hombre del natural, con un contorno duro, como de escultura, tal como le habían enseñado."},
+{"type":"fact","text":"En el marco original Hodler escribió una frase en francés. Viene a decir que más de uno que se acuesta tranquilo por la noche no despertará a la mañana siguiente."},
+{"type":"text","text":"La forma negra es, entonces, la muerte, o el terror de que llegue de noche. Pero fíjate en cómo coloca Hodler a los demás en torno a la pesadilla. No componen una escena natural: están dispuestos en filas, casi como un estampado."},
+{"type":"lines","text":"Sigue el trazado de los durmientes.","lines":[
+{"label":"Fila de arriba","text":"Una pareja a la izquierda y un hombre solo a la derecha descansan a la misma altura, con los cuerpos tendidos a lo ancho. Piel pálida, tela oscura, suelo claro: los mismos tres tonos se repiten."},
+{"label":"Fila de abajo","text":"Otra franja de durmientes recorre la parte inferior: una figura encogida a la izquierda y una pareja a la derecha. Los cuerpos horizontales dicen reposo, quietud, calma."},
+{"label":"La masa negra","text":"En medio de tanta horizontal se levanta un bloque oscuro y vertical. Rompe el patrón como un grito rompe el silencio."}
+]},
+{"type":"text","text":"Más tarde Hodler dio nombre a este método: paralelismo. Se refería a repetir formas parecidas, una junto a otra, para intensificar una emoción, igual que una hilera de árboles idénticos o un coro de voces impresiona más que uno solo. La noche es el primer cuadro en el que lo probó a fondo."},
+{"type":"text","text":"En febrero de 1891 presentó el lienzo a la exposición municipal de Ginebra. Días antes de la inauguración, las autoridades mandaron retirarlo: unas parejas desnudas acostadas juntas les parecieron indecentes. Los moribundos, por lo visto, no molestaban a nadie."},
+{"type":"fact","text":"Hodler respondió alquilando una sala cercana y cobrando un franco por entrar a ver el cuadro prohibido. El escándalo le hizo la publicidad. Ganó bastante más de mil francos, suficiente para enviar el enorme lienzo a París."},
+{"type":"text","text":"En París se colgó ese mismo año en una gran exposición, y uno de los organizadores lo elogió expresamente: Pierre Puvis de Chavannes, el gran patriarca de la pintura mural francesa. Para un pintor suizo en apuros, aquel aplauso lo cambió todo: llegaron invitaciones de Múnich, Berlín y Viena."},
+{"type":"key","text":"La noche convierte un miedo íntimo en un diseño riguroso. Las filas de durmientes serenos son lo que hace tan aterrador al único hombre que despierta."}
+],
+"quiz": [
+{"question":"¿Qué cara puso Hodler al hombre aterrado del centro?","options":["La de su padre","La suya","La de un modelo a sueldo"],"explanation":"El hombre que despierta es un autorretrato."},
+{"question":"¿Por qué Ginebra retiró el cuadro de su exposición en 1891?","options":["Las parejas desnudas se consideraron indecentes","Era demasiado grande para la sala","Insultaba al alcalde"],"explanation":"Las autoridades no aceptaron las parejas desnudas acostadas juntas."},
+{"question":"¿Qué hizo Hodler tras la prohibición?","options":["Destruyó el lienzo","Vistió las figuras con ropa","Lo mostró en una sala alquilada a un franco la entrada"],"explanation":"Aquella exhibición privada pagó el viaje del cuadro a París."},
+{"question":"¿Qué significa el paralelismo de Hodler?","options":["Pintar dos lienzos a la vez","Repetir formas parecidas, una junto a otra, para intensificar una emoción","Usar solo pinceladas paralelas"],"explanation":"Repitió formas semejantes, aquí filas de durmientes, para intensificar el ambiente."},
+{"question":"¿Qué pintor francés elogió La noche en París?","options":["Pierre Puvis de Chavannes","Édouard Manet","Paul Cézanne"],"explanation":"Puvis de Chavannes lo destacó con sus elogios."}
+],
+"facts": [
+{"text":"La tuberculosis se llevó a los padres y a todos los hermanos de Hodler.","explanation":"Poco después de cumplir los treinta era el único superviviente de su familia."},
+{"text":"Todas las figuras de La noche están dormidas.","explanation":"El hombre del centro ha despertado aterrado."},
+{"text":"La figura negra del centro tiene un rostro claramente pintado.","explanation":"Va envuelta por completo en tela negra, sin rostro visible."}
+]
+}
