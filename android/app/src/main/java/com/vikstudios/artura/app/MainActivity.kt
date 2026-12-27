@@ -64,6 +64,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ProcessLifecycleOwner
+import androidx.lifecycle.compose.LifecycleEventEffect
 import com.vikstudios.artura.R
 import com.vikstudios.artura.core.AType
 import com.vikstudios.artura.core.Anim
@@ -184,6 +185,9 @@ fun RootView() {
         delay(2400)
         splash = false
     }
+    // A new day, perhaps: the feed and the widget show its artwork.
+    val content = LocalContent.current
+    LifecycleEventEffect(Lifecycle.Event.ON_START) { content.becameActive() }
     // Special offers (Christmas…), from the Supabase table promo_campaigns. Once per launch.
     LaunchedEffect(Unit) { PromoCenter.start(context, pro) }
     val offer = PromoCenter.presented

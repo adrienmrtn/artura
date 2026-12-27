@@ -55,6 +55,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
@@ -145,7 +146,7 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
 
     /** Today's artwork first, then the ones not read yet, then the rest. Shuffled anew at each launch, then kept. */
     val artworkCount = content.artworks.size
-    val order = rememberSaveable(artworkCount) {
+    val shuffled = rememberSaveable(artworkCount) {
         val random = Random(sessionSeed)
         val daily = content.artworkOfTheDay?.id
         val others = content.artworks.filter { it.id != daily }.shuffled(random)
@@ -154,14 +155,24 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
         val read = others.filter { it.id in completed }
         listOfNotNull(daily) + (unread + read).map { it.id }
     }
+    // A new day, or the online calendar has just arrived: its artwork goes on top, the rest keeps its order.
+    val dailyId = content.artworkOfTheDay?.id
+    val order = remember(shuffled, dailyId) { (listOfNotNull(dailyId) + shuffled).distinct() }
     val items = order.mapNotNull { content.artwork(it) }
         .filter { filter.matches(it, user.profile.completedLessons.contains(it.id)) }
-    val dailyId = content.artworkOfTheDay?.id
 
     Box(Modifier.fillMaxSize().background(Palette.bg)) {
         // A new filter starts the feed again from the top.
         key(filter) {
             val pager = rememberPagerState { items.size + 1 }
+            val latestItems by rememberUpdatedState(items)
+            // Someone further down keeps the artwork they are looking at (the pages have keys);
+            // someone on yesterday's artwork, at the top, gets today's.
+            var topId by remember { mutableStateOf(dailyId) }
+            LaunchedEffect(dailyId) {
+                if (topId != dailyId && (pager.currentPage == 0 || latestItems.getOrNull(pager.currentPage)?.id == topId)) pager.scrollToPage(0)
+                topId = dailyId
+            }
             LaunchedEffect(pager) {
                 var previous: Int? = null
                 snapshotFlow { pager.currentPage }.distinctUntilChanged().collect { page ->
@@ -169,6 +180,7 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
                     if (previous != null) Haptics.rigid()
                     val counts = previous != null
                     previous = page
+                    val items = latestItems
                     items.getOrNull(page)?.let { Analytics.track("feed_artwork_viewed", mapOf("artwork" to it.id)) }
                     // A special offer may come after a few paintings (see PromoCenter).
                     if (counts && items.getOrNull(page) != null) PromoCenter.feedCardViewed()
@@ -178,7 +190,8 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
                         .forEach { context.imageLoader.enqueue(ImageRequest.Builder(context).data(it).build()) }
                 }
             }
-            VerticalPager(pager, Modifier.fillMaxSize().statusBarsPadding(), beyondViewportPageCount = 1) { index ->
+            VerticalPager(pager, Modifier.fillMaxSize().statusBarsPadding(), beyondViewportPageCount = 1,
+                key = { items.getOrNull(it)?.id ?: "end" }) { index ->
                 val art = items.getOrNull(index)
                 if (art != null) {
                     FeedCard(

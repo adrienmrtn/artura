@@ -82,7 +82,7 @@ Le calendrier est dans la table Supabase `daily_artworks` : une ligne par date. 
 - `fallback_slug` est l'œuvre montrée dans les langues où le cours de `artwork_slug` n'est pas encore traduit. Pour montrer la même œuvre à tout le monde, mettre une œuvre traduite dans `artwork_slug`.
 - Le calendrier va jusqu'au 8 juillet 2028. Pour le prolonger, dans le SQL Editor : `select private.fill_daily_artworks('2029-12-31');` (les dates déjà remplies ne changent pas).
 - Pour une date sans ligne, l'appli applique sa propre règle (`ContentStore.artworkOfTheDay`).
-- La version Android ne lit pas encore ce calendrier.
+- iPhone et Android lisent le même calendrier.
 
 ## Build automatique
 

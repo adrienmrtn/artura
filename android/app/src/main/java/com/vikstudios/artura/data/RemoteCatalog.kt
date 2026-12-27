@@ -17,6 +17,7 @@ import java.io.File
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
+import java.time.LocalDate
 
 /**
  * The online catalog (Supabase): artworks, movements, lessons and images.
@@ -77,6 +78,9 @@ object RemoteCatalog {
         @SerialName("movement_id") val movementId: String, val name: String, val period: String? = null,
         val summary: String? = null, val description: String? = null)
 
+    @Serializable private data class DailyRow(
+        val day: String, @SerialName("artwork_slug") val artworkSlug: String, @SerialName("fallback_slug") val fallbackSlug: String? = null)
+
     @Serializable private data class PublishedRow(@SerialName("artwork_slug") val artworkSlug: String)
 
     // MARK: Requests
@@ -110,6 +114,14 @@ object RemoteCatalog {
         }
         @Suppress("UNREACHABLE_CODE")
         all
+    }
+
+    /** The calendar of the artwork of the day (table daily_artworks), by date ("2026-12-25"), for the coming weeks. */
+    suspend fun dailyCalendar(): Map<String, ScheduledArtwork> {
+        val today = LocalDate.now()
+        return rows("daily_artworks",
+            "select=day,artwork_slug,fallback_slug&day=gte.${today.minusDays(2)}&day=lte.${today.plusDays(60)}&order=day",
+            DailyRow.serializer()).associate { it.day to ScheduledArtwork(it.artworkSlug, it.fallbackSlug) }
     }
 
     /** Movements and artworks, with their true/false facts but without the lessons (loaded one by one). */
@@ -208,8 +220,13 @@ object RemoteCatalog {
     }
 }
 
+/** One date of the calendar of the artwork of the day. `fallback` replaces `slug` where it is not translated. */
+@Serializable
+data class ScheduledArtwork(val slug: String, val fallback: String? = null)
+
 /** Copy of the online catalog kept on the device, so the app opens instantly and works offline. */
 object CatalogCache {
+    private val dailySerializer = MapSerializer(String.serializer(), ScheduledArtwork.serializer())
     private lateinit var folder: File
 
     fun init(context: Context) {
@@ -234,6 +251,10 @@ object CatalogCache {
 
     fun loadIndex(): ContentBundle? = read(indexFile, ContentBundle.serializer())
     fun saveIndex(bundle: ContentBundle) = write(indexFile, ContentBundle.serializer(), bundle)
+
+    private val dailyFile get() = File(folder, "daily.json")
+    fun loadDaily(): Map<String, ScheduledArtwork> = read(dailyFile, dailySerializer) ?: emptyMap()
+    fun saveDaily(calendar: Map<String, ScheduledArtwork>) = write(dailyFile, dailySerializer, calendar)
 
     /** Age of the saved catalog, in seconds (null if there is none). */
     val indexAge: Long? get() = if (indexFile.exists()) (System.currentTimeMillis() - indexFile.lastModified()) / 1000 else null
