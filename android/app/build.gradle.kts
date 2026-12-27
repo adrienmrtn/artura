@@ -23,9 +23,10 @@ android {
         applicationId = "com.vikstudios.artura"
         minSdk = 26
         targetSdk = 36
-        // Each upload to Google Play needs a higher number: the release workflow passes its run number.
-        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 30
-        versionName = "2.7"
+        // Each upload to Google Play needs a higher number (153 is online). This one is used by Android Studio:
+        // raise it before each upload. The release workflow passes its own (200 + its run number).
+        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 154
+        versionName = "2.7.1"
     }
 
     signingConfigs {

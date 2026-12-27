@@ -38,7 +38,7 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           # Chaque envoi doit avoir un numéro plus grand que le précédent.
-          export ANDROID_VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
+          export ANDROID_VERSION_CODE=$((200 + GITHUB_RUN_NUMBER))
           echo "Numéro de version : $ANDROID_VERSION_CODE"
           ./gradlew :app:bundleRelease --console=plain
       - uses: actions/upload-artifact@v4
