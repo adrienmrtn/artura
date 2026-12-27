@@ -1,0 +1,37 @@
+{
+ "teaser": "Uma vela, duas chamas e uma mulher que nos esconde o rosto.",
+ "lesson": [
+  {"type": "text", "text": "Duas: é este o número de chamas que ardem neste quadro. Mas conta as velas da sala e só encontras uma. A segunda chama é um fantasma, um reflexo num espelho. Georges de La Tour construiu um quadro inteiro sobre esse desdobramento e sobre a escuridão que o rodeia."},
+  {"type": "text", "text": "Mais de metade da tela é quase negra. Nesse negrume está sentada uma jovem de blusa branca e saia vermelha, com o cabelo comprido solto pelas costas. Não olha para nós. Vemos-lhe o cabelo, a linha de uma face, a ponta do nariz e as mãos entrelaçadas."},
+  {"type": "text", "text": "É Maria Madalena. A tradição da Igreja fez dela uma mulher que vivia para o prazer e o luxo, encontrou Jesus e largou tudo. Os pintores adoravam o momento dessa mudança de coração, a penitência: o instante em que alguém olha para a sua vida e decide viver de outra maneira."},
+  {"type": "fact", "text": "La Tour voltou a este tema vezes sem conta. Chegaram até nós quatro Madalenas suas, em Nova Iorque, Paris, Washington e Los Angeles. Todas mostram a mesma mulher, sozinha na noite, com uma chama e uma caveira, e não há duas compostas da mesma maneira."},
+  {"type": "text", "text": "Como se pinta uma decisão, algo que acontece na cabeça de alguém cujo rosto não vemos? La Tour deixa os objetos falar por ela. Uns estão em cima da mesa, outros já foram deitados fora."},
+  {"type": "find", "text": "Ela tirou as joias, e nem todas foram parar em cima da mesa. Onde terão caído as outras?", "spots": [
+   {"title": "Joias no chão", "text": "Lá em baixo, no escuro, junto aos pés, há um brinco e pedaços de corrente de ouro, largados como lixo. Quase passam despercebidos, e é essa a ideia: já não contam."}
+  ]},
+  {"type": "text", "text": "Com as joias no chão, a história ganha um antes e um depois. O que fica à luz é uma lista curta de coisas, e cada uma tinha um sentido claro para quem as via no século XVII."},
+  {"type": "tour", "title": "O que a luz guarda", "text": "Desce do espelho até ao colo dela.", "spots": [
+   {"title": "Chama e reflexo", "text": "A vela verdadeira está à frente, no castiçal. A sua gémea, mais curta e um pouco mais fraca, vive no vidro. Uma chama gasta-se e apaga-se: representa uma vida que passa."},
+   {"title": "O espelho", "text": "Uma pesada moldura dourada, o objeto mais caro que aqui se vê. O espelho significava vaidade, o amor pela própria beleza. Este já não mostra a cara dela, só a luz."},
+   {"title": "As pérolas", "text": "Um longo fio de pérolas está amontoado junto ao castiçal, tirado e posto de parte. Ela ainda não o atirou ao chão com o resto."},
+   {"title": "Mãos sobre a caveira", "text": "Tem os dedos entrelaçados sobre uma caveira pousada no colo. Segura a morte com calma, como um livro que acabou de ler. O gesto está mais perto da oração do que do medo."}
+  ]},
+  {"type": "key", "text": "Uma vela, um espelho, uma caveira: aos quadros feitos de lembretes de que a vida é curta chama-se «vanitas», vaidade em latim. La Tour transforma essa velha lista de símbolos num só momento de sossego."},
+  {"type": "text", "text": "O estilo faz o resto. La Tour simplifica tudo o que a chama toca: a manga torna-se um cilindro liso, a caveira um ovo, a saia uma longa encosta vermelha que desce até ao chão. Não há testa franzida nem lágrimas. É dessa geometria que vem o silêncio."},
+  {"type": "fact", "text": "O truque de iluminar uma cena com uma única chama à vista veio dos seguidores do italiano Caravaggio, sobretudo de artistas holandeses que tinham trabalhado em Roma. La Tour, no pequeno ducado da Lorena, tornou-o de tal modo seu que a luz das velas se tornou a sua imagem de marca."},
+  {"type": "text", "text": "Quando pintou estas noites, a sua região atravessava anos terríveis de guerra e peste. Quadros de santos que encaram a morte e escolhem a calma tinham um atrativo evidente. Talvez por isso os colecionadores lhe continuassem a pedir mais uma Madalena."},
+  {"type": "key", "text": "Volta às duas chamas: uma é a própria coisa, a outra apenas a sua imagem. Ela está virada para as duas, a decidir que vida quer. E La Tour detém o relógio mesmo antes de lhe conhecermos a cara."}
+ ],
+ "quiz": [
+  {"question": "Porque há duas chamas no quadro?", "options": ["Há duas velas em cima da mesa", "Uma só vela reflete-se no espelho", "Há uma candeia de azeite a arder atrás da vela"], "explanation": "A segunda chama é o reflexo da única vela no espelho."},
+  {"question": "Sobre o que pousa Maria Madalena as mãos?", "options": ["Sobre uma caveira", "Sobre uma Bíblia", "Sobre um guarda-joias"], "explanation": "As mãos entrelaçadas assentam numa caveira que ela tem no colo."},
+  {"question": "Onde foram parar algumas das suas joias?", "options": ["Ao seu pescoço", "Ao interior da moldura do espelho", "Ao chão, no fundo do quadro"], "explanation": "Um brinco e correntes estão abandonados no escuro, junto aos pés."},
+  {"question": "O que é uma «vanitas»?", "options": ["O retrato de um santo", "Um quadro feito de lembretes de que a vida é curta", "Uma pintura feita de noite"], "explanation": "Velas, espelhos e caveiras são símbolos típicos da vanitas."},
+  {"question": "Quantas Madalenas de La Tour chegaram até nós?", "options": ["Quatro", "Uma", "Doze"], "explanation": "Estão em Nova Iorque, Paris, Washington e Los Angeles."}
+ ],
+ "facts": [
+  {"text": "Maria Madalena olha de frente para quem vê o quadro.", "explanation": "Está virada para o outro lado, e pouco mais vemos do que o contorno do rosto."},
+  {"text": "La Tour pintou as pregas e os objetos como formas simples e lisas.", "explanation": "A manga, a caveira e a saia reduzem-se a formas quase geométricas."},
+  {"text": "O espelho do quadro mostra o rosto dela.", "explanation": "Só reflete a vela e a sua chama."}
+ ]
+}
