@@ -1,0 +1,36 @@
+{
+ "teaser": "Lángoló ég, egy tó, egy erdő, és sehol egyetlen emberi lény.",
+ "lesson": [
+  {"type": "text", "text": "Nulla. Ennyi ember van ezen a festményen. És nulla kunyhó, csónak, ösvény, kerítés vagy kéményfüst. 1860-ban az amerikai tájképeken szinte mindig akadt valami jele annak, hogy járt ott ember, ha más nem, egy fejszével kivágott fa tönkje. Frederic Church mindet eltüntette."},
+  {"type": "text", "text": "Ami marad: egy tó erdős dombok között, a naplemente utolsó percében. Maga a nap már lebukott a gerinc mögé. A fénye a látóhatár alól lövell felfelé, és vörösen lángra gyújtja a felhők alját, miközben a föld szinte feketeségbe süpped."},
+  {"type": "text", "text": "A cím vadont, érintetlen természetet ígér, és Church ismert ilyet: éveken át Maine-ben töltötte a nyarakat, túrázott és rajzolt a Mount Katahdin körül és a tengerparton. A kép mégsem egy bizonyos tó portréja. New York-i műtermében rakta össze, égről és fákról készült sok kis olajvázlatból."},
+  {"type": "fact", "text": "Church naplementekor kezében festékekkel szokott kirohanni a szabadba. Égtanulmányait percek alatt festette kis táblákra, mert egy felhő színe teljesen megváltozhat, amíg kikevered."},
+  {"type": "text", "text": "Egy élőlényt azért hagyott a képen. Jóval kisebbet, mint amire egy másfél méternél szélesebb vásznon számítanál."},
+  {"type": "find", "text": "Valahol ebben a tájban egyetlen madár üldögél, és veled együtt nézi a naplementét. Hol van?", "spots": [
+   {"title": "Az őrszem", "text": "A bal szélen, egy kiszáradt fa legtetején apró, sötét madár ül. A képen belül rajta kívül nincs más, aki látná, ami történik: ő az egyetlen szemtanú."}
+  ]},
+  {"type": "text", "text": "Ezzel a madárral az ürességet hirtelen figyeli valaki. És figyeled te is, magasról, a víz fölül, jobbra tőled egy sziklapárkánnyal. Most pedig nézd azt, ami a vászon kétharmadát elfoglalja: az eget. Vadnak látszik, pedig szigorú rend van benne."},
+  {"type": "lines", "text": "Három vonal tartja össze ezt a naplementét.", "lines": [
+   {"label": "A vörös átló", "text": "A felhők hosszú, párhuzamos sávokban emelkednek jobbra felfelé. Alulról nézve az ilyen sávok mintha abból a pontból nyílnának legyezőként, ahol a nap lement, és oda húzzák vissza a szemed."},
+   {"label": "A sötét látóhatár", "text": "A dombok lapos, szinte részletek nélküli árnyképet adnak. Hozzájuk képest a középső sárga rés sokkal fényesebbnek látszik, mint amilyen bármely festék valójában lehet."},
+   {"label": "Visszhang a tóban", "text": "Az ég vöröse a vízben másodszor is leereszkedik. A tó tükörként működik a kép sötét felében, így az izzás nem reked odafent."}
+  ]},
+  {"type": "text", "text": "Figyeld meg, milyen színeket tesz a vörös mellé: bal és jobb felül hideg kékeszöld égcsíkokat. A vörös és a zöld ellentétpár, és mindkettő felerősíti a másikat. E hűvös foltok nélkül az ég zavarossá válna."},
+  {"type": "fact", "text": "Az ilyen erős vörösök és narancsok részben a kémia ajándékai. Church életében a festékgyártók új, fémalapú pigmenteket dobtak piacra, köztük ragyogó kadmiumsárgákat és kadmiumnarancsokat, amilyenek a korábbi festőknek sosem voltak."},
+  {"type": "key", "text": "A drámát itt a kontraszt adja, nem pedig hozzáadott események. Church vakítóan fényes eget állított szembe szinte fekete, néma földdel, és semmit sem tett közéjük."},
+  {"type": "text", "text": "A képet 1860-ban mutatták be New Yorkban, és azonnal csodálni kezdték. Egy éven belül az Egyesült Államok háborúban állt önmagával. Később sokan figyelmeztetésnek látták azt a vérvörös eget, mintha az ország érintetlen Édenkertje az utolsó nyugodt estéjét élné."},
+  {"type": "text", "text": "Vajon Church ezt akarta? Erről nem maradt fenn nyilatkozata. Lehet, hogy egyszerűen minden idők legintenzívebb festett naplementéjét akarta megfesteni. A kép előtt állva te döntöd el, melyik festményt látod: csendes estét vagy egy vihar előestéjét."}
+ ],
+ "quiz": [
+  {"question": "Mi hiányzik erről a tájképről, ami 1860-ban szokatlan volt?", "options": ["Az emberek minden nyoma", "A víz", "A fák"], "explanation": "Nincs rajta ember, épület, csónak vagy ösvény."},
+  {"question": "Hol van a nap a képen?", "options": ["Magasan a felhők fölött", "A tó tükrében", "Már a látóhatár alatt, és alulról világítja meg a felhőket"], "explanation": "Lebukott a gerinc mögé, a fénye alulról éri a felhőket."},
+  {"question": "Hogyan tette Church még erőteljesebbé a vörös felhőket?", "options": ["Aranyfüstöt tett rájuk", "Hűvös kékeszöld égfoltokat festett melléjük", "Csak az eget lakkozta le"], "explanation": "A vörös és a zöld ellentétpár, felerősítik egymást."},
+  {"question": "Melyik vidék ihlette a tájat?", "options": ["A Sziklás-hegység", "Az Andok", "Maine erdei és tavai"], "explanation": "Church éveken át rajzolt Maine-ben, a Mount Katahdin körül és a parton."},
+  {"question": "Melyik az egyetlen élőlény a képen?", "options": ["Egy kis madár egy kiszáradt fán", "Egy szarvas a víz szélén", "Egy halász egy kenuban"], "explanation": "Apró madár ül a bal szélső csupasz fa tetején."}
+ ],
+ "facts": [
+  {"text": "Church a helyszínen, egyetlen este alatt festette ezt a látványt egy maine-i tó partján.", "explanation": "New York-i műtermében állította össze sok gyors szabadtéri vázlatból."},
+  {"text": "A tó a festmény sötétebb alsó felében megismétli az ég vörösét.", "explanation": "A víz tükörként viszi lefelé az izzást."},
+  {"text": "Church leírta, hogy a festmény a polgárháború jóslata.", "explanation": "Ez az olvasat későbbi nézőktől származik, ő ilyen nyilatkozatot nem hagyott."}
+ ]
+}
