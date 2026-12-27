@@ -20,10 +20,11 @@ struct ExploreView: View {
         }
     }
 
-    @State private var filter: Filter = .movements
+    @State private var filter: Filter = AppDebug.string("exploreFilter").flatMap(Filter.init(rawValue:)) ?? .movements
     @State private var query = ""
     @State private var course: Artwork?
     @State private var movement: Movement?
+    @State private var showMap = AppDebug.flag("museumMap")
 
     private var searchResults: [Artwork] {
         let q = query.trimmingCharacters(in: .whitespaces).folding(options: [.diacriticInsensitive, .caseInsensitive], locale: nil)
@@ -75,7 +76,9 @@ struct ExploreView: View {
                         case .movements: movementsList
                         case .artists: grouped(by: { $0.artist })
                         case .periods: periodsList
-                        case .museums: grouped(by: { $0.museum })
+                        case .museums:
+                            museumsNearYou
+                            grouped(by: { $0.museum })
                         }
                     }
                 }
@@ -88,6 +91,7 @@ struct ExploreView: View {
         .scrollDismissesKeyboard(.immediately)
         .ignoresSafeArea(edges: .top)
         .fullScreenCover(item: $course) { CourseFlow(artwork: $0) }
+        .fullScreenCover(isPresented: $showMap) { MuseumMapView() }
         .sheet(item: $movement) { item in
             MovementDetailView(movement: item)
                 .presentationDragIndicator(.visible)
@@ -181,6 +185,31 @@ struct ExploreView: View {
             .buttonStyle(.pressable)
             .appearUp(0.05 * Double(i + 1))
         }
+    }
+
+    /// Opens the map. The location is only asked for there.
+    private var museumsNearYou: some View {
+        Button {
+            showMap = true
+        } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "map.fill")
+                    .font(.system(size: 20, weight: .semibold))
+                    .foregroundStyle(.white)
+                    .frame(width: 48, height: 48)
+                    .background(Circle().fill(Palette.blue))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(L("Museums near you")).font(.bodyStrong).foregroundStyle(Palette.ink)
+                    Text(L("See them on a map and get directions")).font(.aCaption).foregroundStyle(Palette.muted)
+                }
+                .multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.forward").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.ink)
+            }
+            .padding(14)
+            .background(RoundedRectangle(cornerRadius: 16).fill(Palette.mist))
+        }
+        .buttonStyle(.pressable)
     }
 
     private var periodsList: some View {
