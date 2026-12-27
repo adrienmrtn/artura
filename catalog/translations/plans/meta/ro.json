@@ -1,277 +1,1682 @@
 {
- "riace-bronzes": {"title": "Bronzurile din Riace", "artist": "Anonim (Grecia)", "year_label": "460 î.Hr.", "museum": "Muzeul Arheologic Național, Reggio Calabria"},
- "michelangelo-the-last-judgment": {"title": "Judecata de Apoi", "artist": "Michelangelo", "year_label": "1541", "museum": "Capela Sixtină, Cetatea Vaticanului"},
- "manet-a-bar-at-the-folies-bergere": {"title": "Un bar la Folies-Bergère", "artist": "Édouard Manet", "year_label": "1882", "museum": "Galeria Courtauld, Londra"},
- "millet-the-angelus": {"title": "Angelus", "artist": "Jean-François Millet", "year_label": "1859", "museum": "Muzeul d'Orsay, Paris"},
- "gogh-self-portrait-with-bandaged-ear": {"title": "Autoportret cu urechea bandajată", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Galeria Courtauld, Londra"},
- "marc-the-yellow-cow": {"title": "Vaca galbenă", "artist": "Franz Marc", "year_label": "1911", "museum": "Muzeul Solomon R. Guggenheim, New York"},
- "younger-portrait-of-henry-viii": {"title": "Portretul lui Henric al VIII-lea", "artist": "Hans Holbein cel Tânăr", "year_label": "1537", "museum": "Muzeul Thyssen-Bornemisza, Madrid"},
- "heda-still-life-with-a-gilt-cup": {"title": "Natură moartă cu cupă aurită", "artist": "Willem Claesz. Heda", "year_label": "1635", "museum": "Rijksmuseum, Amsterdam"},
- "boucher-madame-de-pompadour": {"title": "Madame de Pompadour", "artist": "François Boucher", "year_label": "1756", "museum": "Alte Pinakothek, München"},
- "gan-night-shining-white": {"title": "Albul care luminează noaptea", "artist": "Han Gan", "year_label": "750", "museum": "Metropolitan Museum of Art, New York"},
- "stella-brooklyn-bridge": {"title": "Podul Brooklyn", "artist": "Joseph Stella", "year_label": "1920", "museum": "Galeria de Artă a Universității Yale, New Haven"},
- "vermeer-young-woman-with-a-water-pitcher": {"title": "Tânără cu urcior", "artist": "Johannes Vermeer", "year_label": "1662", "museum": "Metropolitan Museum of Art, New York"},
- "equestrian-statue-of-marcus-aurelius": {"title": "Statuia ecvestră a lui Marcus Aurelius", "artist": "Anonim (Roma)", "year_label": "175", "museum": "Muzeele Capitoline, Roma"},
- "wilton-diptych": {"title": "Dipticul Wilton", "artist": "Anonim", "year_label": "1397", "museum": "National Gallery, Londra"},
- "goes-portinari-altarpiece": {"title": "Tripticul Portinari", "artist": "Hugo van der Goes", "year_label": "1475", "museum": "Uffizi, Florența"},
- "hiroshige-naruto-whirlpool-awa-province": {"title": "Vârtejul de la Naruto, provincia Awa", "artist": "Utagawa Hiroshige", "year_label": "1855", "museum": "Metropolitan Museum of Art, New York"},
- "ingres-the-turkish-bath": {"title": "Baia turcească", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1862", "museum": "Luvru, Paris"},
- "monet-bridge-over-a-pond-of-water-lilies": {"title": "Pod peste un iaz cu nuferi", "artist": "Claude Monet", "year_label": "1899", "museum": "Metropolitan Museum of Art, New York"},
- "delacroix-women-of-algiers-in-their-apartment": {"title": "Femeile din Alger în apartamentul lor", "artist": "Eugène Delacroix", "year_label": "1834", "museum": "Luvru, Paris"},
- "turner-the-slave-ship": {"title": "Corabia negrieră", "artist": "J. M. W. Turner", "year_label": "1840", "museum": "Muzeul de Arte Frumoase, Boston"},
- "angelico-the-annunciation": {"title": "Buna Vestire", "artist": "Fra Angelico", "year_label": "1443", "museum": "Muzeul San Marco, Florența"},
- "malevich-suprematist-composition-white-on-white": {"title": "Compoziție suprematistă: Alb pe alb", "artist": "Kazimir Malevici", "year_label": "1918", "museum": "Muzeul de Artă Modernă, New York"},
- "xi-old-trees-level-distance": {"title": "Copaci bătrâni, zare întinsă", "artist": "Guo Xi", "year_label": "1080", "museum": "Metropolitan Museum of Art, New York"},
- "cezanne-boy-in-a-red-waistcoat": {"title": "Băiat cu vestă roșie", "artist": "Paul Cézanne", "year_label": "1890", "museum": "Galeria Națională de Artă, Washington"},
- "delaroche-the-execution-of-lady-jane-grey": {"title": "Execuția lui Lady Jane Grey", "artist": "Paul Delaroche", "year_label": "1833", "museum": "National Gallery, Londra"},
- "duccio-madonna-and-child": {"title": "Madona cu Pruncul", "artist": "Duccio di Buoninsegna", "year_label": "1300", "museum": "Metropolitan Museum of Art, New York"},
- "mondrian-the-gray-tree": {"title": "Copacul gri", "artist": "Piet Mondrian", "year_label": "1911", "museum": "Kunstmuseum, Haga"},
- "asselijn-the-threatened-swan": {"title": "Lebăda amenințată", "artist": "Jan Asselijn", "year_label": "1650", "museum": "Rijksmuseum, Amsterdam"},
- "bastien-lepage-joan-of-arc": {"title": "Ioana d'Arc", "artist": "Jules Bastien-Lepage", "year_label": "1879", "museum": "Metropolitan Museum of Art, New York"},
- "blake-newton": {"title": "Newton", "artist": "William Blake", "year_label": "1795", "museum": "Tate Britain, Londra"},
- "klimt-judith-and-the-head-of-holofernes": {"title": "Iudita și capul lui Holofern", "artist": "Gustav Klimt", "year_label": "1901", "museum": "Belvedere, Viena"},
- "raphael-the-transfiguration": {"title": "Schimbarea la Față", "artist": "Rafael", "year_label": "1520", "museum": "Muzeele Vaticanului, Cetatea Vaticanului"},
- "rodin-the-kiss": {"title": "Sărutul", "artist": "Auguste Rodin", "year_label": "1889", "museum": "Muzeul Rodin, Paris"},
- "botticelli-primavera": {"title": "Primăvara", "artist": "Sandro Botticelli", "year_label": "1482", "museum": "Uffizi, Florența"},
- "courbet-sleep": {"title": "Somnul", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Petit Palais, Paris"},
- "courbet-young-ladies-on-the-banks-of-the-seine": {"title": "Domnișoarele de pe malul Senei", "artist": "Gustave Courbet", "year_label": "1857", "museum": "Petit Palais, Paris"},
- "david-the-death-of-socrates": {"title": "Moartea lui Socrate", "artist": "Jacques-Louis David", "year_label": "1787", "museum": "Metropolitan Museum of Art, New York"},
- "gogh-almond-blossom": {"title": "Migdal înflorit", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Muzeul Van Gogh, Amsterdam"},
- "monet-poppy-field": {"title": "Câmp cu maci", "artist": "Claude Monet", "year_label": "1873", "museum": "Muzeul d'Orsay, Paris"},
- "pissarro-boulevard-montmartre-at-night": {"title": "Bulevardul Montmartre noaptea", "artist": "Camille Pissarro", "year_label": "1897", "museum": "National Gallery, Londra"},
- "schiele-seated-woman-with-bent-knee": {"title": "Femeie șezând cu un genunchi îndoit", "artist": "Egon Schiele", "year_label": "1917", "museum": "Galeria Națională, Praga"},
- "veronese-the-wedding-at-cana": {"title": "Nunta din Cana", "artist": "Paolo Veronese", "year_label": "1563", "museum": "Luvru, Paris"},
- "aivazovsky-the-ninth-wave": {"title": "Al nouălea val", "artist": "Ivan Aivazovski", "year_label": "1850", "museum": "Muzeul Rus, Sankt Petersburg"},
- "alma-tadema-the-roses-of-heliogabalus": {"title": "Trandafirii lui Heliogabal", "artist": "Lawrence Alma-Tadema", "year_label": "1888", "museum": "Colecția Pérez Simón, Mexic"},
- "altdorfer-the-battle-of-alexander-at-issus": {"title": "Bătălia lui Alexandru de la Issos", "artist": "Albrecht Altdorfer", "year_label": "1529", "museum": "Alte Pinakothek, München"},
- "athenodoros-laocoon-and-his-sons": {"title": "Laocoon și fiii săi", "artist": "Agesandros, Athenodoros și Polidoros", "year_label": "30 î.Hr.", "museum": "Muzeele Vaticanului, Cetatea Vaticanului"},
- "bosch-ship-of-fools": {"title": "Corabia nebunilor", "artist": "Hieronymus Bosch", "year_label": "1500", "museum": "Luvru, Paris"},
- "bronzino-portrait-of-a-young-man": {"title": "Portretul unui tânăr", "artist": "Bronzino", "year_label": "1535", "museum": "Metropolitan Museum of Art, New York"},
- "bronzino-venus-cupid-folly-and-time": {"title": "Venus, Cupidon, Nesăbuința și Timpul", "artist": "Bronzino", "year_label": "1545", "museum": "National Gallery, Londra"},
- "cot-springtime": {"title": "Primăvara", "artist": "Pierre-Auguste Cot", "year_label": "1873", "museum": "Metropolitan Museum of Art, New York"},
- "elder-landscape-with-the-fall-of-icarus": {"title": "Peisaj cu căderea lui Icar", "artist": "Pieter Bruegel cel Bătrân (atribuit)", "year_label": "1560", "museum": "Muzeele Regale de Arte Frumoase ale Belgiei, Bruxelles"},
- "friedrich-the-monk-by-the-sea": {"title": "Călugărul pe malul mării", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "gogh-irises": {"title": "Irișii", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Muzeul J. Paul Getty, Los Angeles"},
- "gogh-self-portrait-1887": {"title": "Autoportret (1887)", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Rijksmuseum, Amsterdam"},
- "goya-saturn-devouring-his-son": {"title": "Saturn devorându-și fiul", "artist": "Francisco Goya", "year_label": "1823", "museum": "Prado, Madrid"},
- "hiroshige-night-snow-at-kambara": {"title": "Ninsoare de noapte la Kambara", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitan Museum of Art, New York"},
- "klimt-mada-primavesi": {"title": "Mäda Primavesi", "artist": "Gustav Klimt", "year_label": "1912", "museum": "Metropolitan Museum of Art, New York"},
- "leochares-apollo-belvedere": {"title": "Apollo Belvedere", "artist": "După Leochares", "year_label": "130", "museum": "Muzeele Vaticanului, Cetatea Vaticanului"},
- "modigliani-jeanne-hebuterne": {"title": "Jeanne Hébuterne", "artist": "Amedeo Modigliani", "year_label": "1919", "museum": "Metropolitan Museum of Art, New York"},
- "monet-the-japanese-footbridge": {"title": "Podul japonez", "artist": "Claude Monet", "year_label": "1899", "museum": "Galeria Națională de Artă, Washington"},
- "monet-the-magpie": {"title": "Coțofana", "artist": "Claude Monet", "year_label": "1869", "museum": "Muzeul d'Orsay, Paris"},
- "monet-water-lilies-agapanthus": {"title": "Nuferi (Agapanthus)", "artist": "Claude Monet", "year_label": "1920", "museum": "Muzeul de Artă din Cleveland"},
- "redon-the-cyclops": {"title": "Ciclopul", "artist": "Odilon Redon", "year_label": "1914", "museum": "Muzeul Kröller-Müller, Otterlo"},
- "rembrandt-the-storm-on-the-sea-of-galilee": {"title": "Furtună pe Marea Galileii", "artist": "Rembrandt", "year_label": "1633", "museum": "Muzeul Isabella Stewart Gardner, Boston"},
- "whistler-nocturne-in-black-and-gold-the-falling-rocket": {"title": "Nocturnă în negru și auriu: Racheta în cădere", "artist": "James McNeill Whistler", "year_label": "1875", "museum": "Institutul de Artă din Detroit"},
- "arcimboldo-summer": {"title": "Vara", "artist": "Giuseppe Arcimboldo", "year_label": "1563", "museum": "Kunsthistorisches Museum, Viena"},
- "bamberg-horseman": {"title": "Cavalerul din Bamberg", "artist": "Anonim", "year_label": "1235", "museum": "Catedrala din Bamberg"},
- "bernini-david": {"title": "David", "artist": "Gian Lorenzo Bernini", "year_label": "1624", "museum": "Galeria Borghese, Roma"},
- "boccioni-states-of-mind-i-the-farewells": {"title": "Stări sufletești I: Despărțirile", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Muzeul de Artă Modernă, New York"},
- "breton-the-song-of-the-lark": {"title": "Cântecul ciocârliei", "artist": "Jules Breton", "year_label": "1884", "museum": "Institutul de Artă din Chicago"},
- "caillebotte-the-floor-scrapers": {"title": "Rindeluitorii de parchet", "artist": "Gustave Caillebotte", "year_label": "1875", "museum": "Muzeul d'Orsay, Paris"},
- "cassatt-the-child-s-bath": {"title": "Baia copilului", "artist": "Mary Cassatt", "year_label": "1893", "museum": "Institutul de Artă din Chicago"},
- "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {"title": "Muntele Sainte-Victoire și viaductul din valea râului Arc", "artist": "Paul Cézanne", "year_label": "1885", "museum": "Metropolitan Museum of Art, New York"},
- "degas-little-dancer-aged-fourteen": {"title": "Mica dansatoare de paisprezece ani", "artist": "Edgar Degas", "year_label": "1881", "museum": "Galeria Națională de Artă, Washington"},
- "degas-the-star-l-etoile": {"title": "Steaua (L'Étoile)", "artist": "Edgar Degas", "year_label": "1877", "museum": "Muzeul d'Orsay, Paris"},
- "durer-knight-death-and-the-devil": {"title": "Cavalerul, Moartea și Diavolul", "artist": "Albrecht Dürer", "year_label": "1513", "museum": "Metropolitan Museum of Art, New York"},
- "durer-melencolia-i": {"title": "Melencolia I", "artist": "Albrecht Dürer", "year_label": "1514", "museum": "Metropolitan Museum of Art, New York"},
- "eakins-the-gross-clinic": {"title": "Clinica Gross", "artist": "Thomas Eakins", "year_label": "1875", "museum": "Muzeul de Artă din Philadelphia"},
- "elder-the-peasant-wedding": {"title": "Nunta țărănească", "artist": "Pieter Bruegel cel Bătrân", "year_label": "1567", "museum": "Kunsthistorisches Museum, Viena"},
- "fabriano-adoration-of-the-magi": {"title": "Adorația magilor", "artist": "Gentile da Fabriano", "year_label": "1423", "museum": "Uffizi, Florența"},
- "friedrich-the-abbey-in-the-oakwood": {"title": "Abația din pădurea de stejari", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "fuseli-the-nightmare": {"title": "Coșmarul", "artist": "Henry Fuseli", "year_label": "1781", "museum": "Detroit Institute of Arts"},
- "gauguin-tahitian-women-on-the-beach": {"title": "Femei din Tahiti pe plajă", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Muzeul d'Orsay, Paris"},
- "gogh-cafe-terrace-at-night": {"title": "Terasa cafenelei noaptea", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Muzeul Kröller-Müller, Otterlo"},
- "gogh-self-portrait-with-a-straw-hat": {"title": "Autoportret cu pălărie de paie", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Metropolitan Museum of Art, New York"},
- "gogh-the-night-cafe": {"title": "Cafeneaua de noapte", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Galeria de Artă a Universității Yale, New Haven"},
- "gogh-the-potato-eaters": {"title": "Mâncătorii de cartofi", "artist": "Vincent van Gogh", "year_label": "1885", "museum": "Muzeul Van Gogh, Amsterdam"},
- "gogh-wheatfield-with-crows": {"title": "Lan de grâu cu corbi", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Muzeul Van Gogh, Amsterdam"},
- "heem-still-life-with-flowers-in-a-glass-vase": {"title": "Natură moartă cu flori într-o vază de sticlă", "artist": "Jan Davidsz. de Heem", "year_label": "1665", "museum": "Rijksmuseum, Amsterdam"},
- "hunt-the-awakening-conscience": {"title": "Trezirea conștiinței", "artist": "William Holman Hunt", "year_label": "1853", "museum": "Tate Britain, Londra"},
- "kirchner-self-portrait-as-a-soldier": {"title": "Autoportret ca soldat", "artist": "Ernst Ludwig Kirchner", "year_label": "1915", "museum": "Allen Memorial Art Museum, Oberlin"},
- "klimt-beethoven-frieze": {"title": "Friza Beethoven", "artist": "Gustav Klimt", "year_label": "1902", "museum": "Clădirea Secession, Viena"},
- "klimt-death-and-life": {"title": "Moartea și viața", "artist": "Gustav Klimt", "year_label": "1915", "museum": "Muzeul Leopold, Viena"},
- "kollwitz-woman-with-dead-child": {"title": "Femeie cu copil mort", "artist": "Käthe Kollwitz", "year_label": "1903", "museum": "Mai multe colecții"},
- "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {"title": "Vrăjitoarea Takiyasha și spectrul-schelet", "artist": "Utagawa Kuniyoshi", "year_label": "1844", "museum": "Victoria and Albert Museum, Londra"},
- "leighton-flaming-june": {"title": "Iunie torid", "artist": "Frederic Leighton", "year_label": "1895", "museum": "Museo de Arte de Ponce, Puerto Rico"},
- "leighton-the-accolade": {"title": "Învestirea cavalerului", "artist": "Edmund Blair Leighton", "year_label": "1901", "museum": "Colecție privată"},
- "mantegna-lamentation-over-the-dead-christ": {"title": "Plângerea lui Hristos mort", "artist": "Andrea Mantegna", "year_label": "1480", "museum": "Pinacoteca di Brera, Milano"},
- "masaccio-holy-trinity": {"title": "Sfânta Treime", "artist": "Masaccio", "year_label": "1427", "museum": "Santa Maria Novella, Florența"},
- "monet-la-grenouillere": {"title": "La Grenouillère", "artist": "Claude Monet", "year_label": "1869", "museum": "Metropolitan Museum of Art, New York"},
- "monet-rouen-cathedral-west-facade-sunlight": {"title": "Catedrala din Rouen, fațada vestică, lumina soarelui", "artist": "Claude Monet", "year_label": "1894", "museum": "Galeria Națională de Artă, Washington"},
- "mucha-the-seasons": {"title": "Anotimpurile", "artist": "Alfons Mucha", "year_label": "1896", "museum": "Serie de afișe (mai multe colecții)"},
- "renoir-two-sisters-on-the-terrace": {"title": "Două surori (Pe terasă)", "artist": "Pierre-Auguste Renoir", "year_label": "1881", "museum": "Institutul de Artă din Chicago"},
- "sargent-el-jaleo": {"title": "El Jaleo", "artist": "John Singer Sargent", "year_label": "1882", "museum": "Muzeul Isabella Stewart Gardner, Boston"},
- "schiele-the-embrace": {"title": "Îmbrățișarea", "artist": "Egon Schiele", "year_label": "1917", "museum": "Belvedere, Viena"},
- "sphinx-of-hatshepsut": {"title": "Sfinxul lui Hatshepsut", "artist": "Anonim (Egipt)", "year_label": "1470 î.Hr.", "museum": "Metropolitan Museum of Art, New York"},
- "stella-battle-of-lights-coney-island-mardi-gras": {"title": "Bătălia luminilor, Coney Island, Mardi Gras", "artist": "Joseph Stella", "year_label": "1914", "museum": "Galeria de Artă a Universității Yale, New Haven"},
- "tohaku-pine-trees": {"title": "Pini", "artist": "Hasegawa Tōhaku", "year_label": "1595", "museum": "Muzeul Național din Tokyo"},
- "waterhouse-hylas-and-the-nymphs": {"title": "Hylas și nimfele", "artist": "John William Waterhouse", "year_label": "1896", "museum": "Galeria de Artă din Manchester"},
- "watts-hope": {"title": "Speranța", "artist": "George Frederic Watts", "year_label": "1886", "museum": "Tate Britain, Londra"},
- "zurbaran-agnus-dei": {"title": "Agnus Dei", "artist": "Francisco de Zurbarán", "year_label": "1640", "museum": "Prado, Madrid"},
- "avercamp-winter-landscape-with-ice-skaters": {"title": "Peisaj de iarnă cu patinatori", "artist": "Hendrick Avercamp", "year_label": "1608", "museum": "Rijksmuseum, Amsterdam"},
- "bernini-the-rape-of-proserpina": {"title": "Răpirea Proserpinei", "artist": "Gian Lorenzo Bernini", "year_label": "1622", "museum": "Galeria Borghese, Roma"},
- "bierstadt-the-rocky-mountains-lander-s-peak": {"title": "Munții Stâncoși, Vârful Lander", "artist": "Albert Bierstadt", "year_label": "1863", "museum": "Metropolitan Museum of Art, New York"},
- "bingham-fur-traders-descending-the-missouri": {"title": "Negustori de blănuri coborând pe Missouri", "artist": "George Caleb Bingham", "year_label": "1845", "museum": "Metropolitan Museum of Art, New York"},
- "bouguereau-the-birth-of-venus": {"title": "Nașterea lui Venus", "artist": "William-Adolphe Bouguereau", "year_label": "1879", "museum": "Muzeul d'Orsay, Paris"},
- "brun-marie-antoinette-and-her-children": {"title": "Maria Antoaneta și copiii ei", "artist": "Élisabeth Vigée Le Brun", "year_label": "1787", "museum": "Palatul Versailles"},
- "caillebotte-paris-street-rainy-day": {"title": "Stradă din Paris, zi ploioasă", "artist": "Gustave Caillebotte", "year_label": "1877", "museum": "Institutul de Artă din Chicago"},
- "caravaggio-judith-beheading-holofernes": {"title": "Iudita decapitându-l pe Holofern", "artist": "Caravaggio", "year_label": "1599", "museum": "Palazzo Barberini, Roma"},
- "caravaggio-medusa": {"title": "Meduza", "artist": "Caravaggio", "year_label": "1597", "museum": "Uffizi, Florența"},
- "caravaggio-supper-at-emmaus": {"title": "Cina din Emaus", "artist": "Caravaggio", "year_label": "1601", "museum": "National Gallery, Londra"},
- "cezanne-the-basket-of-apples": {"title": "Coșul cu mere", "artist": "Paul Cézanne", "year_label": "1893", "museum": "Institutul de Artă din Chicago"},
- "chardin-the-ray": {"title": "Vulpea de mare", "artist": "Jean Siméon Chardin", "year_label": "1728", "museum": "Luvru, Paris"},
- "church-niagara": {"title": "Niagara", "artist": "Frederic Edwin Church", "year_label": "1857", "museum": "Galeria Națională de Artă, Washington"},
- "cot-the-storm": {"title": "Furtuna", "artist": "Pierre-Auguste Cot", "year_label": "1880", "museum": "Metropolitan Museum of Art, New York"},
- "courbet-the-painter-s-studio": {"title": "Atelierul pictorului", "artist": "Gustave Courbet", "year_label": "1855", "museum": "Muzeul d'Orsay, Paris"},
- "courbet-the-stone-breakers": {"title": "Spărgătorii de piatră", "artist": "Gustave Courbet", "year_label": "1849", "museum": "Distrus în 1945 (fost la Dresda)"},
- "courbet-woman-with-a-parrot": {"title": "Femeie cu papagal", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Metropolitan Museum of Art, New York"},
- "cross-the-evening-air": {"title": "Aerul serii", "artist": "Henri-Edmond Cross", "year_label": "1893", "museum": "Muzeul d'Orsay, Paris"},
- "david-antoine-laurent-lavoisier-and-his-wife": {"title": "Antoine-Laurent Lavoisier și soția sa", "artist": "Jacques-Louis David", "year_label": "1788", "museum": "Metropolitan Museum of Art, New York"},
- "david-the-coronation-of-napoleon": {"title": "Încoronarea lui Napoleon", "artist": "Jacques-Louis David", "year_label": "1807", "museum": "Luvru, Paris"},
- "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {"title": "Împăratul Napoleon în cabinetul său de lucru de la Tuileries", "artist": "Jacques-Louis David", "year_label": "1812", "museum": "Galeria Națională de Artă, Washington"},
- "degas-the-millinery-shop": {"title": "Prăvălia modistei", "artist": "Edgar Degas", "year_label": "1885", "museum": "Institutul de Artă din Chicago"},
- "donatello-david": {"title": "David", "artist": "Donatello", "year_label": "1440", "museum": "Muzeul Bargello, Florența"},
- "duccio-maesta": {"title": "Maestà", "artist": "Duccio di Buoninsegna", "year_label": "1311", "museum": "Museo dell'Opera del Duomo, Siena"},
- "durer-praying-hands": {"title": "Mâini în rugăciune", "artist": "Albrecht Dürer", "year_label": "1508", "museum": "Albertina, Viena"},
- "dying-gaul": {"title": "Galul muribund", "artist": "Anonim (Roma)", "year_label": "220 î.Hr.", "museum": "Muzeele Capitoline, Roma"},
- "elder-adam-and-eve": {"title": "Adam și Eva", "artist": "Lucas Cranach cel Bătrân", "year_label": "1526", "museum": "Galeria Courtauld, Londra"},
- "elder-the-triumph-of-death": {"title": "Triumful Morții", "artist": "Pieter Bruegel cel Bătrân", "year_label": "1562", "museum": "Prado, Madrid"},
- "fragonard-the-love-letter": {"title": "Scrisoarea de dragoste", "artist": "Jean-Honoré Fragonard", "year_label": "1770", "museum": "Metropolitan Museum of Art, New York"},
- "friedrich-the-sea-of-ice": {"title": "Marea de gheață", "artist": "Caspar David Friedrich", "year_label": "1824", "museum": "Hamburger Kunsthalle"},
- "gainsborough-mr-and-mrs-andrews": {"title": "Domnul și doamna Andrews", "artist": "Thomas Gainsborough", "year_label": "1750", "museum": "National Gallery, Londra"},
- "gauguin-ia-orana-maria-hail-mary": {"title": "Ia Orana Maria (Ave Maria)", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Metropolitan Museum of Art, New York"},
- "gauguin-the-yellow-christ": {"title": "Hristosul galben", "artist": "Paul Gauguin", "year_label": "1889", "museum": "Buffalo AKG Art Museum, Buffalo"},
- "gerard-portrait-of-juliette-recamier": {"title": "Portretul lui Juliette Récamier", "artist": "François Gérard", "year_label": "1805", "museum": "Muzeul Carnavalet, Paris"},
- "ghiberti-gates-of-paradise": {"title": "Porțile Paradisului", "artist": "Lorenzo Ghiberti", "year_label": "1452", "museum": "Museo dell'Opera del Duomo, Florența"},
- "giotto-ognissanti-madonna": {"title": "Madona Ognissanti", "artist": "Giotto", "year_label": "1310", "museum": "Uffizi, Florența"},
- "gogh-the-bedroom": {"title": "Dormitorul", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Institutul de Artă din Chicago"},
- "gogh-wheat-field-with-cypresses": {"title": "Lan de grâu cu chiparoși", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Metropolitan Museum of Art, New York"},
- "goya-manuel-osorio-manrique-de-zuniga": {"title": "Manuel Osorio Manrique de Zúñiga", "artist": "Francisco Goya", "year_label": "1788", "museum": "Metropolitan Museum of Art, New York"},
- "goya-the-dog": {"title": "Câinele", "artist": "Francisco Goya", "year_label": "1823", "museum": "Prado, Madrid"},
- "hippopotamus-william": {"title": "Hipopotamul „William”", "artist": "Anonim (Egipt)", "year_label": "1900 î.Hr.", "museum": "Metropolitan Museum of Art, New York"},
- "hiroshige-shono-driving-rain": {"title": "Shono: ploaie torențială", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitan Museum of Art, New York"},
- "ingres-napoleon-i-on-his-imperial-throne": {"title": "Napoleon I pe tronul imperial", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1806", "museum": "Muzeul Armatei, Paris"},
- "kandinsky-composition-vii": {"title": "Compoziția VII", "artist": "Vasili Kandinski", "year_label": "1913", "museum": "Galeria Tretiakov, Moscova"},
- "kirchner-potsdamer-platz": {"title": "Potsdamer Platz", "artist": "Ernst Ludwig Kirchner", "year_label": "1914", "museum": "Neue Nationalgalerie, Berlin"},
- "klimt-danae": {"title": "Danae", "artist": "Gustav Klimt", "year_label": "1907", "museum": "Colecție privată"},
- "klimt-the-tree-of-life-stoclet-frieze": {"title": "Arborele vieții (Friza Stoclet)", "artist": "Gustav Klimt", "year_label": "1909", "museum": "MAK, Viena"},
- "klint-the-swan-no-17": {"title": "Lebăda, nr. 17", "artist": "Hilma af Klint", "year_label": "1915", "museum": "Fundația Hilma af Klint, Stockholm"},
- "leger-the-city": {"title": "Orașul", "artist": "Fernand Léger", "year_label": "1919", "museum": "Muzeul de Artă din Philadelphia"},
- "martorell-saint-george-and-the-dragon": {"title": "Sfântul Gheorghe și balaurul", "artist": "Bernat Martorell", "year_label": "1435", "museum": "Institutul de Artă din Chicago"},
- "masaccio-the-tribute-money": {"title": "Plata tributului", "artist": "Masaccio", "year_label": "1425", "museum": "Capela Brancacci, Florența"},
- "matisse-goldfish": {"title": "Peștii roșii", "artist": "Henri Matisse", "year_label": "1912", "museum": "Muzeul Pușkin, Moscova"},
- "michelangelo-doni-tondo": {"title": "Tondo Doni", "artist": "Michelangelo", "year_label": "1507", "museum": "Uffizi, Florența"},
- "michelangelo-dying-slave": {"title": "Sclavul murind", "artist": "Michelangelo", "year_label": "1516", "museum": "Luvru, Paris"},
- "michelangelo-moses": {"title": "Moise", "artist": "Michelangelo", "year_label": "1515", "museum": "San Pietro in Vincoli, Roma"},
- "monet-garden-at-sainte-adresse": {"title": "Grădina de la Sainte-Adresse", "artist": "Claude Monet", "year_label": "1867", "museum": "Metropolitan Museum of Art, New York"},
- "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {"title": "Apus de soare pe Sena la Lavacourt, efect de iarnă", "artist": "Claude Monet", "year_label": "1880", "museum": "Petit Palais, Paris"},
- "monet-the-houses-of-parliament-sunset": {"title": "Parlamentul din Londra, apus de soare", "artist": "Claude Monet", "year_label": "1903", "museum": "Galeria Națională de Artă, Washington"},
- "moreau-the-apparition": {"title": "Apariția", "artist": "Gustave Moreau", "year_label": "1876", "museum": "Muzeul d'Orsay, Paris"},
- "morisot-summer-s-day": {"title": "Zi de vară", "artist": "Berthe Morisot", "year_label": "1879", "museum": "National Gallery, Londra"},
- "moronobu-beauty-looking-back": {"title": "Frumoasa care privește înapoi", "artist": "Hishikawa Moronobu", "year_label": "1690", "museum": "Muzeul Național din Tokyo"},
- "mucha-job": {"title": "JOB", "artist": "Alfons Mucha", "year_label": "1896", "museum": "Afiș (mai multe colecții)"},
- "munch-madonna": {"title": "Madona", "artist": "Edvard Munch", "year_label": "1894", "museum": "Muzeul Munch, Oslo"},
- "munch-the-sick-child": {"title": "Copilul bolnav", "artist": "Edvard Munch", "year_label": "1886", "museum": "Muzeul Național, Oslo"},
- "murillo-the-young-beggar": {"title": "Tânărul cerșetor", "artist": "Bartolomé Esteban Murillo", "year_label": "1650", "museum": "Luvru, Paris"},
- "myron-discobolus-lancellotti": {"title": "Discobolul (Lancellotti)", "artist": "După Miron", "year_label": "140", "museum": "Palazzo Massimo alle Terme, Roma"},
- "raphael-the-alba-madonna": {"title": "Madona Alba", "artist": "Rafael", "year_label": "1510", "museum": "Galeria Națională de Artă, Washington"},
- "repin-ivan-the-terrible-and-his-son-ivan": {"title": "Ivan cel Groaznic și fiul său Ivan", "artist": "Ilia Repin", "year_label": "1885", "museum": "Galeria Tretiakov, Moscova"},
- "rossetti-lady-lilith": {"title": "Lady Lilith", "artist": "Dante Gabriel Rossetti", "year_label": "1868", "museum": "Muzeul de Artă din Delaware, Wilmington"},
- "rousseau-surprised-tiger-in-a-tropical-storm": {"title": "Surprins! (Tigru într-o furtună tropicală)", "artist": "Henri Rousseau", "year_label": "1891", "museum": "National Gallery, Londra"},
- "rubens-daniel-in-the-lions-den": {"title": "Daniel în groapa cu lei", "artist": "Peter Paul Rubens", "year_label": "1615", "museum": "Galeria Națională de Artă, Washington"},
- "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {"title": "La Marseillaise (Plecarea voluntarilor din 1792)", "artist": "François Rude", "year_label": "1836", "museum": "Arcul de Triumf, Paris"},
- "sargent-the-daughters-of-edward-darley-boit": {"title": "Fiicele lui Edward Darley Boit", "artist": "John Singer Sargent", "year_label": "1882", "museum": "Muzeul de Arte Frumoase, Boston"},
- "sharaku-otani-oniji-iii-as-yakko-edobei": {"title": "Ōtani Oniji III în rolul lui Yakko Edobei", "artist": "Tōshūsai Sharaku", "year_label": "1794", "museum": "Metropolitan Museum of Art, New York"},
- "simberg-the-wounded-angel": {"title": "Îngerul rănit", "artist": "Hugo Simberg", "year_label": "1903", "museum": "Ateneum, Helsinki"},
- "sluter-well-of-moses": {"title": "Fântâna lui Moise", "artist": "Claus Sluter", "year_label": "1405", "museum": "Chartreuse de Champmol, Dijon"},
- "steen-the-merry-family": {"title": "Familia veselă", "artist": "Jan Steen", "year_label": "1668", "museum": "Rijksmuseum, Amsterdam"},
- "steinlen-tournee-du-chat-noir": {"title": "Tournée du Chat Noir", "artist": "Théophile Steinlen", "year_label": "1896", "museum": "Afiș (mai multe colecții)"},
- "the-seated-scribe": {"title": "Scribul șezând", "artist": "Anonim (Egipt)", "year_label": "2500 î.Hr.", "museum": "Luvru, Paris"},
- "titian-assumption-of-the-virgin": {"title": "Înălțarea Fecioarei", "artist": "Tițian", "year_label": "1518", "museum": "Bazilica Santa Maria Gloriosa dei Frari, Veneția"},
- "titian-venus-with-a-mirror": {"title": "Venus cu oglinda", "artist": "Tițian", "year_label": "1555", "museum": "Galeria Națională de Artă, Washington"},
- "turner-rain-steam-and-speed": {"title": "Ploaie, abur și viteză", "artist": "J. M. W. Turner", "year_label": "1844", "museum": "National Gallery, Londra"},
- "turner-the-burning-of-the-houses-of-lords-and-commons": {"title": "Incendiul Camerelor Lorzilor și Comunelor", "artist": "J. M. W. Turner", "year_label": "1835", "museum": "Muzeul de Artă din Cleveland"},
- "uccello-the-battle-of-san-romano": {"title": "Bătălia de la San Romano", "artist": "Paolo Uccello", "year_label": "1438", "museum": "National Gallery, Londra"},
- "vinci-lady-with-an-ermine": {"title": "Dama cu hermina", "artist": "Leonardo da Vinci", "year_label": "1490", "museum": "Muzeul Czartoryski, Cracovia"},
- "vinci-the-virgin-of-the-rocks": {"title": "Fecioara între stânci", "artist": "Leonardo da Vinci", "year_label": "1486", "museum": "Luvru, Paris"},
- "vrubel-the-demon-seated": {"title": "Demonul șezând", "artist": "Mihail Vrubel", "year_label": "1890", "museum": "Galeria Tretiakov, Moscova"},
- "xi-early-spring": {"title": "Primăvară timpurie", "artist": "Guo Xi", "year_label": "1072", "museum": "Muzeul Național al Palatului, Taipei"},
- "augustus-of-prima-porta": {"title": "Augustus de la Prima Porta", "artist": "Anonim (Roma)", "year_label": "20", "museum": "Muzeele Vaticanului, Cetatea Vaticanului"},
- "beardsley-the-peacock-skirt": {"title": "Fusta cu păuni", "artist": "Aubrey Beardsley", "year_label": "1893", "museum": "Ilustrație pentru „Salomeea” (mai multe colecții)"},
- "bellini-doge-leonardo-loredan": {"title": "Dogele Leonardo Loredan", "artist": "Giovanni Bellini", "year_label": "1501", "museum": "National Gallery, Londra"},
- "bellini-the-feast-of-the-gods": {"title": "Ospățul zeilor", "artist": "Giovanni Bellini și Tițian", "year_label": "1514", "museum": "Galeria Națională de Artă, Washington"},
- "blake-the-ancient-of-days": {"title": "Cel Vechi de Zile", "artist": "William Blake", "year_label": "1794", "museum": "British Museum, Londra"},
- "boccioni-the-street-enters-the-house": {"title": "Strada intră în casă", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Sprengel Museum, Hanovra"},
- "bonheur-ploughing-in-the-nivernais": {"title": "Arat în Nivernais", "artist": "Rosa Bonheur", "year_label": "1849", "museum": "Muzeul d'Orsay, Paris"},
- "bonheur-the-horse-fair": {"title": "Târgul de cai", "artist": "Rosa Bonheur", "year_label": "1853", "museum": "Metropolitan Museum of Art, New York"},
- "boucher-the-toilette-of-venus": {"title": "Toaleta lui Venus", "artist": "François Boucher", "year_label": "1751", "museum": "Metropolitan Museum of Art, New York"},
- "bouguereau-nymphs-and-satyr": {"title": "Nimfe și satir", "artist": "William-Adolphe Bouguereau", "year_label": "1873", "museum": "Clark Art Institute, Williamstown"},
- "bryullov-the-last-day-of-pompeii": {"title": "Ultima zi a Pompeiului", "artist": "Karl Briullov", "year_label": "1833", "museum": "Muzeul Rus, Sankt Petersburg"},
- "burne-jones-the-golden-stairs": {"title": "Scara de aur", "artist": "Edward Burne-Jones", "year_label": "1880", "museum": "Tate Britain, Londra"},
- "burne-jones-the-love-song": {"title": "Cântecul de dragoste", "artist": "Edward Burne-Jones", "year_label": "1877", "museum": "Metropolitan Museum of Art, New York"},
- "campin-merode-altarpiece": {"title": "Altarul Mérode", "artist": "Robert Campin (atelier)", "year_label": "1428", "museum": "Metropolitan Museum of Art (The Cloisters), New York"},
- "canaletto-piazza-san-marco": {"title": "Piața San Marco", "artist": "Canaletto", "year_label": "1728", "museum": "Metropolitan Museum of Art, New York"},
- "canaletto-the-stonemason-s-yard": {"title": "Curtea pietrarului", "artist": "Canaletto", "year_label": "1725", "museum": "National Gallery, Londra"},
- "canova-perseus-with-the-head-of-medusa": {"title": "Perseu cu capul Meduzei", "artist": "Antonio Canova", "year_label": "1806", "museum": "Metropolitan Museum of Art, New York"},
- "canova-the-three-graces": {"title": "Cele trei Grații", "artist": "Antonio Canova", "year_label": "1816", "museum": "Ermitaj, Sankt Petersburg"},
- "capitoline-wolf": {"title": "Lupoaica Capitolină", "artist": "Anonim", "year_label": "450 î.Hr.", "museum": "Muzeele Capitoline, Roma"},
- "caravaggio-the-crucifixion-of-saint-andrew": {"title": "Răstignirea Sfântului Andrei", "artist": "Caravaggio", "year_label": "1607", "museum": "Muzeul de Artă din Cleveland"},
- "caravaggio-the-musicians": {"title": "Muzicienii", "artist": "Caravaggio", "year_label": "1597", "museum": "Metropolitan Museum of Art, New York"},
- "cassatt-little-girl-in-a-blue-armchair": {"title": "Fetiță într-un fotoliu albastru", "artist": "Mary Cassatt", "year_label": "1878", "museum": "Galeria Națională de Artă, Washington"},
- "cellini-perseus-with-the-head-of-medusa": {"title": "Perseu cu capul Meduzei", "artist": "Benvenuto Cellini", "year_label": "1554", "museum": "Loggia dei Lanzi, Florența"},
- "cezanne-portrait-of-ambroise-vollard": {"title": "Portretul lui Ambroise Vollard", "artist": "Paul Cézanne", "year_label": "1899", "museum": "Petit Palais, Paris"},
- "cezanne-the-large-bathers": {"title": "Marile scăldătoare", "artist": "Paul Cézanne", "year_label": "1906", "museum": "Muzeul de Artă din Philadelphia"},
- "chardin-soap-bubbles": {"title": "Baloane de săpun", "artist": "Jean Siméon Chardin", "year_label": "1733", "museum": "Metropolitan Museum of Art, New York"},
- "charioteer-of-delphi": {"title": "Vizitiul din Delfi", "artist": "Anonim (Grecia)", "year_label": "470 î.Hr.", "museum": "Muzeul Arheologic din Delfi"},
- "chavannes-the-poor-fisherman": {"title": "Pescarul sărac", "artist": "Pierre Puvis de Chavannes", "year_label": "1881", "museum": "Muzeul d'Orsay, Paris"},
- "church-heart-of-the-andes": {"title": "Inima Anzilor", "artist": "Frederic Edwin Church", "year_label": "1859", "museum": "Metropolitan Museum of Art, New York"},
- "clairin-portrait-of-sarah-bernhardt": {"title": "Portretul lui Sarah Bernhardt", "artist": "Georges Clairin", "year_label": "1876", "museum": "Petit Palais, Paris"},
- "claudel-the-mature-age": {"title": "Vârsta matură", "artist": "Camille Claudel", "year_label": "1899", "museum": "Muzeul d'Orsay, Paris"},
- "claudel-the-waltz": {"title": "Valsul", "artist": "Camille Claudel", "year_label": "1893", "museum": "Muzeul Rodin, Paris"},
- "cole-the-oxbow": {"title": "Meandrul", "artist": "Thomas Cole", "year_label": "1836", "museum": "Metropolitan Museum of Art, New York"},
- "cole-the-voyage-of-life-youth": {"title": "Călătoria vieții: Tinerețea", "artist": "Thomas Cole", "year_label": "1842", "museum": "Galeria Națională de Artă, Washington"},
- "constable-the-hay-wain": {"title": "Carul cu fân", "artist": "John Constable", "year_label": "1821", "museum": "National Gallery, Londra"},
- "courbet-a-burial-at-ornans": {"title": "Înmormântare la Ornans", "artist": "Gustave Courbet", "year_label": "1850", "museum": "Muzeul d'Orsay, Paris"},
- "david-cupid-and-psyche": {"title": "Cupidon și Psyche", "artist": "Jacques-Louis David", "year_label": "1817", "museum": "Muzeul de Artă din Cleveland"},
- "degas-l-absinthe": {"title": "Absintul", "artist": "Edgar Degas", "year_label": "1876", "museum": "Muzeul d'Orsay, Paris"},
- "delaunay-simultaneous-windows-on-the-city": {"title": "Ferestre simultane asupra orașului", "artist": "Robert Delaunay", "year_label": "1912", "museum": "Hamburger Kunsthalle"},
- "derby-an-experiment-on-a-bird-in-the-air-pump": {"title": "Experiment cu o pasăre în pompa de aer", "artist": "Joseph Wright of Derby", "year_label": "1768", "museum": "National Gallery, Londra"},
- "doesburg-counter-composition-v": {"title": "Contra-compoziția V", "artist": "Theo van Doesburg", "year_label": "1924", "museum": "Muzeul Stedelijk, Amsterdam"},
- "durer-the-rhinoceros": {"title": "Rinocerul", "artist": "Albrecht Dürer", "year_label": "1515", "museum": "Metropolitan Museum of Art, New York"},
- "elder-children-s-games": {"title": "Jocuri de copii", "artist": "Pieter Bruegel cel Bătrân", "year_label": "1560", "museum": "Kunsthistorisches Museum, Viena"},
- "eyck-ghent-altarpiece": {"title": "Altarul din Gent", "artist": "Jan van Eyck", "year_label": "1432", "museum": "Catedrala Sfântul Bavon, Gent"},
- "eyck-madonna-of-chancellor-rolin": {"title": "Madona cancelarului Rolin", "artist": "Jan van Eyck", "year_label": "1435", "museum": "Luvru, Paris"},
- "eyck-the-annunciation": {"title": "Buna Vestire", "artist": "Jan van Eyck", "year_label": "1435", "museum": "Galeria Națională de Artă, Washington"},
- "fragonard-young-girl-reading": {"title": "Tânără citind", "artist": "Jean-Honoré Fragonard", "year_label": "1769", "museum": "Galeria Națională de Artă, Washington"},
- "francesca-flagellation-of-christ": {"title": "Biciuirea lui Hristos", "artist": "Piero della Francesca", "year_label": "1460", "museum": "Galeria Națională din Marche, Urbino"},
- "gauguin-mahana-no-atua-day-of-the-god": {"title": "Mahana no atua (Ziua zeului)", "artist": "Paul Gauguin", "year_label": "1894", "museum": "Institutul de Artă din Chicago"},
- "gerome-bashi-bazouk": {"title": "Bașbuzuc", "artist": "Jean-Léon Gérôme", "year_label": "1869", "museum": "Metropolitan Museum of Art, New York"},
- "gerome-the-snake-charmer": {"title": "Îmblânzitorul de șerpi", "artist": "Jean-Léon Gérôme", "year_label": "1879", "museum": "Clark Art Institute, Williamstown"},
- "giambologna-abduction-of-a-sabine-woman": {"title": "Răpirea unei sabine", "artist": "Giambologna", "year_label": "1583", "museum": "Loggia dei Lanzi, Florența"},
- "gogh-the-large-plane-trees-road-menders-at-saint-remy": {"title": "Platanii mari (Pavatorii din Saint-Rémy)", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Muzeul de Artă din Cleveland"},
- "goya-charles-iv-of-spain-and-his-family": {"title": "Carol al IV-lea al Spaniei și familia sa", "artist": "Francisco Goya", "year_label": "1800", "museum": "Prado, Madrid"},
- "goya-la-maja-desnuda": {"title": "Maja nudă", "artist": "Francisco Goya", "year_label": "1800", "museum": "Prado, Madrid"},
- "great-buddha-of-kamakura": {"title": "Marele Buddha din Kamakura", "artist": "Anonim (Japonia)", "year_label": "1252", "museum": "Kōtoku-in, Kamakura"},
- "greco-laocoon": {"title": "Laocoon", "artist": "El Greco", "year_label": "1610", "museum": "Galeria Națională de Artă, Washington"},
- "greco-the-assumption-of-the-virgin": {"title": "Înălțarea Fecioarei", "artist": "El Greco", "year_label": "1577", "museum": "Institutul de Artă din Chicago"},
- "gris-man-in-a-cafe": {"title": "Bărbat la cafenea", "artist": "Juan Gris", "year_label": "1912", "museum": "Muzeul de Artă din Philadelphia"},
- "gris-the-sunblind": {"title": "Jaluzeaua", "artist": "Juan Gris", "year_label": "1914", "museum": "Tate Modern, Londra"},
- "grunewald-isenheim-altarpiece": {"title": "Altarul de la Isenheim", "artist": "Matthias Grünewald", "year_label": "1515", "museum": "Muzeul Unterlinden, Colmar"},
- "hammersh-i-interior-with-young-woman-seen-from-the-back": {"title": "Interior cu tânără văzută din spate", "artist": "Vilhelm Hammershøi", "year_label": "1904", "museum": "Kunstmuseum, Randers"},
- "hiroshige-plum-park-in-kameido": {"title": "Livada de pruni din Kameido", "artist": "Utagawa Hiroshige", "year_label": "1857", "museum": "Metropolitan Museum of Art, New York"},
- "hobbema-the-avenue-at-middelharnis": {"title": "Aleea de la Middelharnis", "artist": "Meindert Hobbema", "year_label": "1689", "museum": "National Gallery, Londra"},
- "hodler-night": {"title": "Noaptea", "artist": "Ferdinand Hodler", "year_label": "1890", "museum": "Kunstmuseum, Berna"},
- "hogarth-marriage-a-la-mode-the-tete-a-tete": {"title": "Căsătorie à la mode: Tête-à-tête", "artist": "William Hogarth", "year_label": "1743", "museum": "National Gallery, Londra"},
- "hokusai-kajikazawa-in-kai-province": {"title": "Kajikazawa din provincia Kai", "artist": "Katsushika Hokusai", "year_label": "1831", "museum": "Institutul de Artă din Chicago"},
- "homer-breezing-up-a-fair-wind": {"title": "Briza se întețește (Vânt prielnic)", "artist": "Winslow Homer", "year_label": "1876", "museum": "Galeria Națională de Artă, Washington"},
- "homer-the-gulf-stream": {"title": "Curentul Golfului", "artist": "Winslow Homer", "year_label": "1899", "museum": "Metropolitan Museum of Art, New York"},
- "hooch-the-courtyard-of-a-house-in-delft": {"title": "Curtea unei case din Delft", "artist": "Pieter de Hooch", "year_label": "1658", "museum": "National Gallery, Londra"},
- "human-headed-winged-lion-lamassu": {"title": "Leu înaripat cu cap de om (lamassu)", "artist": "Anonim (Asiria)", "year_label": "870 î.Hr.", "museum": "Metropolitan Museum of Art, New York"},
- "jawlensky-schokko-with-red-hat": {"title": "Schokko cu pălărie roșie", "artist": "Alexej von Jawlensky", "year_label": "1909", "museum": "Muzeul de Artă din Columbus"},
- "kandinsky-several-circles": {"title": "Câteva cercuri", "artist": "Vasili Kandinski", "year_label": "1926", "museum": "Muzeul Solomon R. Guggenheim, New York"},
- "kandinsky-the-blue-rider": {"title": "Călărețul albastru", "artist": "Vasili Kandinski", "year_label": "1903", "museum": "Colecție privată"},
- "kandinsky-yellow-red-blue": {"title": "Galben-roșu-albastru", "artist": "Vasili Kandinski", "year_label": "1925", "museum": "Centrul Pompidou, Paris"},
- "khnopff-i-lock-my-door-upon-myself": {"title": "Încui ușa cu mine înăuntru", "artist": "Fernand Khnopff", "year_label": "1891", "museum": "Neue Pinakothek, München"}
+  "riace-bronzes": {
+    "title": "Bronzurile din Riace",
+    "artist": "Anonim (Grecia)",
+    "year_label": "460 î.Hr.",
+    "museum": "Muzeul Arheologic Național, Reggio Calabria"
+  },
+  "michelangelo-the-last-judgment": {
+    "title": "Judecata de Apoi",
+    "artist": "Michelangelo",
+    "year_label": "1541",
+    "museum": "Capela Sixtină, Cetatea Vaticanului"
+  },
+  "manet-a-bar-at-the-folies-bergere": {
+    "title": "Un bar la Folies-Bergère",
+    "artist": "Édouard Manet",
+    "year_label": "1882",
+    "museum": "Galeria Courtauld, Londra"
+  },
+  "millet-the-angelus": {
+    "title": "Angelus",
+    "artist": "Jean-François Millet",
+    "year_label": "1859",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "gogh-self-portrait-with-bandaged-ear": {
+    "title": "Autoportret cu urechea bandajată",
+    "artist": "Vincent van Gogh",
+    "year_label": "1889",
+    "museum": "Galeria Courtauld, Londra"
+  },
+  "marc-the-yellow-cow": {
+    "title": "Vaca galbenă",
+    "artist": "Franz Marc",
+    "year_label": "1911",
+    "museum": "Muzeul Solomon R. Guggenheim, New York"
+  },
+  "younger-portrait-of-henry-viii": {
+    "title": "Portretul lui Henric al VIII-lea",
+    "artist": "Hans Holbein cel Tânăr",
+    "year_label": "1537",
+    "museum": "Muzeul Thyssen-Bornemisza, Madrid"
+  },
+  "heda-still-life-with-a-gilt-cup": {
+    "title": "Natură moartă cu cupă aurită",
+    "artist": "Willem Claesz. Heda",
+    "year_label": "1635",
+    "museum": "Rijksmuseum, Amsterdam"
+  },
+  "boucher-madame-de-pompadour": {
+    "title": "Madame de Pompadour",
+    "artist": "François Boucher",
+    "year_label": "1756",
+    "museum": "Alte Pinakothek, München"
+  },
+  "gan-night-shining-white": {
+    "title": "Albul care luminează noaptea",
+    "artist": "Han Gan",
+    "year_label": "750",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "stella-brooklyn-bridge": {
+    "title": "Podul Brooklyn",
+    "artist": "Joseph Stella",
+    "year_label": "1920",
+    "museum": "Galeria de Artă a Universității Yale, New Haven"
+  },
+  "vermeer-young-woman-with-a-water-pitcher": {
+    "title": "Tânără cu urcior",
+    "artist": "Johannes Vermeer",
+    "year_label": "1662",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "equestrian-statue-of-marcus-aurelius": {
+    "title": "Statuia ecvestră a lui Marcus Aurelius",
+    "artist": "Anonim (Roma)",
+    "year_label": "175",
+    "museum": "Muzeele Capitoline, Roma"
+  },
+  "wilton-diptych": {
+    "title": "Dipticul Wilton",
+    "artist": "Anonim",
+    "year_label": "1397",
+    "museum": "National Gallery, Londra"
+  },
+  "goes-portinari-altarpiece": {
+    "title": "Tripticul Portinari",
+    "artist": "Hugo van der Goes",
+    "year_label": "1475",
+    "museum": "Uffizi, Florența"
+  },
+  "hiroshige-naruto-whirlpool-awa-province": {
+    "title": "Vârtejul de la Naruto, provincia Awa",
+    "artist": "Utagawa Hiroshige",
+    "year_label": "1855",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "ingres-the-turkish-bath": {
+    "title": "Baia turcească",
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "year_label": "1862",
+    "museum": "Luvru, Paris"
+  },
+  "monet-bridge-over-a-pond-of-water-lilies": {
+    "title": "Pod peste un iaz cu nuferi",
+    "artist": "Claude Monet",
+    "year_label": "1899",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "delacroix-women-of-algiers-in-their-apartment": {
+    "title": "Femeile din Alger în apartamentul lor",
+    "artist": "Eugène Delacroix",
+    "year_label": "1834",
+    "museum": "Luvru, Paris"
+  },
+  "turner-the-slave-ship": {
+    "title": "Corabia negrieră",
+    "artist": "J. M. W. Turner",
+    "year_label": "1840",
+    "museum": "Muzeul de Arte Frumoase, Boston"
+  },
+  "angelico-the-annunciation": {
+    "title": "Buna Vestire",
+    "artist": "Fra Angelico",
+    "year_label": "1443",
+    "museum": "Muzeul San Marco, Florența"
+  },
+  "malevich-suprematist-composition-white-on-white": {
+    "title": "Compoziție suprematistă: Alb pe alb",
+    "artist": "Kazimir Malevici",
+    "year_label": "1918",
+    "museum": "Muzeul de Artă Modernă, New York"
+  },
+  "xi-old-trees-level-distance": {
+    "title": "Copaci bătrâni, zare întinsă",
+    "artist": "Guo Xi",
+    "year_label": "1080",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "cezanne-boy-in-a-red-waistcoat": {
+    "title": "Băiat cu vestă roșie",
+    "artist": "Paul Cézanne",
+    "year_label": "1890",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "delaroche-the-execution-of-lady-jane-grey": {
+    "title": "Execuția lui Lady Jane Grey",
+    "artist": "Paul Delaroche",
+    "year_label": "1833",
+    "museum": "National Gallery, Londra"
+  },
+  "duccio-madonna-and-child": {
+    "title": "Madona cu Pruncul",
+    "artist": "Duccio di Buoninsegna",
+    "year_label": "1300",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "mondrian-the-gray-tree": {
+    "title": "Copacul gri",
+    "artist": "Piet Mondrian",
+    "year_label": "1911",
+    "museum": "Kunstmuseum, Haga"
+  },
+  "asselijn-the-threatened-swan": {
+    "title": "Lebăda amenințată",
+    "artist": "Jan Asselijn",
+    "year_label": "1650",
+    "museum": "Rijksmuseum, Amsterdam"
+  },
+  "bastien-lepage-joan-of-arc": {
+    "title": "Ioana d'Arc",
+    "artist": "Jules Bastien-Lepage",
+    "year_label": "1879",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "blake-newton": {
+    "title": "Newton",
+    "artist": "William Blake",
+    "year_label": "1795",
+    "museum": "Tate Britain, Londra"
+  },
+  "klimt-judith-and-the-head-of-holofernes": {
+    "title": "Iudita și capul lui Holofern",
+    "artist": "Gustav Klimt",
+    "year_label": "1901",
+    "museum": "Belvedere, Viena"
+  },
+  "raphael-the-transfiguration": {
+    "title": "Schimbarea la Față",
+    "artist": "Rafael",
+    "year_label": "1520",
+    "museum": "Muzeele Vaticanului, Cetatea Vaticanului"
+  },
+  "rodin-the-kiss": {
+    "title": "Sărutul",
+    "artist": "Auguste Rodin",
+    "year_label": "1889",
+    "museum": "Muzeul Rodin, Paris"
+  },
+  "botticelli-primavera": {
+    "title": "Primăvara",
+    "artist": "Sandro Botticelli",
+    "year_label": "1482",
+    "museum": "Uffizi, Florența"
+  },
+  "courbet-sleep": {
+    "title": "Somnul",
+    "artist": "Gustave Courbet",
+    "year_label": "1866",
+    "museum": "Petit Palais, Paris"
+  },
+  "courbet-young-ladies-on-the-banks-of-the-seine": {
+    "title": "Domnișoarele de pe malul Senei",
+    "artist": "Gustave Courbet",
+    "year_label": "1857",
+    "museum": "Petit Palais, Paris"
+  },
+  "david-the-death-of-socrates": {
+    "title": "Moartea lui Socrate",
+    "artist": "Jacques-Louis David",
+    "year_label": "1787",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "gogh-almond-blossom": {
+    "title": "Migdal înflorit",
+    "artist": "Vincent van Gogh",
+    "year_label": "1890",
+    "museum": "Muzeul Van Gogh, Amsterdam"
+  },
+  "monet-poppy-field": {
+    "title": "Câmp cu maci",
+    "artist": "Claude Monet",
+    "year_label": "1873",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "pissarro-boulevard-montmartre-at-night": {
+    "title": "Bulevardul Montmartre noaptea",
+    "artist": "Camille Pissarro",
+    "year_label": "1897",
+    "museum": "National Gallery, Londra"
+  },
+  "schiele-seated-woman-with-bent-knee": {
+    "title": "Femeie șezând cu un genunchi îndoit",
+    "artist": "Egon Schiele",
+    "year_label": "1917",
+    "museum": "Galeria Națională, Praga"
+  },
+  "veronese-the-wedding-at-cana": {
+    "title": "Nunta din Cana",
+    "artist": "Paolo Veronese",
+    "year_label": "1563",
+    "museum": "Luvru, Paris"
+  },
+  "aivazovsky-the-ninth-wave": {
+    "title": "Al nouălea val",
+    "artist": "Ivan Aivazovski",
+    "year_label": "1850",
+    "museum": "Muzeul Rus, Sankt Petersburg"
+  },
+  "alma-tadema-the-roses-of-heliogabalus": {
+    "title": "Trandafirii lui Heliogabal",
+    "artist": "Lawrence Alma-Tadema",
+    "year_label": "1888",
+    "museum": "Colecția Pérez Simón, Mexic"
+  },
+  "altdorfer-the-battle-of-alexander-at-issus": {
+    "title": "Bătălia lui Alexandru de la Issos",
+    "artist": "Albrecht Altdorfer",
+    "year_label": "1529",
+    "museum": "Alte Pinakothek, München"
+  },
+  "athenodoros-laocoon-and-his-sons": {
+    "title": "Laocoon și fiii săi",
+    "artist": "Agesandros, Athenodoros și Polidoros",
+    "year_label": "30 î.Hr.",
+    "museum": "Muzeele Vaticanului, Cetatea Vaticanului"
+  },
+  "bosch-ship-of-fools": {
+    "title": "Corabia nebunilor",
+    "artist": "Hieronymus Bosch",
+    "year_label": "1500",
+    "museum": "Luvru, Paris"
+  },
+  "bronzino-portrait-of-a-young-man": {
+    "title": "Portretul unui tânăr",
+    "artist": "Bronzino",
+    "year_label": "1535",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "bronzino-venus-cupid-folly-and-time": {
+    "title": "Venus, Cupidon, Nesăbuința și Timpul",
+    "artist": "Bronzino",
+    "year_label": "1545",
+    "museum": "National Gallery, Londra"
+  },
+  "cot-springtime": {
+    "title": "Primăvara",
+    "artist": "Pierre-Auguste Cot",
+    "year_label": "1873",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "elder-landscape-with-the-fall-of-icarus": {
+    "title": "Peisaj cu căderea lui Icar",
+    "artist": "Pieter Bruegel cel Bătrân (atribuit)",
+    "year_label": "1560",
+    "museum": "Muzeele Regale de Arte Frumoase ale Belgiei, Bruxelles"
+  },
+  "friedrich-the-monk-by-the-sea": {
+    "title": "Călugărul pe malul mării",
+    "artist": "Caspar David Friedrich",
+    "year_label": "1810",
+    "museum": "Alte Nationalgalerie, Berlin"
+  },
+  "gogh-irises": {
+    "title": "Irișii",
+    "artist": "Vincent van Gogh",
+    "year_label": "1889",
+    "museum": "Muzeul J. Paul Getty, Los Angeles"
+  },
+  "gogh-self-portrait-1887": {
+    "title": "Autoportret (1887)",
+    "artist": "Vincent van Gogh",
+    "year_label": "1887",
+    "museum": "Rijksmuseum, Amsterdam"
+  },
+  "goya-saturn-devouring-his-son": {
+    "title": "Saturn devorându-și fiul",
+    "artist": "Francisco Goya",
+    "year_label": "1823",
+    "museum": "Prado, Madrid"
+  },
+  "hiroshige-night-snow-at-kambara": {
+    "title": "Ninsoare de noapte la Kambara",
+    "artist": "Utagawa Hiroshige",
+    "year_label": "1833",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "klimt-mada-primavesi": {
+    "title": "Mäda Primavesi",
+    "artist": "Gustav Klimt",
+    "year_label": "1912",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "leochares-apollo-belvedere": {
+    "title": "Apollo Belvedere",
+    "artist": "După Leochares",
+    "year_label": "130",
+    "museum": "Muzeele Vaticanului, Cetatea Vaticanului"
+  },
+  "modigliani-jeanne-hebuterne": {
+    "title": "Jeanne Hébuterne",
+    "artist": "Amedeo Modigliani",
+    "year_label": "1919",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "monet-the-japanese-footbridge": {
+    "title": "Podul japonez",
+    "artist": "Claude Monet",
+    "year_label": "1899",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "monet-the-magpie": {
+    "title": "Coțofana",
+    "artist": "Claude Monet",
+    "year_label": "1869",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "monet-water-lilies-agapanthus": {
+    "title": "Nuferi (Agapanthus)",
+    "artist": "Claude Monet",
+    "year_label": "1920",
+    "museum": "Muzeul de Artă din Cleveland"
+  },
+  "redon-the-cyclops": {
+    "title": "Ciclopul",
+    "artist": "Odilon Redon",
+    "year_label": "1914",
+    "museum": "Muzeul Kröller-Müller, Otterlo"
+  },
+  "rembrandt-the-storm-on-the-sea-of-galilee": {
+    "title": "Furtună pe Marea Galileii",
+    "artist": "Rembrandt",
+    "year_label": "1633",
+    "museum": "Muzeul Isabella Stewart Gardner, Boston"
+  },
+  "whistler-nocturne-in-black-and-gold-the-falling-rocket": {
+    "title": "Nocturnă în negru și auriu: Racheta în cădere",
+    "artist": "James McNeill Whistler",
+    "year_label": "1875",
+    "museum": "Institutul de Artă din Detroit"
+  },
+  "arcimboldo-summer": {
+    "title": "Vara",
+    "artist": "Giuseppe Arcimboldo",
+    "year_label": "1563",
+    "museum": "Kunsthistorisches Museum, Viena"
+  },
+  "bamberg-horseman": {
+    "title": "Cavalerul din Bamberg",
+    "artist": "Anonim",
+    "year_label": "1235",
+    "museum": "Catedrala din Bamberg"
+  },
+  "bernini-david": {
+    "title": "David",
+    "artist": "Gian Lorenzo Bernini",
+    "year_label": "1624",
+    "museum": "Galeria Borghese, Roma"
+  },
+  "boccioni-states-of-mind-i-the-farewells": {
+    "title": "Stări sufletești I: Despărțirile",
+    "artist": "Umberto Boccioni",
+    "year_label": "1911",
+    "museum": "Muzeul de Artă Modernă, New York"
+  },
+  "breton-the-song-of-the-lark": {
+    "title": "Cântecul ciocârliei",
+    "artist": "Jules Breton",
+    "year_label": "1884",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "caillebotte-the-floor-scrapers": {
+    "title": "Rindeluitorii de parchet",
+    "artist": "Gustave Caillebotte",
+    "year_label": "1875",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "cassatt-the-child-s-bath": {
+    "title": "Baia copilului",
+    "artist": "Mary Cassatt",
+    "year_label": "1893",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {
+    "title": "Muntele Sainte-Victoire și viaductul din valea râului Arc",
+    "artist": "Paul Cézanne",
+    "year_label": "1885",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "degas-little-dancer-aged-fourteen": {
+    "title": "Mica dansatoare de paisprezece ani",
+    "artist": "Edgar Degas",
+    "year_label": "1881",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "degas-the-star-l-etoile": {
+    "title": "Steaua (L'Étoile)",
+    "artist": "Edgar Degas",
+    "year_label": "1877",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "durer-knight-death-and-the-devil": {
+    "title": "Cavalerul, Moartea și Diavolul",
+    "artist": "Albrecht Dürer",
+    "year_label": "1513",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "durer-melencolia-i": {
+    "title": "Melencolia I",
+    "artist": "Albrecht Dürer",
+    "year_label": "1514",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "eakins-the-gross-clinic": {
+    "title": "Clinica Gross",
+    "artist": "Thomas Eakins",
+    "year_label": "1875",
+    "museum": "Muzeul de Artă din Philadelphia"
+  },
+  "elder-the-peasant-wedding": {
+    "title": "Nunta țărănească",
+    "artist": "Pieter Bruegel cel Bătrân",
+    "year_label": "1567",
+    "museum": "Kunsthistorisches Museum, Viena"
+  },
+  "fabriano-adoration-of-the-magi": {
+    "title": "Adorația magilor",
+    "artist": "Gentile da Fabriano",
+    "year_label": "1423",
+    "museum": "Uffizi, Florența"
+  },
+  "friedrich-the-abbey-in-the-oakwood": {
+    "title": "Abația din pădurea de stejari",
+    "artist": "Caspar David Friedrich",
+    "year_label": "1810",
+    "museum": "Alte Nationalgalerie, Berlin"
+  },
+  "fuseli-the-nightmare": {
+    "title": "Coșmarul",
+    "artist": "Henry Fuseli",
+    "year_label": "1781",
+    "museum": "Detroit Institute of Arts"
+  },
+  "gauguin-tahitian-women-on-the-beach": {
+    "title": "Femei din Tahiti pe plajă",
+    "artist": "Paul Gauguin",
+    "year_label": "1891",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "gogh-cafe-terrace-at-night": {
+    "title": "Terasa cafenelei noaptea",
+    "artist": "Vincent van Gogh",
+    "year_label": "1888",
+    "museum": "Muzeul Kröller-Müller, Otterlo"
+  },
+  "gogh-self-portrait-with-a-straw-hat": {
+    "title": "Autoportret cu pălărie de paie",
+    "artist": "Vincent van Gogh",
+    "year_label": "1887",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "gogh-the-night-cafe": {
+    "title": "Cafeneaua de noapte",
+    "artist": "Vincent van Gogh",
+    "year_label": "1888",
+    "museum": "Galeria de Artă a Universității Yale, New Haven"
+  },
+  "gogh-the-potato-eaters": {
+    "title": "Mâncătorii de cartofi",
+    "artist": "Vincent van Gogh",
+    "year_label": "1885",
+    "museum": "Muzeul Van Gogh, Amsterdam"
+  },
+  "gogh-wheatfield-with-crows": {
+    "title": "Lan de grâu cu corbi",
+    "artist": "Vincent van Gogh",
+    "year_label": "1890",
+    "museum": "Muzeul Van Gogh, Amsterdam"
+  },
+  "heem-still-life-with-flowers-in-a-glass-vase": {
+    "title": "Natură moartă cu flori într-o vază de sticlă",
+    "artist": "Jan Davidsz. de Heem",
+    "year_label": "1665",
+    "museum": "Rijksmuseum, Amsterdam"
+  },
+  "hunt-the-awakening-conscience": {
+    "title": "Trezirea conștiinței",
+    "artist": "William Holman Hunt",
+    "year_label": "1853",
+    "museum": "Tate Britain, Londra"
+  },
+  "kirchner-self-portrait-as-a-soldier": {
+    "title": "Autoportret ca soldat",
+    "artist": "Ernst Ludwig Kirchner",
+    "year_label": "1915",
+    "museum": "Allen Memorial Art Museum, Oberlin"
+  },
+  "klimt-beethoven-frieze": {
+    "title": "Friza Beethoven",
+    "artist": "Gustav Klimt",
+    "year_label": "1902",
+    "museum": "Clădirea Secession, Viena"
+  },
+  "klimt-death-and-life": {
+    "title": "Moartea și viața",
+    "artist": "Gustav Klimt",
+    "year_label": "1915",
+    "museum": "Muzeul Leopold, Viena"
+  },
+  "kollwitz-woman-with-dead-child": {
+    "title": "Femeie cu copil mort",
+    "artist": "Käthe Kollwitz",
+    "year_label": "1903",
+    "museum": "Mai multe colecții"
+  },
+  "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {
+    "title": "Vrăjitoarea Takiyasha și spectrul-schelet",
+    "artist": "Utagawa Kuniyoshi",
+    "year_label": "1844",
+    "museum": "Victoria and Albert Museum, Londra"
+  },
+  "leighton-flaming-june": {
+    "title": "Iunie torid",
+    "artist": "Frederic Leighton",
+    "year_label": "1895",
+    "museum": "Museo de Arte de Ponce, Puerto Rico"
+  },
+  "leighton-the-accolade": {
+    "title": "Învestirea cavalerului",
+    "artist": "Edmund Blair Leighton",
+    "year_label": "1901",
+    "museum": "Colecție privată"
+  },
+  "mantegna-lamentation-over-the-dead-christ": {
+    "title": "Plângerea lui Hristos mort",
+    "artist": "Andrea Mantegna",
+    "year_label": "1480",
+    "museum": "Pinacoteca di Brera, Milano"
+  },
+  "masaccio-holy-trinity": {
+    "title": "Sfânta Treime",
+    "artist": "Masaccio",
+    "year_label": "1427",
+    "museum": "Santa Maria Novella, Florența"
+  },
+  "monet-la-grenouillere": {
+    "title": "La Grenouillère",
+    "artist": "Claude Monet",
+    "year_label": "1869",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "monet-rouen-cathedral-west-facade-sunlight": {
+    "title": "Catedrala din Rouen, fațada vestică, lumina soarelui",
+    "artist": "Claude Monet",
+    "year_label": "1894",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "mucha-the-seasons": {
+    "title": "Anotimpurile",
+    "artist": "Alfons Mucha",
+    "year_label": "1896",
+    "museum": "Serie de afișe (mai multe colecții)"
+  },
+  "renoir-two-sisters-on-the-terrace": {
+    "title": "Două surori (Pe terasă)",
+    "artist": "Pierre-Auguste Renoir",
+    "year_label": "1881",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "sargent-el-jaleo": {
+    "title": "El Jaleo",
+    "artist": "John Singer Sargent",
+    "year_label": "1882",
+    "museum": "Muzeul Isabella Stewart Gardner, Boston"
+  },
+  "schiele-the-embrace": {
+    "title": "Îmbrățișarea",
+    "artist": "Egon Schiele",
+    "year_label": "1917",
+    "museum": "Belvedere, Viena"
+  },
+  "sphinx-of-hatshepsut": {
+    "title": "Sfinxul lui Hatshepsut",
+    "artist": "Anonim (Egipt)",
+    "year_label": "1470 î.Hr.",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "stella-battle-of-lights-coney-island-mardi-gras": {
+    "title": "Bătălia luminilor, Coney Island, Mardi Gras",
+    "artist": "Joseph Stella",
+    "year_label": "1914",
+    "museum": "Galeria de Artă a Universității Yale, New Haven"
+  },
+  "tohaku-pine-trees": {
+    "title": "Pini",
+    "artist": "Hasegawa Tōhaku",
+    "year_label": "1595",
+    "museum": "Muzeul Național din Tokyo"
+  },
+  "waterhouse-hylas-and-the-nymphs": {
+    "title": "Hylas și nimfele",
+    "artist": "John William Waterhouse",
+    "year_label": "1896",
+    "museum": "Galeria de Artă din Manchester"
+  },
+  "watts-hope": {
+    "title": "Speranța",
+    "artist": "George Frederic Watts",
+    "year_label": "1886",
+    "museum": "Tate Britain, Londra"
+  },
+  "zurbaran-agnus-dei": {
+    "title": "Agnus Dei",
+    "artist": "Francisco de Zurbarán",
+    "year_label": "1640",
+    "museum": "Prado, Madrid"
+  },
+  "avercamp-winter-landscape-with-ice-skaters": {
+    "title": "Peisaj de iarnă cu patinatori",
+    "artist": "Hendrick Avercamp",
+    "year_label": "1608",
+    "museum": "Rijksmuseum, Amsterdam"
+  },
+  "bernini-the-rape-of-proserpina": {
+    "title": "Răpirea Proserpinei",
+    "artist": "Gian Lorenzo Bernini",
+    "year_label": "1622",
+    "museum": "Galeria Borghese, Roma"
+  },
+  "bierstadt-the-rocky-mountains-lander-s-peak": {
+    "title": "Munții Stâncoși, Vârful Lander",
+    "artist": "Albert Bierstadt",
+    "year_label": "1863",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "bingham-fur-traders-descending-the-missouri": {
+    "title": "Negustori de blănuri coborând pe Missouri",
+    "artist": "George Caleb Bingham",
+    "year_label": "1845",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "bouguereau-the-birth-of-venus": {
+    "title": "Nașterea lui Venus",
+    "artist": "William-Adolphe Bouguereau",
+    "year_label": "1879",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "brun-marie-antoinette-and-her-children": {
+    "title": "Maria Antoaneta și copiii ei",
+    "artist": "Élisabeth Vigée Le Brun",
+    "year_label": "1787",
+    "museum": "Palatul Versailles"
+  },
+  "caillebotte-paris-street-rainy-day": {
+    "title": "Stradă din Paris, zi ploioasă",
+    "artist": "Gustave Caillebotte",
+    "year_label": "1877",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "caravaggio-judith-beheading-holofernes": {
+    "title": "Iudita decapitându-l pe Holofern",
+    "artist": "Caravaggio",
+    "year_label": "1599",
+    "museum": "Palazzo Barberini, Roma"
+  },
+  "caravaggio-medusa": {
+    "title": "Meduza",
+    "artist": "Caravaggio",
+    "year_label": "1597",
+    "museum": "Uffizi, Florența"
+  },
+  "caravaggio-supper-at-emmaus": {
+    "title": "Cina din Emaus",
+    "artist": "Caravaggio",
+    "year_label": "1601",
+    "museum": "National Gallery, Londra"
+  },
+  "cezanne-the-basket-of-apples": {
+    "title": "Coșul cu mere",
+    "artist": "Paul Cézanne",
+    "year_label": "1893",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "chardin-the-ray": {
+    "title": "Vulpea de mare",
+    "artist": "Jean Siméon Chardin",
+    "year_label": "1728",
+    "museum": "Luvru, Paris"
+  },
+  "church-niagara": {
+    "title": "Niagara",
+    "artist": "Frederic Edwin Church",
+    "year_label": "1857",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "cot-the-storm": {
+    "title": "Furtuna",
+    "artist": "Pierre-Auguste Cot",
+    "year_label": "1880",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "courbet-the-painter-s-studio": {
+    "title": "Atelierul pictorului",
+    "artist": "Gustave Courbet",
+    "year_label": "1855",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "courbet-the-stone-breakers": {
+    "title": "Spărgătorii de piatră",
+    "artist": "Gustave Courbet",
+    "year_label": "1849",
+    "museum": "Distrus în 1945 (fost la Dresda)"
+  },
+  "courbet-woman-with-a-parrot": {
+    "title": "Femeie cu papagal",
+    "artist": "Gustave Courbet",
+    "year_label": "1866",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "cross-the-evening-air": {
+    "title": "Aerul serii",
+    "artist": "Henri-Edmond Cross",
+    "year_label": "1893",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "david-antoine-laurent-lavoisier-and-his-wife": {
+    "title": "Antoine-Laurent Lavoisier și soția sa",
+    "artist": "Jacques-Louis David",
+    "year_label": "1788",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "david-the-coronation-of-napoleon": {
+    "title": "Încoronarea lui Napoleon",
+    "artist": "Jacques-Louis David",
+    "year_label": "1807",
+    "museum": "Luvru, Paris"
+  },
+  "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {
+    "title": "Împăratul Napoleon în cabinetul său de lucru de la Tuileries",
+    "artist": "Jacques-Louis David",
+    "year_label": "1812",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "degas-the-millinery-shop": {
+    "title": "Prăvălia modistei",
+    "artist": "Edgar Degas",
+    "year_label": "1885",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "donatello-david": {
+    "title": "David",
+    "artist": "Donatello",
+    "year_label": "1440",
+    "museum": "Muzeul Bargello, Florența"
+  },
+  "duccio-maesta": {
+    "title": "Maestà",
+    "artist": "Duccio di Buoninsegna",
+    "year_label": "1311",
+    "museum": "Museo dell'Opera del Duomo, Siena"
+  },
+  "durer-praying-hands": {
+    "title": "Mâini în rugăciune",
+    "artist": "Albrecht Dürer",
+    "year_label": "1508",
+    "museum": "Albertina, Viena"
+  },
+  "dying-gaul": {
+    "title": "Galul muribund",
+    "artist": "Anonim (Roma)",
+    "year_label": "220 î.Hr.",
+    "museum": "Muzeele Capitoline, Roma"
+  },
+  "elder-adam-and-eve": {
+    "title": "Adam și Eva",
+    "artist": "Lucas Cranach cel Bătrân",
+    "year_label": "1526",
+    "museum": "Galeria Courtauld, Londra"
+  },
+  "elder-the-triumph-of-death": {
+    "title": "Triumful Morții",
+    "artist": "Pieter Bruegel cel Bătrân",
+    "year_label": "1562",
+    "museum": "Prado, Madrid"
+  },
+  "fragonard-the-love-letter": {
+    "title": "Scrisoarea de dragoste",
+    "artist": "Jean-Honoré Fragonard",
+    "year_label": "1770",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "friedrich-the-sea-of-ice": {
+    "title": "Marea de gheață",
+    "artist": "Caspar David Friedrich",
+    "year_label": "1824",
+    "museum": "Hamburger Kunsthalle"
+  },
+  "gainsborough-mr-and-mrs-andrews": {
+    "title": "Domnul și doamna Andrews",
+    "artist": "Thomas Gainsborough",
+    "year_label": "1750",
+    "museum": "National Gallery, Londra"
+  },
+  "gauguin-ia-orana-maria-hail-mary": {
+    "title": "Ia Orana Maria (Ave Maria)",
+    "artist": "Paul Gauguin",
+    "year_label": "1891",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "gauguin-the-yellow-christ": {
+    "title": "Hristosul galben",
+    "artist": "Paul Gauguin",
+    "year_label": "1889",
+    "museum": "Buffalo AKG Art Museum, Buffalo"
+  },
+  "gerard-portrait-of-juliette-recamier": {
+    "title": "Portretul lui Juliette Récamier",
+    "artist": "François Gérard",
+    "year_label": "1805",
+    "museum": "Muzeul Carnavalet, Paris"
+  },
+  "ghiberti-gates-of-paradise": {
+    "title": "Porțile Paradisului",
+    "artist": "Lorenzo Ghiberti",
+    "year_label": "1452",
+    "museum": "Museo dell'Opera del Duomo, Florența"
+  },
+  "giotto-ognissanti-madonna": {
+    "title": "Madona Ognissanti",
+    "artist": "Giotto",
+    "year_label": "1310",
+    "museum": "Uffizi, Florența"
+  },
+  "gogh-the-bedroom": {
+    "title": "Dormitorul",
+    "artist": "Vincent van Gogh",
+    "year_label": "1889",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "gogh-wheat-field-with-cypresses": {
+    "title": "Lan de grâu cu chiparoși",
+    "artist": "Vincent van Gogh",
+    "year_label": "1889",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "goya-manuel-osorio-manrique-de-zuniga": {
+    "title": "Manuel Osorio Manrique de Zúñiga",
+    "artist": "Francisco Goya",
+    "year_label": "1788",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "goya-the-dog": {
+    "title": "Câinele",
+    "artist": "Francisco Goya",
+    "year_label": "1823",
+    "museum": "Prado, Madrid"
+  },
+  "hippopotamus-william": {
+    "title": "Hipopotamul „William”",
+    "artist": "Anonim (Egipt)",
+    "year_label": "1900 î.Hr.",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "hiroshige-shono-driving-rain": {
+    "title": "Shono: ploaie torențială",
+    "artist": "Utagawa Hiroshige",
+    "year_label": "1833",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "ingres-napoleon-i-on-his-imperial-throne": {
+    "title": "Napoleon I pe tronul imperial",
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "year_label": "1806",
+    "museum": "Muzeul Armatei, Paris"
+  },
+  "kandinsky-composition-vii": {
+    "title": "Compoziția VII",
+    "artist": "Vasili Kandinski",
+    "year_label": "1913",
+    "museum": "Galeria Tretiakov, Moscova"
+  },
+  "kirchner-potsdamer-platz": {
+    "title": "Potsdamer Platz",
+    "artist": "Ernst Ludwig Kirchner",
+    "year_label": "1914",
+    "museum": "Neue Nationalgalerie, Berlin"
+  },
+  "klimt-danae": {
+    "title": "Danae",
+    "artist": "Gustav Klimt",
+    "year_label": "1907",
+    "museum": "Colecție privată"
+  },
+  "klimt-the-tree-of-life-stoclet-frieze": {
+    "title": "Arborele vieții (Friza Stoclet)",
+    "artist": "Gustav Klimt",
+    "year_label": "1909",
+    "museum": "MAK, Viena"
+  },
+  "klint-the-swan-no-17": {
+    "title": "Lebăda, nr. 17",
+    "artist": "Hilma af Klint",
+    "year_label": "1915",
+    "museum": "Fundația Hilma af Klint, Stockholm"
+  },
+  "leger-the-city": {
+    "title": "Orașul",
+    "artist": "Fernand Léger",
+    "year_label": "1919",
+    "museum": "Muzeul de Artă din Philadelphia"
+  },
+  "martorell-saint-george-and-the-dragon": {
+    "title": "Sfântul Gheorghe și balaurul",
+    "artist": "Bernat Martorell",
+    "year_label": "1435",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "masaccio-the-tribute-money": {
+    "title": "Plata tributului",
+    "artist": "Masaccio",
+    "year_label": "1425",
+    "museum": "Capela Brancacci, Florența"
+  },
+  "matisse-goldfish": {
+    "title": "Peștii roșii",
+    "artist": "Henri Matisse",
+    "year_label": "1912",
+    "museum": "Muzeul Pușkin, Moscova"
+  },
+  "michelangelo-doni-tondo": {
+    "title": "Tondo Doni",
+    "artist": "Michelangelo",
+    "year_label": "1507",
+    "museum": "Uffizi, Florența"
+  },
+  "michelangelo-dying-slave": {
+    "title": "Sclavul murind",
+    "artist": "Michelangelo",
+    "year_label": "1516",
+    "museum": "Luvru, Paris"
+  },
+  "michelangelo-moses": {
+    "title": "Moise",
+    "artist": "Michelangelo",
+    "year_label": "1515",
+    "museum": "San Pietro in Vincoli, Roma"
+  },
+  "monet-garden-at-sainte-adresse": {
+    "title": "Grădina de la Sainte-Adresse",
+    "artist": "Claude Monet",
+    "year_label": "1867",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {
+    "title": "Apus de soare pe Sena la Lavacourt, efect de iarnă",
+    "artist": "Claude Monet",
+    "year_label": "1880",
+    "museum": "Petit Palais, Paris"
+  },
+  "monet-the-houses-of-parliament-sunset": {
+    "title": "Parlamentul din Londra, apus de soare",
+    "artist": "Claude Monet",
+    "year_label": "1903",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "moreau-the-apparition": {
+    "title": "Apariția",
+    "artist": "Gustave Moreau",
+    "year_label": "1876",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "morisot-summer-s-day": {
+    "title": "Zi de vară",
+    "artist": "Berthe Morisot",
+    "year_label": "1879",
+    "museum": "National Gallery, Londra"
+  },
+  "moronobu-beauty-looking-back": {
+    "title": "Frumoasa care privește înapoi",
+    "artist": "Hishikawa Moronobu",
+    "year_label": "1690",
+    "museum": "Muzeul Național din Tokyo"
+  },
+  "mucha-job": {
+    "title": "JOB",
+    "artist": "Alfons Mucha",
+    "year_label": "1896",
+    "museum": "Afiș (mai multe colecții)"
+  },
+  "munch-madonna": {
+    "title": "Madona",
+    "artist": "Edvard Munch",
+    "year_label": "1894",
+    "museum": "Muzeul Munch, Oslo"
+  },
+  "munch-the-sick-child": {
+    "title": "Copilul bolnav",
+    "artist": "Edvard Munch",
+    "year_label": "1886",
+    "museum": "Muzeul Național, Oslo"
+  },
+  "murillo-the-young-beggar": {
+    "title": "Tânărul cerșetor",
+    "artist": "Bartolomé Esteban Murillo",
+    "year_label": "1650",
+    "museum": "Luvru, Paris"
+  },
+  "myron-discobolus-lancellotti": {
+    "title": "Discobolul (Lancellotti)",
+    "artist": "După Miron",
+    "year_label": "140",
+    "museum": "Palazzo Massimo alle Terme, Roma"
+  },
+  "raphael-the-alba-madonna": {
+    "title": "Madona Alba",
+    "artist": "Rafael",
+    "year_label": "1510",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "repin-ivan-the-terrible-and-his-son-ivan": {
+    "title": "Ivan cel Groaznic și fiul său Ivan",
+    "artist": "Ilia Repin",
+    "year_label": "1885",
+    "museum": "Galeria Tretiakov, Moscova"
+  },
+  "rossetti-lady-lilith": {
+    "title": "Lady Lilith",
+    "artist": "Dante Gabriel Rossetti",
+    "year_label": "1868",
+    "museum": "Muzeul de Artă din Delaware, Wilmington"
+  },
+  "rousseau-surprised-tiger-in-a-tropical-storm": {
+    "title": "Surprins! (Tigru într-o furtună tropicală)",
+    "artist": "Henri Rousseau",
+    "year_label": "1891",
+    "museum": "National Gallery, Londra"
+  },
+  "rubens-daniel-in-the-lions-den": {
+    "title": "Daniel în groapa cu lei",
+    "artist": "Peter Paul Rubens",
+    "year_label": "1615",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {
+    "title": "La Marseillaise (Plecarea voluntarilor din 1792)",
+    "artist": "François Rude",
+    "year_label": "1836",
+    "museum": "Arcul de Triumf, Paris"
+  },
+  "sargent-the-daughters-of-edward-darley-boit": {
+    "title": "Fiicele lui Edward Darley Boit",
+    "artist": "John Singer Sargent",
+    "year_label": "1882",
+    "museum": "Muzeul de Arte Frumoase, Boston"
+  },
+  "sharaku-otani-oniji-iii-as-yakko-edobei": {
+    "title": "Ōtani Oniji III în rolul lui Yakko Edobei",
+    "artist": "Tōshūsai Sharaku",
+    "year_label": "1794",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "simberg-the-wounded-angel": {
+    "title": "Îngerul rănit",
+    "artist": "Hugo Simberg",
+    "year_label": "1903",
+    "museum": "Ateneum, Helsinki"
+  },
+  "sluter-well-of-moses": {
+    "title": "Fântâna lui Moise",
+    "artist": "Claus Sluter",
+    "year_label": "1405",
+    "museum": "Chartreuse de Champmol, Dijon"
+  },
+  "steen-the-merry-family": {
+    "title": "Familia veselă",
+    "artist": "Jan Steen",
+    "year_label": "1668",
+    "museum": "Rijksmuseum, Amsterdam"
+  },
+  "steinlen-tournee-du-chat-noir": {
+    "title": "Tournée du Chat Noir",
+    "artist": "Théophile Steinlen",
+    "year_label": "1896",
+    "museum": "Afiș (mai multe colecții)"
+  },
+  "the-seated-scribe": {
+    "title": "Scribul șezând",
+    "artist": "Anonim (Egipt)",
+    "year_label": "2500 î.Hr.",
+    "museum": "Luvru, Paris"
+  },
+  "titian-assumption-of-the-virgin": {
+    "title": "Înălțarea Fecioarei",
+    "artist": "Tițian",
+    "year_label": "1518",
+    "museum": "Bazilica Santa Maria Gloriosa dei Frari, Veneția"
+  },
+  "titian-venus-with-a-mirror": {
+    "title": "Venus cu oglinda",
+    "artist": "Tițian",
+    "year_label": "1555",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "turner-rain-steam-and-speed": {
+    "title": "Ploaie, abur și viteză",
+    "artist": "J. M. W. Turner",
+    "year_label": "1844",
+    "museum": "National Gallery, Londra"
+  },
+  "turner-the-burning-of-the-houses-of-lords-and-commons": {
+    "title": "Incendiul Camerelor Lorzilor și Comunelor",
+    "artist": "J. M. W. Turner",
+    "year_label": "1835",
+    "museum": "Muzeul de Artă din Cleveland"
+  },
+  "uccello-the-battle-of-san-romano": {
+    "title": "Bătălia de la San Romano",
+    "artist": "Paolo Uccello",
+    "year_label": "1438",
+    "museum": "National Gallery, Londra"
+  },
+  "vinci-lady-with-an-ermine": {
+    "title": "Dama cu hermina",
+    "artist": "Leonardo da Vinci",
+    "year_label": "1490",
+    "museum": "Muzeul Czartoryski, Cracovia"
+  },
+  "vinci-the-virgin-of-the-rocks": {
+    "title": "Fecioara între stânci",
+    "artist": "Leonardo da Vinci",
+    "year_label": "1486",
+    "museum": "Luvru, Paris"
+  },
+  "vrubel-the-demon-seated": {
+    "title": "Demonul șezând",
+    "artist": "Mihail Vrubel",
+    "year_label": "1890",
+    "museum": "Galeria Tretiakov, Moscova"
+  },
+  "xi-early-spring": {
+    "title": "Primăvară timpurie",
+    "artist": "Guo Xi",
+    "year_label": "1072",
+    "museum": "Muzeul Național al Palatului, Taipei"
+  },
+  "augustus-of-prima-porta": {
+    "title": "Augustus de la Prima Porta",
+    "artist": "Anonim (Roma)",
+    "year_label": "20",
+    "museum": "Muzeele Vaticanului, Cetatea Vaticanului"
+  },
+  "beardsley-the-peacock-skirt": {
+    "title": "Fusta cu păuni",
+    "artist": "Aubrey Beardsley",
+    "year_label": "1893",
+    "museum": "Ilustrație pentru „Salomeea” (mai multe colecții)"
+  },
+  "bellini-doge-leonardo-loredan": {
+    "title": "Dogele Leonardo Loredan",
+    "artist": "Giovanni Bellini",
+    "year_label": "1501",
+    "museum": "National Gallery, Londra"
+  },
+  "bellini-the-feast-of-the-gods": {
+    "title": "Ospățul zeilor",
+    "artist": "Giovanni Bellini și Tițian",
+    "year_label": "1514",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "blake-the-ancient-of-days": {
+    "title": "Cel Vechi de Zile",
+    "artist": "William Blake",
+    "year_label": "1794",
+    "museum": "British Museum, Londra"
+  },
+  "boccioni-the-street-enters-the-house": {
+    "title": "Strada intră în casă",
+    "artist": "Umberto Boccioni",
+    "year_label": "1911",
+    "museum": "Sprengel Museum, Hanovra"
+  },
+  "bonheur-ploughing-in-the-nivernais": {
+    "title": "Arat în Nivernais",
+    "artist": "Rosa Bonheur",
+    "year_label": "1849",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "bonheur-the-horse-fair": {
+    "title": "Târgul de cai",
+    "artist": "Rosa Bonheur",
+    "year_label": "1853",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "boucher-the-toilette-of-venus": {
+    "title": "Toaleta lui Venus",
+    "artist": "François Boucher",
+    "year_label": "1751",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "bouguereau-nymphs-and-satyr": {
+    "title": "Nimfe și satir",
+    "artist": "William-Adolphe Bouguereau",
+    "year_label": "1873",
+    "museum": "Clark Art Institute, Williamstown"
+  },
+  "bryullov-the-last-day-of-pompeii": {
+    "title": "Ultima zi a Pompeiului",
+    "artist": "Karl Briullov",
+    "year_label": "1833",
+    "museum": "Muzeul Rus, Sankt Petersburg"
+  },
+  "burne-jones-the-golden-stairs": {
+    "title": "Scara de aur",
+    "artist": "Edward Burne-Jones",
+    "year_label": "1880",
+    "museum": "Tate Britain, Londra"
+  },
+  "burne-jones-the-love-song": {
+    "title": "Cântecul de dragoste",
+    "artist": "Edward Burne-Jones",
+    "year_label": "1877",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "campin-merode-altarpiece": {
+    "title": "Altarul Mérode",
+    "artist": "Robert Campin (atelier)",
+    "year_label": "1428",
+    "museum": "Metropolitan Museum of Art (The Cloisters), New York"
+  },
+  "canaletto-piazza-san-marco": {
+    "title": "Piața San Marco",
+    "artist": "Canaletto",
+    "year_label": "1728",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "canaletto-the-stonemason-s-yard": {
+    "title": "Curtea pietrarului",
+    "artist": "Canaletto",
+    "year_label": "1725",
+    "museum": "National Gallery, Londra"
+  },
+  "canova-perseus-with-the-head-of-medusa": {
+    "title": "Perseu cu capul Meduzei",
+    "artist": "Antonio Canova",
+    "year_label": "1806",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "canova-the-three-graces": {
+    "title": "Cele trei Grații",
+    "artist": "Antonio Canova",
+    "year_label": "1816",
+    "museum": "Ermitaj, Sankt Petersburg"
+  },
+  "capitoline-wolf": {
+    "title": "Lupoaica Capitolină",
+    "artist": "Anonim",
+    "year_label": "450 î.Hr.",
+    "museum": "Muzeele Capitoline, Roma"
+  },
+  "caravaggio-the-crucifixion-of-saint-andrew": {
+    "title": "Răstignirea Sfântului Andrei",
+    "artist": "Caravaggio",
+    "year_label": "1607",
+    "museum": "Muzeul de Artă din Cleveland"
+  },
+  "caravaggio-the-musicians": {
+    "title": "Muzicienii",
+    "artist": "Caravaggio",
+    "year_label": "1597",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "cassatt-little-girl-in-a-blue-armchair": {
+    "title": "Fetiță într-un fotoliu albastru",
+    "artist": "Mary Cassatt",
+    "year_label": "1878",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "cellini-perseus-with-the-head-of-medusa": {
+    "title": "Perseu cu capul Meduzei",
+    "artist": "Benvenuto Cellini",
+    "year_label": "1554",
+    "museum": "Loggia dei Lanzi, Florența"
+  },
+  "cezanne-portrait-of-ambroise-vollard": {
+    "title": "Portretul lui Ambroise Vollard",
+    "artist": "Paul Cézanne",
+    "year_label": "1899",
+    "museum": "Petit Palais, Paris"
+  },
+  "cezanne-the-large-bathers": {
+    "title": "Marile scăldătoare",
+    "artist": "Paul Cézanne",
+    "year_label": "1906",
+    "museum": "Muzeul de Artă din Philadelphia"
+  },
+  "chardin-soap-bubbles": {
+    "title": "Baloane de săpun",
+    "artist": "Jean Siméon Chardin",
+    "year_label": "1733",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "charioteer-of-delphi": {
+    "title": "Vizitiul din Delfi",
+    "artist": "Anonim (Grecia)",
+    "year_label": "470 î.Hr.",
+    "museum": "Muzeul Arheologic din Delfi"
+  },
+  "chavannes-the-poor-fisherman": {
+    "title": "Pescarul sărac",
+    "artist": "Pierre Puvis de Chavannes",
+    "year_label": "1881",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "church-heart-of-the-andes": {
+    "title": "Inima Anzilor",
+    "artist": "Frederic Edwin Church",
+    "year_label": "1859",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "clairin-portrait-of-sarah-bernhardt": {
+    "title": "Portretul lui Sarah Bernhardt",
+    "artist": "Georges Clairin",
+    "year_label": "1876",
+    "museum": "Petit Palais, Paris"
+  },
+  "claudel-the-mature-age": {
+    "title": "Vârsta matură",
+    "artist": "Camille Claudel",
+    "year_label": "1899",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "claudel-the-waltz": {
+    "title": "Valsul",
+    "artist": "Camille Claudel",
+    "year_label": "1893",
+    "museum": "Muzeul Rodin, Paris"
+  },
+  "cole-the-oxbow": {
+    "title": "Meandrul",
+    "artist": "Thomas Cole",
+    "year_label": "1836",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "cole-the-voyage-of-life-youth": {
+    "title": "Călătoria vieții: Tinerețea",
+    "artist": "Thomas Cole",
+    "year_label": "1842",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "constable-the-hay-wain": {
+    "title": "Carul cu fân",
+    "artist": "John Constable",
+    "year_label": "1821",
+    "museum": "National Gallery, Londra"
+  },
+  "courbet-a-burial-at-ornans": {
+    "title": "Înmormântare la Ornans",
+    "artist": "Gustave Courbet",
+    "year_label": "1850",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "david-cupid-and-psyche": {
+    "title": "Cupidon și Psyche",
+    "artist": "Jacques-Louis David",
+    "year_label": "1817",
+    "museum": "Muzeul de Artă din Cleveland"
+  },
+  "degas-l-absinthe": {
+    "title": "Absintul",
+    "artist": "Edgar Degas",
+    "year_label": "1876",
+    "museum": "Muzeul d'Orsay, Paris"
+  },
+  "delaunay-simultaneous-windows-on-the-city": {
+    "title": "Ferestre simultane asupra orașului",
+    "artist": "Robert Delaunay",
+    "year_label": "1912",
+    "museum": "Hamburger Kunsthalle"
+  },
+  "derby-an-experiment-on-a-bird-in-the-air-pump": {
+    "title": "Experiment cu o pasăre în pompa de aer",
+    "artist": "Joseph Wright of Derby",
+    "year_label": "1768",
+    "museum": "National Gallery, Londra"
+  },
+  "doesburg-counter-composition-v": {
+    "title": "Contra-compoziția V",
+    "artist": "Theo van Doesburg",
+    "year_label": "1924",
+    "museum": "Muzeul Stedelijk, Amsterdam"
+  },
+  "durer-the-rhinoceros": {
+    "title": "Rinocerul",
+    "artist": "Albrecht Dürer",
+    "year_label": "1515",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "elder-children-s-games": {
+    "title": "Jocuri de copii",
+    "artist": "Pieter Bruegel cel Bătrân",
+    "year_label": "1560",
+    "museum": "Kunsthistorisches Museum, Viena"
+  },
+  "eyck-ghent-altarpiece": {
+    "title": "Altarul din Gent",
+    "artist": "Jan van Eyck",
+    "year_label": "1432",
+    "museum": "Catedrala Sfântul Bavon, Gent"
+  },
+  "eyck-madonna-of-chancellor-rolin": {
+    "title": "Madona cancelarului Rolin",
+    "artist": "Jan van Eyck",
+    "year_label": "1435",
+    "museum": "Luvru, Paris"
+  },
+  "eyck-the-annunciation": {
+    "title": "Buna Vestire",
+    "artist": "Jan van Eyck",
+    "year_label": "1435",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "fragonard-young-girl-reading": {
+    "title": "Tânără citind",
+    "artist": "Jean-Honoré Fragonard",
+    "year_label": "1769",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "francesca-flagellation-of-christ": {
+    "title": "Biciuirea lui Hristos",
+    "artist": "Piero della Francesca",
+    "year_label": "1460",
+    "museum": "Galeria Națională din Marche, Urbino"
+  },
+  "gauguin-mahana-no-atua-day-of-the-god": {
+    "title": "Mahana no atua (Ziua zeului)",
+    "artist": "Paul Gauguin",
+    "year_label": "1894",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "gerome-bashi-bazouk": {
+    "title": "Bașbuzuc",
+    "artist": "Jean-Léon Gérôme",
+    "year_label": "1869",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "gerome-the-snake-charmer": {
+    "title": "Îmblânzitorul de șerpi",
+    "artist": "Jean-Léon Gérôme",
+    "year_label": "1879",
+    "museum": "Clark Art Institute, Williamstown"
+  },
+  "giambologna-abduction-of-a-sabine-woman": {
+    "title": "Răpirea unei sabine",
+    "artist": "Giambologna",
+    "year_label": "1583",
+    "museum": "Loggia dei Lanzi, Florența"
+  },
+  "gogh-the-large-plane-trees-road-menders-at-saint-remy": {
+    "title": "Platanii mari (Pavatorii din Saint-Rémy)",
+    "artist": "Vincent van Gogh",
+    "year_label": "1889",
+    "museum": "Muzeul de Artă din Cleveland"
+  },
+  "goya-charles-iv-of-spain-and-his-family": {
+    "title": "Carol al IV-lea al Spaniei și familia sa",
+    "artist": "Francisco Goya",
+    "year_label": "1800",
+    "museum": "Prado, Madrid"
+  },
+  "goya-la-maja-desnuda": {
+    "title": "Maja nudă",
+    "artist": "Francisco Goya",
+    "year_label": "1800",
+    "museum": "Prado, Madrid"
+  },
+  "great-buddha-of-kamakura": {
+    "title": "Marele Buddha din Kamakura",
+    "artist": "Anonim (Japonia)",
+    "year_label": "1252",
+    "museum": "Kōtoku-in, Kamakura"
+  },
+  "greco-laocoon": {
+    "title": "Laocoon",
+    "artist": "El Greco",
+    "year_label": "1610",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "greco-the-assumption-of-the-virgin": {
+    "title": "Înălțarea Fecioarei",
+    "artist": "El Greco",
+    "year_label": "1577",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "gris-man-in-a-cafe": {
+    "title": "Bărbat la cafenea",
+    "artist": "Juan Gris",
+    "year_label": "1912",
+    "museum": "Muzeul de Artă din Philadelphia"
+  },
+  "gris-the-sunblind": {
+    "title": "Jaluzeaua",
+    "artist": "Juan Gris",
+    "year_label": "1914",
+    "museum": "Tate Modern, Londra"
+  },
+  "grunewald-isenheim-altarpiece": {
+    "title": "Altarul de la Isenheim",
+    "artist": "Matthias Grünewald",
+    "year_label": "1515",
+    "museum": "Muzeul Unterlinden, Colmar"
+  },
+  "hammersh-i-interior-with-young-woman-seen-from-the-back": {
+    "title": "Interior cu tânără văzută din spate",
+    "artist": "Vilhelm Hammershøi",
+    "year_label": "1904",
+    "museum": "Kunstmuseum, Randers"
+  },
+  "hiroshige-plum-park-in-kameido": {
+    "title": "Livada de pruni din Kameido",
+    "artist": "Utagawa Hiroshige",
+    "year_label": "1857",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "hobbema-the-avenue-at-middelharnis": {
+    "title": "Aleea de la Middelharnis",
+    "artist": "Meindert Hobbema",
+    "year_label": "1689",
+    "museum": "National Gallery, Londra"
+  },
+  "hodler-night": {
+    "title": "Noaptea",
+    "artist": "Ferdinand Hodler",
+    "year_label": "1890",
+    "museum": "Kunstmuseum, Berna"
+  },
+  "hogarth-marriage-a-la-mode-the-tete-a-tete": {
+    "title": "Căsătorie à la mode: Tête-à-tête",
+    "artist": "William Hogarth",
+    "year_label": "1743",
+    "museum": "National Gallery, Londra"
+  },
+  "hokusai-kajikazawa-in-kai-province": {
+    "title": "Kajikazawa din provincia Kai",
+    "artist": "Katsushika Hokusai",
+    "year_label": "1831",
+    "museum": "Institutul de Artă din Chicago"
+  },
+  "homer-breezing-up-a-fair-wind": {
+    "title": "Briza se întețește (Vânt prielnic)",
+    "artist": "Winslow Homer",
+    "year_label": "1876",
+    "museum": "Galeria Națională de Artă, Washington"
+  },
+  "homer-the-gulf-stream": {
+    "title": "Curentul Golfului",
+    "artist": "Winslow Homer",
+    "year_label": "1899",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "hooch-the-courtyard-of-a-house-in-delft": {
+    "title": "Curtea unei case din Delft",
+    "artist": "Pieter de Hooch",
+    "year_label": "1658",
+    "museum": "National Gallery, Londra"
+  },
+  "human-headed-winged-lion-lamassu": {
+    "title": "Leu înaripat cu cap de om (lamassu)",
+    "artist": "Anonim (Asiria)",
+    "year_label": "870 î.Hr.",
+    "museum": "Metropolitan Museum of Art, New York"
+  },
+  "jawlensky-schokko-with-red-hat": {
+    "title": "Schokko cu pălărie roșie",
+    "artist": "Alexej von Jawlensky",
+    "year_label": "1909",
+    "museum": "Muzeul de Artă din Columbus"
+  },
+  "kandinsky-several-circles": {
+    "title": "Câteva cercuri",
+    "artist": "Vasili Kandinski",
+    "year_label": "1926",
+    "museum": "Muzeul Solomon R. Guggenheim, New York"
+  },
+  "kandinsky-the-blue-rider": {
+    "title": "Călărețul albastru",
+    "artist": "Vasili Kandinski",
+    "year_label": "1903",
+    "museum": "Colecție privată"
+  },
+  "kandinsky-yellow-red-blue": {
+    "title": "Galben-roșu-albastru",
+    "artist": "Vasili Kandinski",
+    "year_label": "1925",
+    "museum": "Centrul Pompidou, Paris"
+  },
+  "khnopff-i-lock-my-door-upon-myself": {
+    "title": "Încui ușa cu mine înăuntru",
+    "artist": "Fernand Khnopff",
+    "year_label": "1891",
+    "museum": "Neue Pinakothek, München"
+  },
+  "khnopff-the-caress": {
+    "title": "Mângâierea",
+    "artist": "Fernand Khnopff",
+    "year_label": "1896",
+    "museum": "Muzeele Regale de Arte Frumoase ale Belgiei, Bruxelles"
+  },
+  "klee-castle-and-sun": {
+    "title": "Castel și soare",
+    "artist": "Paul Klee",
+    "year_label": "1928",
+    "museum": "Colecție privată"
+  },
+  "klint-the-ten-largest-no-7-adulthood": {
+    "title": "Cele zece mari, nr. 7, Maturitate",
+    "artist": "Hilma af Klint",
+    "year_label": "1907",
+    "museum": "Fundația Hilma af Klint, Stockholm"
+  },
+  "leger-three-women": {
+    "title": "Trei femei",
+    "artist": "Fernand Léger",
+    "year_label": "1921",
+    "museum": "Muzeul de Artă Modernă, New York"
+  },
+  "lehmbruck-kneeling-woman": {
+    "title": "Femeia în genunchi",
+    "artist": "Wilhelm Lehmbruck",
+    "year_label": "1911",
+    "museum": "Muzeul Lehmbruck, Duisburg"
+  }
 }
