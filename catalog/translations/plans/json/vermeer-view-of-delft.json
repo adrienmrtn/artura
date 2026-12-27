@@ -1,0 +1,554 @@
+{
+ "notes": [
+  "Entry for plans/meta: View of Delft, Johannes Vermeer, year_label 1661, Mauritshuis, The Hague (follow the glossary).",
+  "camera obscura: keep and explain as elsewhere. Two different gates: Schiedam Gate (left, with the clock), Rotterdam Gate (right, two pointed turrets). Metric only.",
+  "DELIBERATE CHANGE from the English: quiz 4, third option is now \"he coloured them bright red\" (reflections ARE upside down).",
+  "Thread: a portrait of one minute of weather."
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "the front of the town is in shadow and the back is in sunshine"
+  ],
+  "ends_on": "that was Vermeer's boldest idea",
+  "chars": 96
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "something is the wrong way around in this picture: the buildings closest to you, along the water, sit in shade; the roofs far behind them blaze in full sun; painters normally do the opposite: a bright foreground, a hazy distance"
+    ],
+    "ends_on": "Vermeer puts a cloud over the front of the town and lets the light fall behind it",
+    "chars": 312
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the weather",
+    "points": [
+     "it works because that is how weather behaves: a rain cloud has just passed; one part of Delft is still under it and another is already drying in the sun"
+    ],
+    "ends_on": "you are not shown a town so much as a particular minute over a town",
+    "chars": 222
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the minute",
+    "points": [
+     "that minute can even be read"
+    ],
+    "ends_on": "Vermeer painted a public clock into the view, on the gate building near the middle of the far bank",
+    "chars": 129
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "there is a clock on one of the buildings across the water"
+    ],
+    "ends_on": "can you find it?",
+    "chars": 75
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The clock"
+     },
+     "text": {
+      "points": [
+       "on the front of the Schiedam Gate, under the little bell turret: its hands point to shortly after seven"
+      ],
+      "ends_on": "with the sun on the right, in the east, this is an early morning",
+      "chars": 170
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the hour",
+    "points": [
+     "seven in the morning, then, in the early 1660s: the quay is nearly empty; a few people wait by a barge, and two women talk on the sand"
+    ],
+    "ends_on": "Vermeer probably worked from the upper floor of a house across the harbour, looking north at his hometown",
+    "chars": 245
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the size",
+    "points": [
+     "this is a big picture by Vermeer's standards: about 97 by 116 cm; most of his paintings are small enough to carry under one arm"
+    ],
+    "ends_on": "he seems to have saved his largest canvas of these years for his own town",
+    "chars": 232
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the sky",
+    "points": [
+     "more than half of that canvas is sky; the town is a thin band, squeezed between cloud and water"
+    ],
+    "ends_on": "a few long stripes do most of the work",
+    "chars": 136
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 4 lines",
+    "points": [
+     "the picture is stacked in layers"
+    ],
+    "ends_on": "like a cake seen from the side",
+    "chars": 65
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The dark cloud"
+     },
+     "text": {
+      "points": [
+       "a grey cloud hangs along the top edge: it is the cause of the shadow below"
+      ],
+      "ends_on": "it also pushes your eye down toward the town like a lowered eyelid",
+      "chars": 143
+     }
+    },
+    {
+     "label": {
+      "means": "The shaded quay"
+     },
+     "text": {
+      "points": [
+       "the waterline is a dark, nearly straight strip of walls, gates and hulls"
+      ],
+      "ends_on": "it reads almost as a silhouette",
+      "chars": 106
+     }
+    },
+    {
+     "label": {
+      "means": "The sunlit town"
+     },
+     "text": {
+      "points": [
+       "just behind, roofs and the church tower catch the sun"
+      ],
+      "ends_on": "the brightest parts of the town are the farthest away, so your eye is pulled deep into it",
+      "chars": 155
+     }
+    },
+    {
+     "label": {
+      "means": "The near shore"
+     },
+     "text": {
+      "points": [
+       "a curve of pale sand, where you stand"
+      ],
+      "ends_on": "it is the one great slanting line in a painting made of horizontals, and it leads you in",
+      "chars": 118
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the tower",
+    "points": [
+     "the sunlit tower belongs to the New Church, where the princes of Orange, the founding family of the Dutch state, are buried; Vermeer lights it like a spotlight"
+    ],
+    "ends_on": "a view that looks like plain observation carries a quiet touch of pride",
+    "chars": 233
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the explosion",
+    "points": [
+     "in 1654, a few years before this view, a gunpowder store blew up in Delft: the blast flattened whole streets and killed many people, among them the painter Carel Fabritius"
+    ],
+    "ends_on": "the calm town in Vermeer's picture had only recently been rebuilt",
+    "chars": 253
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "up close",
+    "points": [
+     "up close, the calm breaks into something livelier: Vermeer does not draw bricks and planks here"
+    ],
+    "ends_on": "he scatters paint: grains, blobs and tiny bright dots that only turn into a boat or a roof when you step back",
+    "chars": 207
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Paint that behaves like light"
+   },
+   "text": {
+    "role": "intro to 3 spots",
+    "points": [
+     "three places where the brush stops describing"
+    ],
+    "ends_on": "and starts sparkling",
+    "chars": 67
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The herring boats"
+     },
+     "text": {
+      "points": [
+       "the dark hulls are sprinkled with pale dots, like light glinting off wet wood: they are not rivets or ropes"
+      ],
+      "ends_on": "they are pure sparkle, placed where the eye expects it",
+      "chars": 164
+     }
+    },
+    {
+     "title": {
+      "means": "Gritty roofs"
+     },
+     "text": {
+      "points": [
+       "these red roofs have a rough, sandy surface"
+      ],
+      "ends_on": "Vermeer made the paint itself coarse, so the tiles catch real light the way real tiles do",
+      "chars": 135
+     }
+    },
+    {
+     "title": {
+      "means": "Stretched reflections"
+     },
+     "text": {
+      "points": [
+       "the gate towers reflect in the water, but far too long: the dark shapes reach almost to your shore"
+      ],
+      "ends_on": "Vermeer stretched them to tie the far bank to the near one",
+      "chars": 159
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the lens",
+    "points": [
+     "those soft dots resemble what you see in a camera obscura, a darkened box with a lens that projects an image onto a surface, the ancestor of the camera: out-of-focus highlights swell into little discs; many historians think Vermeer studied such a device"
+    ],
+    "ends_on": "no document proves it",
+    "chars": 277
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "View of Delft is less a portrait of a town than a portrait of its weather"
+    ],
+    "ends_on": "one cloud, one break of sun, one morning that will not come back",
+    "chars": 140
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the price",
+    "points": [
+     "in 1696 it sold for 200 guilders, the highest price of any Vermeer in that auction"
+    ],
+    "ends_on": "in 1822 the Dutch state paid 2,900 guilders for it, and the king sent it to the Mauritshuis in The Hague, where it still hangs",
+    "chars": 211
+   }
+  },
+  {
+   "type": "explore",
+   "spots": [
+    {
+     "title": {
+      "means": "The New Church"
+     },
+     "text": {
+      "points": [
+       "the pale tower stands in full sun; it is shown without its bells, which were being replaced around 1660"
+      ],
+      "ends_on": "that gap helps date the picture",
+      "chars": 137
+     }
+    },
+    {
+     "title": {
+      "means": "The Rotterdam Gate"
+     },
+     "text": {
+      "points": [
+       "a fortified gate with two pointed turrets, half in shadow; it was pulled down in the 1800s"
+      ],
+      "ends_on": "today the painting is the best record of how it looked",
+      "chars": 147
+     }
+    },
+    {
+     "title": {
+      "means": "A patch of yellow"
+     },
+     "text": {
+      "points": [
+       "sunlit walls and roofs glow at the far right; the novelist Marcel Proust made a \"little patch of yellow wall\" in this painting famous"
+      ],
+      "ends_on": "readers still argue over which patch he meant",
+      "chars": 181
+     }
+    },
+    {
+     "title": {
+      "means": "Two women"
+     },
+     "text": {
+      "points": [
+       "they chat on the sand, one with a basket; Vermeer first painted a man near them, then painted him out"
+      ],
+      "ends_on": "his ghost can be detected under the surface",
+      "chars": 149
+     }
+    },
+    {
+     "title": {
+      "means": "The passengers"
+     },
+     "text": {
+      "points": [
+       "a small group waits beside a barge, the public transport of the time"
+      ],
+      "ends_on": "horse-drawn boats linked Delft to nearby cities on a timetable",
+      "chars": 133
+     }
+    },
+    {
+     "title": {
+      "means": "The bridge"
+     },
+     "text": {
+      "points": [
+       "a stone bridge joins the two gates"
+      ],
+      "ends_on": "through its arch, a canal runs into the heart of the town",
+      "chars": 94
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "Proust, closing",
+    "points": [
+     "Marcel Proust saw the picture in 1902 and never got over it: he called it the most beautiful painting in the world"
+    ],
+    "ends_on": "in his great novel, an old writer drags himself to an exhibition to see it one more time, stares at the yellow wall, and dies in front of it",
+    "chars": 257
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "what is unusual about the light in View of Delft"
+   },
+   "options": [
+    {
+     "says": "the nearest buildings are in shadow while the distance is sunlit"
+    },
+    {
+     "says": "the sun is shown as a red disc"
+    },
+    {
+     "says": "there are no shadows at all"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "a cloud shades the front of the town while the sun falls behind it"
+    ],
+    "chars": 67
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what time the clock on the gate shows"
+   },
+   "options": [
+    {
+     "says": "noon"
+    },
+    {
+     "says": "shortly after seven in the morning"
+    },
+    {
+     "says": "midnight"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the hands on the Schiedam Gate point to just past seven"
+    ],
+    "chars": 56
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "how much of the canvas is sky"
+   },
+   "options": [
+    {
+     "says": "a thin strip"
+    },
+    {
+     "says": "about a quarter"
+    },
+    {
+     "says": "more than half"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the town is a narrow band between a huge sky and the water"
+    ],
+    "chars": 59
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what Vermeer did to the reflections of the gate towers"
+   },
+   "options": [
+    {
+     "says": "he left them out"
+    },
+    {
+     "says": "he stretched them so they nearly reach the near shore"
+    },
+    {
+     "says": "he coloured them bright red"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the long reflections link the far bank to the foreground"
+    ],
+    "chars": 57
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "which writer called it the most beautiful painting in the world"
+   },
+   "options": [
+    {
+     "says": "Marcel Proust"
+    },
+    {
+     "says": "Charles Dickens"
+    },
+    {
+     "says": "Leo Tolstoy"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Proust saw it in 1902 and put it in his novel"
+    ],
+    "chars": 46
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "what a camera obscura is"
+   },
+   "options": [
+    {
+     "says": "a type of varnish"
+    },
+    {
+     "says": "a dark box with a lens that projects an image"
+    },
+    {
+     "says": "a painter's stool"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it is an optical device, the ancestor of the camera, that Vermeer may have studied"
+    ],
+    "chars": 83
+   },
+   "answer": 1
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "View of Delft is one of Vermeer's smallest paintings"
+   },
+   "explanation": {
+    "points": [
+     "at about 97 by 116 cm, it is large for him"
+    ],
+    "chars": 43
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the church tower in the sun is shown without its bells"
+   },
+   "explanation": {
+    "points": [
+     "the bells were being replaced around 1660, which helps date the work"
+    ],
+    "chars": 69
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "there is written proof that Vermeer used a camera obscura"
+   },
+   "explanation": {
+    "points": [
+     "many historians suspect it, but no document proves it"
+    ],
+    "chars": 54
+   },
+   "truth": false
+  }
+ ]
+}
