@@ -1,0 +1,36 @@
+{
+ "teaser": "Ovu su šumu potpisala dva slikara, a onda je kupac dao izbrisati jedno ime.",
+ "lesson": [
+  {"type": "text", "text": "Kad je 1889. dovršeno, ovo je platno nosilo dva potpisa. Ubrzo je ostao samo jedan: kolekcionar Pavel Tretjakov, koji ga je kupio, dao je drugo ime sastrugati s boje. Što se njega tiče, kupio je sliku Ivana Šiškina i nikoga drugoga."},
+  {"type": "text", "text": "Izbrisano ime pripadalo je Konstantinu Savickom, Šiškinovu prijatelju koji je slikao ljude i životinje. Šiškin je bio veliki ruski majstor za drveće, a medvjedi mu nisu bili jača strana. Prema većini svjedočanstava, Savicki je predložio da se doda medvjeđa obitelj i sam ju je naslikao."},
+  {"type": "fact", "text": "Tretjakov je za sliku platio 4000 rubalja, u ono doba velik iznos. Ime Savickog na platno više nikad nije vraćeno."},
+  {"type": "text", "text": "Tretjakov je imao pravo, iako je postupio grubo. Prekrij životinje palcem i slika i dalje stoji. Svako deblo, svaki busen mahovine i svaka slomljena grana promotreni su sa strpljenjem botaničara, jer je Šiškin ljeta provodio crtajući po šumama. Ipak, svi pamte upravo medvjede, a gotovo ih svi krivo prebroje."},
+  {"type": "find", "text": "Rusi sliku od milja zovu „Tri medvjeda“. Prebroji ponovno: jedan se medvjedić odvojio od ostalih i zagledao u maglu. Gdje je?", "spots": [
+   {"title": "Četvrti medvjed", "text": "Stoji uspravno na daljoj polovici srušenog debla, leđima okrenut obitelji, i diže njušku prema svjetlu. Majka i tri mladunca, to je četvero."}
+  ]},
+  {"type": "text", "text": "Taj usamljeni medvjedić Šiškinu dobro služi: gleda onamo kamo slikar želi da gledaš, u udolinu iza stabala, gdje debla blijede u plavičasto i zatim se rastope. Slikari to zovu zračnom perspektivom: udaljene stvari slikaju svjetlije, plavlje i mutnije, onako kako ih zrak i magla doista omekšaju."},
+  {"type": "text", "text": "S onim što je blizu obratno je: prednji je plan taman, oštar i težak. A cijeli prizor povezuje jedan predmet: golemi bor koji je oluja prelomila nadvoje."},
+  {"type": "lines", "text": "Tri smjera unose red u ovaj splet grana.", "lines": [
+   {"label": "Slomljeno deblo", "text": "Srušeni se bor uspinje od donjeg lijevog kuta do rascijepljenog kraja. Dvama medvjedićima služi kao kosina za penjanje, a i tvom oku."},
+   {"label": "Druga polovica", "text": "Vrh istog stabla leži na tlu i spušta se u suprotnom smjeru. Dva dijela zajedno tvore široko slovo V, a u njegovoj je udolini medvjedica."},
+   {"label": "Svjetlo odozgo", "text": "Sunce najprije dohvati krošnje, a zatim tone u maglovitu prazninu u sredini. Najsvjetliji dio slike zapravo je prazan zrak."}
+  ]},
+  {"type": "text", "text": "Zato je toplo zlato gore, na vrhovima borova, dok tlo još leži u hladnoj sjeni. Upravo tako izgleda rano jutro duboko u šumi i zato naslov ne mora navoditi koliko je sati. Važno je i mrtvo stablo: ovo nije uredan park, ovdje stvari padaju, trunu i služe za penjanje."},
+  {"type": "fact", "text": "Od početka 20. stoljeća medvjedi krase omot jedne od najomiljenijih ruskih čokoladnih poslastica, „Miška kosolapi“, odnosno „Nespretni medo“. Mnogi su Rusi bombon vidjeli davno prije slike."},
+  {"type": "text", "text": "Takva slava ima i naličje. Otisnuta na slatkišima, kalendarima i tepisima, slika je postala simbol ugodnog, staromodnog ukusa i kritičarima je dosadila. No pravo je platno nešto sasvim drugo: široko više od dva metra, s iglicama i korom koje gotovo možeš opipati."},
+  {"type": "fact", "text": "Šiškin nikad nije prestao slikati drveće. U ožujku 1898. umro je u ateljeu, sjedeći za štafelajem, tek što je započeo novu šumsku sliku."},
+  {"type": "text", "text": "Ostaje pitanje koje izbrisani potpis nikad nije riješio. Ako je šumu naslikao jedan čovjek, a ono zbog čega je voliš drugi, čija je to slika?"}
+ ],
+ "quiz": [
+  {"question": "Tko je naslikao medvjede?", "options": ["Ivan Šiškin", "Konstantin Savicki", "Pavel Tretjakov"], "explanation": "Savicki, slikar ljudi i životinja, dodao je medvjeđu obitelj."},
+  {"question": "Što je kupac učinio s potpisom Savickog?", "options": ["Dao ga je ukloniti", "Dao ga je povećati", "Premjestio ga je na okvir"], "explanation": "Tretjakov je dao drugo ime sastrugati s platna."},
+  {"question": "Koliko je medvjeda na slici?", "options": ["Tri", "Pet", "Četiri"], "explanation": "Majka i tri mladunca, unatoč nadimku „Tri medvjeda“."},
+  {"question": "Što je zračna perspektiva?", "options": ["Slikanje s visokog očišta", "Slikanje udaljenih stvari svjetlije, plavlje i mutnije", "Uporaba samo toplih boja"], "explanation": "Tako se oponaša način na koji zrak i magla omekšaju daleke predmete."},
+  {"question": "Kamo na slici sunce najprije pada?", "options": ["Na krošnje", "Na šumsko tlo", "Na medvjedicu"], "explanation": "Vrhovi borova su zlatni, a tlo je još u sjeni."}
+ ],
+ "facts": [
+  {"text": "Popularni nadimak slike navodi pogrešan broj medvjeda.", "explanation": "Zovu je „Tri medvjeda“, a na njoj su četiri."},
+  {"text": "Šiškin je sam naslikao medvjede jer su mu životinje bile specijalnost.", "explanation": "Specijalnost mu je bilo drveće, a medvjede je naslikao prijatelj Savicki."},
+  {"text": "Medvjedi se nalaze na omotu poznate ruske čokoladne poslastice.", "explanation": "Bombon „Miška kosolapi“ koristi tu sliku više od stotinu godina."}
+ ]
+}
