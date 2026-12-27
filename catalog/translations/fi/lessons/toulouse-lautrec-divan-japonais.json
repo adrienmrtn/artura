@@ -1,0 +1,44 @@
+{
+ "teaser": "Illan tähti on mukana tässä julisteessa, ja taiteilija on leikannut häneltä pään pois.",
+ "lesson": [
+  {"type": "text", "text": "Rue des Martyrs 75, Montmartre, Pariisi. 1890-luvun alussa olisit löytänyt sieltä ahtaan café-concert’n eli kapakan, jossa juotiin laulajien esiintyessä. Nimi oli Divan Japonais. Paperilyhtyjä, bambukalusteita ja useimpien kertomusten mukaan tarjoilijattaria kimonoissa: Japani oli muodissa, ja omistaja myi unelmaa."},
+  {"type": "text", "text": "Vuonna 1892 ohjat otti uusi johtaja Édouard Fournier, joka kaipasi asiakkaita. Hän tilasi julisteen 28-vuotiaalta maalarilta, joka asui lähellä ja vietti useimmat yönsä juuri tällaisissa paikoissa: Henri de Toulouse-Lautrecilta. Osoite ja Fournier’n nimi on painettu suoraan arkkiin. Juliste oli tarkoitettu liimattavaksi seinään kadun varrelle."},
+  {"type": "text", "text": "Luulisi, että konserttimainoksessa näkyy laulaja. Lautrecin mielessä tähti oli Yvette Guilbert, koko Pariisin puhutuin laulajaääni. Hänen tavaramerkkinsä olivat pitkät mustat käsineet, jotka ulottuivat kyynärpään yläpuolelle. Kaikki tunsivat ne."},
+  {"type": "find", "text": "Yvette Guilbert on mukana julisteessa. Etsi kuuluisa laulaja!", "spots": [
+   {"title": "Yvette Guilbert", "text": "Tuolla lavalla, vaaleassa puvussa, mustiin käsineisiin verhotut kädet ristissä edessään. Arkin yläreuna viiltää pään poikki. Vuoden 1893 Pariisissa käsineet riittivät kertomaan, kuka hän oli."}
+  ]},
+  {"type": "text", "text": "Tähden pään leikkaaminen pois on rohkea tapa myydä esitystä. Lautrec lainasi idean japanilaisilta puupiirroksilta, joita Pariisin taiteilijat keräsivät tuolloin innokkaasti. Niissä arkin reuna leikkaa hahmoja, lattia kallistuu ja muodot täytetään tasaisella värillä. Japanilaisen sohvan mukaan nimettyyn saliin tyyli sopi täydellisesti."},
+  {"type": "fact", "text": "Guilbert suhtautui Lautrecin katseeseen ristiriitaisesti. Kun Lautrec seuraavana vuonna suunnitteli kokonaista albumia Guilbertin kuvista, laulaja aneli kirjeessä, ettei häntä tehtäisi niin hirvittävän rumaksi. Lautrec teki albumin silti, ja Guilbert signeerasi kappaleet."},
+  {"type": "text", "text": "Kuka sitten saa pääosan laulajan sijaan? Kaksi ihmistä, jotka eivät esiinny lainkaan. Lautrec kääntää selkänsä lavalle ja piirtää yleisön, omat ystävänsä, niin että orkesteri puristuu heidän ja laulajan väliin."},
+  {"type": "tour", "title": "Todelliset päähenkilöt", "text": "Kolme pysähdystä, eturivistä orkesterimonttuun.", "spots": [
+   {"title": "Jane Avril", "text": "Mustapukuinen nainen on Jane Avril, Moulin Rouge’n tanssija ja Lautrecin läheinen ystävä. Terävä profiili, oranssit hiukset, punainen suu, valtava hattu. Taiteilija saa hänet näyttämään tyylikkäältä lähes olemattomin keinoin."},
+   {"title": "Édouard Dujardin", "text": "Avrilin vieressä istuu kirjailija ja kriitikko Édouard Dujardin: keltainen parta, monokkeli ja kävelykepin kaareva kahva lähellä huulia. Mies nojautuu naista kohti eikä näytä kuuntelevan musiikkia."},
+   {"title": "Orkesterimonttu", "text": "Harmaat kierukat nousevat kuin oudot kasvit: ne ovat kontrabassojen kauloja. Niiden yllä leijuu kaksi käsinein verhottua kättä, joista toisessa on tahtipuikko. Siinä on kapellimestari, pelkiksi eleikseen kutistettuna."}
+  ]},
+  {"type": "text", "text": "Huomaa, miten vähillä väreillä tämä kaikki syntyi: musta, keltainen, oliivinharmaa ja hiukan oranssia. Kyse ei ole vain tyylistä. Juliste on litografia eli painokuva, jonka piirros tehdään rasvaisella liidulla litteille kiville. Jokainen väri vaatii oman kivensä ja oman kierroksensa painokoneessa, joten jokainen lisäväri maksaa."},
+  {"type": "text", "text": "Lautrec käänsi rajoituksen vahvuudeksi. Avrilin puku on yksi umpimusta muoto ilman nappeja ja varjostusta. Siluetti vangitsee katseen jo kadun toiselta puolelta, ennen kuin ehdit lukea sanaakaan."},
+  {"type": "fact", "text": "Rakeiset harmaat alueet syntyivät roiskimalla. Lautrec kastoi siveltimen painoväriin ja näpsäytteli sitä kiven yllä, niin että väri satoi alas pieninä pisteinä. Painajat kutsuvat tekniikkaa nimellä crachis, joka on ranskaa ja tarkoittaa sylkyä."},
+  {"type": "text", "text": "Julisteella on noin kaksi sekuntia aikaa tehota ohikulkijaan, joten piirroksen on ohjattava katsetta itse. Tähän julisteeseen on rakennettu kolme reittiä."},
+  {"type": "lines", "text": "Seuraa, miten arkki kuljettaa katsettasi yleisöstä lavalle.", "lines": [
+   {"label": "Musta kaarre", "text": "Avrilin vartalo piirtää hatun sulasta alakulmaan yhden pitkän S-kirjaimen. Se on koko julisteen selkäranka."},
+   {"label": "Nouseva monttu", "text": "Orkesterin kaide ja soittimet halkovat arkkia vinosti kuin japanilaisessa painokuvassa. Lattia tuntuu kallistuvan sinua kohti."},
+   {"label": "Avrilin katse", "text": "Avrilin profiili on kääntynyt vasemmalle, kohti lavaa ja mustia käsineitä. Hän katsoo puolestasi, ja tähdestä tulee yksityiskohta hänen illassaan."}
+  ]},
+  {"type": "key", "text": "Lautrec kohteli julistetta täysipainoisena taiteena: tasaiset värit, rohkea rajaus ja uskallus näyttää esityksen sijaan yleisö."},
+  {"type": "text", "text": "Arkki on noin 81 × 61 senttimetriä, vaatimaton aikansa jättimäisten sirkusjulisteiden rinnalla, eikä sen tarvinnut olla isompi. Keräilijät metsästivät jo Lautrecin julisteita, ja jotkut repivät niitä seinistä liisterin ollessa vielä märkää."},
+  {"type": "fact", "text": "Lautrec oli tehnyt aivan ensimmäisen julisteensa vain noin kaksi vuotta aiemmin, Moulin Rouge’lle. Noin kymmenessä vuodessa hän suunnitteli niitä kolmisenkymmentä. Hän kuoli vuonna 1901, 36-vuotiaana."},
+  {"type": "text", "text": "Divan Japonais ei pysynyt kauan japanilaisena, mutta osoite ei hiljentynyt: Rue des Martyrs 75:ssä käydään yhä katsomassa esityksiä. Entä päätön laulaja? Guilbertista tuli kansainvälinen tähti. Käsineet riittivätkin hänen muotokuvakseen."}
+ ],
+ "quiz": [
+  {"question": "Mikä Divan Japonais oli?", "options": ["Huonekaluliike", "Café-concert Montmartrella", "Japanilaisten painokuvien galleria"], "explanation": "Se oli pieni japanilaiseen tyyliin sisustettu café-concert Pariisissa osoitteessa Rue des Martyrs 75."},
+  {"question": "Mistä laulaja Yvette Guilbertin tunnistaa julisteessa?", "options": ["Pitkistä mustista käsineistä", "Oransseista hiuksista", "Monokkelista"], "explanation": "Yläreuna leikkaa pään pois, joten tavaramerkiksi tulleet käsineet paljastavat hänet."},
+  {"question": "Kuka on etualan mustapukuinen nainen?", "options": ["Omistajan vaimo", "Yvette Guilbert", "Jane Avril, tanssija ja Lautrecin ystävä"], "explanation": "Moulin Rouge’n tanssija Jane Avril istuu yleisössä ja on kuvan todellinen tähti."},
+  {"question": "Miksi julisteessa on niin vähän värejä?", "options": ["Jokainen väri vaati oman kiven ja painokierroksen", "Lautrec oli värisokea", "Kirkkaat painovärit oli kielletty katujulisteissa"], "explanation": "Litografiassa jokainen väri painetaan omalta kiveltään, joten lisävärit maksavat."},
+  {"question": "Mitä on crachis?", "options": ["Japanilainen paperilaji", "Värin roiskimista kivelle rakeiseksi sävyksi", "Moulin Rouge’n tanssi"], "explanation": "Lautrec näpsäytteli väriä siveltimestä ja sai aikaan pilkulliset harmaat alueet."}
+ ],
+ "facts": [
+  {"text": "Julisteessa näkyvät laulajan kasvot lähikuvassa.", "explanation": "Yläreuna katkaisee pään, ja näkyvissä ovat vain vartalo ja mustat käsineet."},
+  {"text": "Rajaus ja tasaiset värit saivat innoituksensa japanilaisista puupiirroksista.", "explanation": "Pariisin taiteilijat keräsivät niitä, ja Lautrec lainasi katkaistut hahmot ja tasaiset muodot."},
+  {"text": "Kävelykepillä varustettu mies on orkesterin kapellimestari.", "explanation": "Hän on kirjailija Édouard Dujardin, katsoja. Kapellimestarista näkyy vain kaksi kättä montun yllä."}
+ ]
+}

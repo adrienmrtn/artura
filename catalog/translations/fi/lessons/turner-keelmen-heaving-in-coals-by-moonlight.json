@@ -1,0 +1,44 @@
+{
+ "teaser": "Tehtailija tilasi kuvan miehistä lapioimassa hiiltä yöllä, ja Turner antoi hänelle kuun.",
+ "lesson": [
+  {"type": "text", "text": "Mitä katsot ensin, kun kuvassa on sekä täysikuu että tuli? Kokeile ennen kuin luet eteenpäin. Useimpien katse lennähtää suoraan taivaan viileään valkoiseen kiekkoon ja siirtyy vasta myöhemmin oikean laidan kuumiin oransseihin lieskoihin. Turner laskee juuri tämän järjestyksen varaan."},
+  {"type": "text", "text": "Tulien luona ovat teoksen nimessä mainitut miehet. Englanniksi heitä kutsuttiin nimellä keelmen: he olivat Tyne-joen proomumiehiä Koillis-Englannissa. He kuljettivat hiiltä kaivoksilta jokea alas leveissä, tasapohjaisissa keel-proomuissa ja lapioivat sen käsin merialuksiin, jotka veivät sen Lontooseen. Yhteen proomuun mahtui noin 20 tonnia. Työ jatkui läpi yön."},
+  {"type": "text", "text": "Maalauksen tilasi vuonna 1835 Henry McConnel, joka omisti puuvillatehtaita Manchesterissa. Hänen koneensa kävivät juuri tällä hiilellä. Vuotta aiemmin hän oli ostanut Turnerin aurinkoisen näkymän Venetsiasta, palatsien kaupungista, jonka kauppamahti oli aikaa sitten mennyttä. Nyt hän halusi sille parin."},
+  {"type": "key", "text": "Rinnakkain ripustettuina kuvat esittivät väitteen: Venetsia torkkuu päivänvalossa loistonsa menettäneenä, Britannia valvoo keskiyöllä ja tekee työtä. Hiili oli uusi kulta."},
+  {"type": "text", "text": "Silti Turner antaa työläisille nurkan ja kankaan keskustan tyhjälle valolle. Sommitelma on kuin näyttämö, jonka esirippu on vedetty sivuun."},
+  {"type": "lines", "text": "Kolme muotoa järjestää yön.", "lines": [
+   {"label": "Valokehä", "text": "Kuun ympärillä taivas aukeaa suureksi vaaleaksi soikioksi. Pilvet on sivelty renkaiksi, niin että valo tuntuu työntyvän kuusta ulospäin."},
+   {"label": "Hopeatie", "text": "Kuun alta sen heijastus juoksee jokea pitkin kuvan alareunaan asti. Se on tie, jota kukaan ei käytä."},
+   {"label": "Kaksi tummaa siipeä", "text": "Laivat työntyvät näkymään kummaltakin puolelta, ja mastot madaltuvat keskustaa kohti. Ne kehystävät hehkun kuin tunnelin seinät."}
+  ]},
+  {"type": "text", "text": "Kaikki tunnelissa on kylmää: sinistä, hopeaa, vaalean keltaista. Lämpimät värit on ahdettu oikeanpuoleiseen neljännekseen, jossa laivat ovat tummimmillaan ja savu sakeimmillaan. Siellä miehet ovat, ja hämärästä heitä saa hetken etsiä."},
+  {"type": "find", "text": "Oikealla laivojen keskellä roihuaa soihtuja. Erotatko proomumiehen, joka seisoo yhden edessä?", "spots": [
+   {"title": "Mies työssä", "text": "Musta pystyhahmo seisoo matalalla proomulla soihtujen loimua vasten, ja ympärillä kumarat hahmot lapioivat. Turner näyttää proomumiehet vain siluetteina."}
+  ]},
+  {"type": "text", "text": "Ei kasvoja, ei lihaksia, ei sankaruutta: heidän omat lamppunsa kutistavat miehet ääriviivoiksi, ja heidän siirtämänsä hiili on näkymätöntä, mustaa mustalla. Näet vain seuraukset, oranssin tulen ja ruskean savun, joka tuhrii puhdasta sinistä taivasta. Teollisuus näyttäytyy tahrana kuutamossa."},
+  {"type": "fact", "text": "Kuu on kankaan paksuin maaliläiskä: Turner rakensi siitä koholla olevan valkoisen kiekon. Galleriassa se tavoittaa huoneen oikeaa valoa ja kiiltää hiukan, kuin pikkuruinen reliefi."},
+  {"type": "text", "text": "Turner tunsi joen hyvin. Vuosia aiemmin hän oli maalannut samasta Tynen kohdasta akvarellin Englannin jokia esittelevään sarjaan, ja nyt hän käytti sitä lähtökohtana. Vuonna 1835 proomumiesten ammatti oli jo hiipumassa, koska uudet lastauslaiturit kaatoivat hiilen rautatievaunuista suoraan laivoihin."},
+  {"type": "fact", "text": "Pari on yhä pari: McConnelin Venetsia-kuva ja Tyne-kuva päätyivät molemmat yli sata vuotta myöhemmin National Gallery of Artiin Washingtoniin. Siellä voit itse verrata auringon valaisemaa Italiaa kuutamon valaisemaan Englantiin."},
+  {"type": "explore", "spots": [
+   {"title": "Kirkkain lieska", "text": "Soihtu leimuaa ytimestään valkohehkuisena, vierellään punainen pilvi valaistua savua. Se on kuvan lämpimin kohta, työnnettynä melkein reunan yli."},
+   {"title": "Toinen soihtu", "text": "Pienempi keltainen lamppu hehkuu tumman laivan rungon vieressä. Sen valo värisee alla olevassa vedessä."},
+   {"title": "Lautta", "text": "Litteä ruskea lautta ajelehtii etualalla, päällään pieni tumma möykky. Se on jäänyt kuunvalon ja soihtujen valon väliin."},
+   {"title": "Poiju ja tynnyri", "text": "Iso harmaa poiju ja pieni tynnyri kelluvat tummina kirkkaassa vedessä. Niiden kovat reunat saavat ympärillä väreilevän valon näyttämään entistä pehmeämmältä."},
+   {"title": "Purjelaivat", "text": "Joen viileällä puolella korkeat alukset seisovat tyynessä ilmassa harmaat purjeet ylhäällä ja odottavat lastia tai tuulta."},
+   {"title": "Kaukainen laiva", "text": "Valotunnelin päässä horisontissa on pikkuruinen alus. Se näyttää, miten pitkälle joki virtaa ennen kuin tavoittaa meren."}
+  ]},
+  {"type": "text", "text": "Kumpi siis on aiheena, kuu vai miehet? McConnel maksoi kuvasta, joka esittäisi työtä, ja sai kuvan, jossa työ on pelkkä hehku laajan, tyynen yön laidalla. Kunnioittaako se proomumiehiä vai piilottaako heidät? Sen saat yhä päättää itse."}
+ ],
+ "quiz": [
+  {"question": "Mikä oli proomumiesten työ?", "options": ["Rakentaa laivoja", "Kuljettaa hiiltä proomulla ja lapioida se merialuksiin", "Opastaa laivoja lyhdyillä"], "explanation": "He kuljettivat hiiltä Tyneä alas matalilla proomuilla ja lastasivat sen käsin."},
+  {"question": "Kuka tilasi maalauksen?", "options": ["Manchesterilainen puuvillatehtaan omistaja", "Kuninkaallinen laivasto", "Hiilikaivosmiesten ammattiliitto"], "explanation": "Tilaaja oli Henry McConnel, jonka tehtaat kävivät hiilellä."},
+  {"question": "Minkä maalauksen pariksi se tehtiin?", "options": ["Merimyrskyä esittävän", "Tilaajan muotokuvan", "Aurinkoisen Venetsian näkymän"], "explanation": "Siitä tuli pari Turnerin Venetsia-näkymälle, jonka tilaaja oli ostanut vuotta aiemmin."},
+  {"question": "Miten proomumiehet on kuvattu?", "options": ["Tarkkoina muotokuvina", "Tummina siluetteina soihtujen valoa vasten", "Heitä ei näy kuvassa lainkaan"], "explanation": "Heistä näkyvät vain mustat ääriviivat lieskojen edessä."},
+  {"question": "Minne lämpimät värit on keskitetty?", "options": ["Oikeanpuoleiseen neljännekseen soihtujen ympärille", "Kuun ympärille", "Alareunaan"], "explanation": "Oranssi tuli ja ruskea savu on pakattu oikeaan laitaan."}
+ ],
+ "facts": [
+  {"text": "Kuu on maalattu ohuemmin kuin mikään muu kohta kuvassa.", "explanation": "Se on paksuin maaliläiskä, koholla oleva valkoinen kiekko."},
+  {"text": "Maalauksen joki on Tyne Koillis-Englannissa.", "explanation": "Proomumiehet työskentelivät Tynellä ja kuljettivat hiiltä laivoille."},
+  {"text": "Lastattava hiili oli menossa Lontooseen.", "explanation": "Merialukset veivät Tynen hiiltä Lontooseen."}
+ ]
+}
