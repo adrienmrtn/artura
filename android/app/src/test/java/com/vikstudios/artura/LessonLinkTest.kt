@@ -8,6 +8,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshots.Snapshot
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onRoot
 import androidx.test.core.app.ApplicationProvider
@@ -78,7 +79,11 @@ class LessonLinkTest {
                 }
             }
         }
-        fun after(change: () -> Unit) { change(); rule.mainClock.advanceTimeBy(2000) }
+        fun after(change: () -> Unit) {
+            rule.runOnUiThread { change(); Snapshot.sendApplyNotifications() }
+            // Each step starts the next one: the request, the cover, its content.
+            repeat(4) { rule.waitForIdle(); rule.mainClock.advanceTimeBy(500) }
+        }
         after { LessonLink.requested = "perle" }
         assertEquals(emptyList<String>(), LessonLink.open.toList())
         after { ready = true }
