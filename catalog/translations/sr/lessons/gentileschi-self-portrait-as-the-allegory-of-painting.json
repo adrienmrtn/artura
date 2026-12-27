@@ -1,0 +1,34 @@
+{
+ "teaser": "Ovakav autoportret mogla je da naslika samo žena, i Artemizija je to znala.",
+ "lesson": [
+  {"type": "text", "text": "Godine 1639. Artemizija Đentileski ima oko četrdeset pet godina i daleko je od kuće. Iz Napulja je otišla u London, hladnu protestantsku prestonicu čiji jezik verovatno jedva govori. Njen otac Oracio, dvorski slikar kralja Čarlsa I, star je i sve slabiji. Umire te zime, a ona još neko vreme ostaje i radi za englesku krunu."},
+  {"type": "text", "text": "Nije došla iz zadovoljstva. Pisma iz tih godina puna su briga oko novca: isplate kasne, naručioci se cenjkaju, a ćerki treba miraz. Kraljevski dvor bio je posao. U takvim prilikama slika delo o jedinoj stvari na koju može da računa: o sopstvenom umeću."},
+  {"type": "fact", "text": "Tadašnji slikari koristili su priručnik simbola Čezarea Ripe. U njemu piše da Slikarstvo treba prikazati kao lepu ženu raščupane kose, u haljini čije se boje prelivaju, sa zlatnim lancem na kom visi maska."},
+  {"type": "text", "text": "Sad se vidi njena zamisao. Umetnost slikanja uvek se prikazivala kao žena. Muškarac slikar mogao je da se prikaže pored nje, kao gost, a Artemizija može prosto da bude ona. Ovo platno je i autoportret i alegorija, to jest lik koji predstavlja ideju, u jednom telu. Tu je i Ripin lanac, mada se privezak jedva nazire."},
+  {"type": "find", "text": "Na zlatnom lancu visi mali privezak. Možeš li da ga nađeš?", "spots": [
+    {"title": "Maska", "text": "Na dnu lanca, tamna na smeđoj pozadini, visi sićušna maska. Maska podražava lice, kao što slikarstvo podražava život. Slobodno se njiše jer se slikarka nagnula nad svoj rad."}
+  ]},
+  {"type": "text", "text": "Privezak visi slobodno jer je celo telo u pokretu. Na portretima slikari obično mirno sede, gledaju nas i uglađeno drže podignutu četkicu. Artemizija nas uopšte ne gleda. Ona posao prikazuje kao telesni napor."},
+  {"type": "lines", "text": "Prati kako se telo proteže preko platna.", "lines": [
+    {"label": "Od četkice do palete", "text": "Jedna duga krivina teče od podignute ruke s četkicom, niz ruku i preko grudi, do šake koja dole drži paletu. Na njena dva kraja su dve alatke zanata."},
+    {"label": "Njene oči", "text": "Gleda ka četkici i onome što će ona dotaći, negde ulevo. Mi je vidimo sa strane, a iz takvog ugla niko ne može sebe da vidi u jednom jedinom ogledalu."},
+    {"label": "Svetlost", "text": "Svetlost pada odozgo sleva na čelo i grudi. Tako su um i srce slikarke postali dva najsvetlija mesta na celoj slici."}
+  ]},
+  {"type": "text", "text": "Taj pogled sa strane pravi je tehnički podvig. Da bi se tako videla, verovatno je postavila dva ogledala pod uglom i slikala prema odrazu odraza. A zeleni svileni rukav, koji na naborima bljesne ljubičasto, jeste Ripina haljina čije se boje prelivaju i ujedno prava parada slikarskog umeća."},
+  {"type": "fact", "text": "Ripa je hteo i da Slikarstvo ima povez preko usta, jer slike ne umeju da govore. Artemizija je taj povez izostavila."},
+  {"type": "text", "text": "Slika je pripadala kralju Čarlsu I. Posle njegovog pogubljenja 1649. zbirka je rasprodata, a s njom je otišlo i ovo platno. Vraćeno je kad je 1660. obnovljena monarhija i od tada je u britanskoj kraljevskoj zbirci. U tami pri dnu, na ivici stola, slikarka je ostavila tri slova: A.G.F., to jest Artemisia Gentileschi fecit, „napravila Artemizija Đentileski“."},
+  {"type": "text", "text": "A ravna crvenkastosmeđa površina iza nje? Možda je zid. A možda je golo, pripremljeno platno: sledeća slika, još nezapočeta."},
+  {"type": "key", "text": "Spojivši svoj portret sa ženskim likom Slikarstva, Artemizija je prisvojila nešto što nijedan kolega nije mogao: ona ne služi umetnosti, ona jeste umetnost."}
+ ],
+ "quiz": [
+  {"question": "Zašto je Artemizija oko 1639. bila u Londonu?", "options": ["Bežala je od suđenja", "Pridružila se ocu na dvoru Čarlsa I", "Proučavala je engleski portret"], "explanation": "Njen otac Oracio bio je kraljev dvorski slikar, a ona je došla da radi na istom dvoru."},
+  {"question": "Zašto muškarac slikar nije mogao da napravi baš ovakav autoportret?", "options": ["Muškarcima su ogledala bila zabranjena", "Autoportreti su u Engleskoj bili zabranjeni", "Umetnost slikanja uvek se prikazivala kao žena"], "explanation": "Alegorija je ženska, pa je samo žena mogla da bude i umetnica i lik Slikarstva."},
+  {"question": "Šta visi na kraju zlatnog lanca?", "options": ["Mala maska", "Krst", "Ključ"], "explanation": "Maska označava podražavanje, kao što slikarstvo podražava život."},
+  {"question": "Koji je deo tradicionalnog recepta Artemizija izostavila?", "options": ["Raščupanu kosu", "Povez preko usta", "Šarenu haljinu"], "explanation": "Priručnik je tražio zavezana usta jer je slikarstvo nemo, ali ona povez nije naslikala."}
+ ],
+ "facts": [
+  {"text": "Na ovom autoportretu Artemizija gleda pravo u posmatrača.", "explanation": "Gleda ulevo, ka četkici i svom radu."},
+  {"text": "Slika je pripadala engleskom kralju Čarlsu I.", "explanation": "Bila je u njegovoj zbirci, prodata posle pogubljenja i kasnije vraćena kruni."},
+  {"text": "Verovatno su joj trebala dva ogledala da se vidi iz ovog ugla.", "explanation": "Jedno ogledalo ne pokazuje te sa strane dok gledaš u stranu."}
+ ]
+}
