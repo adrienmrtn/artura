@@ -1,0 +1,43 @@
+{
+ "teaser": "Štirje ptiči, žica in ročica: zavrti in presodi, ali slišiš pesem ali krik.",
+ "lesson": [
+  {"type": "text", "text": "Weimar, 1922. Paul Klee poučuje na Bauhausu, novi nemški šoli z drznim načrtom: združiti umetnike in stroje, da bi skupaj oblikovali sodobni svet. Okoli njega sodelavci rišejo svetilke, stole in tovarne. Vse mora biti koristno."},
+  {"type": "text", "text": "Klee odgovori s tem listkom papirja. Tudi on nariše stroj: tenek je kot las, opoteka se in ima natanko en gibljiv del. Preden se lotiš česa drugega, poskusi ugotoviti, kako se vklopi."},
+  {"type": "find", "text": "Ta stroj nima ne gumba ne motorja. Kam naj seže roka, da ga poženeš?", "spots": [
+   {"title": "Ročica", "text": "Ročaj na ukrivljeni palici, kakršnega ima glasbena skrinjica ali lajna. To je najtrdnejša in najbolj osenčena stvar na risbi. Vse drugo je odvisno od nje."}
+  ]},
+  {"type": "text", "text": "Pogon je torej kar tvoja roka. Zavrti ročico in valovita žica se bo začela sukati, vse, kar je pripeto nanjo, pa se bo moralo premikati z njo. Sledi žici v levo in srečaš potnike: štiri bitja, ki se je oklepajo s tankimi nogami."},
+  {"type": "tour", "title": "Štirje pevci", "text": "Štirje ptiči, štirje značaji. Spoznaj jih od leve proti desni.", "spots": [
+   {"title": "Klicaj", "text": "Najvišji ptič vrže glavo naravnost kvišku. Iz kljuna mu šine črna oblika, podobna natisnjenemu klicaju: ton, ki ga lahko vidiš."},
+   {"title": "Utrujenec", "text": "Ta glava visi navzdol, s kljunom proti tlom, pod njo pa je puhasta čačka. Vsem ptičem v zboru ni do petja."},
+   {"title": "Široko oko", "text": "Ogromno okroglo oko in odprt kljun z zavojčkom v njem. Vrat je navita vzmet, napol žival, napol rezervni del."},
+   {"title": "Puščica", "text": "Zadnji ptič iz kljuna izstreli črto s kavlji, podobno puščici. Pesem se je spremenila v nekaj ostrega."}
+  ]},
+  {"type": "text", "text": "So to živi ptiči, priklenjeni na napravo, ali mehanske igrače, ki se delajo žive? Klee ne odloči namesto tebe. Nemški naslov, Die Zwitscher-Maschine, zlepi veselo besedo, ptičje čivkanje, s hladno, „stroj“, in ju pusti sprijeti."},
+  {"type": "fact", "text": "Klee je bil šolan violinist, tako dober, da je kot mladenič igral v orkestru domačega Berna. Vse življenje je vadil skoraj vsak dan in slike je pogosto gradil tako, kot skladatelj gradi partituro."},
+  {"type": "text", "text": "Črte so praskave in nekoliko pretrgane, in to namenoma. Klee si je izmislil svoj način prerisovanja, oljni prenos: list je premazal s črno oljno barvo, ga z barvo navzdol položil na čist papir in z iglo potegnil po risbi na vrhu. Odtisnila se je črta, pa še nekaj drugega."},
+  {"type": "tour", "title": "Sledi roke", "text": "Prerisovanje je pustilo nesreče in Klee je obdržal vse.", "spots": [
+   {"title": "Packe", "text": "Kjer koli je njegova roka počivala na listu, se je črna barva odtisnila kot mehak oblak. Ti madeži dajejo zraku umazanijo in globino."},
+   {"title": "Modri in rožnati zrak", "text": "Po prerisovanju je list prelil z akvarelom: hladna modrina na sredi, rožnata meglica zgoraj. Morda se dani, ko se ptiči oglasijo."},
+   {"title": "Naslov", "text": "Klee je ime lastnoročno zapisal na vrhu, v staromodni nemški pisavi: Zwitscher-Maschine."}
+  ]},
+  {"type": "text", "text": "Zdaj poglej pod žico. Vsa naprava lebdi nad rožnatim pravokotnikom na tankih nogah. Nekateri v njem vidijo majhen oder, drugi jamo, v kateri so ptiči vaba, ročica pa sproži past. Ista risba je lahko opoldne smešna, ponoči pa srhljiva."},
+  {"type": "key", "text": "Klee pokaže, da lahko črta že sama nosi razpoloženje. Opotekava žica in štirje kljuni so dovolj, da zaslišiš zvok in se vprašaš, ali je vesel ali obupan."},
+  {"type": "text", "text": "Nemška narodna galerija v Berlinu je list kupila v dvajsetih letih. Potem so na oblast prišli nacisti. Sovražili so moderno umetnost, ji pravili „izrojena“, torej bolna ali pokvarjena, in iz nemških muzejev pobrali na tisoče del. Med njimi je bilo tudi to."},
+  {"type": "fact", "text": "Nacistična država je zaplenjeno risbo prek umetnostnega trgovca prodala v tujino. Muzej moderne umetnosti v New Yorku jo je kupil leta 1939 in od takrat je tam."},
+  {"type": "text", "text": "Glasbenikom ni dala miru. Več skladateljev je napisalo dela z njenim imenom in skušalo zaigrati to, kar risba le nariše. Najbolj znano je delo Američana Guntherja Schullerja, ki je leta 1959 uglasbil sedem Kleejevih slik."},
+  {"type": "text", "text": "Vrnimo se za hip na Bauhaus. Šola, ki je verjela v koristne stroje, je med učitelji imela človeka, ki je narisal nekoristnega. Morda je Klee s tem vprašal svoje sodelavce in nas: kaj se zgodi s pesmijo, če jo lahko proizvajaš z vrtenjem ročice?"}
+ ],
+ "quiz": [
+  {"question": "Kako zaženeš Čivkajoči stroj?", "options": ["S pritiskom na pedal", "Z vrtenjem ročice", "Z navijanjem ključka v ptičjem hrbtu"], "explanation": "Ročica na desni je edino, s čimer se stroj upravlja."},
+  {"question": "Kje je delal Klee, ko je delo ustvaril?", "options": ["Na šoli Bauhaus v Weimarju", "V pariškem ateljeju", "V Muzeju moderne umetnosti"], "explanation": "Poučeval je na Bauhausu, šoli, ki je hotela združiti umetnost in industrijo."},
+  {"question": "Zakaj so črte pretrgane in packaste?", "options": ["Papir je poškodoval ogenj", "Klee je risal z levo roko", "Risbo je prenesel z lista, premazanega s črno oljno barvo"], "explanation": "Oljni prenos je na papir odtisnil črto in tudi pritisk njegove roke."},
+  {"question": "Kaj je z delom storila nacistična oblast?", "options": ["Obesila ga je v Hitlerjevi pisarni", "Odstranila ga je iz berlinskega muzeja in prodala v tujino", "Javno ga je sežgala"], "explanation": "Zaplenili so ga kot „izrojeno“ in prodali, leta 1939 ga je kupil newyorški muzej."},
+  {"question": "Katero drugo umetnost je Klee resno gojil?", "options": ["Igranje violine", "Balet", "Arhitekturo"], "explanation": "Bil je šolan violinist in je igral skoraj vsak dan."}
+ ],
+ "facts": [
+  {"text": "Stroj na sliki poganja majhen parni motor.", "explanation": "Edini pogon je ročica, ki jo vrtiš z roko."},
+  {"text": "Skladatelji so po tej risbi napisali glasbo.", "explanation": "Napisalo jo je več skladateljev, med njimi Gunther Schuller leta 1959."},
+  {"text": "Klee je Čivkajoči stroj naslikal z debelimi nanosi oljne barve na veliko platno.", "explanation": "To je majhno delo na papirju: prenesene oljne črte, črnilo in akvarel."}
+ ]
+}
