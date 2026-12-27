@@ -1,0 +1,42 @@
+{
+ "teaser": "Večer u kazalištu, a nijedno od njih dvoje ne gleda pozornicu.",
+ "lesson": [
+  {"type": "text", "text": "Dvoje ljudi platilo je jedno od najboljih mjesta u kazalištu. Svjetla su upaljena, večer je počela, a predstavu ne gleda ni ona ni on. U toj je neobičnosti srž slike „Loža“. Njezin francuski naslov, „La Loge“, znači kazališna loža."},
+  {"type": "text", "text": "Kamo onda gledaju? Svatko je odabrao svoj smjer, a Renoir je cijelu sliku složio tako da to sigurno primijetiš."},
+  {"type": "lines", "text": "Tri linije, a nijedna ne vodi prema pozornici.", "lines": [
+   {"label": "Njegov pogled", "text": "Muškarac je zabacio glavu i kazališni dalekozor usmjerio visoko i ukoso. Pretražuje gornje lože i proučava druge gledatelje."},
+   {"label": "Crne strijele", "text": "Široke pruge na njezinoj haljini penju se s obiju strana i sastaju pod bradom. Djeluju kao strijele uperene u njezino lice, a ono gleda ravno u tebe."},
+   {"label": "Rub lože", "text": "Baršunasti rub lože koso presijeca ugao. Da bi odavde vidio ovaj par, čovjek bi morao lebdjeti nad gledalištem ili sjediti u loži preko puta."}
+  ]},
+  {"type": "text", "text": "Ta posljednja linija sve otkriva: publika u loži preko puta smo mi i radimo točno ono što i ovaj gospodin. U Parizu 1870-ih gledalište je i za predstave ostajalo osvijetljeno, a loža je bila poput izloga. U kazalište se išlo vidjeti tko je došao i pokazati se u najboljoj odjeći."},
+  {"type": "text", "text": "On se služi dalekozorom. I ona je došla opremljena, samo treba malo potražiti čime."},
+  {"type": "find", "text": "I ona ima svoj kazališni dalekozor. Gdje je?", "spots": [
+   {"title": "Spušten dalekozor", "text": "Mali zlatni dalekozor, koji u bijeloj rukavici lagano drži na rubu lože, ispod zlatne narukvice. Odložila ga je. Njezina je večerašnja uloga da je drugi gledaju."}
+  ]},
+  {"type": "text", "text": "Posjetitelji 1874. nisu znali što bi mislili o njoj. Je li to elegantna dama sa suprugom ili „cocotte“, kako su Parižani zvali uzdržavanu ženu odjevenu iznad svog staleža? Jaka šminka i lavina bisera mučile su kritičare, a Renoir to pitanje nikad nije razriješio."},
+  {"type": "fact", "text": "Nijedno od njih dvoje toga dana nije bilo u kazalištu: Renoir je prizor namjestio u svom atelijeru. Žena je Nini Lopez, omiljeni model s Montmartrea, a gospodin iza nje slikarev mlađi brat Edmond, novinar."},
+  {"type": "text", "text": "A tu je i crna boja. Impresionisti su poznati po tome što su crnu protjerali s paleta, a sjene miješali od plavih i ljubičastih tonova. Renoir je ovdje učinio suprotno. Pripisuje mu se izreka da je crna kraljica boja, a ova je haljina njegov dokaz."},
+  {"type": "tour", "title": "Oštro i meko", "text": "Svu preciznost Renoir troši na nju, a na njega gotovo nimalo.", "spots": [
+   {"title": "Njezino lice", "text": "Koža bijela od pudera, oči s plavim sjenama, mala crvena usta i naušnica koja hvata svjetlo. To je najdovršeniji dio platna i jedino mjesto na kojem je svaki rub jasan."},
+   {"title": "Pruge", "text": "Svaka crna traka nanesena je dugim, tekućim potezima preko bijele i blijedoplave. Rubovi su meki i paperjasti, pa se čini da se tkanina miče dok ona diše."},
+   {"title": "Cvijeće", "text": "Ružičaste ruže i tamno lišće na prsima haljine nastali su od nekoliko gustih mrlja boje. Još joj je jedna ruža u kosi. Izbliza su gotovo apstraktni."},
+   {"title": "Edmond", "text": "Lice mu je napola skriveno iza dalekozora i namjerno ostavljeno mutno: nekoliko poteza sjene, brk i bijela rukavica. Njegova je uloga sporedna."}
+  ]},
+  {"type": "key", "text": "„Loža“ gledatelje pretvara u predstavu. U modernom Parizu, poručuje Renoir, prava je zabava postalo međusobno gledanje."},
+  {"type": "text", "text": "Slika je bila izložena na povijesnom događaju: prvoj izložbi skupine koju će uskoro prozvati impresionistima. Otvorena je u travnju 1874. u bivšem atelijeru fotografa Nadara. Većini izloženih djela publika se rugala, no ovo je, s prepoznatljivom temom i sjajem, bilo među rijetkima koja su se svidjela kritičarima."},
+  {"type": "fact", "text": "Unatoč pohvalama na izložbi nije našla kupca. Renoir ju je na kraju prepustio sitnom trgovcu znanom kao père Martin za 425 franaka. Poslije je govorio da je upravo toliko dugovao za stanarinu."},
+  {"type": "text", "text": "Godine 1925. engleski industrijalac Samuel Courtauld kupio je sliku za zbirku iz koje je nastala londonska Galerija Courtauld. Bogatstvo je stekao proizvodeći umjetnu svilu, rajon. Tvorničar tkanina dao je tako novac za sliku koja je velikim dijelom naslikana tkanina."}
+ ],
+ "quiz": [
+  {"question": "Što gleda muškarac u loži?", "options": ["Pozornicu ispod sebe", "Druge gledatelje, više u kazalištu", "Ženu pokraj sebe"], "explanation": "Dalekozor mu je usmjeren gore i ukoso, prema drugim ložama."},
+  {"question": "Tko je pozirao za gospodina?", "options": ["Renoirov brat Edmond", "Trgovac père Martin", "Fotograf Nadar"], "explanation": "Edmond Renoir, novinar, pozirao je u bratovu atelijeru."},
+  {"question": "Što je neobično u Renoirovoj upotrebi boje na ovoj slici?", "options": ["Uopće ne upotrebljava bijelu", "Sve slika crvenom", "Uvelike se oslanja na crnu, koju su impresionisti obično izbjegavali"], "explanation": "Prugasta haljina sastavljena je od snažnih crnih traka."},
+  {"question": "Gdje je slika „Loža“ prvi put izložena?", "options": ["Na prvoj izložbi impresionista 1874.", "U Pariškoj operi", "U Galeriji Courtauld"], "explanation": "Visjela je u Nadarovu bivšem atelijeru u travnju 1874."},
+  {"question": "Gdje je ženin kazališni dalekozor?", "options": ["Prinesen njezinim očima", "U ruci s rukavicom, na rubu lože", "Muškarcu u krilu"], "explanation": "Spustila ga je: ondje je da bi je drugi gledali."}
+ ],
+ "facts": [
+  {"text": "Renoir je par naslikao po živim modelima tijekom predstave.", "explanation": "Prizor je namješten u atelijeru, s modelom i slikarevim bratom."},
+  {"text": "Renoir je sliku prodao za 425 franaka, koliko je iznosila njegova stanarina.", "explanation": "Za taj ju je iznos kupio sitni trgovac znan kao père Martin."},
+  {"text": "U Parizu 1870-ih kazališna gledališta ostajala su osvijetljena tijekom predstave.", "explanation": "Zato se u ložu išlo i da te vide, a ne samo da gledaš."}
+ ]
+}
