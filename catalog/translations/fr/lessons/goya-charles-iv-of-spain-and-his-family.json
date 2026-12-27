@@ -1,0 +1,51 @@
+{
+ "teaser": "Treize altesses, un peintre dans l'ombre et une question jamais tranchée : se moque-t-il d'eux ?",
+ "lesson": [
+  {"type": "text", "text": "En 1967, le peintre colombien Fernando Botero peint « La Famille présidentielle » : un président tout gonflé, un général, un évêque, une épouse en fourrure, et l'artiste lui-même, à moitié caché au fond avec sa toile. La blague fonctionne parce qu'elle copie une recette inventée 167 ans plus tôt à Madrid. Voici l'original."},
+  {"type": "text", "text": "Goya l'a peint en 1800 et 1801. Il venait d'être nommé premier peintre de la Cour, le poste le plus élevé pour un artiste en Espagne. Ce portrait du roi Charles IV entouré des siens était la grande épreuve du poste. La toile mesure environ 2,8 mètres de haut sur 3,4 de large."},
+  {"type": "text", "text": "Quatorze personnes se tiennent dans la pièce. Treize sont couvertes de soie, d'écharpes et de diamants. Reste un homme en habits sombres tout simples, sans aucun titre. On le remarque à peine, et c'est sans doute ce qu'il voulait."},
+  {"type": "find", "text": "Quelqu'un ici ne fait pas partie de la famille et se tient à l'écart, dans le noir. Tu le repères ?", "spots": [
+   {"title": "Goya en personne", "text": "Le peintre est debout derrière les autres, dans l'ombre, et nous regarde. Le bord de sa grande toile penche à l'extrême gauche. Il observe la scène qu'on le paie pour flatter."}
+  ]},
+  {"type": "text", "text": "En se glissant dans le tableau, Goya salue son héros Velázquez, qui avait fait de même dans « Les Ménines », en 1656. Mais Velázquez se dresse fièrement en pleine lumière, alors que Goya reste dans la pénombre. Il montre qu'il était là, et ne livre rien de plus sur lui-même."},
+  {"type": "fact", "text": "Goya n'a pas fait poser treize altesses ensemble pendant des semaines. Il s'est rendu au palais d'Aranjuez et a peint chaque visage à part, en rapides esquisses à l'huile sur fond brun rouge. Cinq d'entre elles sont toujours au Prado."},
+  {"type": "text", "text": "Les visages en poche, il a placé la famille comme des acteurs alignés au moment des saluts. L'ordre ne doit rien au hasard : il dit qui comptait vraiment à la cour."},
+  {"type": "lines", "text": "Regarde comment l'alignement s'organise.", "lines": [
+   {"label": "Le centre", "text": "Le milieu exact revient à la reine Marie-Louise, pas au roi. À la cour, beaucoup pensaient qu'elle gouvernait le pays avec son favori, Godoy. La place que lui donne Goya va dans le même sens."},
+   {"label": "Le camp de l'héritier", "text": "À gauche, le prince héritier Ferdinand, en bleu, fait un pas en avant, avec son frère cadet, une tante âgée et une jeune femme."},
+   {"label": "Le camp du roi", "text": "À droite, Charles IV se tient avec son frère, une de ses filles et un jeune couple avec son bébé. Il est devant, mais repoussé sur le côté."},
+   {"label": "Lumière de gauche", "text": "La lumière entre de quelque part au-delà du bord gauche et balaie les personnages. Elle enflamme chaque bijou et chaque médaille, tandis que le mur du fond reste sombre."}
+  ]},
+  {"type": "text", "text": "Voici la question qui colle à ce tableau depuis deux siècles : ces portraits sont-ils cruels ? Le roi a l'air absent, la reine paraît lourde et dure. Une formule souvent attribuée à l'écrivain français Théophile Gautier les compare à « l'épicier du coin qui vient de gagner à la loterie »."},
+  {"type": "text", "text": "La plupart des historiens doutent aujourd'hui que Goya ait voulu les insulter. Il avait besoin de ce poste, et la famille a aimé le résultat : la reine a écrit que son esquisse était la meilleure de toutes. Ce que nous prenons pour de la satire est peut-être juste de la franchise. Goya peignait les visages tels qu'il les voyait, dans une cour habituée aux flatteries."},
+  {"type": "key", "text": "Aux habits de la famille royale, Goya a donné toute la splendeur que la peinture peut offrir ; aux personnes qui les portent, aucune beauté en plus. Cet écart rend le tableau si moderne."},
+  {"type": "text", "text": "Les costumes méritent qu'on s'attarde. De l'autre bout de la salle, on voit des broderies, de la gaze, des pierres précieuses. De près, tout se défait en touches, en griffures et en pâtés de peinture. Et quelques visages cachent leur propre histoire."},
+  {"type": "explore", "spots": [
+   {"title": "La reine", "text": "Marie-Louise tourne la tête, l'air ferme et satisfait, une flèche de diamants dans les cheveux. Son bras entoure sa fille dans une pose qui rappelle la petite infante des « Ménines »."},
+   {"title": "Le roi", "text": "Charles IV, le teint rouge et l'air bonhomme, couvert des plaques et des écharpes des ordres royaux. Il aimait la chasse et la réparation des horloges bien plus que le gouvernement."},
+   {"title": "Le visage caché", "text": "Cette jeune femme détourne la tête, on ne voit pas ses traits. Elle représente sans doute la future épouse du prince héritier, pas encore choisie. Son visage est resté vide, et personne n'a jamais eu à le compléter."},
+   {"title": "La tante", "text": "Marie-Josèphe, la sœur âgée du roi, pointe la tête entre deux épaules, une mouche noire sur la tempe. Elle est morte peu après la réalisation du portrait."},
+   {"title": "Le prince héritier", "text": "Ferdinand, en bleu, avait environ seize ans. Huit ans plus tard, il chassera son propre père du trône."},
+   {"title": "L'or en peinture", "text": "La robe de la reine est une tempête de touches jaunes, blanches et noires. Aucun fil n'est dessiné : c'est l'œil qui assemble la broderie tout seul."},
+   {"title": "Le bébé", "text": "Le benjamin de la pièce est le petit-fils du roi, dans les bras de sa mère, une fille du souverain. Il porte la même écharpe bleu et blanc que les adultes."},
+   {"title": "Les tableaux au mur", "text": "Deux grandes toiles sombres sont accrochées derrière la famille. On les déchiffre mal, et les spécialistes discutent encore de ce qu'elles montrent."}
+  ]},
+  {"type": "fact", "text": "Le petit garçon en rouge qui tient la main de la reine, François de Paule, avait six ans. Les ragots de la cour lui trouvaient une ressemblance suspecte avec le favori de la reine, Godoy. Cette rumeur n'a jamais été prouvée."},
+  {"type": "text", "text": "Le calme de cette pièce n'a pas duré. En 1808, les troupes de Napoléon entrent en Espagne. Ferdinand force son père à abdiquer, puis tous deux sont attirés en France et contraints de céder la couronne au frère de Napoléon. Moins de huit ans après avoir posé, toute cette brillante rangée avait quitté la scène."},
+  {"type": "fact", "text": "Ce fut le dernier portrait de groupe que la famille royale commanda à Goya. Il resta peintre de la cour, mais ses grandes œuvres suivantes parlent de guerre, de folie et de peur, pas d'écharpes ni de diamants."},
+  {"type": "text", "text": "Repense au gros président de Botero et au peintre caché au fond. Un portrait officiel peut respecter toutes les règles du genre et te laisser quand même te demander ce que l'artiste pensait vraiment. Cette idée naît ici, avec un homme dans l'ombre et une reine plantée au milieu."}
+ ],
+ "quiz": [
+  {"question": "Qui se tient au centre du tableau ?", "options": ["Le roi Charles IV", "La reine Marie-Louise", "Goya"], "explanation": "La reine occupe le milieu, à l'image de son influence réelle à la cour."},
+  {"question": "Où Goya s'est-il placé ?", "options": ["Au fond à gauche, dans l'ombre, près de sa toile", "Dans un miroir accroché au mur", "À genoux au premier plan"], "explanation": "Il se tient dans le noir, derrière le camp de l'héritier."},
+  {"question": "Quel tableau plus ancien Goya salue-t-il en se représentant ?", "options": ["« La Joconde »", "« La Ronde de nuit »", "« Les Ménines » de Velázquez"], "explanation": "En 1656, Velázquez s'était peint au milieu de la maison royale."},
+  {"question": "Comment Goya a-t-il préparé les visages ?", "options": ["De mémoire uniquement", "Avec une esquisse à l'huile de chaque modèle, faite à Aranjuez", "En faisant poser tout le monde ensemble pendant des semaines"], "explanation": "Il a peint des esquisses individuelles, dont cinq sont au Prado."},
+  {"question": "Pourquoi une jeune femme détourne-t-elle le visage ?", "options": ["Elle représente sans doute une future épouse pas encore choisie", "Elle était l'ennemie de Goya", "La toile a été abîmée à cet endroit"], "explanation": "La femme du prince héritier n'était pas désignée : impossible de lui donner un visage."},
+  {"question": "Qu'est-il arrivé à la famille en 1808 ?", "options": ["Elle a emménagé au Prado", "Elle a commandé un second portrait", "Elle a perdu le trône après l'entrée des troupes de Napoléon"], "explanation": "Le père et le fils ont dû céder la couronne."}
+ ],
+ "facts": [
+  {"text": "La plupart des historiens pensent aujourd'hui que Goya voulait insulter ouvertement la famille royale.", "explanation": "La famille a approuvé le portrait, et Goya dépendait de sa faveur."},
+  {"text": "De près, les broderies des costumes sont faites de touches libres, et non de fils dessinés.", "explanation": "Goya suggère les riches étoffes par des touches rapides que l'œil complète."},
+  {"text": "Le roi occupe le milieu de la composition.", "explanation": "C'est la reine qui est au centre ; le roi est à droite."}
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "teaser": "À court de toile, il a peint cette scène de rue sur un tissu de maison à motifs.",
+ "lesson": [
+  {"type": "text", "text": "Une femme passe, un panier au bras. Deux autres, en noir, se sont arrêtées pour bavarder. Plus loin, un homme est plié en deux au-dessus d'un bloc de pierre. Personne n'a remarqué le peintre. Dans une demi-seconde, tout ce monde aura bougé, mais le tableau saisit la rue juste à cet instant, un après-midi de travail ordinaire, à la fin de 1889."},
+  {"type": "text", "text": "Cette rue est le grand boulevard de Saint-Rémy, une petite ville de Provence. Des ouvriers y arrachaient et reposaient le pavage : partout des tas de sable et des pierres taillées. Van Gogh, pensionnaire de l'asile juste à la sortie de la ville, avait le droit d'y venir avec un gardien. Il a planté son chevalet en plein chantier."},
+  {"type": "text", "text": "Il faut un moment pour comprendre qui est là, car les gens sont petits et les arbres immenses. Les ouvriers qui donnent son titre au tableau disparaissent presque dans leur propre chantier."},
+  {"type": "find", "text": "Un paveur en veste bleue travaille, penché parmi les blocs de pierre. Tu le repères ?", "spots": [
+   {"title": "L'homme au travail", "text": "Une casquette sombre, un dos bleu, quelques traits pour les bras : il se penche sur des pierres claires, du côté droit de la rue. Derrière lui, la roue bleue d'une charrette dépasse au bord du tableau."}
+  ]},
+  {"type": "text", "text": "C'est le héros du titre, et il a droit à une douzaine de coups de pinceau : voilà qui dit où regardait vraiment Van Gogh. À son frère Theo, il décrit la scène comme des gens qui réparent le pavé sous d'énormes platanes, et cite ce qui l'a frappé : des tas de sable, des pierres et des troncs gigantesques."},
+  {"type": "fact", "text": "Le platane perd son écorce par plaques, ce qui laisse sur le tronc des taches grises, crème et vertes, un peu comme un camouflage. De ce patchwork naturel, Van Gogh tire des traînées bleues, lilas et olive."},
+  {"type": "text", "text": "Les troncs jouent habilement avec l'espace. Une vue de rue classique entraîne l'œil tout droit jusqu'au point de fuite, là où les lignes parallèles semblent se rejoindre. Ici, des géants penchés barrent le passage, et il faut regarder entre eux."},
+  {"type": "lines", "text": "Suis les troncs, et la rue qu'ils interrompent.", "lines": [
+   {"label": "Le premier géant", "text": "Le tronc le plus proche arrive d'en haut à gauche et se pose au premier plan. Il est bien plus large que la porte de la maison voisine."},
+   {"label": "Sa deuxième branche", "text": "Le même tronc fourche : une seconde grosse branche monte à côté. Ensemble, un mur d'écorce qui bouche près d'un tiers de la vue."},
+   {"label": "Les arbres du fond", "text": "Derrière, les arbres penchent et se ramifient autrement. La rangée ondule comme une file de danseurs au lieu de se tenir au garde-à-vous."},
+   {"label": "La rue", "text": "La chaussée n'est qu'une mince bande de soleil jaune qui court derrière les troncs. La vie de la ville se passe dans les trous."}
+  ]},
+  {"type": "key", "text": "La taille montre ce qui compte pour un artiste. Ici, les arbres prennent presque tout le tableau, et les gens, même ceux du titre, se logent dans la place qui reste."},
+  {"type": "text", "text": "Sous toute cette peinture se cache un secret. Ces semaines-là, Van Gogh avait épuisé sa réserve de toile et attendait un nouveau rouleau de Theo, à Paris. Il n'a pas attendu : il a pris un coupon de cotonnade ordinaire, imprimée de minuscules losanges rouges, et il a peint dessus."},
+  {"type": "fact", "text": "Devant le vrai tableau, les petits losanges rouges apparaissent encore là où le tissu est resté nu ou peint en couche mince. L'ensemble mesure environ 73 sur 92 cm, la taille d'une petite nappe."},
+  {"type": "text", "text": "Il a travaillé vite, dehors, pendant que la saison filait : là-haut, les feuilles sont déjà jaunes et orange. La rapidité se voit partout, avec des contours sombres tracés autour des troncs et un sol qui bouillonne de touches épaisses et séparées."},
+  {"type": "tour", "title": "La vie entre les troncs", "text": "Quatre croquis de la vie en ville, chacun en quelques touches.", "spots": [
+   {"title": "La femme au panier", "text": "Au bord gauche, en jupe sombre et haut bleu, un panier rond et orange au bras. Son visage est tourné vers la rue."},
+   {"title": "Deux femmes en noir", "text": "Serrées l'une contre l'autre près du grand tronc, elles discutent peut-être. Leurs visages sont de simples touches pâles."},
+   {"title": "Ouvriers au soleil", "text": "Dans la trouée claire, au centre, deux ou trois silhouettes grises se courbent et tirent. Esquissées si légèrement qu'elles se fondent presque dans le sable."},
+   {"title": "Le réverbère", "text": "Un réverbère à gaz en fer vert, seul signe de la vie urbaine moderne. Son poteau bien droit est l'une des rares verticales parmi les troncs penchés."}
+  ]},
+  {"type": "text", "text": "De retour à l'asile, il était assez satisfait pour repeindre la scène, cette fois sur une vraie toile et avec plus de soin. Cette seconde version, plus calme et plus aboutie, se trouve à la Phillips Collection de Washington. Celle de Cleveland est née sur place, dans la poussière du chantier."},
+  {"type": "explore", "spots": [
+   {"title": "Le tas de pierres", "text": "Des pavés arrondis, chacun cerné d'un trait bleu gris et rempli de crème ou de rose. Le tas envahit le premier plan comme une vague qui déferle."},
+   {"title": "Rideaux rouges", "text": "Sur la façade jaune, une fenêtre à rideaux rouges et blancs s'illumine entre des volets verts. Quelqu'un habite juste derrière le chantier."},
+   {"title": "Voûte d'automne", "text": "Un feuillage orange et jaune tassé entre les branches, en petites touches courbes, avec des éclats de bleu pour le ciel."},
+   {"title": "Pavés taillés", "text": "De gros blocs clairs attendent d'être posés, peints en blanc épais avec des ombres violettes. Ils défilent en diagonale depuis le coin inférieur droit."},
+   {"title": "Écorce rayée", "text": "Des traînées bleues, lilas, vertes et crème descendent le long du tronc, bordé d'un contour sombre. Presque pas de brun."},
+   {"title": "La tranchée", "text": "Une bande de rue éventrée, plus sombre et plus boueuse que le reste, là où l'ancien revêtement a été enlevé."}
+  ]}
+ ],
+ "quiz": [
+  {"question": "Sur quoi ce tableau est-il peint ?", "options": ["Sur un panneau de porte en bois", "Sur une cotonnade imprimée de petits losanges rouges", "Sur une toile de lin fine envoyée de Paris"], "explanation": "À court de toile, il a utilisé un tissu de maison à motifs."},
+  {"question": "Que faisaient les ouvriers dans cette scène ?", "options": ["Ils réparaient le pavage de la grande rue", "Ils récoltaient des olives", "Ils abattaient les platanes"], "explanation": "Le boulevard de Saint-Rémy était éventré puis repavé."},
+  {"question": "Où Van Gogh vivait-il quand il a peint ce tableau ?", "options": ["À Paris, chez son frère", "Dans la Maison jaune, à Arles", "À l'asile, juste à la sortie de Saint-Rémy"], "explanation": "Il venait en ville depuis l'asile, avec un gardien."},
+  {"question": "Qu'est-ce qui occupe l'essentiel du tableau ?", "options": ["Les paveurs", "Les troncs des platanes", "Le ciel"], "explanation": "Les arbres dominent, les gens se logent dans les trous."},
+  {"question": "Où se trouve la seconde version, plus aboutie, de cette scène ?", "options": ["À la Phillips Collection de Washington", "Au Louvre, à Paris", "Nulle part : elle a été détruite"], "explanation": "Il a repeint la scène sur une vraie toile : cette version est à la Phillips Collection."}
+ ],
+ "facts": [
+  {"text": "Les paveurs sont les plus grandes figures du tableau.", "explanation": "Ils sont minuscules, esquissés en quelques traits parmi les pierres et les troncs."},
+  {"text": "Van Gogh a peint cette version dehors, sur place.", "explanation": "Il s'est installé dans la rue en plein chantier, puis a fait une seconde version plus tard."},
+  {"text": "Les troncs des platanes sont surtout peints en brun.", "explanation": "Il a utilisé des traînées bleues, lilas, vertes et crème, à l'image de l'écorce tachetée."}
+ ]
+}

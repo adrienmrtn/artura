@@ -1,0 +1,41 @@
+{
+ "teaser": "Il avait un toit au-dessus de la tête, la mer l'a emporté, et depuis il reste assis sous la pluie.",
+ "lesson": [
+  {"type": "text", "text": "En 1252, les fondeurs de bronze de Kamakura s'attaquent à un chantier sans aucun budget royal. La statue est payée pièce après pièce, grâce aux dons qu'un moine nommé Jōkō a passé des années à recueillir auprès de gens ordinaires, avec l'aide d'une dame de la cour. Un premier essai, un Bouddha géant en bois, avait été détruit par une tempête quelques années plus tôt."},
+  {"type": "text", "text": "Cette fois, ce sera donc du bronze. Kamakura est alors le siège des shoguns, les chefs militaires du Japon, une capitale jeune et ambitieuse. Un Bouddha colossal montrerait qu'elle peut rivaliser avec les vieilles cités de Nara et de Kyoto."},
+  {"type": "text", "text": "La statue représente Amida, le Bouddha de la Lumière infinie, qui, selon la croyance japonaise, accueille les fidèles dans son paradis après la mort. Assis, il mesure environ 11,3 mètres sans le socle et pèse à peu près 121 tonnes."},
+  {"type": "find", "text": "Les chiffres, c'est abstrait. Cherche les visiteurs sur la photo pour saisir l'échelle.", "spots": [
+   {"title": "Sous les parapluies", "text": "Quelques personnes traversent la cour mouillée. Place l'une d'elles contre la statue : elle atteindrait à peine le haut du socle de pierre, sous les jambes repliées du Bouddha."}
+  ]},
+  {"type": "text", "text": "Impossible de couler un bronze pareil en une seule fois. Les fondeurs l'ont monté depuis le sol par bandes horizontales, en élevant le moule et en coulant chaque nouvelle bande sur la précédente. Les jointures se voient encore à la surface, comme des cernes de croissance."},
+  {"type": "fact", "text": "La statue est creuse, et pour une petite somme tu peux entrer à l'intérieur. De là, on voit le quadrillage des joints laissés par la fonte et deux fenêtres percées dans le dos."},
+  {"type": "text", "text": "Ce Bouddha n'était pas censé rester à ciel ouvert : une grande salle en bois l'entourait. Des tempêtes l'ont jetée à terre au XIVe siècle, et on l'a reconstruite. Puis, selon la tradition du temple, un tsunami a balayé le bâtiment pour de bon en 1498. Le bronze, lui, n'a pas bougé."},
+  {"type": "key", "text": "C'est par accident que le Grand Bouddha de Kamakura est devenu un monument en plein air. Sa peau verte patinée et le ciel ouvert n'ont jamais fait partie du projet."},
+  {"type": "text", "text": "Cet accident a changé notre façon de voir la sculpture. Dans la salle, on se serait tenu tout près, dans la pénombre, en se tordant le cou. Les sculpteurs avaient prévu ce point de vue, et il explique plusieurs bizarreries que tu peux vérifier par toi-même."},
+  {"type": "explore", "spots": [
+   {"title": "Une tête penchée", "text": "La tête est grosse pour le corps et s'incline vers l'avant. Vue du sol, elle corrige ainsi la perspective, et le regard baissé descend à la rencontre du tien."},
+   {"title": "Boucles en colimaçon", "text": "La chevelure forme une calotte de boucles serrées, signe traditionnel d'un Bouddha. Chaque boucle est une petite bosse en spirale."},
+   {"title": "Un drapé qui ruisselle", "text": "La robe tombe des deux épaules en longs plis parallèles qui se répandent sur les genoux. Leur rythme régulier ajoute au calme."},
+   {"title": "Les mains jointes", "text": "Les mains reposent ensemble au creux des jambes, paumes vers le ciel. C'est le geste de la méditation associé à Amida."},
+   {"title": "Le socle de pierre", "text": "Une plateforme basse en blocs taillés. Elle a été remaniée après que le grand séisme de 1923 eut secoué la statue."},
+   {"title": "La galerie", "text": "Les toits de tuiles de la galerie couverte qui fait le tour de la cour. Au Bouddha lui-même, ils n'offrent aucun abri."}
+  ]},
+  {"type": "text", "text": "La couleur aussi est un cadeau des intempéries. Le bronze verdit quand son cuivre réagit avec l'air et la pluie, formant une croûte appelée patine. À l'origine, la statue était dorée, et de légères traces d'or s'accrochent encore autour des joues."},
+  {"type": "fact", "text": "Le Bouddha a traversé bien des séismes. Au début des années 1960, des ingénieurs ont renforcé le cou et revu la base pour que la statue puisse glisser légèrement lors d'une secousse au lieu de se fissurer."},
+  {"type": "text", "text": "Les voyageurs étrangers du XIXe siècle ont été très frappés par cette figure paisible assise parmi les arbres. L'écrivain britannique Rudyard Kipling est venu en 1892 et a glissé dans son roman « Kim » des vers sur « le Bouddha à Kamakura »."},
+  {"type": "fact", "text": "Dans l'enceinte du temple est suspendue une paire de sandales de paille géantes, de près de deux mètres. Des enfants les ont tressées pour que le Bouddha puisse parcourir le Japon s'il le souhaite."},
+  {"type": "text", "text": "Reviens à la photo : la pluie tombe, les parapluies se hâtent, et lui n'a pas remué. Dans les années 1240, les donateurs voulaient un Bouddha qu'aucune tempête ne pourrait détruire. Celui qu'ils ont obtenu a survécu à tous les toits bâtis pour le protéger."}
+ ],
+ "quiz": [
+  {"question": "Comment le Grand Bouddha a-t-il été financé ?", "options": ["Par le trésor de l'empereur", "Par des dons recueillis auprès de gens ordinaires", "Par un roi étranger"], "explanation": "Un moine a rassemblé des dons pendant des années."},
+  {"question": "Pourquoi le Bouddha est-il aujourd'hui en plein air ?", "options": ["Sa salle a été détruite et jamais reconstruite", "Il a été conçu comme une statue de jardin", "On l'a sorti pour les touristes"], "explanation": "Des tempêtes, puis selon la tradition un tsunami, ont emporté la salle en bois."},
+  {"question": "Pourquoi le bronze est-il vert ?", "options": ["On l'a peint en vert", "La mousse le recouvre", "Le cuivre du bronze réagit avec l'air et la pluie"], "explanation": "La croûte verte est une patine naturelle."},
+  {"question": "Quel Bouddha la statue représente-t-elle ?", "options": ["Amida, le Bouddha de la Lumière infinie", "Le Bouddha historique enfant", "Un Bouddha du futur à cheval"], "explanation": "C'est Amida, les mains dans le geste de la méditation."},
+  {"question": "Pourquoi la tête penche-t-elle en avant et paraît-elle si grosse ?", "options": ["Un séisme l'a abîmée", "Pour paraître juste vue d'en bas", "Les fondeurs ont manqué de bronze"], "explanation": "Les proportions sont corrigées pour un regard venu du sol."}
+ ],
+ "facts": [
+  {"text": "La statue est en bronze massif de part en part.", "explanation": "Elle est creuse, et les visiteurs peuvent y entrer."},
+  {"text": "Un Bouddha en bois a précédé celui de bronze et a été détruit par une tempête.", "explanation": "Cette perte a mené au choix du bronze en 1252."},
+  {"text": "La statue a été coulée en une seule fois.", "explanation": "Elle a été montée par bandes horizontales, et les jointures se voient encore."}
+ ]
+}
