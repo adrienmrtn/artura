@@ -75,11 +75,20 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
 
 ## Widget
 
-Le widget « Artwork of the day » (petit, moyen, grand, écran verrouillé) est dans la cible `ArturaWidget`. Il lit le même `content.json` que l'appli et applique la même règle que `ContentStore.artworkOfTheDay` : le widget et le fil montrent toujours la même œuvre. Ses vues sont dans `Artura/Widget` et appartiennent aux deux cibles.
+Le widget « Artwork of the day » (petit, moyen, grand, écran verrouillé) est dans la cible `ArturaWidget`. À chaque ouverture, l'appli lui prépare les œuvres des 14 prochains jours avec leurs images (`WidgetFeed`), dans le dossier commun aux deux cibles (groupe d'apps `group.com.vikstudios.artura`) : le widget et le fil montrent la même œuvre. Tant que l'appli n'a pas téléchargé le catalogue, ou si elle n'est pas ouverte pendant plus de 14 jours, il montre l'une des 8 œuvres de `content.json`. Ses vues sont dans `Artura/Widget` et appartiennent aux deux cibles.
 
-- Les images du widget sont des copies réduites (720 px) dans `ArturaWidget/Assets.xcassets`, sous le même nom que dans l'appli. Une œuvre ajoutée au contenu doit y être ajoutée aussi ; sans image, le widget affiche un fond uni.
+- Les images de ces 8 œuvres sont des copies réduites (720 px) dans `ArturaWidget/Assets.xcassets`, sous le même nom que dans l'appli. Une œuvre ajoutée au contenu doit y être ajoutée aussi ; sans image, le widget affiche un fond uni.
 - Dans Xcode, choisir l'équipe de signature pour les **deux** cibles (Artura et ArturaWidget) avant d'archiver.
-- Le widget n'a pas de groupe d'apps : il ne connaît pas la série ni les favoris de l'utilisateur.
+- Le groupe d'apps doit exister dans le compte Apple Developer et être coché pour les **deux** identifiants (`com.vikstudios.artura` et `com.vikstudios.artura.widget`), sinon la signature échoue.
+
+## Œuvre du jour
+
+Le calendrier est dans la table Supabase `daily_artworks` : une ligne par date. Pour choisir l'œuvre d'une date, modifier `artwork_slug` dans le Table Editor ; aucune mise à jour de l'appli n'est nécessaire.
+
+- `fallback_slug` est l'œuvre montrée dans les langues où le cours de `artwork_slug` n'est pas encore traduit. Pour montrer la même œuvre à tout le monde, mettre une œuvre traduite dans `artwork_slug`.
+- Le calendrier va jusqu'au 8 juillet 2028. Pour le prolonger, dans le SQL Editor : `select private.fill_daily_artworks('2029-12-31');` (les dates déjà remplies ne changent pas).
+- Pour une date sans ligne, l'appli applique sa propre règle (`ContentStore.artworkOfTheDay`).
+- iPhone et Android lisent le même calendrier.
 
 ## Build automatique
 

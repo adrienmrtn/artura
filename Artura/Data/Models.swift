@@ -162,6 +162,12 @@ final class ContentStore: ObservableObject {
     private var byId: [String: Artwork] = [:]
     private var dailyOrder: [Artwork] = []
     private var usesCatalog = false
+    /// Online calendar of the artwork of the day, by date. Empty before the first download.
+    private var daily: [String: ScheduledArtwork] = [:]
+    /// The calendar was downloaded since the app was launched (once is enough when the catalog is recent).
+    private var dailyDownloaded = false
+    /// Date shown by the app: published, so the feed moves on to the new artwork when the day changes.
+    @Published private(set) var today = DailyRule.key(Date())
     /// Catalog text in the app's language, downloaded (nil in English or before the first download).
     private var translation: RemoteTranslation?
     private var refreshing = false
@@ -196,6 +202,7 @@ final class ContentStore: ObservableObject {
             movements = bundled.movements
             artworks = bundled.artworks
         }
+        updateWidget()
         guard !AppLanguage.isEnglish else { return }
         let language = AppLanguage.code
         Task { @MainActor in
@@ -204,6 +211,7 @@ final class ContentStore: ObservableObject {
             CatalogCache.saveTranslation(online)
             translation = online
             if usesCatalog, let saved = CatalogCache.loadIndex(), !saved.artworks.isEmpty { apply(saved) }
+            updateWidget()
         }
     }
 
@@ -237,11 +245,33 @@ final class ContentStore: ObservableObject {
         artworks.filter { $0.movementId == movementId }
     }
 
-    /// Artwork of the day: changes daily, in a stable way.
-    var artworkOfTheDay: Artwork? {
+    /// Artwork of the day: the one of the online calendar (Supabase table daily_artworks), the same for everybody.
+    var artworkOfTheDay: Artwork? { artworkOfTheDay(on: Date()) }
+
+    private func artworkOfTheDay(on date: Date) -> Artwork? {
+        if usesCatalog, let planned = daily[DailyRule.key(date)],
+           let art = byId[planned.slug] ?? planned.fallback.flatMap({ byId[$0] }) { return art }
+        // No calendar for that date: a rule that changes daily, in a stable way.
         guard !dailyOrder.isEmpty else { return nil }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
-        return dailyOrder[day % dailyOrder.count]
+        return dailyOrder[DailyRule.dayNumber(date) % dailyOrder.count]
+    }
+
+    /// The app is in front again: a new day may have started, and the widget is brought up to date.
+    @MainActor
+    func becameActive() {
+        let now = DailyRule.key(Date())
+        if now != today { today = now }
+        guard usesCatalog else { return }
+        activateCatalog()
+    }
+
+    /// Gives the widget the artworks of the coming days. Nothing before the catalog: it has the bundled ones.
+    @MainActor
+    private func updateWidget() {
+        guard usesCatalog else { return }
+        WidgetFeed.update(DailyRule.days(WidgetFeed.daysAhead).compactMap { day in
+            artworkOfTheDay(on: day).map { (day: day, artwork: $0) }
+        })
     }
 
     var allFacts: [(fact: Fact, artwork: Artwork)] {
@@ -262,16 +292,29 @@ final class ContentStore: ObservableObject {
     func activateCatalog() {
         if !usesCatalog, let saved = CatalogCache.loadIndex(), !saved.artworks.isEmpty {
             translation = CatalogCache.loadTranslation()
+            daily = CatalogCache.loadDaily()
             apply(saved)
         }
+        updateWidget()
         let age = CatalogCache.indexAge
-        guard !refreshing, !usesCatalog || age == nil || (age ?? 0) > 6 * 3600 else { return }
+        let old = !usesCatalog || age == nil || (age ?? 0) > 6 * 3600
+        guard !refreshing, old || !dailyDownloaded else { return }
         refreshing = true
         Task { @MainActor in
-            defer { refreshing = false }
+            defer {
+                refreshing = false
+                updateWidget()
+            }
+            async let days: [String: ScheduledArtwork]? = try? await RemoteCatalog.dailyCalendar()
+            guard old else {
+                if let days = await days { applyDaily(days) }
+                return
+            }
             async let index: ContentBundle? = try? await RemoteCatalog.index(palettes: Self.palettes)
             async let texts: RemoteTranslation? = Self.downloadTranslation()
             let fresh = await index
+            // Before the catalog, so the feed is built once, with the right artwork on top.
+            if let days = await days { applyDaily(days) }
             let online = await texts
             if let online, !online.artworks.isEmpty {
                 CatalogCache.saveTranslation(online)
@@ -281,6 +324,15 @@ final class ContentStore: ObservableObject {
             CatalogCache.saveIndex(fresh)
             apply(fresh)
         }
+    }
+
+    @MainActor
+    private func applyDaily(_ calendar: [String: ScheduledArtwork]) {
+        dailyDownloaded = true
+        guard !calendar.isEmpty else { return }
+        CatalogCache.saveDaily(calendar)
+        objectWillChange.send()
+        daily = calendar
     }
 
     /// Replaces the catalog, keeping the lessons already on the device.

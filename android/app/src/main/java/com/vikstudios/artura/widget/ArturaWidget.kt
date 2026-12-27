@@ -5,6 +5,12 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
@@ -41,9 +47,12 @@ import androidx.glance.unit.ColorProvider
 import com.vikstudios.artura.R
 import com.vikstudios.artura.app.MainActivity
 import com.vikstudios.artura.core.hexColor
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 // The "Artwork of the day" home screen widget (port of ArturaWidget.swift and DailyArtworkWidgetView.swift).
-// It reads the same content.json as the app and follows the same rule as the feed for the day's artwork.
+// The app prepares the artworks of the coming days (WidgetFeed); until it has been opened once, they come from
+// the bundled content.json.
 // It is redrawn every hour (appwidget-provider updatePeriodMillis): the artwork changes with the day.
 
 class DailyArtworkWidget : GlanceAppWidget() {
@@ -56,15 +65,28 @@ class DailyArtworkWidget : GlanceAppWidget() {
     override val sizeMode = SizeMode.Responsive(setOf(SMALL, MEDIUM, LARGE))
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
-        val artwork = DailyCatalog.artwork(context)
-        val picture = artwork?.let { loadPicture(context, it.image) }
+        val revision = WidgetFeed.revision.value
+        val first = loadDay(context)
         val texts = WidgetTexts(
             label = DailyCatalog.text(context, "ARTWORK OF THE DAY"),
             empty = DailyCatalog.text(context, "Open Artura to see today's artwork"),
         )
-        provideContent { WidgetContent(artwork, picture, texts) }
+        provideContent {
+            // Glance keeps a widget alive for a while after drawing it: an update then only recomposes it.
+            val latest by WidgetFeed.revision.collectAsState()
+            var day by remember { mutableStateOf(first) }
+            LaunchedEffect(latest) { if (latest != revision) day = loadDay(context) }
+            WidgetContent(day.artwork, day.picture, texts)
+        }
+    }
+
+    private suspend fun loadDay(context: Context): WidgetDay = withContext(Dispatchers.IO) {
+        val artwork = DailyCatalog.artwork(context)
+        WidgetDay(artwork, artwork?.let { loadPicture(context, it) })
     }
 }
+
+private class WidgetDay(val artwork: DailyArtwork?, val picture: Bitmap?)
 
 private data class WidgetTexts(val label: String, val empty: String)
 
@@ -138,20 +160,18 @@ private fun WidgetContent(artwork: DailyArtwork?, picture: Bitmap?, texts: Widge
     }
 }
 
-/** The bundled picture, reduced to about 720 px (widgets travel as RemoteViews, with a size limit). */
+/** The picture saved by the app, or the bundled one reduced to 720 px (widgets travel as RemoteViews, with a size limit). */
 @SuppressLint("DiscouragedApi")
-private fun loadPicture(context: Context, name: String): Bitmap? {
-    val id = context.resources.getIdentifier(name, "drawable", context.packageName)
+private fun loadPicture(context: Context, artwork: DailyArtwork): Bitmap? {
+    if (artwork.image.startsWith("http")) return BitmapFactory.decodeFile(WidgetFeed.pictureFile(context, artwork.id).path)
+    val id = context.resources.getIdentifier(artwork.image, "drawable", context.packageName)
     if (id == 0) return null
     val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
     BitmapFactory.decodeResource(context.resources, id, bounds)
     var sample = 1
     while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= 720) sample *= 2
     val bitmap = BitmapFactory.decodeResource(context.resources, id, BitmapFactory.Options().apply { inSampleSize = sample }) ?: return null
-    val longest = maxOf(bitmap.width, bitmap.height)
-    if (longest <= 720) return bitmap
-    val k = 720f / longest
-    return Bitmap.createScaledBitmap(bitmap, (bitmap.width * k).toInt(), (bitmap.height * k).toInt(), true)
+    return WidgetFeed.shrink(bitmap)
 }
 
 class DailyArtworkWidgetReceiver : GlanceAppWidgetReceiver() {

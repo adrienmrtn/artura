@@ -5,6 +5,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.vikstudios.artura.core.AppLanguage
+import com.vikstudios.artura.widget.WidgetFeed
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -32,6 +33,12 @@ class ContentStore(private val context: Context) {
     /** Catalog text in the app's language, downloaded (null in English or before the first download). */
     private var translation: RemoteTranslation? = null
     private var refreshing = false
+    /** Online calendar of the artwork of the day, by date. Empty before the first download. */
+    private var daily by mutableStateOf<Map<String, ScheduledArtwork>>(emptyMap())
+    /** The calendar was downloaded since the app was launched (once is enough when the catalog is recent). */
+    private var dailyDownloaded = false
+    /** The date shown by the app: it changes when the app comes back in front, not under the reader's eyes. */
+    private var today by mutableStateOf(LocalDate.now())
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
 
     init {
@@ -66,6 +73,7 @@ class ContentStore(private val context: Context) {
             movements = bundled.movements
             replaceArtworks(bundled.artworks)
         }
+        updateWidget()
         if (AppLanguage.isEnglish) return
         val language = AppLanguage.code
         scope.launch {
@@ -75,6 +83,7 @@ class ContentStore(private val context: Context) {
             translation = online
             val again = CatalogCache.loadIndex()
             if (usesCatalog && again != null && again.artworks.isNotEmpty()) apply(again)
+            updateWidget()
         }
     }
 
@@ -91,12 +100,34 @@ class ContentStore(private val context: Context) {
 
     fun artworks(movementId: String): List<Artwork> = artworks.filter { it.movementId == movementId }
 
-    /** Artwork of the day: changes daily, in a stable way. */
-    val artworkOfTheDay: Artwork?
-        get() {
-            if (dailyOrder.isEmpty()) return null
-            return dailyOrder[(dayOrdinal() % dailyOrder.size).toInt()]
+    /** Artwork of the day: the one of the online calendar (Supabase table daily_artworks), the same as on iPhone. */
+    val artworkOfTheDay: Artwork? get() = artworkOfTheDay(today)
+
+    private fun artworkOfTheDay(date: LocalDate): Artwork? {
+        if (usesCatalog) {
+            val planned = daily[date.toString()]
+            (planned?.let { byId[it.slug] } ?: planned?.fallback?.let { byId[it] })?.let { return it }
         }
+        // No calendar for that date: a rule that changes daily, in a stable way.
+        if (dailyOrder.isEmpty()) return null
+        return dailyOrder[(dayNumber(date) % dailyOrder.size).toInt()]
+    }
+
+    /** The app is in front again: a new day may have started, and the widget is brought up to date. */
+    fun becameActive() {
+        today = LocalDate.now()
+        if (usesCatalog) activateCatalog()
+    }
+
+    /** Gives the widget the artworks of the coming days. Nothing before the catalog: it has the bundled ones. */
+    private fun updateWidget() {
+        if (!usesCatalog) return
+        val start = LocalDate.now()
+        WidgetFeed.update(context, (0L until WidgetFeed.daysAhead).mapNotNull { offset ->
+            val day = start.plusDays(offset)
+            artworkOfTheDay(day)?.let { day to it }
+        })
+    }
 
     val allFacts: List<Pair<Fact, Artwork>> get() = artworks.flatMap { art -> art.facts.map { it to art } }
 
@@ -114,17 +145,27 @@ class ContentStore(private val context: Context) {
             val saved = CatalogCache.loadIndex()
             if (saved != null && saved.artworks.isNotEmpty()) {
                 translation = CatalogCache.loadTranslation()
+                daily = CatalogCache.loadDaily()
                 apply(saved)
             }
         }
+        updateWidget()
         val age = CatalogCache.indexAge
-        if (refreshing || !(!usesCatalog || age == null || age > 6 * 3600)) return
+        val old = !usesCatalog || age == null || age > 6 * 3600
+        if (refreshing || !(old || !dailyDownloaded)) return
         refreshing = true
         scope.launch {
             try {
+                val days = async(Dispatchers.IO) { runCatching { RemoteCatalog.dailyCalendar() }.getOrNull() }
+                if (!old) {
+                    days.await()?.let { applyDaily(it) }
+                    return@launch
+                }
                 val index = async(Dispatchers.IO) { runCatching { RemoteCatalog.index(palettes) }.getOrNull() }
                 val texts = async(Dispatchers.IO) { downloadTranslation() }
                 val fresh = index.await()
+                // Before the catalog, so the feed is built once, with the right artwork on top.
+                days.await()?.let { applyDaily(it) }
                 val online = texts.await()
                 if (online != null && online.artworks.isNotEmpty()) {
                     withContext(Dispatchers.IO) { CatalogCache.saveTranslation(online) }
@@ -135,8 +176,16 @@ class ContentStore(private val context: Context) {
                 apply(fresh)
             } finally {
                 refreshing = false
+                updateWidget()
             }
         }
+    }
+
+    private suspend fun applyDaily(calendar: Map<String, ScheduledArtwork>) {
+        dailyDownloaded = true
+        if (calendar.isEmpty()) return
+        withContext(Dispatchers.IO) { CatalogCache.saveDaily(calendar) }
+        daily = calendar
     }
 
     /** Replaces the catalog, keeping the lessons already on the device. */
@@ -192,8 +241,11 @@ class ContentStore(private val context: Context) {
             return hash
         }
 
+        /** Number of the day (1 = 1 January of year 1), same as iOS `DailyRule.dayNumber`: the rule used without the calendar. */
+        fun dayNumber(date: LocalDate): Long = date.toEpochDay() + 719_163
+
         /**
-         * Day number counted like iOS `Calendar.current.ordinality(of: .day, in: .era)`: day 1 is
+         * For the game of the day. Day number counted like iOS `Calendar.current.ordinality(of: .day, in: .era)`: day 1 is
          * 1 January of year 1 in the Julian calendar (Foundation's Gregorian calendar is Julian before
          * October 1582), which is 30 December of year 0 in the proleptic Gregorian calendar of java.time.
          */

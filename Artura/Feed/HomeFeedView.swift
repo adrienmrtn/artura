@@ -99,6 +99,15 @@ struct HomeFeedView: View {
             order = []
             buildOrder()
         }
+        .onChange(of: content.artworkOfTheDay?.id) { old, new in
+            // A new day, or the online calendar has just arrived.
+            guard let new, !order.isEmpty, order.first != new else { return }
+            let onTop = current == nil || current == old
+            order.removeAll { $0 == new }
+            order.insert(new, at: 0)
+            // Someone further down keeps the artwork they are looking at.
+            if onTop { current = new }
+        }
         .fullScreenCover(item: $course) { CourseFlow(artwork: $0) }
         .fullScreenCover(isPresented: $showPaywall) {
             PaywallScreen(onClose: { showPaywall = false })

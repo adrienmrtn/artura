@@ -8,24 +8,26 @@ import com.vikstudios.artura.data.ContentStore
 import kotlinx.serialization.Serializable
 import java.time.LocalDate
 
-/** The few fields the widget needs, read from the same `content.json` as the app. */
+/** The few fields the widget needs, from what the app prepared (`WidgetFeed`) or from the bundled `content.json`. */
 @Serializable
 data class DailyArtwork(
     val id: String,
     val title: String,
     val artist: String,
     val yearLabel: String,
+    /** A bundled picture ("art_nuit"), or the address of one of the online catalog (`WidgetFeed.pictureFile`). */
     val image: String,
     val teaser: String = "",
 )
 
-/** The bundled artworks, in the app's language (port of DailyArtwork.swift). */
+/** The artwork shown by the widget each day (port of DailyArtwork.swift). */
 object DailyCatalog {
     @Serializable private data class Bundle(val artworks: List<DailyArtwork>)
 
     private var cached: Pair<String, List<DailyArtwork>>? = null
     private var widgetStrings: Pair<String, Map<String, String>>? = null
 
+    /** The artworks bundled with the app: shown until the app has downloaded the catalog once. */
     fun artworks(context: Context): List<DailyArtwork> {
         AppLanguage.init(context)
         cached?.let { (code, list) -> if (code == AppLanguage.code) return list }
@@ -37,11 +39,12 @@ object DailyCatalog {
         return list
     }
 
-    /** Same rule as `ContentStore.artworkOfTheDay` for the bundled content, so the widget and the feed agree. */
+    /** The artwork the app shows that day; for a day the app has not prepared, one of the bundled artworks. */
     fun artwork(context: Context, date: LocalDate = LocalDate.now()): DailyArtwork? {
+        WidgetFeed.load(context)[date.toString()]?.let { return it }
         val list = artworks(context)
         if (list.isEmpty()) return null
-        return list[(ContentStore.dayOrdinal(date) % list.size).toInt()]
+        return list[(ContentStore.dayNumber(date) % list.size).toInt()]
     }
 
     /** Widget text: the widget's own translations (copied from the iOS widget .lproj folders), then the app's. */
