@@ -1,0 +1,368 @@
+{
+ "notes": [
+  "Entry for plans/meta: Morning in a Pine Forest, Ivan Shishkin, year_label 1889, Tretyakov Gallery, Moscow (follow the glossary).",
+  "Candy \"Mishka Kosolapy\": keep the name, explain it (Clumsy Bear). \"Three Bears\" = the popular nickname. Metric only.",
+  "DELIBERATE CHANGE from the English: none in substance.",
+  "Thread: whose painting is it?"
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "two painters signed this forest"
+  ],
+  "ends_on": "the buyer had one of the names wiped off",
+  "chars": 70
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "when this canvas was finished in 1889 it carried two signatures; soon it carried one: the collector who bought it, Pavel Tretyakov, had the second name wiped off the paint"
+    ],
+    "ends_on": "as far as he was concerned, he had bought a picture by Ivan Shishkin and nobody else",
+    "chars": 258
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the erased name",
+    "points": [
+     "the erased name belonged to Konstantin Savitsky, a friend of Shishkin's who painted people and animals; Shishkin was Russia's great specialist of trees, and bears were not his strength"
+    ],
+    "ends_on": "by most accounts the idea of adding a bear family came from Savitsky, and he painted them himself",
+    "chars": 284
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the price",
+    "points": [
+     "Tretyakov paid 4,000 rubles for the painting, a large sum at the time"
+    ],
+    "ends_on": "Savitsky's name has never been put back on the canvas",
+    "chars": 125
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the forest alone",
+    "points": [
+     "Tretyakov had a point, though a harsh one: cover the animals with your thumb and the picture still stands: every trunk, every patch of moss, every broken branch is observed with a botanist's patience; Shishkin spent his summers drawing in the woods"
+    ],
+    "ends_on": "still, the bears are what everyone remembers, and almost everyone miscounts them",
+    "chars": 331
+   }
+  },
+  {
+   "type": "find",
+   "text": {
+    "role": "search instruction",
+    "points": [
+     "Russians fondly call this painting \"Three Bears\"; count again: one cub has wandered off from the others and is staring into the fog"
+    ],
+    "ends_on": "where?",
+    "chars": 139
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "The fourth bear"
+     },
+     "text": {
+      "points": [
+       "standing upright on the far half of the fallen trunk, turned away from its family, nose lifted toward the light"
+      ],
+      "ends_on": "a mother and three cubs make four",
+      "chars": 145
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the lone cub's job",
+    "points": [
+     "that lone cub does a job for Shishkin: it looks where he wants you to look, into the hollow behind the trees, where the trunks turn pale blue and then dissolve; painters call this atmospheric perspective"
+    ],
+    "ends_on": "distant things are made lighter, bluer and blurrier, the way air and mist really soften them",
+    "chars": 298
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the near things",
+    "points": [
+     "near things get the opposite treatment: the foreground is dark, sharp and heavy"
+    ],
+    "ends_on": "and one object ties the whole scene together: a huge pine, snapped in two by a storm",
+    "chars": 166
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "three directions"
+    ],
+    "ends_on": "organize this tangle of branches",
+    "chars": 50
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "The broken trunk"
+     },
+     "text": {
+      "points": [
+       "the fallen pine climbs from lower left to its splintered end"
+      ],
+      "ends_on": "two cubs use it as a ramp, and so does your eye",
+      "chars": 110
+     }
+    },
+    {
+     "label": {
+      "means": "The other half"
+     },
+     "text": {
+      "points": [
+       "the top of the same tree lies on the ground, sloping the opposite way"
+      ],
+      "ends_on": "together the two pieces form a wide V with the mother bear in its hollow",
+      "chars": 144
+     }
+    },
+    {
+     "label": {
+      "means": "The falling light"
+     },
+     "text": {
+      "points": [
+       "sun reaches the treetops first and sinks into the misty gap in the middle"
+      ],
+      "ends_on": "the brightest part of the picture is empty air",
+      "chars": 122
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the hour",
+    "points": [
+     "so the warm gold is at the top, on the crowns of the pines, while the ground still sits in cold shadow; that is exactly how early morning works in a deep forest, and it is why the title needs no clock"
+    ],
+    "ends_on": "the dead tree matters too: this is no tidy park; things fall, rot and get climbed on",
+    "chars": 287
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the candy",
+    "points": [
+     "since the early 1900s the bears have wrapped one of Russia's best-loved chocolates, \"Mishka Kosolapy\", or \"Clumsy Bear\""
+    ],
+    "ends_on": "many Russians saw the candy long before they saw the painting",
+    "chars": 183
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the fame",
+    "points": [
+     "that fame cut both ways: printed on sweets, calendars and rugs, the picture came to stand for cosy, old-fashioned taste, and critics grew tired of it"
+    ],
+    "ends_on": "the real canvas is another experience: over two metres wide, with needles and bark you could almost touch",
+    "chars": 257
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "the end",
+    "points": [
+     "Shishkin never stopped painting trees"
+    ],
+    "ends_on": "in March 1898 he died in his studio, sitting at his easel, having just started a new forest picture",
+    "chars": 139
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "which leaves a question the erased signature never settled"
+    ],
+    "ends_on": "if the forest is by one man and the reason you love it is by another, whose painting is it?",
+    "chars": 151
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "who painted the bears"
+   },
+   "options": [
+    {
+     "says": "Ivan Shishkin"
+    },
+    {
+     "says": "Konstantin Savitsky"
+    },
+    {
+     "says": "Pavel Tretyakov"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Savitsky, a painter of figures and animals, added the bear family"
+    ],
+    "chars": 66
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "what the buyer did to Savitsky's signature"
+   },
+   "options": [
+    {
+     "says": "had it removed"
+    },
+    {
+     "says": "had it enlarged"
+    },
+    {
+     "says": "moved it to the frame"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Tretyakov had the second name wiped off the canvas"
+    ],
+    "chars": 51
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "how many bears are in the painting"
+   },
+   "options": [
+    {
+     "says": "three"
+    },
+    {
+     "says": "five"
+    },
+    {
+     "says": "four"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "a mother and three cubs, despite the nickname \"Three Bears\""
+    ],
+    "chars": 60
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what atmospheric perspective is"
+   },
+   "options": [
+    {
+     "says": "painting from a high viewpoint"
+    },
+    {
+     "says": "making distant things paler, bluer and blurrier"
+    },
+    {
+     "says": "using only warm colours"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it imitates the way air and mist soften faraway objects"
+    ],
+    "chars": 56
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where the sunlight falls first in the picture"
+   },
+   "options": [
+    {
+     "says": "on the treetops"
+    },
+    {
+     "says": "on the forest floor"
+    },
+    {
+     "says": "on the mother bear"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the crowns of the pines are gold while the ground is still in shadow"
+    ],
+    "chars": 69
+   },
+   "answer": 0
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "the painting's popular nickname gets the number of bears wrong"
+   },
+   "explanation": {
+    "points": [
+     "it is called \"Three Bears\" but shows four"
+    ],
+    "chars": 42
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Shishkin painted the bears himself because animals were his specialty"
+   },
+   "explanation": {
+    "points": [
+     "trees were his specialty; his friend Savitsky painted the bears"
+    ],
+    "chars": 64
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the bears appear on the wrapper of a famous Russian chocolate"
+   },
+   "explanation": {
+    "points": [
+     "the candy \"Mishka Kosolapy\" has used the image for over a century"
+    ],
+    "chars": 66
+   },
+   "truth": true
+  }
+ ]
+}
