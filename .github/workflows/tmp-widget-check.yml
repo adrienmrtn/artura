@@ -1,0 +1,36 @@
+name: Temporary widget check
+on:
+  push:
+    branches: ["claude/peaceful-brown-kmz1xa"]
+    paths: [".github/workflows/tmp-widget-check.yml"]
+jobs:
+  check:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build signed for the simulator (App Group active)
+        run: |
+          set -o pipefail
+          APP=$(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -n 1); sudo xcode-select -s "$APP"
+          xcodebuild -project Artura.xcodeproj -scheme Artura -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build ONLY_ACTIVE_ARCH=NO ARCHS=arm64 \
+            CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual CODE_SIGNING_REQUIRED=NO build 2>&1 | tail -n 15
+      - name: Check
+        run: |
+          APP=build/Build/Products/Debug-iphonesimulator/Artura.app; B=com.vikstudios.artura
+          echo "@@EXT"; otool -X -s __TEXT __entitlements $APP/PlugIns/ArturaWidget.appex/ArturaWidget | head -3; strings -a $APP/PlugIns/ArturaWidget.appex/ArturaWidget | grep group.com || true
+          D=$(xcrun simctl list devices available | grep -E "iPhone 1[0-9] \(" | tail -n 1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          xcrun simctl boot $D; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D $APP; mkdir -p shots
+          run() { xcrun simctl launch $D $B -demoProfile YES -noSplash YES -appearance light "$@" >/dev/null; }
+          shot() { xcrun simctl io $D screenshot shots/$1.png >/dev/null 2>&1; }
+          stop() { xcrun simctl terminate $D $B >/dev/null 2>&1 || true; }
+          dump() { G=$(xcrun simctl get_app_container $D $B groups | awk '/group.com.vikstudios.artura/{print $2}'); echo "@@DAYS $1 $(date)"; echo "group: ${G:+found}"
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));[print(k,d[k]['id'],'|',d[k]['title'],'|',d[k]['image']) for k in sorted(d)]" "$G/Widget/days.json"
+            sips -g pixelWidth -g pixelHeight "$G"/Widget/*.jpg | paste - - - | sed 's#.*/Widget/##'; ls "$G/Widget" | grep -c jpg; }
+          for L in en fr; do
+            run -AppleLanguages "($L)" -appTab profile; sleep 45; dump $L; stop
+            run -AppleLanguages "($L)"; sleep 2.5; shot feed_$L; stop
+            run -AppleLanguages "($L)" -appTab profile -profileSheet widget; sleep 3; shot widget_$L; stop
+          done
+          for f in shots/*.png; do sips -s format jpeg -s formatOptions 55 -Z 800 $f --out ${f%.png}.jpg >/dev/null 2>&1; echo "@@SHOT $(basename ${f%.png}.jpg)"; base64 -i ${f%.png}.jpg | fold -w 160; echo "@@END"; done
