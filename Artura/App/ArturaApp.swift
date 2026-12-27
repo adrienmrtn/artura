@@ -107,7 +107,11 @@ struct RootView: View {
     private var app: some View {
         ZStack {
             Palette.bg.ignoresSafeArea()
-            if user.profile.onboarded {
+            if let type = AppDebug.string("studio"), let art = content.artwork("nuit"),
+               let block = art.lesson.first(where: { $0.type == type }) {
+                // Debug captures: a painting full screen (`-studio tour -studioStep 2`).
+                PaintingStudio(artwork: art, block: block) {}
+            } else if user.profile.onboarded {
                 MainTabView()
                     .id(language)
                     .transition(.opacity.combined(with: .scale(scale: 1.03)))

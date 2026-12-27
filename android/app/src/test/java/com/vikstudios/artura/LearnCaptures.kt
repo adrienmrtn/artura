@@ -4,7 +4,13 @@ import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.test.getBoundsInRoot
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
@@ -29,6 +35,7 @@ import com.vikstudios.artura.review.ReviewDeck
 import com.vikstudios.artura.review.ReviewSessionView
 import com.vikstudios.artura.review.ReviewView
 import com.vikstudios.artura.services.Analytics
+import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -128,6 +135,20 @@ class LearnCaptures {
     }
 
     @Test fun studioExplore() = studio("perle", "explore") { shot("studio_explore") }
+
+    /** The dots stay on their details in the right-to-left languages: a painting is never mirrored. */
+    @Test fun studioExploreRightToLeft() {
+        val a = art("perle")
+        val block = a.lesson.first { it.type == "explore" }
+        var direction by mutableStateOf(LayoutDirection.Ltr)
+        show { CompositionLocalProvider(LocalLayoutDirection provides direction) { PaintingStudio(a, block) {} } }
+        fun dots() = block.spots!!.map { rule.onNodeWithContentDescription(it.title!!).getBoundsInRoot().left.value }
+        val expected = dots()
+        direction = LayoutDirection.Rtl
+        pause(500)
+        shot("studio_explore_rtl")
+        expected.zip(dots()).forEach { (left, right) -> assertEquals(left, right, 1f) }
+    }
 
     @Test fun quiz() {
         val a = art("nuit")

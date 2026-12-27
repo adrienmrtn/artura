@@ -179,6 +179,11 @@ jobs:
           shootApp 75_paywallPlans 6 -paywall plans
           shootApp 76_paywallQuiz 6 -paywall quiz
           shootApp 77_paywallLesson 6 -paywall lesson
+          # Le tableau plein écran, en anglais puis en arabe (droite à gauche) : même cadrage, mêmes repères.
+          for L in en ar he; do
+            shootApp 78_studioTour_$L 6 -studio tour -studioStep 2 -AppleLanguages "($L)"
+            shootApp 79_studioExplore_$L 5 -studio explore -AppleLanguages "($L)"
+          done
           shootApp 71_reviewEmpty 5 -appTab review -demoEmpty YES
           shootApp 72_feedEmptyProfile 5 -demoEmpty YES
           # Quelques écrans denses sur un petit téléphone, pour vérifier que tout tient

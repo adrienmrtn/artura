@@ -340,6 +340,13 @@ struct PaintingStudio: View {
     private func start() {
         withAnimation(.easeInOut(duration: 1.3).repeatForever(autoreverses: true)) { pulse = true }
         unlock(after: 0.7)
+        // Debug captures: opens on a detail (`-studioStep 2`).
+        let first = OnboardingDebug.int("studioStep")
+        if first > 0, spots.indices.contains(first - 1) {
+            let spot = spots[first - 1]
+            step = first
+            move(to: CGPoint(x: spot.x, y: spot.y), zoom: CGFloat(spot.zoom ?? 2.5))
+        }
         if block.type == "palette" {
             for i in 1...max(1, swatches.count) {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.3 + 0.14 * Double(i)) {
