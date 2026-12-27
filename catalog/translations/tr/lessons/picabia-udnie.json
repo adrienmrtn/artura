@@ -1,0 +1,36 @@
+{
+ "teaser": "Transatlantikte bir dansçı, New York'a ilk bakış ve tanıyabileceğin tek bir şekil bile yok.",
+ "lesson": [
+  {"type": "text", "text": "Ocak 1913. Otuzlu yaşlarının başındaki Parisli ressam Francis Picabia New York'ta transatlantikten iniyor ve heyecandan yerinde duramıyor: çelik kuleler, elektrikli tabelalar, sokakların üstünden geçen trenler, telaşlı kalabalıklar. Muhabirlere gerçekten modern tek şehrin bu olduğunu, yeni sanatın yerinin burası olduğunu söylüyor. Geleceğin içine adım atmış gibi hissediyor."},
+  {"type": "text", "text": "Armory Show için gelmişti: Avrupa'nın modern sanatını şaşkın Amerikan halkına tanıtan dev sergi. Sergideki Avrupalı sanatçılardan bu yolculuğu yapan pek azdı, Picabia da onlardan biriydi; gazeteler onu bütün bu serüvenin sözcüsü gibi gördü. Zengindi, nükteliydi, hızlı arabalara bayılırdı ve her dakikanın tadını çıkardı."},
+  {"type": "text", "text": "Yolculukta gözüne başka bir şey daha takılmıştı: gemide prova yapan bir dansçı, Stacia Napierkowska. Birkaç ay sonra Paris'te iki anıyı, dansçıyı ve şehri, oda yüksekliğinde bir tuvale döktü: yaklaşık 2,9'a 3 metre. Sonra da üstüne uydurma bir sözcük yazdı."},
+  {"type": "find", "text": "Picabia tablonun adını resmin üzerine yazdı. Peki nereye?", "spots": [
+   {"title": "UDNIE", "text": "Üst kenar boyunca büyük harflerle. Anlamını kimse kesin bilmiyor. Bir tahmine göre, resmi müzikle kıyaslayan yazar Jean d'Udine'e harfleri karıştırılmış bir selam. Kimileri de bir su perisinin adını, “Ondine”i duyuyor."}
+  ]},
+  {"type": "text", "text": "Belli bir anlamı olmayan bir sözcük, belli bir konusu olmayan bir resim: bu uyum bile bile kurulmuş. Dansçıyı ara; ne yüz bulacaksın, ne kol, ne bacak. Picabia artık gözünün gördüğünü değil, sonradan aklında kalanı resmettiğini söylüyordu. Buna soyutlama denir: tanınabilir şeyleri betimlemeyen sanat. 1913'te henüz birkaç yaşındaydı."},
+  {"type": "fact", "text": "Napierkowska'nın Amerika turnesi kötü geçti: dansı müstehcen bulundu ve New York'ta tutuklandı. Picabia tablosuna dansçıyı hatırlatan bir alt başlık verdi: “Young American Girl; The Dance” (Genç Amerikalı Kız; Dans)."},
+  {"type": "text", "text": "Dansçı olmadan dans nasıl resmedilir? Dansı dans yapan şeylerle: salınım, ritim, dönüş, ani duruşlar. Şekiller hareket eden bir kumaş gibi üst üste katlanıyor, birkaç uzun fırça darbesi de gözünü karenin içinde oradan oraya fırlatıyor."},
+  {"type": "lines", "text": "İzlenecek dört hareket var.", "lines": [
+   {"label": "Savruluş", "text": "Siyah bir çizgi, savrulan bir kol ya da kurdele gibi üst kısımda kamçı misali şaklıyor. Soldan sağa akan hareketi o başlatıyor."},
+   {"label": "Vuruş", "text": "Sol taraftan davul çubuğu gibi sert, düz pembe çubuklar iniyor. Onca kavisin karşısında güçlü bir vuruş gibi duyuluyor."},
+   {"label": "Kayış", "text": "Uçuk pembe bir şerit alt kenara doğru süzülüyor. Yerde kayan bir ayak gibi, bütün kümeyi peşinden sürüklüyor sanki."},
+   {"label": "Çekirdek", "text": "En parlak beyazlar ortada, deniz kabuğu gibi kıvrılarak toplanmış. Çevrelerinde şekiller koyulaşıyor, gri yüzeyler köşelere açılıyor; resim sanki kalbinden patlamış."}
+  ]},
+  {"type": "text", "text": "Renkler az: griler, beyaz ve siyah, sonra yeşil, mavi, ten pembesi ve pas turuncusu lekeler. Griler çelik ve taş hissi veriyor; tek sıcaklık pembelerle turuncularda, bedenden kalan son iz onlar. Ressamın şair dostu Guillaume Apollinaire, müzik notalardan nasıl kurulursa öyle renk ve ritimden kurulan resme bir ad bulmuştu: Yunan mitindeki müzisyen Orpheus'tan gelen Orfizm."},
+  {"type": "key", "text": "“Udnie” sana bir dansçı göstermez. Seni, dansçıyı izleyen birinin ruh hâline sokmaya çalışır."},
+  {"type": "text", "text": "Paris buna hazır değildi. Picabia tuvali 1913'te büyük sonbahar sergisi Salon d'Automne'da astığında eleştirmenlerin çoğu ya afalladı ya da düşmanca davrandı. O ise omuz silkti. İki yıl geçmeden yeniden New York'taydı; katıksız soyutlamadan çoktan sıkılmış, dostlarının portresi niyetine bujiler ve fotoğraf makineleri çiziyordu. Saçmayı silah olarak kullanan Dada akımına doğru yol alıyordu."},
+  {"type": "fact", "text": "Picabia üslubunu araba değiştirir gibi değiştirirdi; yüzden fazla arabası olduğu söylenir. Sözlerinden biri şöyledir: “Temiz fikirlerin olsun istiyorsan onları gömleklerin kadar sık değiştir.”"}
+ ],
+ "quiz": [
+  {"question": "Picabia 1913'te New York'a neden gitti?", "options": ["Amerikalı ressamlardan ders almak için", "Dev bir modern sanat sergisi olan Armory Show için", "Paris'teki bir skandaldan kaçmak için"], "explanation": "Armory Show'a bizzat gelen az sayıdaki Avrupalı sanatçıdan biriydi."},
+  {"question": "“Udnie” hangi iki anıyı birleştiriyor?", "options": ["Gemide görülen bir dansçı ile New York şehri", "Bir araba yarışı ile bir konser", "Denizde bir fırtına ile bir Paris kabaresi"], "explanation": "Picabia dansçı Napierkowska ile New York izlenimlerini kaynaştırdı."},
+  {"question": "“Soyutlama” ne demek?", "options": ["Yalnızca griyle resim yapmak", "Çok büyük resimler yapmak", "Tanınabilir şeyleri betimlemeyen sanat"], "explanation": "Burada yüz ya da beden yok, yalnızca şekiller, renkler ve hareket var."},
+  {"question": "Tablonun adı nerede yazılı?", "options": ["Yalnızca tuvalin arkasında", "Resmin üst kenarı boyunca", "Ortadaki beyaz şeklin içinde"], "explanation": "UDNIE, üstte büyük harflerle yazılıdır."},
+  {"question": "Apollinaire, müzik gibi renk ve ritimden kurulan resme ne ad verdi?", "options": ["Orfizm", "Dada", "Neoklasisizm"], "explanation": "Adı Yunan mitindeki müzisyen Orpheus'tan aldı."}
+ ],
+ "facts": [
+  {"text": "“Udnie” sözcüğünün anlamı kesin olarak bilinmektedir.", "explanation": "Anlamını kimse kesin bilmiyor; tarihçilerin elinde yalnızca tahminler var."},
+  {"text": "“Udnie” yaklaşık bir oda yüksekliğinde, üç metreye yakındır.", "explanation": "Ölçüleri yaklaşık 2,9'a 3 metredir."},
+  {"text": "Picabia “Udnie”yi New York'ta, dansçının karşısında resmetti.", "explanation": "Paris'e döndükten sonra hafızasından resmetti."}
+ ]
+}
