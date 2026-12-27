@@ -1,0 +1,43 @@
+{
+"teaser": "Quatre oiseaux, un fil, une manivelle : tourne-la et dis si tu entends un chant ou un cri.",
+"lesson": [
+{"type":"text","text":"Weimar, 1922. Paul Klee enseigne au Bauhaus, une nouvelle école allemande au projet audacieux : réunir les artistes et les machines pour dessiner le monde moderne. Autour de lui, des collègues conçoivent des lampes, des chaises, des usines. Tout est censé servir à quelque chose."},
+{"type":"text","text":"Klee répond avec cette petite feuille. Lui aussi dessine une machine. Elle est mince comme un cheveu, elle vacille et ne possède qu'une seule pièce mobile. Avant toute chose, essaie de trouver comment la mettre en marche."},
+{"type":"find","text":"Ni bouton ni moteur. Où poserais-tu la main pour la faire fonctionner ?","spots":[
+{"title":"La manivelle","text":"Une poignée au bout d'une tige coudée, comme sur une boîte à musique ou un orgue de Barbarie. C'est la chose la plus solide et la plus ombrée du dessin. Tout le reste dépend d'elle."}
+]},
+{"type":"text","text":"Le moteur, c'est donc toi. Tourne la poignée : le fil ondulé devrait pivoter, et tout ce qui s'y accroche devra suivre. Remonte le fil vers la gauche et tu rencontres les passagers, quatre créatures qui l'agrippent de leurs pattes grêles."},
+{"type":"tour","title":"Les quatre chanteurs","text":"Quatre oiseaux, quatre caractères. Fais connaissance de gauche à droite.","spots":[
+{"title":"L'exclamation","text":"Le plus grand oiseau dresse la tête droit vers le ciel. Une forme noire jaillit de son bec comme un point d'exclamation imprimé : une note qu'on voit."},
+{"title":"Le fatigué","text":"Cette tête pend, bec vers le sol, avec un gribouillis duveteux en dessous. Dans la chorale, tout le monde n'a pas envie de chanter."},
+{"title":"L'œil écarquillé","text":"Un énorme œil rond et un bec ouvert avec une boucle dedans. Son cou est un ressort, moitié animal, moitié pièce détachée."},
+{"title":"La flèche","text":"Le dernier oiseau décoche de son bec un trait barbelé, comme une flèche. Le chant s'est fait tranchant."}
+]},
+{"type":"text","text":"Des oiseaux vivants enchaînés à un appareil, ou des jouets mécaniques qui font semblant de vivre ? Klee ne tranche pas. Le titre allemand, Die Zwitscher-Maschine, colle un mot gai, le gazouillis des oiseaux, à un mot froid, « machine », et les laisse soudés."},
+{"type":"fact","text":"Klee était violoniste de formation, assez bon pour jouer, jeune homme, dans l'orchestre de Berne, sa ville. Il s'exerçait presque chaque jour de sa vie et construisait souvent ses images comme un compositeur bâtit une partition."},
+{"type":"text","text":"Les traits grattent, se cassent un peu, et c'est voulu. Klee avait inventé sa méthode, le décalque à l'huile. Il enduisait une feuille de peinture à l'huile noire, la posait face contre un papier propre et repassait à l'aiguille sur un dessin placé par-dessus. La ligne s'imprimait, et elle n'était pas la seule."},
+{"type":"tour","title":"Les traces de la main","text":"Le décalque a laissé des accidents, et Klee les a tous gardés.","spots":[
+{"title":"Les taches","text":"Là où sa main reposait sur la feuille, la peinture noire est passée en nuage doux. Ces salissures donnent à l'air son grain sale et sa profondeur."},
+{"title":"L'air bleu et rose","text":"Après le décalque, Klee a passé de l'aquarelle sur la feuille : un bleu froid au milieu, une brume rose au-dessus. Ce pourrait être l'aube, quand les oiseaux s'y mettent."},
+{"title":"Le titre","text":"En haut, Klee a écrit le nom à la main, dans une écriture allemande à l'ancienne : Zwitscher-Maschine."}
+]},
+{"type":"text","text":"Regarde maintenant sous le fil. Tout l'engin plane au-dessus d'un rectangle rose sur de maigres pieds. Certains y voient une petite scène, d'autres une fosse, avec les oiseaux pour appât et la manivelle pour piège. Le même dessin peut être drôle à midi et effrayant la nuit."},
+{"type":"key","text":"Klee montre qu'une ligne peut porter à elle seule une humeur. Un fil qui tremble et quatre becs suffisent pour que tu entendes un son, et que tu te demandes s'il est joyeux ou désespéré."},
+{"type":"text","text":"La Galerie nationale d'Allemagne, à Berlin, achète la feuille dans les années 1920. Puis les nazis arrivent au pouvoir. Ils haïssent l'art moderne, le qualifient de « dégénéré », c'est-à-dire malade ou corrompu, et retirent des milliers d'œuvres des musées allemands. Celle-ci en fait partie."},
+{"type":"fact","text":"L'État nazi vend à l'étranger le dessin confisqué, par l'intermédiaire d'un marchand d'art. Le Museum of Modern Art de New York l'achète en 1939, et il n'en est plus reparti."},
+{"type":"text","text":"Les musiciens, eux, n'ont pas pu résister à ce dessin. Plusieurs compositeurs ont écrit des pièces qui portent son nom, pour tenter de jouer ce que l'image ne fait que dessiner. La plus connue est de l'Américain Gunther Schuller, qui a mis en musique sept tableaux de Klee en 1959."},
+{"type":"text","text":"Revenons un instant au Bauhaus. Cette école qui croyait aux machines utiles comptait parmi ses professeurs un homme qui en dessinait une inutile. C'était peut-être sa question à ses collègues, et à nous : que devient un chant quand on peut le produire en tournant une poignée ?"}
+],
+"quiz": [
+{"question":"Comment mettrais-tu en marche La Machine à gazouiller ?","options":["En appuyant sur une pédale","En tournant une manivelle","En remontant une clé dans le dos d'un oiseau"],"explanation":"La manivelle, à droite, est la seule commande de la machine."},
+{"question":"Où travaillait Klee quand il l'a faite ?","options":["À l'école du Bauhaus, à Weimar","Dans un atelier à Paris","Au Museum of Modern Art"],"explanation":"Il enseignait au Bauhaus, une école qui voulait unir l'art et l'industrie."},
+{"question":"Pourquoi les lignes sont-elles cassées et tachées ?","options":["Le papier a été abîmé dans un incendie","Klee dessinait de la main gauche","Il a décalqué le dessin à travers une feuille enduite d'huile noire"],"explanation":"Son décalque à l'huile imprimait le trait, et la pression de sa main, sur le papier."},
+{"question":"Qu'a fait le gouvernement nazi de cette œuvre ?","options":["Il l'a accrochée dans le bureau d'Hitler","Il l'a retirée d'un musée de Berlin et vendue à l'étranger","Il l'a brûlée en public"],"explanation":"Confisquée comme « dégénérée » puis vendue, elle a été achetée par le MoMA en 1939."},
+{"question":"Quel autre art Klee pratiquait-il sérieusement ?","options":["Le violon","La danse classique","L'architecture"],"explanation":"Violoniste de formation, il jouait presque tous les jours."}
+],
+"facts": [
+{"text":"La machine du dessin fonctionne avec un petit moteur à vapeur.","explanation":"Sa seule source d'énergie est une manivelle."},
+{"text":"Des compositeurs ont écrit de la musique inspirée par ce dessin.","explanation":"Plusieurs l'ont fait, dont Gunther Schuller en 1959."},
+{"text":"Klee a peint La Machine à gazouiller à l'huile épaisse sur une grande toile.","explanation":"C'est une petite œuvre sur papier, faite de traits à l'huile décalqués, d'encre et d'aquarelle."}
+]
+}
