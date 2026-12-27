@@ -9,6 +9,8 @@ You are given a language (`<lang>`) and a batch file in `plans/batches/`. You ar
 5. Do the editor's reread of the brief on every lesson. Mistakes seen in earlier batches: a pronoun that points to the wrong person; "to one side" turned into "sideways"; a statement stronger than the plan (poor turned into starving); wrong case or agreement; quiz options that do not fit the grammar of the question; a list note rendered word for word; an imagined scene told as a fact; a verb with a second unwanted meaning; two similar objects confused; a fact the quiz relies on missing from the text.
 6. Run `PYTHONDONTWRITEBYTECODE=1 python3 plans/plan.py check <lang> $(cat plans/batches/<batch>)` until there is no error.
 
+Be economical: group your reads in as few commands as possible, write the lessons in one or two commands, and do not print whole files again afterwards.
+
 Write no other file. Do not commit, push or run any git command that changes files.
 
 Final report, 6 lines at most: check result, warnings kept, doubts about the plans, titles where you hesitated.
