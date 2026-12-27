@@ -1,0 +1,161 @@
+{
+ "teaser": "Une soirée au théâtre, deux spectateurs, et ni l’un ni l’autre ne regarde la scène.",
+ "lesson": [
+  {
+   "type": "text",
+   "text": "La salle reste éclairée, le spectacle a commencé, et ces deux-là ont payé pour l’une des meilleures places. Pourtant, aucun des deux ne suit la pièce. Voilà toute l’étrangeté de La Loge. Une loge, c’est ce petit balcon fermé qu’on réserve au théâtre."
+  },
+  {
+   "type": "text",
+   "text": "Alors, que regardent-ils ? Chacun regarde de son côté, et Renoir met toute la composition du tableau à contribution pour que tu le remarques."
+  },
+  {
+   "type": "lines",
+   "text": "Suis trois lignes : aucune ne mène vers une scène.",
+   "lines": [
+    {
+     "label": "Son regard à lui",
+     "text": "L’homme renverse la tête en arrière et braque ses jumelles vers le haut, sur le côté. Il balaie les loges supérieures et détaille d’autres spectateurs."
+    },
+    {
+     "label": "Les flèches noires",
+     "text": "Les larges rayures de la robe montent des deux côtés et se rejoignent sous le menton. Comme des flèches, elles désignent son visage, tourné droit vers toi."
+    },
+    {
+     "label": "Le rebord",
+     "text": "Le bord de velours de la loge coupe le coin en biais. Pour voir le couple ainsi, il faudrait flotter au-dessus de la salle, ou occuper une loge en face."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Cette dernière ligne vend la mèche : le public de la loge d’en face, c’est nous, et nous faisons exactement comme cet homme. Dans le Paris des années 1870, la salle restait éclairée pendant la représentation, et une loge était une vitrine. On allait au théâtre pour voir qui était là, et pour s’y montrer dans ses plus beaux habits."
+  },
+  {
+   "type": "text",
+   "text": "Lui se sert de ses jumelles. Elle aussi est venue équipée, même s’il faut chercher un peu pour voir de quoi."
+  },
+  {
+   "type": "find",
+   "text": "Elle a ses propres jumelles de théâtre : où sont-elles ?",
+   "spots": [
+    {
+     "title": "Jumelles baissées",
+     "text": "Une petite paire dorée, tenue mollement sur le rebord par sa main gantée de blanc, sous un bracelet d’or. Elle les a posées : ce soir, son rôle est d’être regardée."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "En 1874, les visiteurs ne savaient pas trop quoi penser d’elle. Une dame élégante avec son mari ? Ou une cocotte, comme on appelait à Paris une femme entretenue, habillée au-dessus de sa condition ? Le maquillage appuyé et l’avalanche de perles ont laissé les critiques perplexes, et Renoir n’a jamais tranché."
+  },
+  {
+   "type": "fact",
+   "text": "Ce jour-là, aucun des deux n’allait au théâtre : Renoir les a fait poser dans son atelier. La femme est Nini Lopez, l’un de ses modèles préférés, venue de Montmartre, et l’homme derrière elle est Edmond, le frère cadet du peintre, journaliste."
+  },
+  {
+   "type": "text",
+   "text": "Et puis il y a le noir. Les impressionnistes sont célèbres pour l’avoir banni de leur palette et pour peindre les ombres avec des bleus et des violets. Ici, Renoir fait le contraire. On lui prête cette formule : le noir est la reine des couleurs. Cette robe en est la preuve."
+  },
+  {
+   "type": "tour",
+   "title": "Net et flou",
+   "text": "Renoir réserve toute sa précision à la femme, et n’en laisse presque rien à l’homme.",
+   "spots": [
+    {
+     "title": "Son visage à elle",
+     "text": "Peau poudrée de blanc, yeux ombrés de bleu, petite bouche rouge, boucle d’oreille qui accroche la lumière. C’est la partie la plus achevée de la toile, la seule où chaque contour est net."
+    },
+    {
+     "title": "Les rayures",
+     "text": "Chaque bande noire est posée à longs coups de pinceau fluides sur du blanc et du bleu pâle. Les bords restent doux, duveteux : l’étoffe semble bouger au rythme de sa respiration."
+    },
+    {
+     "title": "Le bouquet",
+     "text": "Des roses et des feuilles sombres, épinglées au corsage, faites de quelques touches épaisses. Une autre rose orne ses cheveux. De près, on frôle l’abstraction."
+    },
+    {
+     "title": "Edmond",
+     "text": "Son visage, à moitié caché par les jumelles, reste volontairement flou : quelques touches d’ombre, une moustache, un gant blanc. Il ne tient qu’un second rôle."
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "text": "La Loge change les spectateurs en spectacle. Dans le Paris moderne, suggère Renoir, se regarder les uns les autres était devenu le vrai divertissement."
+  },
+  {
+   "type": "text",
+   "text": "Ce tableau a participé à un moment historique : la première exposition du groupe qu’on allait bientôt appeler les impressionnistes. Elle s’est ouverte en avril 1874 dans l’ancien atelier du photographe Nadar. La plupart des œuvres y ont été moquées. La Loge, avec son sujet reconnaissable et son éclat, a fait partie des rares toiles appréciées par les critiques."
+  },
+  {
+   "type": "fact",
+   "text": "Ces éloges ne lui ont pourtant pas valu d’acheteur à l’exposition. Renoir a fini par la céder à un petit marchand, le père Martin, pour 425 francs. Il a raconté plus tard que c’était exactement la somme qu’il devait pour son loyer."
+  },
+  {
+   "type": "text",
+   "text": "En 1925, l’industriel anglais Samuel Courtauld a acheté La Loge pour la collection devenue la Courtauld Gallery, à Londres. Il devait sa fortune à la rayonne, une soie artificielle. Un fabricant de tissu a donc consacré son argent à un tableau où l’on voit surtout des étoffes peintes."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Que regarde l’homme dans la loge ?",
+   "options": [
+    "La scène, en contrebas",
+    "D’autres spectateurs, plus haut dans le théâtre",
+    "La femme assise à côté de lui"
+   ],
+   "explanation": "Ses jumelles pointent vers le haut et sur le côté, en direction des autres loges."
+  },
+  {
+   "question": "Qui a posé pour le monsieur ?",
+   "options": [
+    "Edmond, le frère de Renoir",
+    "Le marchand, le père Martin",
+    "Le photographe Nadar"
+   ],
+   "explanation": "Edmond Renoir, journaliste, a posé dans l’atelier de son frère."
+  },
+  {
+   "question": "Qu’est-ce qui surprend dans les couleurs de ce tableau ?",
+   "options": [
+    "Renoir n’utilise aucun blanc",
+    "Renoir peint tout en rouge",
+    "Renoir mise beaucoup sur le noir, que les impressionnistes évitaient"
+   ],
+   "explanation": "La robe rayée repose sur de larges bandes noires."
+  },
+  {
+   "question": "Où La Loge a-t-elle été exposée pour la première fois ?",
+   "options": [
+    "À la première exposition impressionniste, en 1874",
+    "À l’Opéra de Paris",
+    "À la Courtauld Gallery"
+   ],
+   "explanation": "En avril 1874, elle était accrochée dans l’ancien atelier de Nadar."
+  },
+  {
+   "question": "Où sont les jumelles de la femme ?",
+   "options": [
+    "Levées devant ses yeux",
+    "Dans sa main gantée, posée sur le rebord",
+    "Sur les genoux de l’homme"
+   ],
+   "explanation": "Elle les a baissées : elle est là pour être vue."
+  }
+ ],
+ "facts": [
+  {
+   "text": "Renoir a peint le couple sur le vif, pendant une représentation.",
+   "explanation": "Un modèle et le frère de Renoir ont posé pour lui dans son atelier."
+  },
+  {
+   "text": "Renoir a vendu le tableau 425 francs, le montant de son loyer.",
+   "explanation": "C’est un petit marchand, le père Martin, qui l’a acheté à ce prix."
+  },
+  {
+   "text": "Dans le Paris des années 1870, les salles de théâtre restaient éclairées pendant le spectacle.",
+   "explanation": "Voilà pourquoi on allait dans les loges autant pour être vu que pour voir."
+  }
+ ]
+}
