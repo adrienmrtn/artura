@@ -5,7 +5,7 @@
   "lesson": [
     {"type": "text", "text": "There is a grandfather clock in the middle of this room, and it tells no time. The face is a white ring. The hands are missing. Whatever hour it was in Henri Matisse's studio in the autumn of 1911, the painting has stopped it and thrown away the evidence."},
     {"type": "find", "text": "Start there. Find the clock without hands.", "spots": [
-      {"x": 0.51, "y": 0.23, "zoom": 3.2, "r": 0.06, "shape": "rect", "title": "The stopped clock", "text": "A tall case sketched in pale lines, a dial ringed with dots, and nothing inside it. It stands almost exactly on the center line, like the pin the whole room hangs from."}
+      {"x": 0.51, "y": 0.23, "zoom": 3.2, "r": 0.06, "shape": "rect", "title": "The stopped clock", "text": "A tall case sketched in pale lines, a dial ringed with small dashes, and nothing inside it. It stands almost exactly on the center line, like the pin the whole room hangs from."}
     ]},
     {"type": "text", "text": "A stopped clock suits the place. Nobody is here. No painter, no model, no brush in motion: only the things a painter leaves behind when he goes to lunch. And all of them float in a single rust red that covers walls, floor, table and chairs alike."},
     {"type": "text", "text": "The studio was real. Two years earlier Matisse had moved his family to Issy-les-Moulineaux, a suburb southwest of Paris, and had a prefabricated workshop put up in the garden. It was a big, plain shed about ten meters square. Its walls were white."},
@@ -17,8 +17,8 @@
       {"x": 0.25, "y": 0.52, "zoom": 2.0, "r": 0.12, "title": "The corner", "text": "A faint line slants away at the left, and near the pink canvas the meeting of the two walls is not marked at all. The room's corner has been swallowed."}
     ]},
     {"type": "text", "text": "So the space is a contradiction. The lines of the table and chair recede like a proper perspective drawing, and yet the color refuses to recede with them. You get a room you can read but could never walk into."},
-    {"type": "key", "text": "In The Red Studio one color replaces walls, floor and furniture. Only the works of art keep their own colors, so the picture becomes a room made of Matisse's art."},
-    {"type": "text", "text": "Because here is what escapes the red: his own pictures and sculptures, plus a few plants and a plate. It is a miniature retrospective, a show of one's career so far, hung by the artist himself. Most of these works still exist, and you can identify them one by one."},
+    {"type": "key", "text": "In The Red Studio one color replaces walls, floor and furniture. Above all, the works of art keep their own colors, so the picture becomes a room made of Matisse's art."},
+    {"type": "text", "text": "Because here is what escapes the red: his own pictures and sculptures, plus a few objects: a plant, a plate, a glass, crayons. It is a miniature retrospective, a show of one's career so far, hung by the artist himself. Most of these works still exist, and you can identify them one by one."},
     {"type": "explore", "spots": [
       {"x": 0.19, "y": 0.38, "zoom": 2.2, "r": 0.10, "shape": "rect", "title": "The lost nude", "text": "A large pink nude on a flowered ground, propped against the wall. Matisse never thought it finished and asked for it to be destroyed after his death. This is its best record."},
       {"x": 0.86, "y": 0.13, "zoom": 2.6, "r": 0.08, "shape": "rect", "title": "Le Luxe II", "text": "Three bathers by the sea, from 1907 to 1908. In the red room the figures turn a deep terracotta, as if the studio's color had soaked into them."},
@@ -31,7 +31,7 @@
     ]},
     {"type": "text", "text": "Sergei Shchukin, the Russian collector who bought almost everything Matisse offered him in those years, said no to this one. He preferred pictures with people in them. The canvas was shown in London in 1912 and at the Armory Show in New York in 1913, where it baffled nearly everyone, and then it went back to the artist's storage."},
     {"type": "fact", "text": "It finally sold in 1927, to a London socialite who hung it in the Gargoyle Club, a fashionable Soho nightclub with a mirrored ballroom. For years one of the key paintings of the century looked down on people dancing and drinking."},
-    {"type": "text", "text": "The Museum of Modern Art in New York bought it in 1949, and its second life began. A generation of American painters was just then trying to make very large canvases out of color alone. Suddenly a forty-year-old Matisse looked like the newest picture in the city."},
+    {"type": "text", "text": "The Museum of Modern Art in New York bought it in 1949, and its second life began. A generation of American painters was just then trying to make very large canvases out of color alone. Suddenly a Matisse almost forty years old looked like the newest picture in the city."},
     {"type": "fact", "text": "Mark Rothko, later famous for his hovering rectangles of color, said he spent hours and hours sitting in front of The Red Studio after it arrived at the museum. He credited it as a source of his own mature work, and titled a late painting Homage to Matisse."},
     {"type": "text", "text": "The canvas measures about 181 by 219 centimeters, roughly 6 by 7 feet: wide enough that, at arm's length, the red reaches the corners of your eyes. The clock is still in the middle, still blank. Matisse lived another forty-three years after painting it, but in this room it is always that one afternoon."}
   ],
@@ -39,7 +39,7 @@
     {"question": "What is missing from the grandfather clock in the painting?", "options": ["Its case", "Its hands", "Its dial"], "answer": 1, "explanation": "The clock has a dial but no hands, so it tells no time."},
     {"question": "What color were the walls of the real studio at Issy-les-Moulineaux?", "options": ["White", "Red", "Blue"], "answer": 0, "explanation": "The actual workshop had white walls; the red is an invention."},
     {"question": "How are the pale outlines of the furniture made?", "options": ["With yellow chalk over the red", "By scratching into wet paint", "By leaving narrow gaps in the red so earlier paint shows"], "answer": 2, "explanation": "Matisse painted the red around the lines instead of drawing them on top."},
-    {"question": "Which things keep their own colors instead of turning red?", "options": ["The furniture", "Matisse's own artworks, plus plants and a plate", "The walls and floor"], "answer": 1, "explanation": "His paintings, sculptures and ceramics stand out against the red."},
+    {"question": "Which things keep their own colors instead of turning red?", "options": ["The furniture", "Above all, Matisse's own artworks", "The walls and floor"], "answer": 1, "explanation": "Above all, his paintings, sculptures and ceramics stand out against the red."},
     {"question": "Where did the painting hang after it was sold in 1927?", "options": ["In a London nightclub", "In the Louvre", "In Shchukin's dining room"], "answer": 0, "explanation": "It hung at the Gargoyle Club in Soho; Shchukin had declined it."},
     {"question": "Which later painter said he spent hours in front of it at the Museum of Modern Art?", "options": ["Pablo Picasso", "Andy Warhol", "Mark Rothko"], "answer": 2, "explanation": "Rothko credited the painting as a source for his own color fields."}
   ],

@@ -21,8 +21,8 @@
     {"type": "key", "text": "Derain treats the landscape as a pattern first and a view second. Depth is suggested by the road, then cancelled by flat color and strong outlines."},
     {"type": "fact", "text": "The thick dark contours and flat patches of color owe much to Paul Gauguin. Derain had seen a group of Gauguin's little-known Tahitian paintings the previous summer, stored at the home of the artist's friend Daniel de Monfreid."},
     {"type": "text", "text": "And then there are the people. They are easy to overlook because they are painted with the same colors as the ground they walk on. Yet the picture is full of small errands, and one man in particular is working hard."},
-    {"type": "find", "text": "Someone is hauling a heavy load on his shoulder. Where is he?", "spots": [
-      {"x": 0.94, "y": 0.82, "zoom": 2.8, "r": 0.06, "shape": "rect", "title": "The carrier", "text": "At the far right a man in red strides along the yellow road with a green bundle on his shoulder. His body bends in the same curve as the road itself."}
+    {"type": "find", "text": "Someone is hauling a heavy load at head height. Where is he?", "spots": [
+      {"x": 0.94, "y": 0.82, "zoom": 2.8, "r": 0.06, "shape": "rect", "title": "The carrier", "text": "At the far right a bare-chested man in dark shorts strides along the yellow road, steadying a green bundle at his head. His body bends in the same curve as the road itself."}
     ]},
     {"type": "text", "text": "He is one of about nine figures scattered through the scene, none with a face. They do not tell a story. They give scale to the trees and a pulse to the color, like notes of a tune placed along the road."},
     {"type": "explore", "spots": [
@@ -32,7 +32,7 @@
       {"x": 0.17, "y": 0.86, "zoom": 2.8, "r": 0.08, "title": "Bottom left corner", "text": "Two small figures stand on a yellow patch near a white arched structure, perhaps a wayside shrine or fountain."},
       {"x": 0.69, "y": 0.33, "zoom": 2.4, "r": 0.1, "title": "Striped grove", "text": "A row of thin trunks alternates with bars of yellow light. Derain turns a line of trees into a rhythm of stripes."},
       {"x": 0.43, "y": 0.4, "zoom": 2.2, "r": 0.09, "shape": "rect", "title": "Yellow foliage", "text": "A column of yellow dabs climbs up the middle. Here Derain still uses small separate touches, a leftover from the year before."},
-      {"x": 0.83, "y": 0.42, "zoom": 2.4, "r": 0.09, "title": "The one green crown", "text": "Among all the reds, a mass of cool green foliage. It sits beside the blue section of trunk and gives the hot picture a place to breathe."}
+      {"x": 0.83, "y": 0.42, "zoom": 2.4, "r": 0.09, "title": "A green crown", "text": "Among all the reds, a mass of cool green foliage. It sits beside the blue section of trunk and gives the hot picture a place to breathe."}
     ]},
     {"type": "fact", "text": "The painting now hangs in Texas. It entered the Museum of Fine Arts, Houston through Audrey Jones Beck, a local collector who gathered Impressionist and Fauve pictures for her city."},
     {"type": "text", "text": "Many historians see this canvas as the peak of Fauvism and also the start of its end. Having pushed color this far on this scale, Derain had little further to go in that direction. Within two years his palette cooled and his forms hardened under the influence of Cézanne, the man whose village he had borrowed."},
@@ -42,7 +42,7 @@
     {"question": "Why does the central trunk change from red to blue?", "options": ["The paint faded", "Blue stands for shade and red for sunlight", "It is two different trees"], "answer": 1, "explanation": "Derain shows light and shadow by switching between warm and cool colors."},
     {"question": "Which earlier painter was closely associated with L'Estaque?", "options": ["Paul Cézanne", "Claude Monet", "Vincent van Gogh"], "answer": 0, "explanation": "Cézanne had painted there for decades before Derain arrived."},
     {"question": "What role do the three tall trunks play in the composition?", "options": ["They hide the road", "They frame a portrait", "They hold the curving road flat like bars"], "answer": 2, "explanation": "Three uprights set against one large curve keep the scene close to the surface."},
-    {"question": "What is the man at the far right doing?", "options": ["Carrying a load on his shoulder", "Fishing", "Painting at an easel"], "answer": 0, "explanation": "He strides along the road with a green bundle on his shoulder."},
+    {"question": "What is the man at the far right doing?", "options": ["Carrying a heavy load", "Fishing", "Painting at an easel"], "answer": 0, "explanation": "He strides along the road with a green bundle held up at his head."},
     {"question": "Whose influence explains the dark outlines and flat color patches?", "options": ["Rembrandt", "Paul Gauguin", "Leonardo da Vinci"], "answer": 1, "explanation": "Derain had seen Gauguin's Tahitian paintings the summer before."},
     {"question": "Roughly how wide is the canvas?", "options": ["30 centimeters", "Nearly 2 meters", "Over 6 meters"], "answer": 1, "explanation": "It is about 1.3 by 2 meters, the scale of a mural."}
   ],

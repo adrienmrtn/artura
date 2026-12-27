@@ -7,7 +7,7 @@
     {"type": "text", "text": "That May he also delivered the largest job of his life, to a church in Ghent. Oddly, it was not entirely his. A verse on the frame says the painter Hubert van Eyck began the work and that Jan, his brother, “second in art,” finished it. Hubert had died in 1426. Not one other painting by him is known for certain."},
     {"type": "fact", "text": "The duke trusted Jan with secret missions abroad and treated him as more than a craftsman. When his accountants tried to trim the painter's salary, Philip wrote to stop them, warning that he would never find another artist his equal."},
     {"type": "text", "text": "The altarpiece is a folding cupboard of pictures, about 3.5 meters high and 4.6 wide when open (roughly 11 by 15 ft). On ordinary days the wings stayed shut. On feast days they swung apart and showed what you see here: twelve panels in two rows. Begin upstairs, with the giants."},
-    {"type": "tour", "title": "The upper row", "text": "Seven figures larger than life. Four details show what was new.", "spots": [
+    {"type": "tour", "title": "The upper row", "text": "Seven panels, with figures life-size or larger. Four details show what was new.", "spots": [
       {"x": 0.5, "y": 0.52, "zoom": 3.6, "r": 0.06, "title": "A crown on the floor", "text": "At the feet of God, enthroned in red, lies a gold crown heavy with pearls and gems. Each stone has its own tiny highlight, as if lit from a real window."},
       {"x": 0.17, "y": 0.265, "zoom": 3, "r": 0.08, "title": "The choir", "text": "A tight group of angels sings from one book. Their brows wrinkle and their mouths open differently. An early writer claimed you could tell from each face which voice it sang."},
       {"x": 0.83, "y": 0.27, "zoom": 2.6, "r": 0.09, "title": "The organ", "text": "Metal pipes in strict rows, each with its own reflection. The angel at the keyboard wears stiff brocade, a heavy silk woven with gold thread."},
@@ -31,7 +31,7 @@
     {"type": "text", "text": "That frankness caused trouble. In 1781 an emperor visiting Ghent found the two nudes improper, and they were taken down. In the 1800s the church hung copies in their place in which Adam and Eve wear animal skins. The originals spent decades in a Brussels museum before they came home."},
     {"type": "text", "text": "And that is a mild episode. The altarpiece was hidden from rioters who smashed church images in 1566. French troops carried the middle panels to Paris in 1794. The wings were sold in 1816 and ended up in Berlin. Germany had to give them back after the First World War. It is often called the most stolen artwork in history."},
     {"type": "fact", "text": "In the Second World War the altarpiece was seized for Hitler's planned museum. American soldiers found it in 1945, deep inside a salt mine in the Austrian Alps, stacked among thousands of other looted works."},
-    {"type": "text", "text": "One theft was never undone. On an April night in 1934, someone removed the lower left panel, the Just Judges, and demanded a million Belgian francs. The ransom was not paid. Months later a local stockbroker said on his deathbed that he alone knew where it was, and died without telling. What you see in its place is a copy, finished in 1945."},
+    {"type": "text", "text": "One theft was never undone. On an April night in 1934, someone removed the lower left panel, the Just Judges, and demanded a million Belgian francs. The full ransom was never paid. Months later a local stockbroker said on his deathbed that he alone knew where it was, and died without telling. What you see in its place is a copy, finished in 1945."},
     {"type": "explore", "spots": [
       {"x": 0.066, "y": 0.8, "zoom": 2.8, "r": 0.06, "shape": "rect", "title": "The Just Judges", "text": "Riders in rich furs on a rocky road. This is the replacement, painted by the restorer Jef Van der Veken. The original has been missing since 1934."},
       {"x": 0.18, "y": 0.8, "zoom": 2.8, "r": 0.06, "shape": "rect", "title": "The Knights of Christ", "text": "Young knights in polished armor carry lances with banners. Their white horse steps forward with an arched neck."},
@@ -56,6 +56,6 @@
   "facts": [
     {"text": "The Van Eyck brothers invented oil paint.", "isTrue": false, "explanation": "Oil paint already existed. They showed how much it could do."},
     {"text": "Copies of Adam and Eve wearing animal skins once replaced the nude originals.", "isTrue": true, "explanation": "The nudes were judged improper and clothed copies were hung in the 1800s."},
-    {"text": "The stolen Just Judges panel was recovered after the ransom was paid.", "isTrue": false, "explanation": "The ransom was not paid and the panel is still missing."}
+    {"text": "The stolen Just Judges panel was recovered after the ransom was paid.", "isTrue": false, "explanation": "The full ransom was never paid and the panel is still missing."}
   ]
 }

@@ -19,9 +19,9 @@
     {"type": "tour", "title": "How to take a man", "text": "The pulling has already begun, very politely. Watch the hands.", "spots": [
       {"x": 0.33, "y": 0.57, "zoom": 3.4, "r": 0.06, "title": "Two hands on his arm", "text": "The nearest nymph holds his wrist with one hand and his elbow with the other. Her grip is soft, but his arm is already stretched down toward the water."},
       {"x": 0.41, "y": 0.6, "zoom": 4, "r": 0.04, "title": "An offering", "text": "Behind her, another nymph holds out an open palm with a few tiny pearls in it. A gift, or bait."},
-      {"x": 0.36, "y": 0.78, "zoom": 2.8, "r": 0.08, "title": "From below", "text": "A third, seen from behind at the bottom of the canvas, reaches up to tug at his blue tunic. Three nymphs now have a hold on him."}
+      {"x": 0.36, "y": 0.78, "zoom": 2.8, "r": 0.08, "title": "From below", "text": "A third, seen from behind at the bottom of the canvas, reaches up to tug at his blue tunic. Two nymphs now have hold of him."}
     ]},
-    {"type": "text", "text": "Waterhouse shuts every exit. There is no sky anywhere, only the dark bank at the top, and the lily pads lie flat across the surface like a lid. The green-black water hides everything below the nymphs' waists. You cannot see how deep it is. Neither can Hylas."},
+    {"type": "text", "text": "Waterhouse shuts every exit. There is no sky anywhere, only the dark bank at the top, and the lily pads lie flat across the surface like a lid. The green-black water half hides the nymphs below the waist. You cannot see how deep it is. Neither can Hylas."},
     {"type": "fact", "text": "Manchester's gallery bought the canvas from Waterhouse in 1896, the same year he painted it. It has been one of the most popular pictures in the building ever since, which is why its week of absence made headlines."},
     {"type": "explore", "spots": [
       {"x": 0.545, "y": 0.495, "zoom": 4, "r": 0.04, "title": "Yellow lily", "text": "A yellow water lily is tucked into the nearest nymph's hair. The nymphs wear the pond's own flowers, as if they had grown out of it."},
@@ -38,7 +38,7 @@
     {"question": "Why did Hylas come to the spring?", "options": ["To fetch water with a pitcher", "To bathe after the voyage", "To hunt for Heracles"], "answer": 0, "explanation": "He was sent for fresh water, and the jug still hangs from his hand."},
     {"question": "What is odd about the seven nymphs?", "options": ["They are all different ages", "None of them looks at Hylas", "They have almost the same face"], "answer": 2, "explanation": "Waterhouse seems to have used one or two models, so the nymphs look like copies of each other."},
     {"question": "What does one nymph hold out in her open palm?", "options": ["A water lily", "A few pearls", "A gold ring"], "answer": 1, "explanation": "Tiny pearls rest in her hand, a gift or a lure."},
-    {"question": "How does Waterhouse make the pond feel like a trap?", "options": ["He leaves out the sky and hides the depth of the water", "He paints a storm overhead", "He shows bones on the bank"], "answer": 0, "explanation": "There is no sky, and the dark water conceals everything below the surface."}
+    {"question": "How does Waterhouse make the pond feel like a trap?", "options": ["He leaves out the sky and hides the depth of the water", "He paints a storm overhead", "He shows bones on the bank"], "answer": 0, "explanation": "There is no sky, and the dark water hides how deep it is."}
   ],
   "facts": [
     {"text": "In the myth, Hylas escapes and returns to the ship.", "isTrue": false, "explanation": "The nymphs pull him under and he is never seen again."},

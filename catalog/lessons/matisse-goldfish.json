@@ -9,14 +9,14 @@
     {"type": "text", "text": "Back home that spring, he set a glass cylinder with four goldfish on a garden table and painted it, on a canvas nearly 1.5 meters tall (about 4 feet 9 inches). The fish are the smallest things in it. So why can't you look anywhere else?"},
     {"type": "tour", "title": "Why the fish win", "text": "Three reasons, all of them about color.", "spots": [
       {"x": 0.48, "y": 0.535, "zoom": 2.6, "r": 0.17, "title": "Orange on green", "text": "Pure orange-red, set in pale green water and ringed by green leaves. Orange and green sit far apart on the color wheel, so each makes the other vibrate."},
-      {"x": 0.43, "y": 0.365, "zoom": 2.8, "r": 0.15, "title": "Seen twice", "text": "Higher up, four loose orange smears: the same fish as they appear through the surface of the water. No eyes, no fins, only color drifting."},
+      {"x": 0.43, "y": 0.365, "zoom": 2.8, "r": 0.15, "title": "Seen twice", "text": "Higher up, a few loose orange smears: the same fish as they appear through the surface of the water. No eyes, no fins, only color drifting."},
       {"x": 0.80, "y": 0.65, "zoom": 2.2, "r": 0.14, "title": "The dark surround", "text": "Blue-black fills the gaps on the right. Against it the bowl seems lit from inside, like a lamp."}
     ]},
     {"type": "text", "text": "Those smears on the surface tell you something odd about where you are standing. You see the fish from the side, through the glass, and at the same moment from above, through the water. A camera could not do both. Matisse can, and he does it with the furniture too."},
     {"type": "lines", "text": "Compare the shape of the table with the shape of the bowl standing on it.", "lines": [
       {"points": [[0.42, 0.42], [0.62, 0.45], [0.77, 0.53], [0.80, 0.63], [0.72, 0.74], [0.50, 0.80], [0.27, 0.78], [0.11, 0.70], [0.07, 0.60], [0.13, 0.50], [0.26, 0.44]], "closed": true, "label": "The tabletop", "text": "A round table seen from the side would be a thin oval. This one is nearly a full circle, as if you were hovering above it."},
       {"points": [[0.275, 0.33], [0.275, 0.60]], "closed": false, "label": "The glass wall", "text": "Yet the side of the bowl is a straight vertical. For this you must be standing in front of it, at eye level."},
-      {"points": [[0.44, 0.78], [0.46, 0.93]], "closed": false, "label": "One leg", "text": "A single turquoise leg holds the tilted table up. Nothing slides off, because the whole picture has agreed to be flat."}
+      {"points": [[0.44, 0.78], [0.46, 0.93]], "closed": false, "label": "The stand", "text": "A slim turquoise stand holds up the tilted table. Nothing slides off, because the whole picture has agreed to be flat."}
     ]},
     {"type": "key", "text": "Matisse combines several viewpoints so you get the most complete idea of each thing: the roundness of the table, the height of the bowl, the fish from the side and from above."},
     {"type": "text", "text": "He had learned part of this from Paul Cézanne, whose tilted tabletops he admired, and part from the carpets and tiles he had studied in Morocco and at a great exhibition of Islamic art in Munich in 1910. In those objects, pattern runs evenly from edge to edge and nothing is pushed into the background."},
@@ -37,7 +37,7 @@
     {"question": "What habit of people in Tangier impressed him?", "options": ["Painting on tiles", "Daydreaming for hours over a goldfish bowl", "Keeping birds in cages"], "answer": 1, "explanation": "He admired how they could contemplate a fishbowl for hours."},
     {"question": "Why do the orange fish stand out so strongly?", "options": ["They are painted larger than life", "They are outlined in black", "They are surrounded by green, a contrasting color"], "answer": 2, "explanation": "Orange and green sit far apart on the color wheel and strengthen each other."},
     {"question": "What is unusual about the table?", "options": ["It is seen from above while the bowl is seen from the side", "It has no top", "It is square"], "answer": 0, "explanation": "The tabletop is nearly a full circle, but the glass wall is a straight vertical."},
-    {"question": "What are the orange smears near the top of the bowl?", "options": ["Flower petals", "The fish seen through the water's surface", "A second group of fish"], "answer": 1, "explanation": "They show the same four fish from above."}
+    {"question": "What are the orange smears near the top of the bowl?", "options": ["Flower petals", "The fish seen through the water's surface", "A second group of fish"], "answer": 1, "explanation": "They show the same fish from above."}
   ],
   "facts": [
     {"text": "In 1912 Matisse was poor and could not sell his paintings.", "isTrue": false, "explanation": "A Russian collector was buying his large canvases, and he was able to buy his house that year."},

@@ -142,7 +142,7 @@
   },
   {
    "type": "find",
-   "text": "One man at ringside has turned away from the fight and looks out of the picture, toward you. Find him.",
+   "text": "On the far side of the ring, one man seems to look past the fight, toward you. Find him.",
    "spots": [
     {
      "x": 0.32,
@@ -150,13 +150,13 @@
      "zoom": 3.4,
      "r": 0.06,
      "title": "The one who turns",
-     "text": "His face is turned to the front, pale with red patches on the cheeks, mouth twisted. He seems to be calling to someone behind him, which is where you are standing."
+     "text": "Under a dark hat, his face is turned to the front, pale with red patches on the cheeks, mouth twisted. He seems to be looking across the ring, at the side where you are standing."
     }
    ]
   },
   {
    "type": "text",
-   "text": "That turned head changes your position. You are no longer looking at a painting of a fight. You are in the third row, behind the dark shoulders at the bottom of the canvas, and somebody has just noticed you."
+   "text": "That face changes your position. You are no longer looking at a painting of a fight. You are in the third row, behind the dark shoulders at the bottom of the canvas, and somebody may just have noticed you."
   },
   {
    "type": "fact",
@@ -241,7 +241,7 @@
   {
    "text": "One spectator in the painting looks out toward the viewer.",
    "isTrue": true,
-   "explanation": "A man at ringside turns his face to the front, away from the fight."
+   "explanation": "A man on the far side of the ring has his face turned to the front."
   }
  ]
 }

@@ -15,7 +15,7 @@
     {"type": "fact", "text": "Two years earlier, the Salon jury had turned down a Courbet nude for indecency. Woman with a Parrot was his way back in: it was the first of his nudes the jury accepted, and it hung in front of the crowds of 1866."},
     {"type": "text", "text": "To get past the jury, Courbet borrowed the tools of the very painters he mocked. The skin is smooth and pale, the background is dark and rich, and the whole body is arranged with great care. The pose looks like an accident. It is anything but."},
     {"type": "lines", "text": "Follow the structure hiding under that careless sprawl.", "lines": [
-      {"points": [[0.9, 0.74], [0.6, 0.47], [0.33, 0.47], [0.18, 0.59]], "closed": false, "label": "The body", "text": "From the feet on the right, the body rises to the hip and then slopes down to the head. Her head is the lowest point: she tips toward you, which is why she seems to slide out of the picture."},
+      {"points": [[0.9, 0.74], [0.6, 0.47], [0.33, 0.47], [0.18, 0.59]], "closed": false, "label": "The body", "text": "From the feet on the right, the body rises to the hip and then slopes down to the head. Her head falls back: she tips toward you, which is why she seems to slide out of the picture."},
       {"points": [[0.2, 0.5], [0.17, 0.38], [0.26, 0.26], [0.3, 0.19]], "closed": false, "label": "The arm", "text": "One arm shoots straight up from the shoulder. It is the only vertical in the lower half, and it carries your eye from her face to the bird."},
       {"points": [[0.17, 0.1], [0.3, 0.15], [0.45, 0.19]], "closed": false, "label": "The wings", "text": "The parrot's open wings make a small bright bar at the top, the only strong color against the dark. It lands on her fingers like the last note of a phrase."}
     ]},
@@ -36,7 +36,7 @@
     {"question": "What did critics of 1866 complain about in this painting?", "options": ["The ungainly pose and disheveled hair", "The bright colors of the parrot", "The lack of a signature"], "answer": 0, "explanation": "They attacked the awkward pose and the messy hair, which made her look like a woman of the present day."},
     {"question": "Where is the parrot's perch?", "options": ["Behind her head on the left", "It is not shown", "On the far right, a tall stand with pegs"], "answer": 2, "explanation": "The stand with its feeding dish is on the right, nearly lost in the dark."},
     {"question": "Which painter answered with his own woman with a parrot, this time fully dressed?", "options": ["Paul Cezanne", "Edouard Manet", "Jean-Francois Millet"], "answer": 1, "explanation": "Manet painted a standing woman in a pink gown with a parrot."},
-    {"question": "What is the lowest point of the woman's body in the composition?", "options": ["Her head", "Her feet", "Her hip"], "answer": 0, "explanation": "Her head tips back toward the viewer, below the level of her hips and feet."}
+    {"question": "Where does the woman's raised arm lead the eye?", "options": ["To the parrot", "To the signature", "To the empty perch"], "answer": 0, "explanation": "The arm goes up from the shoulder to the fingers where the bird lands."}
   ],
   "facts": [
     {"text": "The woman in the painting is roughly life-size.", "isTrue": true, "explanation": "The canvas is almost two meters wide, so the figure is the size of a real person."},

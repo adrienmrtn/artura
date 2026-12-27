@@ -8,7 +8,7 @@
     {"type": "text", "text": "His answer was a scaffold. Before painting the man, he ruled lines across the canvas, and then let each compartment show its own slice of the scene, a little shifted from its neighbors. You can still see the scaffold running through the figure."},
     {"type": "lines", "text": "Three of the ruled lines that organize the picture.", "lines": [
       {"points": [[0.405, 0.02], [0.405, 0.74]], "closed": false, "label": "The wall", "text": "A hard vertical splits the canvas. To its left, the street: houses, a sign, the hand on the cane. To its right, the man against a red striped awning."},
-      {"points": [[0.01, 0.268], [0.99, 0.268]], "closed": false, "label": "The shelf", "text": "A horizontal passes right under the hat brim and through his eyes. Above and below it, the pieces of his head do not quite line up, like a photo torn and badly taped."},
+      {"points": [[0.01, 0.268], [0.99, 0.268]], "closed": false, "label": "The shelf", "text": "A horizontal runs under the awning and across the middle of his face, at the nose. Above and below it, the pieces of his head do not quite line up, like a photo torn and badly taped."},
       {"points": [[0.66, 0.45], [0.45, 0.68], [0.2, 0.8]], "closed": false, "label": "The crossed leg", "text": "Against all those right angles, his thigh and shin swing down to the left toward the shoe. This one long slant is what makes him lounge."}
     ]},
     {"type": "text", "text": "A grid like that could have produced something cold. It didn't, because Gris kept the things a caricaturist would keep: the silhouette, the attitude, a few telling details drawn almost straight. He knew exactly which ones."},
@@ -30,7 +30,7 @@
       {"x": 0.15, "y": 0.43, "zoom": 3, "r": 0.08, "title": "The hand", "text": "Tan against all the gray, fingers curled around the top of a cane. It sits far from the body, on the other side of the dividing line, as if the arm had been stretched across the street."},
       {"x": 0.12, "y": 0.2, "zoom": 2.4, "r": 0.12, "title": "Houses", "text": "Cream facades with dark windows, tilting and toppling under triangles of blue sky. A black diagonal bar slashes across them toward the terrace."},
       {"x": 0.76, "y": 0.12, "zoom": 2, "r": 0.16, "title": "The awning", "text": "Broad stripes of red and tan, the canvas shade of a Paris café. It works like a theater curtain behind the hat."},
-      {"x": 0.24, "y": 0.8, "zoom": 2.6, "r": 0.1, "title": "The shoe", "text": "A glossy black shoe, pointing left, with a white gaiter above it. Around it Gris left the brushwork loose and unfinished-looking, gray swipes on bare pale ground."},
+      {"x": 0.24, "y": 0.8, "zoom": 2.6, "r": 0.1, "title": "The shoe", "text": "A glossy black shoe, pointing left, with a pale gray gaiter above it. Around it Gris left the brushwork loose and unfinished-looking, gray swipes on bare pale ground."},
       {"x": 0.76, "y": 0.93, "zoom": 2.4, "r": 0.13, "title": "Iron curls", "text": "The scrolled cast-iron foot of the café table, drawn in thick black loops. After so many straight edges, these spirals are a small joke."}
     ]},
     {"type": "fact", "text": "The picture crossed the Atlantic early. It entered the collection of Walter and Louise Arensberg, an American couple whose apartment became a meeting place for modern artists. They gave their entire collection to the Philadelphia Museum of Art in 1950."},
@@ -42,7 +42,7 @@
     {"question": "Which detail of the face is drawn almost like a comic strip?", "options": ["The chin", "The eyebrows", "The pink ear"], "answer": 2, "explanation": "The round ear with its curl tells you immediately where the side of the head is."},
     {"question": "What are the main colors of the man himself?", "options": ["Red and tan", "Black, white and gray", "Blue and green"], "answer": 1, "explanation": "He is painted in the tones of evening dress; the warm colors are kept for the street."},
     {"question": "What does “Section d'Or” mean?", "options": ["Golden section", "Gold medal", "Golden age"], "answer": 0, "explanation": "The 1912 exhibition was named after a mathematical proportion."},
-    {"question": "Which line gives the figure his lounging look?", "options": ["The vertical wall line", "The horizontal under the hat", "The slant of the crossed leg"], "answer": 2, "explanation": "The long diagonal of thigh and shin breaks the grid of right angles."}
+    {"question": "Which line gives the figure his lounging look?", "options": ["The vertical wall line", "The horizontal across the face", "The slant of the crossed leg"], "answer": 2, "explanation": "The long diagonal of thigh and shin breaks the grid of right angles."}
   ],
   "facts": [
     {"text": "The man in the painting is a named friend of the artist.", "isTrue": false, "explanation": "He is an anonymous type, the fashionable idler, with no name attached."},

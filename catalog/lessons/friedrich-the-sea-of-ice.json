@@ -8,10 +8,10 @@
     {"type": "find", "text": "Something made by people is caught in the ice. Where is it?", "spots": [{"x": 0.81, "y": 0.47, "zoom": 3.6, "r": 0.06, "title": "The wreck", "text": "The stern of a sailing ship, tipped on its side and half swallowed. You can make out its curved planks. Against the pile of ice it looks like a toy."}]},
     {"type": "text", "text": "That small wooden shell changes the scale of everything. A ship like this was perhaps 30 meters long. The slabs next to it are now the size of buildings, and the peak in the middle becomes a mountain that built itself in a few minutes of grinding pressure."},
     {"type": "fact", "text": "Europe was following polar news closely. In 1819 and 1820 the British officer William Edward Parry had sailed into the Arctic looking for the Northwest Passage, a sea route over the top of North America, and his published account was widely read."},
-    {"type": "text", "text": "Friedrich never went anywhere near the Arctic. He hardly left the area between Dresden and the Baltic coast. His polar sea came from a hard winter at home, when the river Elbe froze and then broke up. He went down to the bank and painted the drifting floes in oil, slab by slab."},
+    {"type": "text", "text": "Friedrich never went anywhere near the Arctic. He spent most of his life between Dresden and the Baltic coast. His polar sea came from a hard winter at home, when the river Elbe froze and then broke up. He went down to the bank and painted the drifting floes in oil, slab by slab."},
     {"type": "text", "text": "Then he enlarged those river fragments into a continent. Knowing this, you can see how the picture is built: like a pile of plates pushed from one side, with every shard obeying the same force."},
     {"type": "lines", "text": "Trace the push.", "lines": [
-      {"points": [[0.7, 0.47], [0.52, 0.3], [0.375, 0.15]], "closed": false, "label": "The thrust", "text": "The big slabs all lean the same way, driven up and to the left until they end in a sharp point. The ship lies at the low end of this ramp, already passed over."},
+      {"points": [[0.7, 0.47], [0.52, 0.3], [0.375, 0.15]], "closed": false, "label": "The thrust", "text": "The biggest slabs lean the same way, driven up and to the left until they end in a sharp point. The ship lies at the low end of this ramp, already passed over."},
       {"points": [[0.27, 0.4], [0.375, 0.15], [0.66, 0.4]], "closed": false, "label": "The pyramid", "text": "Seen as a whole, the heap forms a triangle in the middle of the canvas, as stable as a monument. Or a tomb."},
       {"points": [[0.02, 0.93], [0.35, 0.8], [0.62, 0.72], [0.98, 0.76]], "closed": false, "label": "The steps", "text": "In front, flat brownish sheets are stacked like broken stairs. They rise toward the pile and stop. No path leads you in."}
     ]},
@@ -38,7 +38,7 @@
   ],
   "facts": [
     {"text": "Friedrich sailed to the Arctic to prepare this painting.", "isTrue": false, "explanation": "He never went there; he studied river ice near Dresden."},
-    {"text": "The main slabs of ice all lean in the same direction.", "isTrue": true, "explanation": "They are driven up and to the left, ending in a sharp peak."},
+    {"text": "The biggest slabs of ice lean in the same direction.", "isTrue": true, "explanation": "They are driven up and to the left, ending in a sharp peak."},
     {"text": "A museum bought the painting during Friedrich's lifetime.", "isTrue": false, "explanation": "It went unsold; a museum acquired it only in 1905."}
   ]
 }
