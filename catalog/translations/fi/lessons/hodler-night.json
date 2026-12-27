@@ -1,0 +1,36 @@
+{
+ "teaser": "Mies herää ja näkee kuoleman kyyröttämässä päällään. Geneven kaupunki otti kuvan alas seinältä.",
+ "lesson": [
+  {"type": "text", "text": "Vuonna 1890 Ferdinand Hodler on 37-vuotias, asuu Genevessä ja on melkein rahaton. Hän maalaa kylttejä ja osallistuu jokaiseen kilpailuun, jossa on rahapalkinto. Hänellä on kolmivuotias poika Augustine Dupinin kanssa, ja hän on juuri mennyt naimisiin toisen naisen, Bertha Stuckin, kanssa. Avioliitto päättyy alle kahdessa vuodessa."},
+  {"type": "text", "text": "Ennen kaikkea Hodler pelkäsi. Tuberkuloosi oli vienyt isän, sitten äidin ja lopulta jokaisen veljen ja sisaren. Vähän yli kolmikymppisenä hän oli perheestään viimeinen. Kerran hän sanoi, että hänen kotonaan kuoltiin yhtenään, kuin talossa olisi aina ollut vainaja."},
+  {"type": "text", "text": "Niinpä hän pani kaiken yhdelle kolme metriä leveälle kankaalle (116 × 299 cm): pelkonsa, itsensä ja, kuten kerrotaan, elämänsä kaksi naista. Paljaalla maalla makaa nukkujia tummien peittojen alla. Kuusi heistä lepää rauhassa. Seitsemäs ei."},
+  {"type": "find", "text": "Vain yhdellä ihmisellä tässä kuvassa on silmät auki. Etsi hänet.", "spots": [
+   {"title": "Heräävä mies", "text": "Keskellä parrakas mies nykäisee päänsä pystyyn silmät suurina. Kasvot ovat Hodlerin omat. Hän on herännyt ja huomannut, että jokin istuu hänen päällään."}
+  ]},
+  {"type": "text", "text": "Se on päästä jalkoihin mustaan kankaaseen kääritty hahmo, joka kyyröttää miehen päällä eikä näytä kasvoja. Mies työntää sitä molemmin käsin, ja käsivarsien jokainen lihas jännittyy. Hodler piirsi miehen vartalon elävästä mallista kovin, veistoksellisin ääriviivoin, niin kuin hänet oli koulutettu."},
+  {"type": "fact", "text": "Alkuperäiseen kehykseen Hodler kirjoitti lauseen ranskaksi. Suunnilleen näin: moni, joka illalla käy rauhassa levolle, ei herää enää seuraavana aamuna."},
+  {"type": "text", "text": "Musta hahmo on siis kuolema, tai kauhu siitä, että se saapuu yöllä. Katso kuitenkin, miten Hodler sijoittaa ihmiset painajaisen ympärille. Tämä ei ole luonteva tilanne. Heidät on aseteltu riveihin, melkein kuin kuvioksi."},
+  {"type": "lines", "text": "Seuraa, miten nukkujat on sijoitettu.", "lines": [
+   {"label": "Ylärivi", "text": "Pari vasemmalla ja yksinäinen mies oikealla lepäävät samalla korkeudella, vartalot vaakatasossa. Samat kolme sävyä toistuvat: kalpea iho, tumma kangas, vaalea maa."},
+   {"label": "Alarivi", "text": "Toinen nukkujien vyö kulkee alareunaa pitkin: vasemmalla yksi kippurassa, oikealla pari. Vaakasuorat vartalot sanovat: lepoa, hiljaisuutta, tyyneyttä."},
+   {"label": "Musta möhkäle", "text": "Kaikkien vaakaviivojen keskeltä nousee yksi tumma pystysuora lohkare. Se rikkoo kuvion niin kuin huuto rikkoo hiljaisuuden."}
+  ]},
+  {"type": "text", "text": "Myöhemmin Hodler antoi menetelmälleen nimen: parallelismi. Hän tarkoitti sillä samankaltaisten muotojen toistamista vierekkäin, jotta tunne voimistuisi. Rivi samanlaisia puita tai äänien kuoro tekee suuremman vaikutuksen kuin yksi ainoa. Yö on ensimmäinen maalaus, jossa hän kokeili tätä täysipainoisesti."},
+  {"type": "text", "text": "Helmikuussa 1891 Hodler tarjosi kankaan Geneven kaupungin näyttelyyn. Muutama päivä ennen avajaisia viranomaiset käskivät ottaa sen alas: yhdessä makaavia alastomia pareja pidettiin säädyttöminä. Kuoleminen ei näköjään häirinnyt ketään."},
+  {"type": "fact", "text": "Hodler vastasi vuokraamalla läheltä salin ja perimällä ovella yhden frangin kielletyn kuvan näkemisestä. Kohu hoiti mainonnan. Rahaa kertyi reilusti yli tuhat frangia, tarpeeksi jättikankaan lähettämiseen Pariisiin."},
+  {"type": "text", "text": "Pariisissa maalaus oli samana vuonna esillä merkittävässä näyttelyssä, ja yksi järjestäjistä kehui sitä erikseen: Pierre Puvis de Chavannes, ranskalaisen seinämaalauksen suuri vanha mestari. Kamppailevalle sveitsiläiselle tunnustus oli käännekohta. Kutsuja alkoi tulla Müncheniin, Berliiniin ja Wieniin."},
+  {"type": "key", "text": "Yö muutti yksityisen pelon tarkaksi sommitelmaksi. Juuri rauhallisten nukkujien rivit tekevät yhdestä heräävästä miehestä niin pelottavan."}
+ ],
+ "quiz": [
+  {"question": "Kenen kasvot Hodler antoi keskellä olevalle kauhistuneelle miehelle?", "options": ["Isänsä", "Omansa", "Palkatun mallin"], "explanation": "Heräävä mies on omakuva."},
+  {"question": "Miksi maalaus poistettiin Geneven näyttelystä vuonna 1891?", "options": ["Alastomia pareja pidettiin säädyttöminä", "Se oli liian suuri saliin", "Se loukkasi pormestaria"], "explanation": "Viranomaisille eivät kelvanneet yhdessä makaavat alastomat parit."},
+  {"question": "Mitä Hodler teki kiellon jälkeen?", "options": ["Hän tuhosi kankaan", "Hän maalasi hahmoille vaatteet", "Hän näytti sitä vuokrasalissa frangin pääsymaksulla"], "explanation": "Oman näyttelyn tuotoilla maalaus saatiin Pariisiin."},
+  {"question": "Mitä Hodlerin sana parallelismi tarkoittaa?", "options": ["Kahden kankaan maalaamista yhtä aikaa", "Samankaltaisten muotojen toistamista vierekkäin tunteen voimistamiseksi", "Pelkkien yhdensuuntaisten siveltimenvetojen käyttöä"], "explanation": "Hän toisti samanlaisia muotoja, tässä nukkujien rivejä, jotta tunnelma tiivistyisi."},
+  {"question": "Kuka ranskalainen maalari kiitti Yötä Pariisissa?", "options": ["Pierre Puvis de Chavannes", "Édouard Manet", "Paul Cézanne"], "explanation": "Puvis de Chavannes nosti sen erikseen esiin."}
+ ],
+ "facts": [
+  {"text": "Tuberkuloosi vei Hodlerilta vanhemmat ja kaikki sisarukset.", "explanation": "Vähän yli kolmikymppisenä hän oli perheensä viimeinen elossa oleva."},
+  {"text": "Kaikki Yö-maalauksen hahmot nukkuvat.", "explanation": "Keskellä oleva mies on herännyt kauhuissaan."},
+  {"text": "Keskellä olevalle mustalle hahmolle on maalattu selvät kasvot.", "explanation": "Se on kokonaan mustan kankaan peitossa, eikä kasvoja näy."}
+ ]
+}

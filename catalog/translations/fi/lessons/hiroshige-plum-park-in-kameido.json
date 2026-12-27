@@ -1,0 +1,37 @@
+{
+ "teaser": "Puunrunko tukkii näkymän aivan tahallaan, ja taivas on muuttunut punaiseksi.",
+ "lesson": [
+  {"type": "text", "text": "Kun tämä vedos tuli Edon kauppoihin loppuvuodesta 1857, yleisö antoi tuomionsa yksinkertaisimmalla tavalla: se osti. Sarja Sata kuuluisaa näkymää Edosta, johon arkki kuuluu, kävi niin hyvin kaupaksi, että kustantaja antoi sarjan kasvaa reilusti yli sadan kuvan."},
+  {"type": "text", "text": "Ensimmäiset ostajat olivat tavallisia kaupunkilaisia nykyisen Tokion kaduilta, ja yksi arkki maksoi suunnilleen nuudelikulhon verran. Puutarha oli heille tuttu: Kameidon luumupuisto kaupungin itälaidalla. Lopputalvella sinne tungeksittiin katsomaan ja haistelemaan vuoden ensimmäisiä kukkia."},
+  {"type": "fact", "text": "Puutarhan tähti oli vanha puu, jota kutsuttiin Nukkuvan lohikäärmeen luumupuuksi. Sen oksat painuivat maahan, juurtuivat ja nousivat taas, joten puu näytti matelevan maata pitkin kuin lohikäärme."},
+  {"type": "text", "text": "Ostaja odotti siis sievää näkymää tutusta puusta. Sen sijaan Hiroshige ojensi hänelle jotakin kummallista: hän painaa katsojan nenän melkein kaarnaan kiinni. Puu on niin lähellä, ettei näe, mistä se alkaa tai mihin se päättyy."},
+  {"type": "tour", "title": "Ensin lähelle, sitten kauas", "text": "Valtavaa ja pientä, eikä välissä juuri mitään.", "spots": [
+   {"title": "Liian lähellä", "text": "Tumma, mutkitteleva runko täyttää alaosan ja jatkuu kuvan reunojen yli. Ensin sen näkee litteänä muotona, vasta sitten puuna."},
+   {"title": "Kukat", "text": "Valkoisia terälehtiä ja keltaisia keskustoja ohuissa versoissa, jotka nousevat suoraan vanhasta puusta. Luumunkukat avautuvat ennen lehtiä, siksi oksat ovat paljaat."},
+   {"title": "Kävijät", "text": "Rungon aukon kehystäminä pikkuruiset ihmiset kuljeskelevat matalan aidan takana ja näyttävät mittakaavan. He ovat myös ainoa vihje, että tämä on vilkas yleisöpuutarha."}
+  ]},
+  {"type": "text", "text": "Temppu on juuri tuo hyppy valtavasta pikkuruiseen. Ajan eurooppalaiset maalarit johdattivat silmän kuvaan askel askeleelta, ja välissä oli keskialue, jonka läpi kävellä. Hiroshige pyyhkii keskialueen pois. Jäljelle jää jotakin kasvojen edessä ja jotakin kaukana, aivan kuin silloin, kun vilkaisee oksien lomasta."},
+  {"type": "key", "text": "Kun etualalle pannaan suuri, reunoista leikattu esine, litteä paperiarkki alkaa tuntua syvältä. Valokuvaajat ja elokuvantekijät käyttävät samaa keinoa yhä joka päivä."},
+  {"type": "text", "text": "Entä taivas? Mikään auringonlasku ei näytä tältä: ylhäällä kova punainen, joka sulaa vaaleanpunaiseksi ja lopulta puhtaan valkoiseksi hedelmätarhan takana. Painaja pyyhki värin laatalle käsin niin, että se haalistuu vähitellen. Tekniikan nimi on bokashi. Punainen on kuvassa tuomassa lämpöä ja tunnelmaa, ei tarkkuutta."},
+  {"type": "lines", "text": "Koko sommitelma lepää muutaman rohkean vedon varassa.", "lines": [
+   {"label": "Suuri oksa", "text": "Tumman oksan yläreuna pyyhkäisee koko leveyden poikki nousten oikealle. Se jakaa kuvan lämpimään yläpuoliskoon ja viileän vihreään alapuoliskoon."},
+   {"label": "Pystyoksa", "text": "Harmaa oksa ampaisee punaisen taivaan halki ja ulos yläreunasta. Se sitoo alaosan kukkiin ja estää suurta vinoviivaa liukumasta tiehensä."},
+   {"label": "Hiljainen viiva", "text": "Kaukana taustalla aita ja kävijöiden rivi kulkevat aivan vaakasuorina. Juuri tuo tyyni linja saa etualan kaarteet tuntumaan niin hurjilta."}
+  ]},
+  {"type": "text", "text": "Kolmekymmentä vuotta myöhemmin tämä sama kuva oli Pariisissa, Vincent van Goghin kokoelmassa. Vuonna 1887 hän kopioi sen öljyväreillä, teki punaisesta vielä kuumemman ja rungosta tummemman. Näin hän opetteli, mihin kuva pystyy ilman varjoja ja ilman kiltisti järjestettyä keskialuetta."},
+  {"type": "fact", "text": "Itse puutarhaa ei enää ole. Vuoden 1910 tulva tuhosi luumupuiston, eikä Nukkuva lohikäärme selvinnyt. Vedos eli kauemmin kuin kohteensa."},
+  {"type": "text", "text": "Siitä seuraa outo ajatus. Ensimmäiset ostajat veivät arkin kotiin muistoksi puusta, jota saattoi käydä katsomassa joka kevät. Nyt puu on pelkkä muisto, ja juuri arkkia matkustetaan katsomaan."}
+ ],
+ "quiz": [
+  {"question": "Miten Edon yleisö otti vastaan sarjan, johon vedos kuuluu?", "options": ["Se ei välittänyt siitä", "Se osti niin paljon, että sarja kasvoi yli sadan kuvan", "Se vastusti punaista taivasta"], "explanation": "Myynti oli niin hyvää, että kustantaja jatkoi sarjaa."},
+  {"question": "Miksi puuta kutsuttiin Nukkuvan lohikäärmeen luumupuuksi?", "options": ["Oksat painuivat maahan, juurtuivat ja nousivat taas", "Sen alla seisoi lohikäärmepatsas", "Se kukki vain öisin"], "explanation": "Maata pitkin matelevat ja uudelleen juurtuvat oksat toivat mieleen lohikäärmeen."},
+  {"question": "Mitä Hiroshige jättää pois luodakseen syvyyttä?", "options": ["Taivaan", "Etualan", "Keskialueen"], "explanation": "Hän hyppää valtavasta lähirungosta suoraan pikkuruisiin kaukaisiin hahmoihin."},
+  {"question": "Mitä on bokashi?", "options": ["Laatalle käsin pyyhitty väri, joka haalistuu vähitellen", "Eräs luumunkukan lajike", "Kustantajan leima"], "explanation": "Punaisesta valkoiseen haalistuva taivas on käsin pyyhitty väriliuku."},
+  {"question": "Mitä luumupuistolle tapahtui?", "options": ["Siitä tehtiin museo", "Van Gogh osti sen", "Tulva tuhosi sen vuonna 1910"], "explanation": "Puutarha ja sen kuuluisa puu menetettiin vuoden 1910 tulvassa."}
+ ],
+ "facts": [
+  {"text": "Luumupuut kukkivat ennen kuin niihin puhkeaa lehtiä.", "explanation": "Siksi vedoksen kukat ovat paljailla oksilla."},
+  {"text": "Punainen taivas tallentaa tarkasti auringonlaskun, jonka Hiroshige näki.", "explanation": "Punainen on painettu väriliuku, joka valittiin tunnelman eikä tarkkuuden vuoksi."},
+  {"text": "Vincent van Gogh teki vedoksesta öljyvärikopion.", "explanation": "Hän kopioi sen Pariisissa vuonna 1887."}
+ ]
+}
