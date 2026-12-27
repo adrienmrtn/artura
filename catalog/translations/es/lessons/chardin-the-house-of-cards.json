@@ -1,0 +1,44 @@
+{
+ "teaser": "Un muchacho, una baraja y nada más: ¿por qué cuesta tanto apartar la vista?",
+ "lesson": [
+  {"type": "text", "text": "Unos 200: esos son, más o menos, los cuadros que Jean Siméon Chardin terminó en más de cincuenta años de oficio. Unos cuatro al año, cuando otros pintores de su época despachaban esa cantidad en una temporada. Este muchacho con sus naipes probablemente le llevó semanas."},
+  {"type": "text", "text": "¿Por qué tanta lentitud? Chardin casi no hacía bocetos. Colocaba ante sí al modelo o el objeto y trabajaba directamente sobre el lienzo, capa sobre capa, raspando y repintando hasta que los tonos quedaban en su punto. Un amigo que lo estuviera viendo pintar podía pasar un buen rato esperando entre dos pinceladas."},
+  {"type": "fact", "text": "Las mesas de juego eran cosa de familia. El padre de Chardin era un ebanista de París especializado en mesas de billar, y se las suministraba al rey. El hijo creció entre paño verde y madera pulida."},
+  {"type": "text", "text": "La de aquí es una mesa de cartas, cubierta con un tapete verde de bayeta, una lana parecida al fieltro. La partida de los mayores ha terminado. Un muchacho se ha quedado atrás y va poniendo los naipes de canto, cada uno algo doblado por el medio para que aguante. Antes de estudiarlo, mira lo que dejaron los jugadores."},
+  {"type": "find", "text": "Solo un naipe de todo el cuadro es una figura. ¿Dónde está?", "spots": [
+   {"title": "La sota del cajón", "text": "Del cajón entreabierto asoma una figura con un corazón rojo, junto a una carta blanca. Es la sota. En inglés la llamaban también «knave», es decir, pícaro: un pequeño recordatorio de para qué suelen servir las cartas."}
+  ]},
+  {"type": "text", "text": "¿Y el rectángulo blanco de al lado? Es, sencillamente, el dorso de un naipe: en el siglo XVIII las cartas tenían el reverso en blanco y no llevaban números en las esquinas. Por eso la fila que levanta el muchacho parece un murete blanco, con unas pocas marcas rojas y negras donde una carta nos da la cara."},
+  {"type": "lines", "text": "Con tan pocas cosas en la habitación, el cuadro tiene que sostenerse por su geometría.", "lines": [
+   {"label": "Su mirada", "text": "De los párpados bajos a las cartas que tiene en los dedos: esa línea inclinada es todo el drama. Nada más se mueve en el cuadro."},
+   {"label": "El canto", "text": "El borde de la mesa traza una horizontal larga y serena, nivelada como un estante. Es la referencia firme con la que se miden los naipes tambaleantes."},
+   {"label": "Un triángulo sólido", "text": "Cabeza, espalda y antebrazos forman una ancha pirámide. El muchacho es la construcción estable del cuadro; lo que él construye, no."},
+   {"label": "El cajón abierto", "text": "El cajón sobresale hacia ti y es lo único que rompe el frente liso de la mesa. Así empuja la escena un poco hacia tu espacio."}
+  ]},
+  {"type": "key", "text": "Chardin fabrica la calma con la estructura: pocas formas grandes, una diagonal, una larga horizontal. La quietud que sientes está calculada."},
+  {"type": "text", "text": "El fondo es una pared desnuda, pero no de un solo color. Está hecha de pinceladas verdes, grises y pardas que pasan de lo oscuro, a la izquierda, a lo claro, a la derecha. Chardin cuidó ese aire vacío tanto como la cara, y por eso la figura parece estar en una habitación de verdad."},
+  {"type": "explore", "spots": [
+   {"title": "El perfil", "text": "Un perfil puro, como el de una moneda: una mejilla encendida, los labios cerrados. Como no puedes cruzar la mirada con él, acabas mirando lo mismo que él."},
+   {"title": "Las dos manos", "text": "La mano más alejada sujeta la última carta de la fila, mientras la más cercana sostiene las siguientes, ya dobladas. Los dedos apenas aprietan."},
+   {"title": "La fila", "text": "Cada naipe es pintura espesa y cremosa, con toques rojos y negros encima. Las cartas dejan pequeñas sombras sobre el paño verde."},
+   {"title": "Monedas y fichas", "text": "Unas piezas redondas han quedado olvidadas en el tapete: las apuestas de la partida de los mayores. Hace un momento había dinero en esta mesa."},
+   {"title": "El lazo", "text": "Un lazo azul oscuro le recoge el pelo en la nuca. Es el detalle más pulcro de su atuendo, y su azul frío responde al verde de la mesa."},
+   {"title": "El delantal", "text": "Un delantal gris azulado le cuelga del cuello sobre la casaca marrón. Puede indicar que es un joven sirviente, enviado a recoger la mesa y distraído por el camino."}
+  ]},
+  {"type": "fact", "text": "El tema se vendía bien. Chardin pintó muchachos con castillos de naipes al menos cuatro veces, con modelos y posturas distintos, y los grabados difundieron la imagen aún más. Uno llevaba unos versos que preguntaban qué es más sólido: el castillo del niño o los proyectos de los adultos."},
+  {"type": "text", "text": "Esos versos traen la vieja moraleja: un castillo de naipes es cualquier proyecto humano, a un soplo de venirse abajo. Pero Chardin no pinta la caída, ni siquiera un temblor. Pinta la concentración, y la trata con un respeto absoluto."},
+  {"type": "key", "text": "Un pintor que necesitaba semanas para un lienzo pequeño eligió a un muchacho absorto en una tarea lenta, minuciosa e inútil. ¿Sonríe ante el chico o se reconoce en él?"}
+ ],
+ "quiz": [
+  {"question": "¿Cuántos cuadros terminó Chardin, más o menos, en toda su carrera?", "options": ["Unos 200", "Unos 2000", "Unos 20"], "explanation": "Pintó unos cuatro al año durante más de cincuenta años."},
+  {"question": "¿Por qué está en blanco la carta que hay junto a la sota?", "options": ["Porque está sin terminar", "Porque es una nota y no un naipe", "Porque entonces el dorso era blanco"], "explanation": "Los naipes del siglo XVIII tenían el reverso liso y sin números en las esquinas."},
+  {"question": "¿Qué fabricaba el padre de Chardin?", "options": ["Naipes", "Mesas de billar", "Marcos para cuadros"], "explanation": "Era un ebanista que suministraba mesas de billar, incluso al rey."},
+  {"question": "¿Cómo solía trabajar Chardin?", "options": ["A partir de bocetos rápidos al aire libre", "De memoria y a toda velocidad", "Directamente sobre el lienzo, despacio y con el modelo delante"], "explanation": "Casi no hacía dibujos previos y repintaba hasta que los tonos quedaban en su punto."},
+  {"question": "¿Qué simboliza tradicionalmente un castillo de naipes?", "options": ["La fragilidad de los proyectos humanos", "La victoria en la guerra", "Un matrimonio feliz"], "explanation": "Un grabado del cuadro preguntaba si los proyectos de los adultos eran más sólidos."}
+ ],
+ "facts": [
+  {"text": "Chardin muestra el castillo de naipes en el momento en que se derrumba.", "explanation": "Nada se cae: lo que pinta es la concentración del muchacho."},
+  {"text": "El muchacho aparece estrictamente de perfil.", "explanation": "Lo vemos de lado, y por eso seguimos su mirada hasta las cartas."},
+  {"text": "Chardin pintó el tema del castillo de naipes una sola vez.", "explanation": "Lo pintó al menos cuatro veces."}
+ ]
+}

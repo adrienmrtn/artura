@@ -1,0 +1,36 @@
+{
+ "teaser": "Un cielo en llamas, un lago, un bosque y ni un solo ser humano.",
+ "lesson": [
+  {"type": "text", "text": "Cero: ese es el número de personas que hay en este cuadro. Tampoco hay cabañas, barcas, senderos, vallas ni hilos de humo. En 1860, los paisajes estadounidenses casi siempre incluían alguna señal de presencia humana, aunque fuera un tocón cortado a hachazos. Frederic Church las quitó todas."},
+  {"type": "text", "text": "Queda un lago entre colinas boscosas en el último minuto del atardecer. El sol ya se ha escondido tras la cresta, y su luz sube desde debajo del horizonte y enciende de rojo la panza de las nubes, mientras la tierra se hunde en un casi negro."},
+  {"type": "text", "text": "El título habla de naturaleza salvaje, y Church conocía una de verdad: durante años pasó los veranos en Maine, haciendo excursiones y dibujando en los alrededores del monte Katahdin y por la costa. Pero esto no es el retrato de un lago concreto. Lo compuso en su taller de Nueva York a partir de muchos pequeños estudios al óleo de cielos y árboles."},
+  {"type": "fact", "text": "Church acostumbraba salir corriendo con sus pinturas al atardecer. Resolvía sus estudios de cielos en minutos, sobre pequeños cartones, porque una nube puede cambiar por completo de color mientras lo mezclas."},
+  {"type": "text", "text": "Sí dejó un ser vivo en el cuadro. Es mucho más pequeño de lo que esperarías en un lienzo de más de metro y medio de ancho."},
+  {"type": "find", "text": "En algún lugar del paisaje hay un único pájaro posado que contempla contigo la puesta de sol. ¿Dónde?", "spots": [
+   {"title": "El vigía", "text": "En el extremo izquierdo, en la mismísima punta de un árbol muerto, hay un diminuto pájaro oscuro. Es el único testigo dentro del cuadro."}
+  ]},
+  {"type": "text", "text": "Con ese pájaro, el vacío se convierte en algo observado. Y tú también observas, desde muy por encima del agua, con un saliente rocoso a la derecha. Mira ahora lo que ocupa dos tercios del lienzo: el cielo. Parece indómito, pero está rigurosamente ordenado."},
+  {"type": "lines", "text": "Tres líneas sostienen este atardecer.", "lines": [
+   {"label": "La diagonal roja", "text": "Las nubes forman largas franjas paralelas que suben hacia la derecha. Vistas desde abajo, parecen abrirse en abanico desde el punto donde se puso el sol, y arrastran tu mirada de vuelta hasta allí."},
+   {"label": "El horizonte oscuro", "text": "Las colinas son una silueta plana, casi sin detalles. Contra ellas, el hueco amarillo del centro parece mucho más luminoso de lo que ninguna pintura es en realidad."},
+   {"label": "El eco del lago", "text": "El rojo del cielo reaparece más abajo, en el agua. El lago es un espejo colocado en la mitad oscura del cuadro, para que el resplandor no quede atrapado arriba."}
+  ]},
+  {"type": "text", "text": "Fíjate en los colores que pone junto al rojo: retazos de un cielo frío, verde azulado, arriba a la izquierda y a la derecha. El rojo y el verde son opuestos, y cada uno hace que el otro parezca más intenso. Sin esas zonas frías, el cielo se volvería turbio."},
+  {"type": "fact", "text": "Unos rojos y naranjas tan potentes fueron en parte un regalo de la química. En vida de Church, los fabricantes de colores sacaron al mercado nuevos pigmentos a base de metales, entre ellos unos brillantes amarillos y naranjas de cadmio que los pintores anteriores nunca tuvieron."},
+  {"type": "key", "text": "Aquí el drama nace del contraste, no de que pasen cosas. Church enfrentó un cielo muy brillante con una tierra muda, casi negra, y no puso nada en medio."},
+  {"type": "text", "text": "El cuadro se expuso en Nueva York en 1860 y causó admiración enseguida. Menos de un año después, Estados Unidos estaba en guerra consigo mismo. Muchos espectadores posteriores han leído ese cielo rojo sangre como un aviso, como si el Edén intacto del país viviera su última tarde en calma."},
+  {"type": "text", "text": "¿Era esa la intención de Church? No dejó nada escrito que lo diga. Quizá solo quería pintar el atardecer más intenso jamás llevado a un lienzo. Ante él, tú decides qué cuadro ves: una tarde tranquila o el borde de una tormenta."}
+ ],
+ "quiz": [
+  {"question": "¿Qué falta en este paisaje, algo raro para 1860?", "options": ["Cualquier rastro de seres humanos", "El agua", "Los árboles"], "explanation": "No hay personas, edificios, barcas ni senderos."},
+  {"question": "¿Dónde está el sol en el cuadro?", "options": ["En lo alto, por encima de las nubes", "Reflejado en el lago", "Ya bajo el horizonte, iluminando las nubes desde abajo"], "explanation": "Se ha puesto tras la cresta y su luz da en las nubes desde abajo."},
+  {"question": "¿Cómo logró Church que las nubes rojas parecieran aún más intensas?", "options": ["Añadió pan de oro", "Puso al lado zonas de cielo frío, verde azulado", "Barnizó solamente el cielo"], "explanation": "El rojo y el verde son opuestos y se refuerzan entre sí."},
+  {"question": "¿Qué región inspiró el paisaje?", "options": ["Las Montañas Rocosas", "Los Andes", "Los bosques y lagos de Maine"], "explanation": "Church dibujó durante años en Maine, cerca del monte Katahdin y en la costa."},
+  {"question": "¿Cuál es el único ser vivo que aparece?", "options": ["Un pajarito en un árbol muerto", "Un ciervo a la orilla del agua", "Un pescador en una canoa"], "explanation": "Un pájaro diminuto está posado en la punta del árbol seco del extremo izquierdo."}
+ ],
+ "facts": [
+  {"text": "Church pintó esta vista del natural, en una sola tarde, junto a un lago de Maine.", "explanation": "La compuso en su taller de Nueva York a partir de muchos estudios rápidos al aire libre."},
+  {"text": "El lago repite el rojo del cielo en la mitad inferior y más oscura del cuadro.", "explanation": "El agua hace de espejo y lleva el resplandor hacia abajo."},
+  {"text": "Church escribió que el cuadro era una profecía de la guerra de Secesión.", "explanation": "Esa lectura es de espectadores posteriores; él no dejó nada parecido."}
+ ]
+}
