@@ -140,6 +140,23 @@ enum RemoteCatalog {
         return ContentBundle(movements: movements, artworks: artworks)
     }
 
+    private struct DailyRow: Decodable {
+        let day: String
+        let artworkSlug: String
+        let fallbackSlug: String?
+    }
+
+    /// The calendar of the artwork of the day (table daily_artworks), by date ("2026-12-25"), for the coming weeks.
+    static func dailyCalendar() async throws -> [String: ScheduledArtwork] {
+        // From two days ago: the date in the phone's time zone is always covered.
+        let from = DailyRule.key(Date().addingTimeInterval(-2 * 86_400))
+        let to = DailyRule.key(Date().addingTimeInterval(60 * 86_400))
+        let list: [DailyRow] = try await rows(
+            "daily_artworks", "select=day,artwork_slug,fallback_slug&day=gte.\(from)&day=lte.\(to)&order=day")
+        return Dictionary(list.map { ($0.day, ScheduledArtwork(slug: $0.artworkSlug, fallback: $0.fallbackSlug)) },
+                          uniquingKeysWith: { first, _ in first })
+    }
+
     /// The lesson and quiz of one artwork.
     static func lesson(_ slug: String) async throws -> LessonContent {
         let filter = "artwork_slug=eq.\(slug)&order=position"
@@ -241,6 +258,13 @@ enum RemoteCatalog {
     }
 }
 
+/// One date of the calendar of the artwork of the day.
+struct ScheduledArtwork: Codable {
+    let slug: String
+    /// Shown instead when `slug` is not translated in the app's language.
+    let fallback: String?
+}
+
 /// What is downloaded when a lesson is opened.
 struct LessonContent: Codable {
     let lesson: [LessonBlock]
@@ -272,6 +296,18 @@ enum CatalogCache {
 
     static func saveIndex(_ bundle: ContentBundle) {
         guard let url = indexURL, let data = try? JSONEncoder().encode(bundle) else { return }
+        try? data.write(to: url, options: .atomic)
+    }
+
+    private static var dailyURL: URL? { folder?.appendingPathComponent("daily.json") }
+
+    static func loadDaily() -> [String: ScheduledArtwork] {
+        guard let url = dailyURL, let data = try? Data(contentsOf: url) else { return [:] }
+        return (try? JSONDecoder().decode([String: ScheduledArtwork].self, from: data)) ?? [:]
+    }
+
+    static func saveDaily(_ calendar: [String: ScheduledArtwork]) {
+        guard let url = dailyURL, let data = try? JSONEncoder().encode(calendar) else { return }
         try? data.write(to: url, options: .atomic)
     }
 

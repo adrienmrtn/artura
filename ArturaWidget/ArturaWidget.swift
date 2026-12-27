@@ -2,7 +2,8 @@ import WidgetKit
 import SwiftUI
 
 // The "Artwork of the day" widget. Its views live in Artura/Widget (shared with the app,
-// which previews them); the artworks come from the same content.json as the app.
+// which previews them). The app prepares the artworks of the coming days (`WidgetFeed`); until it has been
+// opened once, they come from the bundled content.json.
 
 struct DailyEntry: TimelineEntry {
     let date: Date
@@ -20,14 +21,15 @@ struct DailyProvider: TimelineProvider {
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<DailyEntry>) -> Void) {
         // Today, then one entry at each of the next midnights: the artwork changes with the day.
-        let calendar = Calendar.current
-        let today = calendar.startOfDay(for: Date())
-        var entries = [DailyEntry(date: Date(), artwork: DailyCatalog.artwork())]
-        for offset in 1...3 {
-            guard let day = calendar.date(byAdding: .day, value: offset, to: today) else { continue }
-            entries.append(DailyEntry(date: day, artwork: DailyCatalog.artwork(on: day)))
+        // A new timeline is asked for every day; the entries of the week are there in case iOS makes it wait.
+        let now = Date()
+        let days = DailyRule.days(7, from: now)
+        let prepared = WidgetShare.load()
+        var entries = [DailyEntry(date: now, artwork: DailyCatalog.artwork(on: now, prepared: prepared))]
+        for day in days.dropFirst() {
+            entries.append(DailyEntry(date: day, artwork: DailyCatalog.artwork(on: day, prepared: prepared)))
         }
-        completion(Timeline(entries: entries, policy: .atEnd))
+        completion(Timeline(entries: entries, policy: days.count > 1 ? .after(days[1]) : .atEnd))
     }
 }
 

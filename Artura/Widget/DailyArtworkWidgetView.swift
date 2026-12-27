@@ -35,12 +35,12 @@ private enum WidgetLook {
     }
 }
 
-/// The painting, filling its frame. Falls back to a plain tint if the image is not in the bundle.
+/// The painting, filling its frame: from the bundle, or saved by the app for the widget. Otherwise a plain tint.
 private struct WidgetPainting: View {
     let name: String
 
     var body: some View {
-        if let image = UIImage(named: name) {
+        if let image = UIImage(named: name) ?? WidgetShare.pictureURL(name).flatMap({ UIImage(contentsOfFile: $0.path) }) {
             Color.clear.overlay(
                 Image(uiImage: image).resizable().scaledToFill()
             )

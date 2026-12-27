@@ -52,6 +52,7 @@ extension EnvironmentValues {
 
 struct RootView: View {
     @EnvironmentObject private var user: UserStore
+    @EnvironmentObject private var content: ContentStore
     @EnvironmentObject private var pro: ProStore
     @ObservedObject private var promo = PromoCenter.shared
     @Environment(\.appLanguage) private var language
@@ -79,6 +80,8 @@ struct RootView: View {
             if phase == .background { Analytics.flush() }
             if phase == .active {
                 Analytics.flush()
+                // A new day, perhaps: the feed and the widget show its artwork.
+                content.becameActive()
                 // Progress saved from another phone comes back here too.
                 Task { await user.refreshFromAccount() }
             }

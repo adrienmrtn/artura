@@ -98,6 +98,7 @@
 		BB0000000000000000000014 /* Exceptions for "ArturaWidget" folder in "ArturaWidget" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				ArturaWidget.entitlements,
 				Info.plist,
 			);
 			target = BB0000000000000000000006 /* ArturaWidget */;
@@ -445,6 +446,7 @@
 		BB000000000000000000000C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ArturaWidget/ArturaWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 33;
 				DEVELOPMENT_TEAM = "";
@@ -470,6 +472,7 @@
 		BB000000000000000000000D /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ArturaWidget/ArturaWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 33;
 				DEVELOPMENT_TEAM = "";
