@@ -1,0 +1,37 @@
+{
+ "teaser": "O lumânare, două flăcări și o femeie care și-a întors fața de la noi.",
+ "lesson": [
+  {"type": "text", "text": "Două: atâtea flăcări ard în acest tablou. Numără însă lumânările din încăpere și găsești una singură. A doua flacără e o fantomă, un reflex în oglindă. Georges de La Tour a clădit o pictură întreagă pe această dedublare și pe întunericul din jur."},
+  {"type": "text", "text": "Peste jumătate din pânză e aproape neagră. În întunericul acesta stă o femeie tânără, cu bluză albă și fustă roșie, cu părul lung lăsat pe spate. Nu se uită la noi. Îi vedem părul, linia unui obraz, vârful nasului și mâinile împreunate."},
+  {"type": "text", "text": "Este Maria Magdalena. Tradiția Bisericii a făcut din ea o femeie care trăia pentru plăceri și lux, apoi l-a întâlnit pe Iisus și a renunțat la toate. Pictorii îndrăgeau clipa schimbării ei lăuntrice, numită pocăință: momentul în care cineva își privește viața și hotărăște să trăiască altfel."},
+  {"type": "fact", "text": "La Tour a revenit la acest subiect iar și iar: patru dintre Magdalenele lui s-au păstrat, la New York, Paris, Washington și Los Angeles. În fiecare, aceeași femeie stă singură, noaptea, cu o flacără și un craniu, dar nu există două compoziții la fel."},
+  {"type": "text", "text": "Cum pictezi o hotărâre, ceva ce se petrece în mintea cuiva al cărui chip e ascuns? Răspunsul lui La Tour: lasă obiectele să vorbească în locul ei. Unele stau pe masă, altele au fost deja aruncate."},
+  {"type": "find", "text": "Femeia și-a scos bijuteriile, iar unele n-au mai ajuns pe masă. Unde au căzut?", "spots": [
+   {"title": "Bijuterii pe podea", "text": "Jos, în întuneric, lângă picioarele ei, zac un cercel și bucăți de lanț de aur, azvârlite ca niște nimicuri. Aproape că le treci cu vederea, și tocmai asta e ideea: nu mai contează."}
+  ]},
+  {"type": "text", "text": "Cu bijuteriile pe jos, povestea capătă un „înainte” și un „după”. În lumină rămân doar câteva lucruri, și fiecare avea un înțeles limpede pentru privitorii din secolul al XVII-lea."},
+  {"type": "tour", "title": "Ce păstrează lumina", "text": "Coboară de la oglindă până în poala ei.", "spots": [
+   {"title": "Flacăra și reflexul", "text": "Lumânarea adevărată stă în față, în sfeșnic. Geamăna ei, mai scundă și puțin mai palidă, trăiește în oglindă. O flacără se consumă și se stinge, așa că înseamnă viața care trece."},
+   {"title": "Oglinda", "text": "O ramă aurită, grea, cel mai scump obiect de aici. Oglinzile însemnau deșertăciune, iubirea de propria înfățișare. Aceasta nu-i mai arată chipul, doar lumina."},
+   {"title": "Perlele", "text": "Lângă sfeșnic, un șirag de perle stă grămadă, scos și dat la o parte. Încă nu l-a aruncat pe jos, lângă celelalte."},
+   {"title": "Mâini pe un craniu", "text": "Degetele i se împletesc peste un craniu așezat în poală. Ține moartea cu calm, ca pe o carte pe care a terminat-o de citit. Gestul e mai aproape de rugăciune decât de frică."}
+  ]},
+  {"type": "key", "text": "O lumânare, o oglindă, un craniu: picturile alcătuite din astfel de semne că viața e scurtă se numesc vanitas. La Tour preface vechea listă de simboluri într-o singură clipă de liniște."},
+  {"type": "text", "text": "Restul îl face stilul. La Tour simplifică tot ce atinge flacăra: mâneca devine un cilindru neted, craniul un ou, fusta o pantă lungă și roșie care curge până la podea. Nicio frunte încruntată, nicio lacrimă. Din geometria asta se naște tăcerea."},
+  {"type": "fact", "text": "Șiretlicul de a lumina o scenă cu o singură flacără la vedere vine de la urmașii pictorului italian Caravaggio, mai ales de la olandezi care lucraseră la Roma. La Tour, care trăia în micul ducat al Lorenei, și l-a însușit atât de bine, încât lumina lumânării i-a devenit marcă personală."},
+  {"type": "text", "text": "Când picta aceste nocturne, ținutul lui trecea prin ani cumpliți de război și ciumă. Imaginile cu sfinți care privesc moartea în față și aleg calmul atrăgeau, și e ușor de înțeles de ce. Poate de aceea colecționarii îi tot cereau încă o Magdalenă."},
+  {"type": "key", "text": "Întoarce-te la cele două flăcări: una e lucrul însuși, cealaltă doar imaginea lui. Ea stă întoarsă spre ele și alege ce fel de viață vrea. Iar La Tour oprește ceasul chiar înainte să-i putem vedea chipul."}
+ ],
+ "quiz": [
+  {"question": "De ce sunt două flăcări în tablou?", "options": ["Pe masă stau două lumânări", "O singură lumânare se reflectă în oglindă", "În spatele lumânării arde un opaiț"], "explanation": "A doua flacără este reflexul în oglindă al singurei lumânări."},
+  {"question": "Pe ce își odihnește mâinile Maria Magdalena?", "options": ["Pe un craniu", "Pe o Biblie", "Pe o casetă cu bijuterii"], "explanation": "Mâinile ei împreunate stau pe un craniu din poală."},
+  {"question": "Unde au ajuns o parte dintre bijuteriile ei?", "options": ["La gâtul ei", "În rama oglinzii", "Pe podea, în partea de jos a tabloului"], "explanation": "Un cercel și niște lanțuri zac aruncate în întuneric, lângă picioarele ei."},
+  {"question": "Ce este o vanitas?", "options": ["Portretul unui sfânt", "O pictură alcătuită din semne că viața e scurtă", "Un tablou pictat noaptea"], "explanation": "Lumânările, oglinzile și craniile sunt simboluri tipice pentru vanitas."},
+  {"question": "Câte Magdalene de La Tour s-au păstrat?", "options": ["Patru", "Una", "Douăsprezece"], "explanation": "Se află la New York, Paris, Washington și Los Angeles."}
+ ],
+ "facts": [
+  {"text": "Maria Magdalena se uită drept spre privitor.", "explanation": "E întoarsă de la noi și îi vedem doar puțin mai mult decât conturul feței."},
+  {"text": "La Tour a redat faldurile și obiectele ca forme simple și netede.", "explanation": "Mâneca, craniul și fusta sunt aduse aproape la forme geometrice."},
+  {"text": "Oglinda din tablou îi arată chipul.", "explanation": "În ea se reflectă doar lumânarea și flacăra ei."}
+ ]
+}
