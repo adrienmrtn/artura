@@ -1,0 +1,419 @@
+{
+ "notes": [
+  "Entry for plans/meta: Rokeby Venus, Diego Velázquez, year_label 1651, National Gallery, London (follow the glossary; use the usual title in your language, often \"Venus at Her Mirror\").",
+  "Quiz 4 asks where the name \"Rokeby\" comes from: if your title does not contain it, word the question \"what the English nickname 'Rokeby Venus' comes from\", and let the fact line say that the English call it so.",
+  "Metric only.",
+  "DELIBERATE CHANGE from the English: \"from where she lies, she could see you\" is the picture's logic, kept as the lesson's claim.",
+  "Thread: who is looking at whom?"
+ ],
+ "teaser": {
+  "role": "teaser",
+  "points": [
+   "she has her back to you"
+  ],
+  "ends_on": "and yet she may be the one doing the looking",
+  "chars": 70
+ },
+ "lesson": [
+  {
+   "type": "text",
+   "text": {
+    "role": "hook",
+    "points": [
+     "in November 2023, two climate activists walked up to this painting in London's National Gallery and struck its protective glass with small hammers; they had picked their target with care"
+    ],
+    "ends_on": "they were repeating, on purpose, an attack made on the same picture more than a century earlier",
+    "chars": 284
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the first attack",
+    "points": [
+     "that first attack came in March 1914: Mary Richardson, a suffragette, a campaigner for women's right to vote, slipped a meat cleaver into the gallery and slashed the canvas across the back and hips"
+    ],
+    "ends_on": "she was protesting the arrest of her movement's leader, Emmeline Pankhurst",
+    "chars": 274
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, the sentence",
+    "points": [
+     "Richardson was given six months in prison, the longest sentence then possible for damaging a work of art"
+    ],
+    "ends_on": "newspapers nicknamed her \"Slasher Mary\" and described the cuts as if they were wounds on a living woman",
+    "chars": 210
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "why this one",
+    "points": [
+     "why this painting, twice? partly because Britain had made it a national treasure: in 1906 it was bought for the nation for £45,000, a huge sum raised by donations"
+    ],
+    "ends_on": "and partly because of what it shows, which is also why it is so strange to look at",
+    "chars": 250
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the woman",
+    "points": [
+     "a woman lies on a bed, naked, seen from behind; a winged child tells you who she is: he is Cupid, so she must be his mother Venus, the Roman goddess of love; take away the wings and nothing here is mythical"
+    ],
+    "ends_on": "now follow how Velázquez steers your eyes across her",
+    "chars": 261
+   }
+  },
+  {
+   "type": "lines",
+   "text": {
+    "role": "intro to 3 lines",
+    "points": [
+     "three paths"
+    ],
+    "ends_on": "one for the body, two for the gaze",
+    "chars": 48
+   },
+   "lines": [
+    {
+     "label": {
+      "means": "One long curve"
+     },
+     "text": {
+      "points": [
+       "from the toes on the left to the head on the right, her outline is a single slow wave that spans nearly the whole canvas"
+      ],
+      "ends_on": "your eye rides it like a hillside",
+      "chars": 156
+     }
+    },
+    {
+     "label": {
+      "means": "Her look"
+     },
+     "text": {
+      "points": [
+       "her head turns away from us toward the mirror"
+      ],
+      "ends_on": "we arrive at the dark frame expecting to finally meet her",
+      "chars": 105
+     }
+    },
+    {
+     "label": {
+      "means": "The look back"
+     },
+     "text": {
+      "points": [
+       "the face in the glass does not look at her body or at Cupid"
+      ],
+      "ends_on": "it is angled out of the picture, toward the spot where you are standing",
+      "chars": 133
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the catch",
+    "points": [
+     "here is the catch: a mirror works both ways: if you can see her face in it, then she, from where she lies, sees yours; she is not admiring herself at all"
+    ],
+    "ends_on": "the woman who seemed unaware of being watched has been watching her watcher the whole time",
+    "chars": 246
+   }
+  },
+  {
+   "type": "key",
+   "text": {
+    "role": "key idea",
+    "points": [
+     "the mirror turns a picture to be looked at into a picture about looking"
+    ],
+    "ends_on": "you came to observe Venus and find yourself observed",
+    "chars": 126
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the Venus effect",
+    "points": [
+     "psychologists later named this the \"Venus effect\": we assume a person in a painted mirror sees what we see; Velázquez also bends the rules: the reflection is too large for a mirror that far away, and he kept it oddly vague"
+    ],
+    "ends_on": "zoom in on what he sharpened and what he left soft",
+    "chars": 275
+   }
+  },
+  {
+   "type": "tour",
+   "title": {
+    "means": "Sharp and soft"
+   },
+   "text": {
+    "role": "intro to 4 spots",
+    "points": [
+     "the mirror first"
+    ],
+    "ends_on": "then what surrounds it",
+    "chars": 48
+   },
+   "spots": [
+    {
+     "title": {
+      "means": "A smudged face"
+     },
+     "text": {
+      "points": [
+       "the features are a blur of grey and pink, broader and plainer than you would guess from her elegant back; nobody can be recognized"
+      ],
+      "ends_on": "whether to protect a model or to tease us, he refuses a portrait",
+      "chars": 197
+     }
+    },
+    {
+     "title": {
+      "means": "Pink ribbons"
+     },
+     "text": {
+      "points": [
+       "silky pink ribbons loop over the black frame and through Cupid's hands: they may be the blindfold or the bonds of love"
+      ],
+      "ends_on": "each one is a few flicks of a loaded brush",
+      "chars": 163
+     }
+    },
+    {
+     "title": {
+      "means": "An idle Cupid"
+     },
+     "text": {
+      "points": [
+       "the god of desire has no bow and no arrows here"
+      ],
+      "ends_on": "he kneels and holds a mirror like a patient servant, blue sash across his chest, his own face in shadow",
+      "chars": 153
+     }
+    },
+    {
+     "title": {
+      "means": "Skin on grey"
+     },
+     "text": {
+      "points": [
+       "her warm skin lies against cold grey-black silk, with a white sheet beneath and a red curtain behind"
+      ],
+      "ends_on": "three plain colours make the flesh glow without any hard outline",
+      "chars": 166
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the danger",
+    "points": [
+     "a picture like this was dangerous in Spain: the Church frowned on nudes, and painters could be punished for making them; this is the only female nude by Velázquez that survives"
+    ],
+    "ends_on": "it was a private pleasure: by 1651 it belonged to a young Madrid nobleman known for collecting both art and love affairs",
+    "chars": 299
+   }
+  },
+  {
+   "type": "fact",
+   "text": {
+    "role": "fact, Rokeby",
+    "points": [
+     "in English the painting is called the \"Rokeby Venus\", and \"Rokeby\" is not Spanish: it is Rokeby Park, a country house in the north of England where the painting hung for most of the 1800s"
+    ],
+    "ends_on": "its owner there placed it high above a fireplace, so that ladies could politely avoid looking at it",
+    "chars": 231
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "the repair",
+    "points": [
+     "after the 1914 attack, the gallery's restorer mended the cuts so well that you will struggle to find them today; in 2023 the glass cracked and the canvas suffered very little"
+    ],
+    "ends_on": "the painting went back on the wall, where she still turns her back on everyone",
+    "chars": 245
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "role": "closing",
+    "points": [
+     "so two protests, a century apart, chose the same quiet picture of a woman at rest"
+    ],
+    "ends_on": "is it the fame, the nudity, or that blurred face in the mirror that seems to look back and ask what you want from her?",
+    "chars": 201
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "question": {
+    "says": "how we know the woman is Venus"
+   },
+   "options": [
+    {
+     "says": "her name is written on the mirror"
+    },
+    {
+     "says": "she holds a golden apple"
+    },
+    {
+     "says": "the winged child beside her is Cupid, her son"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Cupid's presence is the only mythological clue in the picture"
+    ],
+    "chars": 62
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "what Venus actually sees in the mirror, according to the lesson"
+   },
+   "options": [
+    {
+     "says": "you, the viewer"
+    },
+    {
+     "says": "her own face"
+    },
+    {
+     "says": "Cupid"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "if we can see her face in the mirror, she sees us from where she lies"
+    ],
+    "chars": 70
+   },
+   "answer": 0
+  },
+  {
+   "question": {
+    "says": "who attacked the painting in 1914"
+   },
+   "options": [
+    {
+     "says": "a rival painter"
+    },
+    {
+     "says": "a suffragette named Mary Richardson"
+    },
+    {
+     "says": "a museum guard"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "Richardson slashed it to protest the arrest of Emmeline Pankhurst"
+    ],
+    "chars": 66
+   },
+   "answer": 1
+  },
+  {
+   "question": {
+    "says": "where the English name \"Rokeby\" Venus comes from"
+   },
+   "options": [
+    {
+     "says": "the model's family name"
+    },
+    {
+     "says": "a Spanish word for mirror"
+    },
+    {
+     "says": "an English country house where the painting once hung"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "it hung at Rokeby Park in northern England during the 1800s"
+    ],
+    "chars": 60
+   },
+   "answer": 2
+  },
+  {
+   "question": {
+    "says": "how Velázquez painted the face in the mirror"
+   },
+   "options": [
+    {
+     "says": "as a precise portrait"
+    },
+    {
+     "says": "blurred and hard to identify"
+    },
+    {
+     "says": "hidden behind the ribbons"
+    }
+   ],
+   "explanation": {
+    "points": [
+     "the reflection is a soft smudge that cannot be recognized as anyone"
+    ],
+    "chars": 68
+   },
+   "answer": 1
+  }
+ ],
+ "facts": [
+  {
+   "text": {
+    "says": "this is the only female nude by Velázquez that survives"
+   },
+   "explanation": {
+    "points": [
+     "nudes were risky in Spain, and no other one by him has come down to us"
+    ],
+    "chars": 71
+   },
+   "truth": true
+  },
+  {
+   "text": {
+    "says": "Cupid is shown aiming his bow at Venus"
+   },
+   "explanation": {
+    "points": [
+     "he has no bow or arrows here and simply holds the mirror"
+    ],
+    "chars": 57
+   },
+   "truth": false
+  },
+  {
+   "text": {
+    "says": "the painting was bought for the British nation in 1906"
+   },
+   "explanation": {
+    "points": [
+     "it was purchased for £45,000 raised by donations"
+    ],
+    "chars": 63
+   },
+   "truth": true
+  }
+ ]
+}
