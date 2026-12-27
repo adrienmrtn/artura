@@ -1,0 +1,36 @@
+{
+"teaser": "Liekehtivä taivas, järvi, metsä, eikä ainoatakaan ihmistä.",
+"lesson": [
+{"type": "text", "text": "Nolla. Niin monta ihmistä tässä maalauksessa on. Nolla on myös mökkien, veneiden, polkujen, aitojen ja savukiehkuroiden määrä. Vuonna 1860 amerikkalaisessa maisemassa oli lähes aina jokin merkki ihmisestä, vaikka vain kirveellä kaadetun puun kanto. Frederic Church poisti joka ikisen."},
+{"type": "text", "text": "Jäljelle jää järvi metsäisten kukkuloiden välissä auringonlaskun viimeisellä minuutilla. Itse aurinko on jo painunut harjanteen taa. Sen valo sinkoaa horisontin alta ylöspäin ja sytyttää pilvien alapinnat palamaan punaisina, samalla kun maa vajoaa lähes mustaksi."},
+{"type": "text", "text": "Nimi lupaa erämaata, ja Church tunsi oikean sellaisen. Hän oli vuosien ajan viettänyt kesiä Mainessa, vaeltaen ja luonnostellen Mount Katahdinin ympäristössä ja rannikolla. Maalaus ei silti esitä mitään tiettyä järveä. Church rakensi sen New Yorkin ateljeessaan monista pienistä öljyluonnoksista, joissa oli taivaita ja puita."},
+{"type": "fact", "text": "Churchilla oli tapana rynnätä auringonlaskun aikaan ulos maalit mukanaan. Taivastutkielmat syntyivät minuuteissa pienille levynpaloille, koska pilven väri ehtii muuttua aivan toiseksi sillä aikaa, kun sävyä sekoittaa."},
+{"type": "text", "text": "Yhden elävän olennon Church sentään jätti kuvaan. Se on paljon pienempi kuin yli puolentoista metrin levyiseltä kankaalta odottaisi."},
+{"type": "find", "text": "Jossain tässä maisemassa istuu yksi ainoa lintu ja katselee auringonlaskua kanssasi. Missä?", "spots": [
+{"title": "Tähystäjä", "text": "Aivan vasemmalla, kuolleen puun korkeimmassa kärjessä, istuu pikkuruinen tumma lintu. Se on ainoa todistaja kuvan sisällä."}
+]},
+{"type": "text", "text": "Linnun myötä tyhjyydestä tulee jotain, mitä katsellaan, ja sinäkin katselet, korkealta veden yläpuolelta, ja oikealla on kallioinen kieleke. Käännä sitten katse siihen, mikä vie kankaasta kaksi kolmasosaa: taivaaseen. Se näyttää villiltä mutta on tiukasti järjestetty."},
+{"type": "lines", "text": "Kolme linjaa pitää tämän auringonlaskun koossa.", "lines": [
+{"label": "Punainen vinoviiva", "text": "Pilvet makaavat pitkinä, yhdensuuntaisina juovina, jotka nousevat vinosti oikealle. Alhaalta katsottuina ne näyttävät levittäytyvän viuhkana kohdasta, johon aurinko laski, ja vetävät katseesi takaisin sinne."},
+{"label": "Tumma horisontti", "text": "Kukkulat ovat litteä, lähes yksityiskohdaton siluetti. Niitä vasten keskellä oleva keltainen aukko näyttää paljon kirkkaammalta kuin mikään maali oikeasti on."},
+{"label": "Kaiku järvessä", "text": "Taivaan punainen laskeutuu toiseen kertaan veteen. Järvi on kuin peili kuvan tummassa puoliskossa, joten hehku ei jää pelkästään yläosaan."}
+]},
+{"type": "text", "text": "Huomaa värit, jotka Church asettaa punaisen viereen: kylmän sinivihreän taivaan kaistaleet ylhäällä vasemmalla ja oikealla. Punainen ja vihreä ovat vastavärejä, ja kumpikin saa toisen näyttämään voimakkaammalta. Ilman näitä viileitä läikkiä taivas puuroutuisi."},
+{"type": "fact", "text": "Näin väkevät punaiset ja oranssit olivat osittain kemian lahja. Churchin elinaikana värien valmistajat toivat markkinoille uusia metalleihin perustuvia pigmenttejä, muun muassa hehkuvia kadmiumkeltaisia ja -oransseja, joita aiemmilla maalareilla ei ollut."},
+{"type": "key", "text": "Draama syntyy vastakohdasta eikä lisätyistä tapahtumista. Church pani hyvin kirkkaan taivaan lähes mustaa, äänetöntä maata vastaan eikä jättänyt mitään niiden väliin."},
+{"type": "text", "text": "Maalaus oli esillä New Yorkissa vuonna 1860, ja sitä ihailtiin heti. Vuoden sisällä Yhdysvallat oli sodassa itsensä kanssa. Moni myöhempi katsoja on lukenut verenpunaisen taivaan varoitukseksi, aivan kuin maan koskematon Eeden eläisi viimeistä tyyntä iltaansa."},
+{"type": "text", "text": "Tarkoittiko Church sitä? Hän ei jättänyt sellaisesta mitään lausuntoa. Ehkä hän vain halusi maalata väkevimmän auringonlaskun, mitä kankaalle on koskaan saatu. Maalauksen edessä saat itse päättää, kumman kuvan näet: hiljaisen illan vai myrskyn kynnyksen."}
+],
+"quiz": [
+{"question": "Mitä tästä maisemasta puuttuu vuoden 1860 maalaukselle poikkeuksellisesti?", "options": ["Kaikki merkit ihmisistä", "Vesi kokonaan", "Puut kokonaan"], "explanation": "Ei ihmisiä, rakennuksia, veneitä eikä polkuja."},
+{"question": "Missä aurinko on maalauksessa?", "options": ["Korkealla pilvien yläpuolella", "Heijastumassa järven pinnassa", "Jo horisontin alla, mistä se valaisee pilvet altapäin"], "explanation": "Aurinko on laskenut harjanteen taa, ja sen valo osuu pilviin alhaalta."},
+{"question": "Miten Church sai punaiset pilvet näyttämään vieläkin väkevämmiltä?", "options": ["Lisäämällä lehtikultaa", "Asettamalla viereen viileän sinivihreitä taivaan läikkiä", "Lakkaamalla vain taivaan"], "explanation": "Punainen ja vihreä ovat vastavärejä ja vahvistavat toisiaan."},
+{"question": "Mikä seutu innoitti maisemaa?", "options": ["Kalliovuoret", "Andit", "Mainen metsät ja järvet"], "explanation": "Church luonnosteli vuosia Mainessa, Mount Katahdinin ympäristössä ja rannikolla."},
+{"question": "Mikä on kuvan ainoa elävä olento?", "options": ["Pieni lintu kuolleessa puussa", "Peura veden äärellä", "Kalastaja kanootissa"], "explanation": "Pikkuruinen lintu istuu paljaan puun latvassa aivan vasemmalla."}
+],
+"facts": [
+{"text": "Church maalasi näkymän paikan päällä yhdessä illassa mainelaisen järven rannalla.", "explanation": "Hän sommitteli sen New Yorkin ateljeessaan monista ulkona tehdyistä pikaluonnoksista."},
+{"text": "Järvi toistaa taivaan punaisen maalauksen tummemmassa alaosassa.", "explanation": "Vesi toimii peilinä, joka tuo hehkun alas."},
+{"text": "Church kirjoitti, että maalaus ennusti sisällissotaa.", "explanation": "Tulkinta on myöhempien katsojien, eikä Church jättänyt sellaista lausuntoa."}
+]
+}
