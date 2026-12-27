@@ -45,7 +45,8 @@ enum DailyRule {
     static func days(_ count: Int, from date: Date = Date()) -> [Date] {
         let calendar = self.calendar
         let today = calendar.startOfDay(for: date)
-        return (0..<count).compactMap { calendar.date(byAdding: .day, value: $0, to: today) }
+        // `startOfDay` again: where the clock changes at midnight, a day can start at 1:00.
+        return (0..<count).compactMap { calendar.date(byAdding: .day, value: $0, to: today) }.map(calendar.startOfDay)
     }
 }
 
