@@ -4,6 +4,7 @@ import android.app.Application
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.os.Looper
 import androidx.test.core.app.ApplicationProvider
 import com.vikstudios.artura.app.AppGraph
 import com.vikstudios.artura.core.AppLanguage
@@ -14,6 +15,7 @@ import com.vikstudios.artura.data.ContentStore
 import com.vikstudios.artura.data.ScheduledArtwork
 import com.vikstudios.artura.widget.DailyCatalog
 import com.vikstudios.artura.widget.WidgetFeed
+import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -21,6 +23,7 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import java.io.ByteArrayOutputStream
 import java.io.File
@@ -42,6 +45,12 @@ class DailyArtworkTest {
         CatalogCache.init(context)
         File(context.filesDir, "Widget").deleteRecursively()
     }
+
+    /**
+     * Lets Compose finish with the state these tests changed. Otherwise its pending work is thrown away with
+     * the test, and the captures that run next in the same process wait for it forever.
+     */
+    @After fun finish() = shadowOf(Looper.getMainLooper()).idle()
 
     private fun art(id: String, image: String = "art_nuit"): Artwork =
         AppGraph.content.artworks.first().copy(id = id, title = "Title $id", image = image)
