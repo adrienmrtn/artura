@@ -1,0 +1,37 @@
+{
+ "teaser": "En kvinde, en væg, en skål af porcelæn. Der sker næsten ingenting, og du kan ikke holde op med at kigge.",
+ "lesson": [
+  {"type": "text", "text": "Lærredet måler cirka 61 gange 51 cm, ikke større end en sofapude. Næsten alle farverne hører til samme familie: gråt, sort, lidt brunt, lidt hvidt. Vilhelm Hammershøi arbejdede med så få tuber, at gæster i hans atelier undrede sig over, hvor tom paletten så ud."},
+  {"type": "text", "text": "Stuen findes i virkeligheden. Den hører til lejligheden i Strandgade 30 i København, hvor maleren og hans kone Ida boede fra 1898 til 1909. Kvinden er Ida. Han malede hende i disse rum snesevis af gange, og meget ofte sådan her: bagfra."},
+  {"type": "fact", "text": "For at få rum som dette redigerede Hammershøi sit eget hjem. Vægge og træværk fik han malet i lyse grå og hvide toner. Før han malede, bar han møbler ud af stuen, til der kun var få ting tilbage."},
+  {"type": "text", "text": "Når der er så lidt i billedet, tæller hver eneste streg. Gæt, før du læser videre: Hvilken ene linje nægter at være lodret eller vandret?"},
+  {"type": "lines", "text": "Billedet er bygget som et stille gitter, med én undtagelse.", "lines": [
+   {"label": "Det vandrette", "text": "Skænkens overkant og vægpanelets lister løber lige tværs over, mere end halvvejs nede. De holder hele billedet i ro som en horisont."},
+   {"label": "Det lodrette", "text": "Panelets lyse liste stiger op langs højre kant. Sammen med billedrammen øverst til venstre lukker den Ida inde mellem rektangler."},
+   {"label": "Det skrå", "text": "Bakken under hendes arm er den eneste kraftige diagonal. I et rum af rette vinkler er den det eneste, der virker fanget midt i en bevægelse."}
+  ]},
+  {"type": "text", "text": "Den skrå bakke røber, at hun ikke står model som en statue. Hun var på vej med noget, og så standsede hun. Hvorfor? Maleriet svarer ikke, og netop sådan virker det: et øjeblik, hvor forklaringen er taget ud."},
+  {"type": "key", "text": "Hammershøi vender sin model væk, så du ikke kan læse et ansigt. Uden et udtryk, der fortæller, hvad du skal føle, fylder du selv stilheden ud."},
+  {"type": "text", "text": "Men hvor kommer følelsen så fra, når den ikke kommer fra et ansigt? Fra to små steder, hvor det grå må vige: nogle få centimeter hud og en skål af blåt og hvidt porcelæn."},
+  {"type": "tour", "title": "To lyse pletter", "text": "I så dæmpet et billede søger øjet hen mod alt, hvad der er lyst.", "spots": [
+   {"title": "Nakken", "text": "Den varmeste farve på hele lærredet er dette stykke hals mellem det mørke hår og den sorte kjole. Løse hårtotter har revet sig fri ovenover. Tættere på hende får du ikke lov at komme."},
+   {"title": "Punchebowlen", "text": "En porcelænsbowle med låg, som parret faktisk ejede. Se efter under låget: Det slutter ikke helt tæt. Skålen er rund og mønstret, alt det, stuen ikke er."},
+   {"title": "Dagslyset", "text": "En blød firkant af lys lander på væggen til højre. Vinduet får du aldrig at se. I disse stuer er lyset den eneste gæst."}
+  ]},
+  {"type": "text", "text": "Han var ingen eneboer, der efterlignede en gammel stil. Hammershøi kendte 1600-tallets hollandske malere, især Vermeer, som også satte ensomme kvinder i stille stuer. Men Vermeers kvinder hælder mælk op eller læser breve. Ida foretager sig intet, man kan sætte navn på, og det fik billedet til at virke sært moderne i 1904."},
+  {"type": "fact", "text": "Digteren Rainer Maria Rilke blev så grebet af disse malerier, at han i 1904, samme år som billedet her, rejste til København for at møde maleren. Han planlagde et essay om ham. Men Hammershøi var berømt for at spare på ordene, og essayet blev aldrig skrevet."},
+  {"type": "text", "text": "Efter hans død i 1916 vendte smagen sig mod mere højrøstet kunst, og Danmark glemte ham halvvejs. Sidst i 1900-tallet kom stilheden på mode igen. I 2005 lavede den britiske skuespiller og globetrotter Michael Palin endda en tv-film om sin egen fascination af de grå stuer."},
+  {"type": "text", "text": "Stil dig foran det, eller hold det på din skærm, og læg mærke til, hvor længe du bliver: et lærred på størrelse med en pude i en håndfuld farver, en ryg, en skål. Hvad tror du, hun ser på?"}
+ ],
+ "quiz": [
+  {"question": "Hvem er kvinden, der ses bagfra?", "options": ["En lejet model", "Malerens kone, Ida", "Malerens søster"], "explanation": "Hammershøi malede sin kone Ida snesevis af gange i deres lejlighed."},
+  {"question": "Hvilken genstand danner billedets eneste kraftige diagonal?", "options": ["Bakken under hendes arm", "Billedrammen", "Skænkens kant"], "explanation": "Alt andet følger vandrette og lodrette linjer. Bakken hælder."},
+  {"question": "Hvordan gjorde Hammershøi sine stuer klar, før han malede dem?", "options": ["Han satte blomster og tæpper ind", "Han hængte farvede gardiner op", "Han bar møbler ud og holdt væggene lyse"], "explanation": "Han tømte stuerne, til kun få ting var tilbage."},
+  {"question": "Hvilken tidligere maler af stille stuer kendte han godt?", "options": ["Vermeer", "Rubens", "Goya"], "explanation": "Vermeers stille rum med ensomme kvinder var et vigtigt forbillede."}
+ ],
+ "facts": [
+  {"text": "Maleriet er højere end et menneske.", "explanation": "Det måler ca. 61 gange 51 cm, omtrent som en sofapude."},
+  {"text": "Lærredets varmeste farve findes på det lille stykke af kvindens hals.", "explanation": "Næsten alt andet er gråt, sort, brunt eller hvidt."},
+  {"text": "Digteren Rilke udgav et langt essay om Hammershøi efter at have besøgt ham.", "explanation": "Rilke kom i 1904 og planlagde et essay, men skrev det aldrig."}
+ ]
+}
