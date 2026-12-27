@@ -1,0 +1,36 @@
+{
+ "teaser": "Um rosto verde, um chapéu vermelho e um apelido conquistado com uma xícara de chocolate quente.",
+ "lesson": [
+  {"type": "text", "text": "Nos anos 1960, Andy Warhol imprimiu Marilyn Monroe com um rosto turquesa, outro rosa, outro laranja, e chamaram aquilo de Pop. Mas em 1909, em Munique, um pintor russo já tinha dado a uma jovem um rosto verde-menta sob um chapéu vermelho em brasa. A pele dela nunca foi feita para parecer pele."},
+  {"type": "text", "text": "O pintor era Alexej von Jawlensky, ex-oficial do exército russo que largou a farda para pintar e vivia em Munique desde 1896. Em Paris, ele viu as telas de Matisse e seus amigos, apelidados de “feras” por causa das cores cruas. Voltou para casa convencido de que a cor podia falar por conta própria."},
+  {"type": "fact", "text": "Ninguém sabe ao certo o nome da modelo. Era uma moça de um povoado perto de Munique que posava no ateliê gelado de Jawlensky e, pelo que se conta, vivia pedindo uma xícara de chocolate quente, “Schokolade” em alemão. Em casa, virou Schokko, e o apelido grudou nos quadros."},
+  {"type": "text", "text": "Mas por que verde? Em 1909, ninguém tomaria isso por um retrato fiel, e Jawlensky nem queria fazer um. A resposta está no modo como o rosto é construído, peça por peça, com apenas quatro ou cinco cores."},
+  {"type": "tour", "title": "Um rosto, poucas cores", "text": "Acompanhe como Jawlensky monta uma cabeça sem nenhum tom de pele.", "spots": [
+   {"title": "Verde que é luz", "text": "O lado iluminado do rosto é de um menta pálido, e a sombra na bochecha, de um verde mais escuro. Luz e sombra estão ali, só que traduzidas para outra cor."},
+   {"title": "Olhos de vitral", "text": "Traços pretos e grossos contornam os olhos e desenham as sobrancelhas e o nariz. Eles prendem cada cor no lugar, como as tiras de chumbo seguram os vidros de um vitral de igreja."},
+   {"title": "A boca", "text": "Pequena, rosada, fechada e um pouco fora do centro, é o ponto mais quente do rosto. E é a única pista do humor da moça: reservada, um tanto entediada."},
+   {"title": "O lenço", "text": "Um nó vermelho-alaranjado sob o queixo repete o chapéu. O rosto frio fica preso entre dois fogos."}
+  ]},
+  {"type": "text", "text": "Verde e vermelho ficam em lados opostos do círculo cromático. São as chamadas cores complementares: lado a lado, uma faz a outra parecer mais forte. Aqui, o chapéu arde mais por causa do rosto verde, e o rosto esfria por causa do chapéu. Uma pele realista apagaria os dois."},
+  {"type": "text", "text": "Jawlensky também costura as duas metades com pequenos ecos, para o quadro não se partir em uma zona quente e outra fria. É fácil não reparar em um deles."},
+  {"type": "find", "text": "Uma gota do turquesa frio do rosto foi parar no meio do vermelho quente do chapéu, do lado esquerdo. Onde está?", "spots": [
+   {"title": "O botão turquesa", "text": "Um ponto verde-azulado, contornado de verde-oliva, se aninha na curva da aba. Ele leva a cor do rosto e do fundo até o vermelho, como uma rima."}
+  ]},
+  {"type": "text", "text": "Embaixo, o truque se inverte: um leque azul aparece salpicado de pinceladas vermelhas, amarelas e laranja. No verão de 1908, Jawlensky pintou na cidadezinha de Murnau com Wassily Kandinsky, Gabriele Münter e Marianne von Werefkin. Os quatro voltaram usando áreas de cor chapadas e vivas e contornos escuros como estes."},
+  {"type": "fact", "text": "O quadro foi pintado sobre papelão, não sobre tela. Jawlensky gostava desse suporte barato e firme e o usou em muitas obras desses anos. O papelão absorve parte do óleo e deixa a tinta com um brilho seco e fosco."},
+  {"type": "key", "text": "Num retrato, a cor não precisa descrever: aqui ela expressa. Um rosto verde não é um rosto doente, é a temperatura do quadro inteiro."},
+  {"type": "text", "text": "Jawlensky passou o resto da vida pintando rostos, cada um mais simples que o anterior, até sobrarem só umas barras para olhos, nariz e boca. Em 1937, o regime nazista retirou 72 obras dele dos museus alemães como “arte degenerada”. Em 2008, outro retrato da mesma moça do chocolate foi leiloado por mais de 18 milhões de dólares."}
+ ],
+ "quiz": [
+  {"question": "De onde vem o nome “Schokko”?", "options": ["Era o sobrenome da modelo", "A modelo vivia pedindo chocolate quente", "É a palavra russa para chapéu"], "explanation": "O apelido vem de “Schokolade”, o chocolate quente que ela teria pedido no ateliê."},
+  {"question": "Por que o chapéu vermelho parece tão intenso?", "options": ["Está ao lado da sua cor complementar, o verde", "É coberto de folha de ouro", "Foi repintado mais tarde"], "explanation": "Vermelho e verde são complementares, então um reforça o outro."},
+  {"question": "O que fazem os grossos contornos pretos?", "options": ["Escondem erros", "Mostram que a modelo está de luto", "Prendem cada área de cor no lugar, como o chumbo num vitral"], "explanation": "Os contornos separam e seguram as áreas de cor chapada."},
+  {"question": "Em que suporte o quadro foi pintado?", "options": ["Tela", "Papelão", "Painel de madeira"], "explanation": "Jawlensky pintou a óleo sobre papelão, o que dá uma superfície fosca."},
+  {"question": "O que Jawlensky fazia antes de se tornar pintor?", "options": ["Era oficial do exército russo", "Fabricava chocolate", "Era ator de teatro"], "explanation": "Ele largou a carreira militar na Rússia para se dedicar à pintura."}
+ ],
+ "facts": [
+  {"text": "O rosto verde indica que a modelo estava doente.", "explanation": "O verde faz o papel de luz e sombra e contracena com o vermelho. Não é um sintoma."},
+  {"text": "Um ponto turquesa no chapéu repete a cor do rosto.", "explanation": "O pequeno botão na aba ecoa os tons frios de baixo."},
+  {"text": "Em 1937, Jawlensky foi homenageado pelo regime nazista.", "explanation": "Pelo contrário: 72 obras dele foram retiradas dos museus alemães como “arte degenerada”."}
+ ]
+}
