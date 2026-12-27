@@ -1,0 +1,37 @@
+{
+ "teaser": "Jedna sviečka, dva plamene a žena, ktorá od nás odvrátila tvár.",
+ "lesson": [
+  {"type": "text", "text": "Dva. Toľko plameňov horí na tomto obraze. Spočítaj však sviečky v izbe a vyjde ti len jedna. Druhý plameň je prízrak, odraz v zrkadle. Na tomto zdvojení a na tme okolo neho postavil Georges de La Tour celý obraz."},
+  {"type": "text", "text": "Viac než polovica plátna je takmer čierna. V tej tme sedí mladá žena v bielej blúzke a červenej sukni, dlhé vlasy jej voľne padajú na chrbát. Na nás sa nepozerá. Vidíme jej vlasy, líniu líca, špičku nosa a zopäté ruky."},
+  {"type": "text", "text": "Je to Mária Magdaléna. Cirkevná tradícia z nej urobila ženu, ktorá žila pre rozkoše a prepych, stretla Ježiša a všetkého sa vzdala. Maliari milovali chvíľu jej vnútorného obratu, ktorému sa hovorí pokánie: okamih, keď sa človek pozrie na svoj život a rozhodne sa žiť inak."},
+  {"type": "fact", "text": "La Tour sa k tejto téme vracal znova a znova. Zachovali sa štyri jeho Magdalény: v New Yorku, Paríži, Washingtone a Los Angeles. Na každej je tá istá žena v noci sama s plameňom a lebkou, no ani dve nie sú usporiadané rovnako."},
+  {"type": "text", "text": "Ako sa maľuje rozhodnutie, niečo, čo sa deje v hlave človeka, ktorému nevidíš do tváre? La Tour necháva namiesto nej hovoriť veci. Niektoré ležia na stole, iné už skončili odhodené."},
+  {"type": "find", "text": "Zložila si šperky a nie všetky pristáli na stole. Kam spadli?", "spots": [
+   {"title": "Šperky na zemi", "text": "Dolu v tme pri jej nohách ležia náušnica a kusy zlatej retiazky, pohodené ako smeti. Takmer ich prehliadneš, a o to ide: už nič neznamenajú."}
+  ]},
+  {"type": "text", "text": "So šperkami na zemi dostáva príbeh svoje predtým a potom. Vo svetle ostáva len zopár vecí a každá mala pre divákov v 17. storočí jasný význam."},
+  {"type": "tour", "title": "Čo ostalo vo svetle", "text": "Od zrkadla dolu k jej lonu.", "spots": [
+   {"title": "Plameň a odraz", "text": "Skutočná sviečka stojí vpredu vo svietniku. Jej dvojča, kratšie a trochu matnejšie, žije v skle. Plameň dohorí a zhasne, preto predstavuje pomíňajúci sa život."},
+   {"title": "Zrkadlo", "text": "Ťažký pozlátený rám, najdrahšia vec v tejto izbe. Zrkadlá znamenali márnivosť, lásku k vlastnej kráse. Toto už neukazuje jej tvár, iba svetlo."},
+   {"title": "Perly", "text": "Šnúra perál leží na kôpke pri svietniku, zložená a odsunutá nabok. Na zem k ostatným šperkom ju ešte nehodila."},
+   {"title": "Ruky na lebke", "text": "Prsty má prepletené na lebke, ktorá jej spočíva v lone. Drží smrť pokojne, ako dočítanú knihu. To gesto má bližšie k modlitbe než k strachu."}
+  ]},
+  {"type": "key", "text": "Sviečka, zrkadlo, lebka: obrazy poskladané z pripomienok, že život je krátky, sa volajú vanitas, po latinsky márnosť. La Tour mení ten starý zoznam symbolov na jedinú tichú chvíľu."},
+  {"type": "text", "text": "Zvyšok dokončí štýl. La Tour zjednodušuje všetko, čoho sa dotkne plameň. Z rukáva je hladký valec, z lebky vajce a zo sukne jeden dlhý červený svah, ktorý klesá až k zemi. Nijaké ustarané čelo, nijaká slza. To ticho vychádza z geometrie."},
+  {"type": "fact", "text": "Trik s jediným viditeľným plameňom, ktorý osvetľuje celý výjav, prišiel od nasledovníkov talianskeho maliara Caravaggia, najmä od Holanďanov, ktorí pracovali v Ríme. La Tour, ktorý žil v malom Lotrinskom vojvodstve, si ho osvojil tak dokonale, že svetlo sviečky sa stalo jeho poznávacím znakom."},
+  {"type": "text", "text": "Keď tieto nočné scény maľoval, jeho rodný kraj zažíval strašné roky vojny a moru. Obrazy svätých, ktorí hľadia smrti do tváre a volia pokoj, mali zrejme čo povedať. Možno preto od neho zberatelia chceli ďalšiu a ďalšiu Magdalénu."},
+  {"type": "key", "text": "Vráť sa k dvom plameňom. Jeden je vec sama, druhý len jej obraz. Ona je k nim obrátená a rozhoduje sa, aký život chce. A La Tour zastavil hodiny tesne predtým, než spoznáme jej tvár."}
+ ],
+ "quiz": [
+  {"question": "Prečo sú na obraze dva plamene?", "options": ["Na stole stoja dve sviečky", "Jedna sviečka sa odráža v zrkadle", "Za sviečkou horí olejová lampa"], "explanation": "Druhý plameň je odraz jedinej sviečky v zrkadle."},
+  {"question": "Na čom má Mária Magdaléna položené ruky?", "options": ["Na lebke", "Na Biblii", "Na šperkovnici"], "explanation": "Zopäté ruky spočívajú na lebke v jej lone."},
+  {"question": "Kde skončila časť jej šperkov?", "options": ["Na jej krku", "V ráme zrkadla", "Na zemi v spodnej časti obrazu"], "explanation": "Náušnica a retiazky ležia odhodené v tme pri jej nohách."},
+  {"question": "Čo je vanitas?", "options": ["Portrét svätca", "Obraz z pripomienok, že život je krátky", "Maľba vytvorená v noci"], "explanation": "Sviečky, zrkadlá a lebky sú typické symboly vanitas."},
+  {"question": "Koľko La Tourových Magdalén sa zachovalo?", "options": ["Štyri", "Jedna", "Dvanásť"], "explanation": "Sú v New Yorku, Paríži, Washingtone a Los Angeles."}
+ ],
+ "facts": [
+  {"text": "Mária Magdaléna hľadí priamo na diváka.", "explanation": "Je odvrátená a z tváre vidíme takmer iba okraj."},
+  {"text": "La Tour maľoval záhyby a predmety ako jednoduché hladké tvary.", "explanation": "Rukáv, lebka aj sukňa sú zjednodušené takmer na geometrické telesá."},
+  {"text": "Zrkadlo na obraze ukazuje jej tvár.", "explanation": "Odráža sa v ňom len sviečka s plameňom."}
+ ]
+}
