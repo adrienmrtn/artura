@@ -1,0 +1,36 @@
+{
+ "teaser": "Bu ormanı iki ressam imzaladı; sonra tablonun alıcısı isimlerden birini sildirdi.",
+ "lesson": [
+  {"type": "text", "text": "1889'da bu tablo tamamlandığında üzerinde iki imza vardı. Çok geçmeden tek imza kaldı: Tabloyu satın alan koleksiyoncu Pavel Tretyakov, ikinci ismi boyanın üstünden sildirdi. Ona kalırsa satın aldığı, İvan Şişkin'in resmiydi, başkasının değil."},
+  {"type": "text", "text": "Silinen isim Konstantin Savitski'ye aitti. Savitski, Şişkin'in arkadaşıydı ve insanlarla hayvanlar resmederdi. Şişkin ise Rusya'nın büyük ağaç ustasıydı; ayılar pek onun işi değildi. Çoğu anlatıma göre ayı ailesini ekleme fikri Savitski'den çıktı ve ayıları da kendi eliyle yaptı."},
+  {"type": "fact", "text": "Tretyakov tabloya 4.000 ruble ödedi; o zamanlar için büyük paraydı. Savitski'nin adı ise tuvale bir daha hiç yazılmadı."},
+  {"type": "text", "text": "Sert davransa da Tretyakov pek haksız sayılmazdı. Hayvanları başparmağınla kapat, resim yine sapasağlam durur. Her gövde, her yosun öbeği, her kırık dal bir botanikçi sabrıyla gözlenmiş. Ne de olsa Şişkin yazlarını ormanda çizim yaparak geçirirdi. Yine de herkesin aklında kalan ayılar oluyor, neredeyse herkes de sayılarını yanlış hatırlıyor."},
+  {"type": "find", "text": "Ruslar bu tabloya sevgiyle “Üç Ayı” der. Bir daha say: Yavrulardan biri ötekilerden ayrılmış, gözlerini sise dikmiş. Peki nerede?", "spots": [
+   {"title": "Dördüncü ayı", "text": "Devrik gövdenin uzaktaki yarısında iki ayağının üstüne dikilmiş. Ailesine sırtını dönmüş, burnunu ışığa doğru kaldırmış. Bir anne ve üç yavru, eder dört."}
+  ]},
+  {"type": "text", "text": "O yalnız yavrunun Şişkin için bir görevi var: Senin bakmanı istediği yere, ağaçların ardındaki çukurluğa bakıyor. Orada gövdeler soluk bir maviye dönüp eriyor. Ressamlar buna hava perspektifi der: Uzaktaki şeyler, hava ve sis onları gerçekte nasıl yumuşatıyorsa öyle daha açık, daha mavi ve daha bulanık resmedilir."},
+  {"type": "text", "text": "Yakındakilerde ise tam tersi geçerli: Ön plan koyu, keskin ve ağır. Bütün sahneyi birbirine bağlayan şey de tek bir nesne: fırtınada ikiye kırılmış dev bir çam."},
+  {"type": "lines", "text": "Üç yön, bu dal karmaşasını düzene sokuyor.", "lines": [
+   {"label": "Kırık gövde", "text": "Devrik çam sol alttan kıymık kıymık kırılmış ucuna doğru tırmanıyor. İki yavru onu rampa gibi kullanıyor, gözün de öyle."},
+   {"label": "Öteki yarı", "text": "Aynı ağacın tepesi yerde yatıyor ve ters yöne doğru eğiliyor. İki parça birlikte geniş bir V çiziyor; anne ayı da tam bu V'nin çukurunda."},
+   {"label": "İnen ışık", "text": "Güneş önce ağaç tepelerine vuruyor, sonra ortadaki sisli boşluğa iniyor. Resmin en parlak yerinde havadan başka bir şey yok."}
+  ]},
+  {"type": "text", "text": "Demek ki sıcak altın rengi yukarıda, çamların tepelerinde; yer ise hâlâ soğuk bir gölgede. Sık bir ormanda sabahın erken saatleri tam da böyledir, bu yüzden resmin adının saat belirtmesine gerek yok. Devrik ağaç da önemli: Burası derli toplu bir park değil. Burada ağaçlar devrilir, çürür, üstlerine tırmanılır."},
+  {"type": "fact", "text": "1900'lerin başından beri bu ayılar, Rusya'nın en sevilen çikolatalarından biri olan “Mişka Kosolapıy”ın, yani “Paytak Ayı”nın ambalajını süslüyor. Pek çok Rus şekerlemeyi tablodan çok önce gördü."},
+  {"type": "text", "text": "Bu ünün bir bedeli de oldu. Resim şekerlemelere, takvimlere, halılara basıldıkça rahat ve eski moda bir zevkin simgesine dönüştü, eleştirmenler de ondan bıktı. Oysa gerçek tuval bambaşka bir deneyim: eni iki metreyi aşıyor, iğne yapraklarla ağaç kabukları elle tutulacak gibi."},
+  {"type": "fact", "text": "Şişkin ağaç resmetmeyi hiç bırakmadı. Mart 1898'de atölyesinde, yeni bir orman resmine henüz başlamışken, şövalesinin başında otururken öldü."},
+  {"type": "text", "text": "Geriye, silinen imzanın hiçbir zaman çözemediği bir soru kalıyor: Orman bir ressamın, onu sevme nedenin ise başka bir ressamın elinden çıktıysa, bu tablo kimin?"}
+ ],
+ "quiz": [
+  {"question": "Ayıları kim yaptı?", "options": ["İvan Şişkin", "Konstantin Savitski", "Pavel Tretyakov"], "explanation": "İnsan ve hayvan ressamı Savitski, ayı ailesini tabloya ekledi."},
+  {"question": "Alıcı, Savitski'nin imzasına ne yaptı?", "options": ["Sildirdi", "Büyüttürdü", "Çerçeveye taşıttı"], "explanation": "Tretyakov ikinci ismi tuvalin üstünden sildirdi."},
+  {"question": "Tabloda kaç ayı var?", "options": ["Üç", "Beş", "Dört"], "explanation": "“Üç Ayı” lakabına rağmen bir anne ve üç yavru var."},
+  {"question": "Hava perspektifi nedir?", "options": ["Yüksek bir noktadan resmetmek", "Uzaktakileri daha soluk, mavi ve bulanık yapmak", "Yalnızca sıcak renkler kullanmak"], "explanation": "Havanın ve sisin uzaktaki nesneleri yumuşatmasını taklit eder."},
+  {"question": "Resimde güneş ışığı önce nereye düşüyor?", "options": ["Ağaç tepelerine", "Orman zeminine", "Anne ayıya"], "explanation": "Çamların tepeleri altın renginde, yer ise hâlâ gölgede."}
+ ],
+ "facts": [
+  {"text": "Tablonun halk arasındaki lakabı ayıların sayısını yanlış veriyor.", "explanation": "Tablo “Üç Ayı” diye anılır ama içinde dört ayı var."},
+  {"text": "Hayvanlar uzmanlık alanı olduğu için ayıları Şişkin kendisi yaptı.", "explanation": "Onun uzmanlığı ağaçlardı; ayıları arkadaşı Savitski yaptı."},
+  {"text": "Ayılar ünlü bir Rus çikolatasının ambalajında yer alıyor.", "explanation": "“Mişka Kosolapıy” bu görüntüyü bir asrı aşkın süredir kullanıyor."}
+ ]
+}
