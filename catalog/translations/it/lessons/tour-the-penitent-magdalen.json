@@ -1,0 +1,35 @@
+{
+"teaser": "Una candela, due fiamme e una donna che ha girato il viso dall'altra parte.",
+"lesson": [
+{"type": "text", "text": "Due: tante sono le fiamme che ardono in questo quadro. Ma conta le candele nella stanza: ce n'è una sola. La seconda fiamma è un fantasma, un riflesso in uno specchio. Su quello sdoppiamento, e sul buio tutto intorno, Georges de La Tour ha costruito un quadro intero."},
+{"type": "text", "text": "Più di metà della tela è quasi nera. In quella notte siede una giovane donna con una camicia bianca, una gonna rossa e i lunghi capelli sciolti sulla schiena. Non ci guarda. Di lei vediamo i capelli, la linea di una guancia, la punta del naso e le mani intrecciate."},
+{"type": "text", "text": "È Maria Maddalena. La tradizione della Chiesa ne ha fatto una donna che viveva tra piaceri e lusso, incontrò Gesù e lasciò tutto. I pittori amavano il momento in cui il suo cuore cambia, chiamato penitenza: l'istante in cui una persona guarda la propria vita e decide di vivere diversamente."},
+{"type": "fact", "text": "La Tour tornò più volte su questo soggetto: di sue Maddalene ne restano quattro, a New York, Parigi, Washington e Los Angeles. In tutte c'è la stessa donna, sola nella notte con una fiamma e un teschio, ma non ce ne sono due composte allo stesso modo."},
+{"type": "text", "text": "Come si dipinge una decisione, qualcosa che avviene dentro una testa di cui non vediamo il volto? La risposta di La Tour: far parlare gli oggetti al suo posto. Alcuni stanno sul tavolo, altri sono già stati buttati via."},
+{"type": "find", "text": "Si è tolta i gioielli, e non tutti sono finiti sul tavolo. Dove sono caduti?", "spots": [
+{"title": "Gioielli a terra", "text": "Giù nel buio, vicino ai suoi piedi, ci sono un orecchino e pezzi di catena d'oro, gettati come roba da niente. Quasi non li noti, ed è proprio questo il punto: non contano più."}]},
+{"type": "text", "text": "Con quei gioielli per terra, la storia ha un prima e un dopo. In luce restano poche cose, e per chi guardava nel Seicento ognuna aveva un significato chiaro."},
+{"type": "tour", "title": "Ciò che resta in luce", "text": "Dallo specchio scendi fino al suo grembo.", "spots": [
+{"title": "Fiamma e riflesso", "text": "La candela vera sta davanti, sul suo candeliere. La gemella, più corta e un po' più fioca, sta dentro il vetro. Una fiamma si consuma e si spegne: per questo rappresenta la vita che passa."},
+{"title": "Lo specchio", "text": "Una pesante cornice dorata: è l'oggetto più costoso della scena. Lo specchio era simbolo di vanità, amore per la propria bellezza. Questo non mostra più il viso di lei, soltanto la luce."},
+{"title": "Le perle", "text": "Un lungo filo di perle giace ammucchiato accanto al candeliere, tolto e spinto da parte. Non è ancora finito a terra con il resto."},
+{"title": "Mani sul teschio", "text": "Le dita sono intrecciate sopra un teschio posato in grembo. La donna tiene la morte tra le mani con calma, come un libro che ha finito di leggere. È un gesto più vicino alla preghiera che alla paura."}]},
+{"type": "key", "text": "Una candela, uno specchio, un teschio: i quadri costruiti con oggetti che ricordano quanto è breve la vita si chiamano vanitas. La Tour trasforma quel vecchio repertorio di simboli in un unico momento di quiete."},
+{"type": "text", "text": "Il resto lo fa lo stile. La Tour semplifica tutto quello che la fiamma tocca: la manica diventa un cilindro liscio, il teschio un uovo, la gonna un lungo pendio rosso che scende fino a terra. Nessuna fronte aggrottata, nessuna lacrima. Il silenzio nasce da quella geometria."},
+{"type": "fact", "text": "Il trucco di illuminare una scena con una sola fiamma in vista viene dai seguaci del pittore italiano Caravaggio, soprattutto olandesi che avevano lavorato a Roma. La Tour, che viveva nel piccolo ducato di Lorena, lo fece così suo che il lume di candela diventò la sua firma."},
+{"type": "text", "text": "Quando dipingeva questi notturni, la sua terra attraversava anni terribili di guerra e di peste. Immagini di santi che affrontano la morte e scelgono la calma esercitavano un fascino evidente. Forse è per questo che i collezionisti continuavano a chiedergli un'altra Maddalena."},
+{"type": "key", "text": "Torna alle due fiamme: una è la cosa vera, l'altra solo la sua immagine. La donna è rivolta verso di loro e sta decidendo quale vita vuole. La Tour ferma il tempo un attimo prima che possiamo conoscere il suo volto."}
+],
+"quiz": [
+{"question": "Perché nel quadro ci sono due fiamme?", "options": ["Sul tavolo ci sono due candele", "Una sola candela si riflette nello specchio", "Dietro la candela arde una lampada a olio"], "explanation": "La seconda fiamma è il riflesso dell'unica candela."},
+{"question": "Su che cosa posa le mani Maria Maddalena?", "options": ["Su un teschio", "Su una Bibbia", "Su un portagioie"], "explanation": "Le mani intrecciate stanno sopra un teschio, in grembo."},
+{"question": "Dove sono finiti alcuni dei suoi gioielli?", "options": ["Intorno al suo collo", "Dentro la cornice dello specchio", "A terra, nella parte bassa del quadro"], "explanation": "Un orecchino e delle catene giacciono abbandonati nel buio, vicino ai suoi piedi."},
+{"question": "Che cos'è una vanitas?", "options": ["Il ritratto di un santo", "Un quadro costruito con oggetti che ricordano quanto è breve la vita", "Un dipinto ambientato di notte"], "explanation": "Candele, specchi e teschi sono simboli tipici della vanitas."},
+{"question": "Quante Maddalene di La Tour si sono conservate?", "options": ["Quattro", "Una", "Dodici"], "explanation": "Si trovano a New York, Parigi, Washington e Los Angeles."}
+],
+"facts": [
+{"text": "Maria Maddalena guarda dritto verso di noi.", "explanation": "È girata dall'altra parte: del volto si vede poco più del contorno."},
+{"text": "La Tour ha dipinto pieghe e oggetti come forme semplici e lisce.", "explanation": "La manica, il teschio e la gonna sono ridotti a forme quasi geometriche."},
+{"text": "Lo specchio del quadro riflette il viso della donna.", "explanation": "Riflette soltanto la candela e la sua fiamma."}
+]
+}
