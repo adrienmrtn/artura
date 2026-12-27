@@ -1,0 +1,42 @@
+{
+ "teaser": "Een avond in het theater, en geen van beiden kijkt naar het toneel.",
+ "lesson": [
+  {"type": "text", "text": "Twee mensen hebben betaald voor een van de beste plaatsen van de zaal. De lichten branden, de avond is begonnen, en geen van beiden volgt het stuk. Dat is het vreemde aan La Loge, een Franse titel die verwijst naar de loge in een schouwburg."},
+  {"type": "text", "text": "Waar kijken ze dan wel naar? Ieder heeft een andere richting gekozen, en Renoir gebruikt de hele opbouw van het schilderij om te zorgen dat je dat merkt."},
+  {"type": "lines", "text": "Drie lijnen, en niet één wijst naar een toneel.", "lines": [
+   {"label": "Zijn blik", "text": "De man houdt zijn hoofd achterover en richt zijn toneelkijker schuin omhoog. Hij speurt de hogere loges af en bestudeert andere toeschouwers."},
+   {"label": "De zwarte pijlen", "text": "De brede strepen van haar jurk lopen van twee kanten omhoog en komen onder haar kin samen. Als pijlen wijzen ze naar haar gezicht, dat jou recht aankijkt."},
+   {"label": "De rand", "text": "De fluwelen rand van de loge loopt schuin door de hoek. Om het paar zo te zien, zou je in de zaal moeten zweven, of in een loge aan de overkant moeten zitten."}
+  ]},
+  {"type": "text", "text": "Die laatste lijn verraadt het: wij zijn het publiek in de loge tegenover hen, en we doen precies wat de man doet. In het Parijs van de jaren 1870 bleef de zaal tijdens de voorstelling verlicht, en een loge was een etalage. Je ging naar het theater om te zien wie er was, en om gezien te worden in je mooiste kleren."},
+  {"type": "text", "text": "Hij gebruikt zijn toneelkijker. Zij is ook niet met lege handen gekomen, al moet je even zoeken om te zien wat ze bij zich heeft."},
+  {"type": "find", "text": "Ze heeft zelf ook een toneelkijker. Waar is die?", "spots": [
+   {"title": "De neergelegde kijker", "text": "Een klein gouden kijkertje, losjes in haar wit gehandschoende hand op de rand, onder een gouden armband. Ze heeft het laten zakken: haar rol vanavond is bekeken worden."}
+  ]},
+  {"type": "text", "text": "Bezoekers in 1874 wisten niet goed wat ze van haar moesten denken. Was ze een deftige dame met haar man, of een cocotte, het Parijse woord voor een onderhouden vrouw die zich boven haar stand kleedt? De zware make-up en de lawine van parels hielden de critici aan het gissen, en Renoir heeft de vraag nooit beantwoord."},
+  {"type": "fact", "text": "Geen van tweeën was die dag naar het theater geweest: Renoir zette de scène op in zijn atelier. De vrouw was Nini Lopez, een favoriet model uit Montmartre, en de heer achter haar was Edmond, de jongere broer van de schilder, die journalist was."},
+  {"type": "text", "text": "En dan dat zwart. De impressionisten staan erom bekend dat ze zwart van hun palet verbanden en schaduwen mengden uit blauw en violet. Renoir deed hier het tegendeel. Een uitspraak die aan hem wordt toegeschreven noemt zwart de koningin der kleuren, en deze jurk is zijn bewijs."},
+  {"type": "tour", "title": "Scherp en zacht", "text": "Al zijn precisie bewaart Renoir voor haar, aan hem besteedt hij er bijna geen.", "spots": [
+   {"title": "Haar gezicht", "text": "Een poederwitte huid, blauw beschaduwde ogen, een kleine rode mond, een oorbel die het licht vangt. Dit is het meest afgewerkte deel van het doek, en de enige plek waar elke rand scherp is."},
+   {"title": "De strepen", "text": "Elke zwarte baan is met lange, vloeiende streken over wit en lichtblauw gezet. De randen blijven zacht en donzig, zodat de stof lijkt te bewegen wanneer ze ademt."},
+   {"title": "Het corsage", "text": "Roze rozen en donkere bladeren op haar lijfje, gemaakt van een paar dikke toetsen; nog een roos zit in haar haar. Van dichtbij zijn ze bijna abstract."},
+   {"title": "Edmond", "text": "Zijn gezicht gaat half schuil achter de toneelkijker en is met opzet vaag gelaten: wat vegen schaduw, een snor, een witte handschoen. Hij speelt een bijrol."}
+  ]},
+  {"type": "key", "text": "La Loge maakt van de toeschouwers zelf het spektakel. In het moderne Parijs, suggereert Renoir, was naar elkaar kijken het echte vermaak geworden."},
+  {"type": "text", "text": "Het doek hing op een historische tentoonstelling: de eerste van de groep die al snel de impressionisten zou heten. Ze ging in april 1874 open in het voormalige atelier van de fotograaf Nadar. Het meeste werk daar werd bespot. Dit schilderij, met zijn herkenbare onderwerp en zijn glamour, hoorde bij de weinige die recensenten goed vonden."},
+  {"type": "fact", "text": "Ondanks de lof vond het op de tentoonstelling geen koper. Uiteindelijk deed Renoir het voor 425 franc van de hand aan een kleine handelaar die bekendstond als père Martin. Later zei hij dat dat precies het bedrag was dat hij aan huur schuldig was."},
+  {"type": "text", "text": "In 1925 kocht de Engelse industrieel Samuel Courtauld La Loge voor de verzameling waaruit de Courtauld Gallery in Londen is ontstaan. Zijn fortuin kwam uit de productie van rayon, een kunstzijde. Een stoffenfabrikant gaf zijn geld dus uit aan een doek dat vooral uit geschilderde stof bestaat."}
+ ],
+ "quiz": [
+  {"question": "Waar kijkt de man in de loge naar?", "options": ["Naar het toneel beneden", "Naar andere toeschouwers, hoger in het theater", "Naar de vrouw naast hem"], "explanation": "Zijn toneelkijker wijst schuin omhoog, naar de andere loges."},
+  {"question": "Wie stond model voor de heer?", "options": ["Edmond, de broer van Renoir", "De handelaar père Martin", "De fotograaf Nadar"], "explanation": "Edmond Renoir, een journalist, poseerde in het atelier van zijn broer."},
+  {"question": "Wat is er bijzonder aan Renoirs kleurgebruik hier?", "options": ["Hij gebruikt helemaal geen wit", "Hij schildert alles in rood", "Hij leunt zwaar op zwart, dat impressionisten meestal meden"], "explanation": "De gestreepte jurk is opgebouwd uit krachtige zwarte banen."},
+  {"question": "Waar was La Loge voor het eerst te zien?", "options": ["Op de eerste impressionistische tentoonstelling in 1874", "In de Opera van Parijs", "In de Courtauld Gallery"], "explanation": "Het hing in april 1874 in het voormalige atelier van Nadar."},
+  {"question": "Waar is de toneelkijker van de vrouw?", "options": ["Voor haar ogen", "In haar gehandschoende hand, op de rand", "Op de schoot van de man"], "explanation": "Ze heeft hem laten zakken: ze is er om gezien te worden."}
+ ],
+ "facts": [
+  {"text": "Renoir schilderde het paar naar het leven tijdens een voorstelling.", "explanation": "De scène werd in zijn atelier opgezet, met een model en zijn broer."},
+  {"text": "Renoir verkocht het schilderij voor 425 franc, het bedrag van zijn huur.", "explanation": "Een kleine handelaar, père Martin, kocht het voor die som."},
+  {"text": "In het Parijs van de jaren 1870 bleef de theaterzaal tijdens de voorstelling verlicht.", "explanation": "Daarom was een loge net zo goed een plek om gezien te worden als om te kijken."}
+ ]
+}
