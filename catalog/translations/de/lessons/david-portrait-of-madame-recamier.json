@@ -1,0 +1,39 @@
+{
+ "teaser": "Das Modell wurde ungeduldig, der Maler war gekränkt, und das Porträt blieb unvollendet.",
+ "lesson": [
+  {"type": "text", "text": "Sie schaute gerade weg, zum anderen Ende des Sofas. Dann war da etwas hinter ihr, vielleicht du, und sie wandte den Kopf. Mehr passiert hier nicht: Ein Kopf dreht sich über die Schulter, während der Körper in die andere Richtung ausgestreckt bleibt."},
+  {"type": "text", "text": "Sie hieß Juliette Récamier. 1800 war sie 23, mit einem reichen Pariser Bankier verheiratet und die Gastgeberin, über die man in der Stadt am meisten sprach. In ihrem Salon drängten sich Literaten und Politiker. Berühmt war ihr Stil für das, was er wegließ: kein Schmuck, kein Puder, ein schlichtes weißes Kleid."},
+  {"type": "find", "text": "Die Schlichtheit ging über das Kleid hinaus. Etwas, das eine Dame um 1800 in einem Porträt normalerweise nie gezeigt hätte, ist hier gut zu sehen. Wo ist es?", "spots": [
+   {"title": "Bloße Füße", "text": "Keine Schuhe, keine Strümpfe: Ihre Füße ruhen auf dem Polster, so selbstverständlich wie bei einer Statue. Ihr Vorbild ist keine Pariserin, sondern eine Frau aus dem alten Rom."}
+  ]},
+  {"type": "text", "text": "Das alte Rom war große Mode. Im Jahrhundert zuvor hatte man die verschüttete Stadt Pompeji ausgegraben, und ihre Wandmalereien prägten den Geschmack: weiße Kleider mit hoher Taille, Locken mit einem Band gehalten, schlanke Möbel mit geschwungenen Enden. David, der führende Kopf des Klassizismus, der sich die Antike zum Vorbild nahm, ließ solche Möbel für sein Atelier bauen."},
+  {"type": "fact", "text": "Das Porträt gab einem Möbelstück den Namen. Eine Liege ohne Rückenlehne mit zwei hochgerollten Enden heißt auf Französisch bis heute „récamier“, auf Deutsch Récamiere."},
+  {"type": "lines", "text": "Für eine rund 2,4 Meter breite Leinwand ist erstaunlich wenig darauf. Drei Formen erledigen die ganze Arbeit.", "lines": [
+   {"label": "Der Körper", "text": "Eine einzige gemächliche Linie läuft vom Kopf den Rücken hinab und die Beine entlang bis zu den Zehen. Sie strebt nach rechts davon, während das Gesicht zu dir zurückkehrt."},
+   {"label": "Die Lampe", "text": "Ein dünner Bronzeständer trägt eine Öllampe. Als einzige hohe Senkrechte im Raum verhindert er, dass die lange Waagerechte links aus dem Bild gleitet."},
+   {"label": "Die Leere", "text": "Fast die Hälfte des Bildes ist kahle Wand. So viel Raum lässt sie kleiner wirken, ferner und ein wenig allein."}
+  ]},
+  {"type": "text", "text": "Die kahle Wand ist auch eine Spur. Die Sitzungen zogen sich hin, David arbeitete langsam und war mit dem Licht im Raum unzufrieden. Juliette hatte das Warten satt und bat in aller Stille seinen ehemaligen Schüler François Gérard um ein anderes Porträt."},
+  {"type": "text", "text": "David kam dahinter. Als sie wieder zur Sitzung erschien, sagte er zu ihr: „Frauen haben ihre Launen, die Künstler auch. Erlauben Sie, dass ich meiner nachgebe: Ich behalte Ihr Porträt in seinem jetzigen Zustand.“ Und dabei blieb es. Die Spuren dieses Entschlusses siehst du auf der ganzen Oberfläche."},
+  {"type": "tour", "title": "Wo er aufhörte", "text": "Vergleiche drei Stellen, von der rohesten bis zur fertigsten.", "spots": [
+   {"title": "Die Wand", "text": "Der Hintergrund ist ein Geflecht aus kurzen, braunen, aufgeriebenen Strichen in alle Richtungen, so dünn, dass die helle Grundierung durchscheint. Darüber sollte später noch Farbe kommen."},
+   {"title": "Boden und Schemel", "text": "Fußschemel und Boden sind locker hingepinselt, mit weichen Rändern. Der herabfallende Saum des Kleides daneben ist nur ein wenig genauer ausgeführt."},
+   {"title": "Der Kopf", "text": "Hier ist die Malerei am glattesten: dunkle Locken, ein schwarzes Band, ein kühler, direkter Blick. Und doch hielt David das Gesicht für unfertig."}
+  ]},
+  {"type": "text", "text": "Diese dünne, geriebene erste Schicht heißt im Atelier „Frottis“, vom französischen Wort für Reiben. Sie dient als Grundlage, darüber kommen glattere Schichten. Bei einem vollendeten David siehst du sie nie. Hier bleibt das Gerüst stehen, und darum wirkt das Bild so luftig und so modern."},
+  {"type": "fact", "text": "Nach alter Überlieferung hat ein 20-jähriger Gehilfe in Davids Atelier die hohe Lampe links gemalt: Jean-Auguste-Dominique Ingres, später der berühmteste französische Porträtmaler der nächsten Generation."},
+  {"type": "text", "text": "Juliette hat das Bild nie besessen. Es blieb in Davids Atelier, bis er 1825 starb, und im Jahr darauf kaufte es der Louvre. Sie selbst lebte bis 1849, lange genug, um zu erleben, wie ihr liegen gelassenes Porträt bekannter wurde als das fertige von Gérard."},
+  {"type": "fact", "text": "1951 malte der belgische Surrealist René Magritte die Szene ganz nah am Original nach, mit Sofa, Lampe und herabfließendem weißem Stoff. Nur eines ist anders: Statt Juliette sitzt auf der Liege ein Holzsarg, in der Mitte abgeknickt."}
+ ],
+ "quiz": [
+  {"question": "Warum ließ David das Porträt unvollendet?", "options": ["Ihm ging das Geld aus", "Er war gekränkt, weil sein Modell sich an einen anderen Maler gewandt hatte", "Madame Récamier starb"], "explanation": "Sie bestellte ein Porträt bei Gérard, und David wollte nicht mehr weitermalen."},
+  {"question": "Welches Detail zeigt, dass sie sich nach antiker Mode gibt?", "options": ["Ihre bloßen Füße", "Ein Lorbeerkranz", "Eine römische Münze in ihrer Hand"], "explanation": "Bloße Füße, ein schlichtes weißes Kleid und ein Haarband ahmen das alte Rom nach."},
+  {"question": "Was ist ein „Frottis“?", "options": ["Eine Art Sofa", "Ein Firnis", "Eine dünne, geriebene erste Farbschicht"], "explanation": "Es ist die Grundschicht, hier sichtbar im aufgeriebenen Hintergrund."},
+  {"question": "Wie wirkt die große leere Wand auf die Figur?", "options": ["Sie lässt sie fern und ein wenig allein wirken", "Sie lässt sie größer wirken", "Sie verbirgt eine zweite Figur"], "explanation": "Die Leere macht sie in dem Raum einsam."}
+ ],
+ "facts": [
+  {"text": "Madame Récamier hängte dieses Porträt in ihren Salon.", "explanation": "Es blieb bis zu Davids Tod in seinem Atelier und kam dann in den Louvre."},
+  {"text": "Eine Art Liege ist nach ihr benannt.", "explanation": "Die Liege ohne Rückenlehne mit hochgerollten Enden heißt Récamiere."},
+  {"text": "Magritte malte eine Fassung dieses Bildes mit einem Sarg an ihrer Stelle.", "explanation": "Das tat er 1951, Sofa und Lampe behielt er bei."}
+ ]
+}
