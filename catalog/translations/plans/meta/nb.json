@@ -1,277 +1,1682 @@
 {
- "riace-bronzes": {"title": "Riace-bronsene", "artist": "Ukjent kunstner (Hellas)", "year_label": "460 f.Kr.", "museum": "Det arkeologiske nasjonalmuseet, Reggio Calabria"},
- "michelangelo-the-last-judgment": {"title": "Dommedag", "artist": "Michelangelo", "year_label": "1541", "museum": "Det sixtinske kapell, Vatikanstaten"},
- "manet-a-bar-at-the-folies-bergere": {"title": "Baren på Folies-Bergère", "artist": "Édouard Manet", "year_label": "1882", "museum": "Courtauld Gallery, London"},
- "millet-the-angelus": {"title": "Angelus", "artist": "Jean-François Millet", "year_label": "1859", "museum": "Musée d'Orsay, Paris"},
- "gogh-self-portrait-with-bandaged-ear": {"title": "Selvportrett med bandasjert øre", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Courtauld Gallery, London"},
- "marc-the-yellow-cow": {"title": "Den gule kua", "artist": "Franz Marc", "year_label": "1911", "museum": "Solomon R. Guggenheim Museum, New York"},
- "younger-portrait-of-henry-viii": {"title": "Portrett av Henrik VIII", "artist": "Hans Holbein den yngre", "year_label": "1537", "museum": "Thyssen-Bornemisza-museet, Madrid"},
- "heda-still-life-with-a-gilt-cup": {"title": "Stilleben med forgylt pokal", "artist": "Willem Claesz. Heda", "year_label": "1635", "museum": "Rijksmuseum, Amsterdam"},
- "boucher-madame-de-pompadour": {"title": "Madame de Pompadour", "artist": "François Boucher", "year_label": "1756", "museum": "Alte Pinakothek, München"},
- "gan-night-shining-white": {"title": "Nattskinnende hvit", "artist": "Han Gan", "year_label": "750", "museum": "Metropolitan Museum of Art, New York"},
- "stella-brooklyn-bridge": {"title": "Brooklyn Bridge", "artist": "Joseph Stella", "year_label": "1920", "museum": "Yale University Art Gallery, New Haven"},
- "vermeer-young-woman-with-a-water-pitcher": {"title": "Ung kvinne med vannmugge", "artist": "Johannes Vermeer", "year_label": "1662", "museum": "Metropolitan Museum of Art, New York"},
- "equestrian-statue-of-marcus-aurelius": {"title": "Rytterstatuen av Marcus Aurelius", "artist": "Ukjent kunstner (Roma)", "year_label": "175", "museum": "De kapitolinske museer, Roma"},
- "wilton-diptych": {"title": "Wilton-diptyken", "artist": "Ukjent kunstner", "year_label": "1397", "museum": "National Gallery, London"},
- "goes-portinari-altarpiece": {"title": "Portinari-altertavlen", "artist": "Hugo van der Goes", "year_label": "1475", "museum": "Uffizi-galleriet, Firenze"},
- "hiroshige-naruto-whirlpool-awa-province": {"title": "Naruto-virvelen i Awa-provinsen", "artist": "Utagawa Hiroshige", "year_label": "1855", "museum": "Metropolitan Museum of Art, New York"},
- "ingres-the-turkish-bath": {"title": "Det tyrkiske badet", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1862", "museum": "Louvre, Paris"},
- "monet-bridge-over-a-pond-of-water-lilies": {"title": "Bro over en vannliljedam", "artist": "Claude Monet", "year_label": "1899", "museum": "Metropolitan Museum of Art, New York"},
- "delacroix-women-of-algiers-in-their-apartment": {"title": "Kvinner fra Alger i sitt gemakk", "artist": "Eugène Delacroix", "year_label": "1834", "museum": "Louvre, Paris"},
- "turner-the-slave-ship": {"title": "Slaveskipet", "artist": "J.M.W. Turner", "year_label": "1840", "museum": "Museum of Fine Arts, Boston"},
- "angelico-the-annunciation": {"title": "Bebudelsen", "artist": "Fra Angelico", "year_label": "1443", "museum": "Museo di San Marco, Firenze"},
- "malevich-suprematist-composition-white-on-white": {"title": "Suprematistisk komposisjon: Hvitt på hvitt", "artist": "Kazimir Malevitsj", "year_label": "1918", "museum": "Museum of Modern Art, New York"},
- "xi-old-trees-level-distance": {"title": "Gamle trær, flat fjernsikt", "artist": "Guo Xi", "year_label": "1080", "museum": "Metropolitan Museum of Art, New York"},
- "cezanne-boy-in-a-red-waistcoat": {"title": "Gutt med rød vest", "artist": "Paul Cézanne", "year_label": "1890", "museum": "National Gallery of Art, Washington"},
- "delaroche-the-execution-of-lady-jane-grey": {"title": "Henrettelsen av Lady Jane Grey", "artist": "Paul Delaroche", "year_label": "1833", "museum": "National Gallery, London"},
- "duccio-madonna-and-child": {"title": "Madonna med barnet", "artist": "Duccio di Buoninsegna", "year_label": "1300", "museum": "Metropolitan Museum of Art, New York"},
- "mondrian-the-gray-tree": {"title": "Det grå treet", "artist": "Piet Mondrian", "year_label": "1911", "museum": "Kunstmuseum Den Haag"},
- "asselijn-the-threatened-swan": {"title": "Den truede svanen", "artist": "Jan Asselijn", "year_label": "1650", "museum": "Rijksmuseum, Amsterdam"},
- "bastien-lepage-joan-of-arc": {"title": "Jeanne d'Arc", "artist": "Jules Bastien-Lepage", "year_label": "1879", "museum": "Metropolitan Museum of Art, New York"},
- "blake-newton": {"title": "Newton", "artist": "William Blake", "year_label": "1795", "museum": "Tate Britain, London"},
- "klimt-judith-and-the-head-of-holofernes": {"title": "Judit med Holofernes' hode", "artist": "Gustav Klimt", "year_label": "1901", "museum": "Belvedere, Wien"},
- "raphael-the-transfiguration": {"title": "Kristi forklarelse", "artist": "Rafael", "year_label": "1520", "museum": "Vatikanmuseene, Vatikanstaten"},
- "rodin-the-kiss": {"title": "Kysset", "artist": "Auguste Rodin", "year_label": "1889", "museum": "Musée Rodin, Paris"},
- "botticelli-primavera": {"title": "Primavera", "artist": "Sandro Botticelli", "year_label": "1482", "museum": "Uffizi-galleriet, Firenze"},
- "courbet-sleep": {"title": "Søvnen", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Petit Palais, Paris"},
- "courbet-young-ladies-on-the-banks-of-the-seine": {"title": "Frøknene ved bredden av Seinen", "artist": "Gustave Courbet", "year_label": "1857", "museum": "Petit Palais, Paris"},
- "david-the-death-of-socrates": {"title": "Sokrates' død", "artist": "Jacques-Louis David", "year_label": "1787", "museum": "Metropolitan Museum of Art, New York"},
- "gogh-almond-blossom": {"title": "Mandelblomst", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Van Gogh-museet, Amsterdam"},
- "monet-poppy-field": {"title": "Valmueåker", "artist": "Claude Monet", "year_label": "1873", "museum": "Musée d'Orsay, Paris"},
- "pissarro-boulevard-montmartre-at-night": {"title": "Boulevard Montmartre om natten", "artist": "Camille Pissarro", "year_label": "1897", "museum": "National Gallery, London"},
- "schiele-seated-woman-with-bent-knee": {"title": "Sittende kvinne med bøyd kne", "artist": "Egon Schiele", "year_label": "1917", "museum": "Nasjonalgalleriet i Praha"},
- "veronese-the-wedding-at-cana": {"title": "Bryllupet i Kana", "artist": "Paolo Veronese", "year_label": "1563", "museum": "Louvre, Paris"},
- "aivazovsky-the-ninth-wave": {"title": "Den niende bølgen", "artist": "Ivan Ajvazovskij", "year_label": "1850", "museum": "Det russiske museum, St. Petersburg"},
- "alma-tadema-the-roses-of-heliogabalus": {"title": "Heliogabalus’ roser", "artist": "Lawrence Alma-Tadema", "year_label": "1888", "museum": "Pérez Simón-samlingen, Mexico"},
- "altdorfer-the-battle-of-alexander-at-issus": {"title": "Aleksanders slag ved Issos", "artist": "Albrecht Altdorfer", "year_label": "1529", "museum": "Alte Pinakothek, München"},
- "athenodoros-laocoon-and-his-sons": {"title": "Laokoon og sønnene hans", "artist": "Agesander, Athenodoros og Polydoros", "year_label": "30 f.Kr.", "museum": "Vatikanmuseene, Vatikanstaten"},
- "bosch-ship-of-fools": {"title": "Narreskipet", "artist": "Hieronymus Bosch", "year_label": "1500", "museum": "Louvre, Paris"},
- "bronzino-portrait-of-a-young-man": {"title": "Portrett av en ung mann", "artist": "Bronzino", "year_label": "1535", "museum": "Metropolitan Museum of Art, New York"},
- "bronzino-venus-cupid-folly-and-time": {"title": "Venus, Amor, Dårskapen og Tiden", "artist": "Bronzino", "year_label": "1545", "museum": "National Gallery, London"},
- "cot-springtime": {"title": "Våren", "artist": "Pierre-Auguste Cot", "year_label": "1873", "museum": "Metropolitan Museum of Art, New York"},
- "elder-landscape-with-the-fall-of-icarus": {"title": "Landskap med Ikaros' fall", "artist": "Pieter Bruegel den eldre (tilskrevet)", "year_label": "1560", "museum": "De kongelige kunstmuseene i Belgia, Brussel"},
- "friedrich-the-monk-by-the-sea": {"title": "Munken ved havet", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "gogh-irises": {"title": "Iriser", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "J. Paul Getty Museum, Los Angeles"},
- "gogh-self-portrait-1887": {"title": "Selvportrett (1887)", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Rijksmuseum, Amsterdam"},
- "goya-saturn-devouring-his-son": {"title": "Saturn sluker sin sønn", "artist": "Francisco Goya", "year_label": "1823", "museum": "Pradomuseet, Madrid"},
- "hiroshige-night-snow-at-kambara": {"title": "Nattsnø i Kambara", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitan Museum of Art, New York"},
- "klimt-mada-primavesi": {"title": "Mäda Primavesi", "artist": "Gustav Klimt", "year_label": "1912", "museum": "Metropolitan Museum of Art, New York"},
- "leochares-apollo-belvedere": {"title": "Apollon Belvedere", "artist": "Etter Leochares", "year_label": "130", "museum": "Vatikanmuseene, Vatikanstaten"},
- "modigliani-jeanne-hebuterne": {"title": "Jeanne Hébuterne", "artist": "Amedeo Modigliani", "year_label": "1919", "museum": "Metropolitan Museum of Art, New York"},
- "monet-the-japanese-footbridge": {"title": "Den japanske gangbroen", "artist": "Claude Monet", "year_label": "1899", "museum": "National Gallery of Art, Washington"},
- "monet-the-magpie": {"title": "Skjæra", "artist": "Claude Monet", "year_label": "1869", "museum": "Musée d'Orsay, Paris"},
- "monet-water-lilies-agapanthus": {"title": "Vannliljer (Agapanthus)", "artist": "Claude Monet", "year_label": "1920", "museum": "Cleveland Museum of Art"},
- "redon-the-cyclops": {"title": "Kyklopen", "artist": "Odilon Redon", "year_label": "1914", "museum": "Kröller-Müller Museum, Otterlo"},
- "rembrandt-the-storm-on-the-sea-of-galilee": {"title": "Stormen på Genesaretsjøen", "artist": "Rembrandt", "year_label": "1633", "museum": "Isabella Stewart Gardner Museum, Boston"},
- "whistler-nocturne-in-black-and-gold-the-falling-rocket": {"title": "Nocturne i svart og gull: Den fallende raketten", "artist": "James McNeill Whistler", "year_label": "1875", "museum": "Detroit Institute of Arts"},
- "arcimboldo-summer": {"title": "Sommeren", "artist": "Giuseppe Arcimboldo", "year_label": "1563", "museum": "Kunsthistorisches Museum, Wien"},
- "bamberg-horseman": {"title": "Rytteren i Bamberg", "artist": "Ukjent kunstner (Tyskland)", "year_label": "1235", "museum": "Bamberg domkirke"},
- "bernini-david": {"title": "David", "artist": "Gian Lorenzo Bernini", "year_label": "1624", "museum": "Galleria Borghese, Roma"},
- "boccioni-states-of-mind-i-the-farewells": {"title": "Sinnstilstander I: Avskjedene", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Museum of Modern Art, New York"},
- "breton-the-song-of-the-lark": {"title": "Lerkens sang", "artist": "Jules Breton", "year_label": "1884", "museum": "Art Institute of Chicago"},
- "caillebotte-the-floor-scrapers": {"title": "Gulvhøvlerne", "artist": "Gustave Caillebotte", "year_label": "1875", "museum": "Musée d'Orsay, Paris"},
- "cassatt-the-child-s-bath": {"title": "Barnets bad", "artist": "Mary Cassatt", "year_label": "1893", "museum": "Art Institute of Chicago"},
- "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {"title": "Mont Sainte-Victoire og viadukten i Arc-dalen", "artist": "Paul Cézanne", "year_label": "1885", "museum": "Metropolitan Museum of Art, New York"},
- "degas-little-dancer-aged-fourteen": {"title": "Den lille danserinnen på fjorten år", "artist": "Edgar Degas", "year_label": "1881", "museum": "National Gallery of Art, Washington"},
- "degas-the-star-l-etoile": {"title": "Stjernen (L'Étoile)", "artist": "Edgar Degas", "year_label": "1877", "museum": "Musée d'Orsay, Paris"},
- "durer-knight-death-and-the-devil": {"title": "Ridderen, Døden og Djevelen", "artist": "Albrecht Dürer", "year_label": "1513", "museum": "Metropolitan Museum of Art, New York"},
- "durer-melencolia-i": {"title": "Melencolia I", "artist": "Albrecht Dürer", "year_label": "1514", "museum": "Metropolitan Museum of Art, New York"},
- "eakins-the-gross-clinic": {"title": "Gross-klinikken", "artist": "Thomas Eakins", "year_label": "1875", "museum": "Philadelphia Museum of Art"},
- "elder-the-peasant-wedding": {"title": "Bondebryllup", "artist": "Pieter Bruegel den eldre", "year_label": "1567", "museum": "Kunsthistorisches Museum, Wien"},
- "fabriano-adoration-of-the-magi": {"title": "Kongenes tilbedelse", "artist": "Gentile da Fabriano", "year_label": "1423", "museum": "Uffizi-galleriet, Firenze"},
- "friedrich-the-abbey-in-the-oakwood": {"title": "Klosteret i eikeskogen", "artist": "Caspar David Friedrich", "year_label": "1810", "museum": "Alte Nationalgalerie, Berlin"},
- "fuseli-the-nightmare": {"title": "Marerittet", "artist": "Henry Fuseli", "year_label": "1781", "museum": "Detroit Institute of Arts"},
- "gauguin-tahitian-women-on-the-beach": {"title": "Tahitiske kvinner på stranden", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Musée d'Orsay, Paris"},
- "gogh-cafe-terrace-at-night": {"title": "Kaféterrasse om natten", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Kröller-Müller Museum, Otterlo"},
- "gogh-self-portrait-with-a-straw-hat": {"title": "Selvportrett med stråhatt", "artist": "Vincent van Gogh", "year_label": "1887", "museum": "Metropolitan Museum of Art, New York"},
- "gogh-the-night-cafe": {"title": "Nattkafeen", "artist": "Vincent van Gogh", "year_label": "1888", "museum": "Yale University Art Gallery, New Haven"},
- "gogh-the-potato-eaters": {"title": "Potetspiserne", "artist": "Vincent van Gogh", "year_label": "1885", "museum": "Van Gogh-museet, Amsterdam"},
- "gogh-wheatfield-with-crows": {"title": "Hveteåker med kråker", "artist": "Vincent van Gogh", "year_label": "1890", "museum": "Van Gogh-museet, Amsterdam"},
- "heem-still-life-with-flowers-in-a-glass-vase": {"title": "Stilleben med blomster i en glassvase", "artist": "Jan Davidsz. de Heem", "year_label": "1665", "museum": "Rijksmuseum, Amsterdam"},
- "hunt-the-awakening-conscience": {"title": "Den våknende samvittigheten", "artist": "William Holman Hunt", "year_label": "1853", "museum": "Tate Britain, London"},
- "kirchner-self-portrait-as-a-soldier": {"title": "Selvportrett som soldat", "artist": "Ernst Ludwig Kirchner", "year_label": "1915", "museum": "Allen Memorial Art Museum, Oberlin"},
- "klimt-beethoven-frieze": {"title": "Beethovenfrisen", "artist": "Gustav Klimt", "year_label": "1902", "museum": "Secession, Wien"},
- "klimt-death-and-life": {"title": "Død og liv", "artist": "Gustav Klimt", "year_label": "1915", "museum": "Leopold Museum, Wien"},
- "kollwitz-woman-with-dead-child": {"title": "Kvinne med dødt barn", "artist": "Käthe Kollwitz", "year_label": "1903", "museum": "Etsning (i flere samlinger)"},
- "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {"title": "Heksa Takiyasha og skjelettspøkelset", "artist": "Utagawa Kuniyoshi", "year_label": "1844", "museum": "Victoria and Albert Museum, London"},
- "leighton-flaming-june": {"title": "Flaming June", "artist": "Frederic Leighton", "year_label": "1895", "museum": "Museo de Arte de Ponce, Puerto Rico"},
- "leighton-the-accolade": {"title": "Ridderslaget", "artist": "Edmund Blair Leighton", "year_label": "1901", "museum": "Privat eie"},
- "mantegna-lamentation-over-the-dead-christ": {"title": "Begråtelsen av den døde Kristus", "artist": "Andrea Mantegna", "year_label": "1480", "museum": "Pinacoteca di Brera, Milano"},
- "masaccio-holy-trinity": {"title": "Den hellige treenighet", "artist": "Masaccio", "year_label": "1427", "museum": "Santa Maria Novella, Firenze"},
- "monet-la-grenouillere": {"title": "La Grenouillère", "artist": "Claude Monet", "year_label": "1869", "museum": "Metropolitan Museum of Art, New York"},
- "monet-rouen-cathedral-west-facade-sunlight": {"title": "Katedralen i Rouen, vestfasaden i sollys", "artist": "Claude Monet", "year_label": "1894", "museum": "National Gallery of Art, Washington"},
- "mucha-the-seasons": {"title": "Årstidene", "artist": "Alfons Mucha", "year_label": "1896", "museum": "Plakatserie (i flere samlinger)"},
- "renoir-two-sisters-on-the-terrace": {"title": "To søstre (På terrassen)", "artist": "Pierre-Auguste Renoir", "year_label": "1881", "museum": "Art Institute of Chicago"},
- "sargent-el-jaleo": {"title": "El Jaleo", "artist": "John Singer Sargent", "year_label": "1882", "museum": "Isabella Stewart Gardner Museum, Boston"},
- "schiele-the-embrace": {"title": "Omfavnelsen", "artist": "Egon Schiele", "year_label": "1917", "museum": "Belvedere, Wien"},
- "sphinx-of-hatshepsut": {"title": "Hatshepsuts sfinks", "artist": "Ukjent kunstner (Egypt)", "year_label": "1470 f.Kr.", "museum": "Metropolitan Museum of Art, New York"},
- "stella-battle-of-lights-coney-island-mardi-gras": {"title": "Battle of Lights, Coney Island, Mardi Gras", "artist": "Joseph Stella", "year_label": "1914", "museum": "Yale University Art Gallery, New Haven"},
- "tohaku-pine-trees": {"title": "Furutrær", "artist": "Hasegawa Tōhaku", "year_label": "1595", "museum": "Tokyo nasjonalmuseum"},
- "waterhouse-hylas-and-the-nymphs": {"title": "Hylas og nymfene", "artist": "John William Waterhouse", "year_label": "1896", "museum": "Manchester Art Gallery"},
- "watts-hope": {"title": "Håpet", "artist": "George Frederic Watts", "year_label": "1886", "museum": "Tate Britain, London"},
- "zurbaran-agnus-dei": {"title": "Agnus Dei", "artist": "Francisco de Zurbarán", "year_label": "1640", "museum": "Pradomuseet, Madrid"},
- "avercamp-winter-landscape-with-ice-skaters": {"title": "Vinterlandskap med skøyteløpere", "artist": "Hendrick Avercamp", "year_label": "1608", "museum": "Rijksmuseum, Amsterdam"},
- "bernini-the-rape-of-proserpina": {"title": "Bortføringen av Proserpina", "artist": "Gian Lorenzo Bernini", "year_label": "1622", "museum": "Galleria Borghese, Roma"},
- "bierstadt-the-rocky-mountains-lander-s-peak": {"title": "The Rocky Mountains, Lander's Peak", "artist": "Albert Bierstadt", "year_label": "1863", "museum": "Metropolitan Museum of Art, New York"},
- "bingham-fur-traders-descending-the-missouri": {"title": "Pelshandlere på vei nedover Missouri", "artist": "George Caleb Bingham", "year_label": "1845", "museum": "Metropolitan Museum of Art, New York"},
- "bouguereau-the-birth-of-venus": {"title": "Venus' fødsel", "artist": "William-Adolphe Bouguereau", "year_label": "1879", "museum": "Musée d'Orsay, Paris"},
- "brun-marie-antoinette-and-her-children": {"title": "Marie Antoinette og hennes barn", "artist": "Élisabeth Vigée Le Brun", "year_label": "1787", "museum": "Slottet i Versailles"},
- "caillebotte-paris-street-rainy-day": {"title": "Gate i Paris, regnvær", "artist": "Gustave Caillebotte", "year_label": "1877", "museum": "Art Institute of Chicago"},
- "caravaggio-judith-beheading-holofernes": {"title": "Judit halshugger Holofernes", "artist": "Caravaggio", "year_label": "1599", "museum": "Palazzo Barberini, Roma"},
- "caravaggio-medusa": {"title": "Medusa", "artist": "Caravaggio", "year_label": "1597", "museum": "Uffizi-galleriet, Firenze"},
- "caravaggio-supper-at-emmaus": {"title": "Måltidet i Emmaus", "artist": "Caravaggio", "year_label": "1601", "museum": "National Gallery, London"},
- "cezanne-the-basket-of-apples": {"title": "Eplekurven", "artist": "Paul Cézanne", "year_label": "1893", "museum": "Art Institute of Chicago"},
- "chardin-the-ray": {"title": "Skaten", "artist": "Jean Siméon Chardin", "year_label": "1728", "museum": "Louvre, Paris"},
- "church-niagara": {"title": "Niagara", "artist": "Frederic Edwin Church", "year_label": "1857", "museum": "National Gallery of Art, Washington"},
- "cot-the-storm": {"title": "Stormen", "artist": "Pierre-Auguste Cot", "year_label": "1880", "museum": "Metropolitan Museum of Art, New York"},
- "courbet-the-painter-s-studio": {"title": "Malerens atelier", "artist": "Gustave Courbet", "year_label": "1855", "museum": "Musée d'Orsay, Paris"},
- "courbet-the-stone-breakers": {"title": "Steinhoggerne", "artist": "Gustave Courbet", "year_label": "1849", "museum": "Ødelagt i 1945 (tidligere i Dresden)"},
- "courbet-woman-with-a-parrot": {"title": "Kvinne med papegøye", "artist": "Gustave Courbet", "year_label": "1866", "museum": "Metropolitan Museum of Art, New York"},
- "cross-the-evening-air": {"title": "Aftenluften", "artist": "Henri-Edmond Cross", "year_label": "1893", "museum": "Musée d'Orsay, Paris"},
- "david-antoine-laurent-lavoisier-and-his-wife": {"title": "Antoine-Laurent Lavoisier og hans kone", "artist": "Jacques-Louis David", "year_label": "1788", "museum": "Metropolitan Museum of Art, New York"},
- "david-the-coronation-of-napoleon": {"title": "Napoleons kroning", "artist": "Jacques-Louis David", "year_label": "1807", "museum": "Louvre, Paris"},
- "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {"title": "Keiser Napoleon i arbeidsværelset i Tuileriene", "artist": "Jacques-Louis David", "year_label": "1812", "museum": "National Gallery of Art, Washington"},
- "degas-the-millinery-shop": {"title": "Hos modisten", "artist": "Edgar Degas", "year_label": "1885", "museum": "Art Institute of Chicago"},
- "donatello-david": {"title": "David", "artist": "Donatello", "year_label": "1440", "museum": "Museo Nazionale del Bargello, Firenze"},
- "duccio-maesta": {"title": "Maestà", "artist": "Duccio di Buoninsegna", "year_label": "1311", "museum": "Museo dell'Opera del Duomo, Siena"},
- "durer-praying-hands": {"title": "Bedende hender", "artist": "Albrecht Dürer", "year_label": "1508", "museum": "Albertina, Wien"},
- "dying-gaul": {"title": "Den døende galleren", "artist": "Ukjent kunstner (romersk kopi)", "year_label": "220 f.Kr.", "museum": "De kapitolinske museer, Roma"},
- "elder-adam-and-eve": {"title": "Adam og Eva", "artist": "Lucas Cranach den eldre", "year_label": "1526", "museum": "Courtauld Gallery, London"},
- "elder-the-triumph-of-death": {"title": "Dødens triumf", "artist": "Pieter Bruegel den eldre", "year_label": "1562", "museum": "Pradomuseet, Madrid"},
- "fragonard-the-love-letter": {"title": "Kjærlighetsbrevet", "artist": "Jean-Honoré Fragonard", "year_label": "1770", "museum": "Metropolitan Museum of Art, New York"},
- "friedrich-the-sea-of-ice": {"title": "Ishavet", "artist": "Caspar David Friedrich", "year_label": "1824", "museum": "Hamburger Kunsthalle"},
- "gainsborough-mr-and-mrs-andrews": {"title": "Herr og fru Andrews", "artist": "Thomas Gainsborough", "year_label": "1750", "museum": "National Gallery, London"},
- "gauguin-ia-orana-maria-hail-mary": {"title": "Ia Orana Maria (Hill deg, Maria)", "artist": "Paul Gauguin", "year_label": "1891", "museum": "Metropolitan Museum of Art, New York"},
- "gauguin-the-yellow-christ": {"title": "Den gule Kristus", "artist": "Paul Gauguin", "year_label": "1889", "museum": "Buffalo AKG Art Museum, Buffalo"},
- "gerard-portrait-of-juliette-recamier": {"title": "Portrett av Juliette Récamier", "artist": "François Gérard", "year_label": "1805", "museum": "Musée Carnavalet, Paris"},
- "ghiberti-gates-of-paradise": {"title": "Paradisporten", "artist": "Lorenzo Ghiberti", "year_label": "1452", "museum": "Museo dell'Opera del Duomo, Firenze"},
- "giotto-ognissanti-madonna": {"title": "Ognissanti-madonnaen", "artist": "Giotto", "year_label": "1310", "museum": "Uffizi-galleriet, Firenze"},
- "gogh-the-bedroom": {"title": "Soverommet", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Art Institute of Chicago"},
- "gogh-wheat-field-with-cypresses": {"title": "Hveteåker med sypresser", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Metropolitan Museum of Art, New York"},
- "goya-manuel-osorio-manrique-de-zuniga": {"title": "Manuel Osorio Manrique de Zúñiga", "artist": "Francisco Goya", "year_label": "1788", "museum": "Metropolitan Museum of Art, New York"},
- "goya-the-dog": {"title": "Hunden", "artist": "Francisco Goya", "year_label": "1823", "museum": "Pradomuseet, Madrid"},
- "hippopotamus-william": {"title": "Flodhesten William", "artist": "Ukjent kunstner (Egypt)", "year_label": "1900 f.Kr.", "museum": "Metropolitan Museum of Art, New York"},
- "hiroshige-shono-driving-rain": {"title": "Slagregn i Shono", "artist": "Utagawa Hiroshige", "year_label": "1833", "museum": "Metropolitan Museum of Art, New York"},
- "ingres-napoleon-i-on-his-imperial-throne": {"title": "Napoleon I på keisertronen", "artist": "Jean-Auguste-Dominique Ingres", "year_label": "1806", "museum": "Musée de l'Armée, Paris"},
- "kandinsky-composition-vii": {"title": "Komposisjon VII", "artist": "Vasilij Kandinskij", "year_label": "1913", "museum": "Tretjakovgalleriet, Moskva"},
- "kirchner-potsdamer-platz": {"title": "Potsdamer Platz", "artist": "Ernst Ludwig Kirchner", "year_label": "1914", "museum": "Neue Nationalgalerie, Berlin"},
- "klimt-danae": {"title": "Danaë", "artist": "Gustav Klimt", "year_label": "1907", "museum": "Privat eie"},
- "klimt-the-tree-of-life-stoclet-frieze": {"title": "Livets tre (Stocletfrisen)", "artist": "Gustav Klimt", "year_label": "1909", "museum": "MAK, Wien"},
- "klint-the-swan-no-17": {"title": "Svanen, nr. 17", "artist": "Hilma af Klint", "year_label": "1915", "museum": "Hilma af Klint-stiftelsen, Stockholm"},
- "leger-the-city": {"title": "Byen", "artist": "Fernand Léger", "year_label": "1919", "museum": "Philadelphia Museum of Art"},
- "martorell-saint-george-and-the-dragon": {"title": "Sankt Georg og dragen", "artist": "Bernat Martorell", "year_label": "1435", "museum": "Art Institute of Chicago"},
- "masaccio-the-tribute-money": {"title": "Skattens mynt", "artist": "Masaccio", "year_label": "1425", "museum": "Brancacci-kapellet, Firenze"},
- "matisse-goldfish": {"title": "Gullfisker", "artist": "Henri Matisse", "year_label": "1912", "museum": "Pusjkinmuseet, Moskva"},
- "michelangelo-doni-tondo": {"title": "Doni-tondoen", "artist": "Michelangelo", "year_label": "1507", "museum": "Uffizi-galleriet, Firenze"},
- "michelangelo-dying-slave": {"title": "Døende slave", "artist": "Michelangelo", "year_label": "1516", "museum": "Louvre, Paris"},
- "michelangelo-moses": {"title": "Moses", "artist": "Michelangelo", "year_label": "1515", "museum": "San Pietro in Vincoli, Roma"},
- "monet-garden-at-sainte-adresse": {"title": "Hagen i Sainte-Adresse", "artist": "Claude Monet", "year_label": "1867", "museum": "Metropolitan Museum of Art, New York"},
- "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {"title": "Solnedgang over Seinen ved Lavacourt, vintereffekt", "artist": "Claude Monet", "year_label": "1880", "museum": "Petit Palais, Paris"},
- "monet-the-houses-of-parliament-sunset": {"title": "Parlamentsbygningen i London, solnedgang", "artist": "Claude Monet", "year_label": "1903", "museum": "National Gallery of Art, Washington"},
- "moreau-the-apparition": {"title": "Åpenbaringen", "artist": "Gustave Moreau", "year_label": "1876", "museum": "Musée d'Orsay, Paris"},
- "morisot-summer-s-day": {"title": "Sommerdag", "artist": "Berthe Morisot", "year_label": "1879", "museum": "National Gallery, London"},
- "moronobu-beauty-looking-back": {"title": "Skjønnhet som ser seg tilbake", "artist": "Hishikawa Moronobu", "year_label": "1690", "museum": "Nasjonalmuseet i Tokyo"},
- "mucha-job": {"title": "JOB", "artist": "Alfons Mucha", "year_label": "1896", "museum": "Plakat (i flere samlinger)"},
- "munch-madonna": {"title": "Madonna", "artist": "Edvard Munch", "year_label": "1894", "museum": "Munchmuseet, Oslo"},
- "munch-the-sick-child": {"title": "Det syke barn", "artist": "Edvard Munch", "year_label": "1886", "museum": "Nasjonalmuseet, Oslo"},
- "murillo-the-young-beggar": {"title": "Den unge tiggeren", "artist": "Bartolomé Esteban Murillo", "year_label": "1650", "museum": "Louvre, Paris"},
- "myron-discobolus-lancellotti": {"title": "Diskobolos (Lancellotti)", "artist": "Etter Myron", "year_label": "140", "museum": "Palazzo Massimo alle Terme, Roma"},
- "raphael-the-alba-madonna": {"title": "Alba-madonnaen", "artist": "Rafael", "year_label": "1510", "museum": "National Gallery of Art, Washington"},
- "repin-ivan-the-terrible-and-his-son-ivan": {"title": "Ivan den grusomme og hans sønn Ivan", "artist": "Ilja Repin", "year_label": "1885", "museum": "Tretjakovgalleriet, Moskva"},
- "rossetti-lady-lilith": {"title": "Lady Lilith", "artist": "Dante Gabriel Rossetti", "year_label": "1868", "museum": "Delaware Art Museum, Wilmington"},
- "rousseau-surprised-tiger-in-a-tropical-storm": {"title": "Overrasket! (Tiger i tropisk storm)", "artist": "Henri Rousseau", "year_label": "1891", "museum": "National Gallery, London"},
- "rubens-daniel-in-the-lions-den": {"title": "Daniel i løvehulen", "artist": "Peter Paul Rubens", "year_label": "1615", "museum": "National Gallery of Art, Washington"},
- "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {"title": "La Marseillaise (De frivilliges avmarsj i 1792)", "artist": "François Rude", "year_label": "1836", "museum": "Triumfbuen, Paris"},
- "sargent-the-daughters-of-edward-darley-boit": {"title": "Døtrene til Edward Darley Boit", "artist": "John Singer Sargent", "year_label": "1882", "museum": "Museum of Fine Arts, Boston"},
- "sharaku-otani-oniji-iii-as-yakko-edobei": {"title": "Ōtani Oniji III som yakko Edobei", "artist": "Tōshūsai Sharaku", "year_label": "1794", "museum": "Metropolitan Museum of Art, New York"},
- "simberg-the-wounded-angel": {"title": "Den sårede engelen", "artist": "Hugo Simberg", "year_label": "1903", "museum": "Ateneum, Helsingfors"},
- "sluter-well-of-moses": {"title": "Mosesbrønnen", "artist": "Claus Sluter", "year_label": "1405", "museum": "Chartreuse de Champmol, Dijon"},
- "steen-the-merry-family": {"title": "Den muntre familien", "artist": "Jan Steen", "year_label": "1668", "museum": "Rijksmuseum, Amsterdam"},
- "steinlen-tournee-du-chat-noir": {"title": "Tournée du Chat Noir", "artist": "Théophile Steinlen", "year_label": "1896", "museum": "Plakat (i flere samlinger)"},
- "the-seated-scribe": {"title": "Den sittende skriveren", "artist": "Ukjent kunstner (Egypt)", "year_label": "2500 f.Kr.", "museum": "Louvre, Paris"},
- "titian-assumption-of-the-virgin": {"title": "Marias himmelfart", "artist": "Tizian", "year_label": "1518", "museum": "Frari-kirken, Venezia"},
- "titian-venus-with-a-mirror": {"title": "Venus med speil", "artist": "Tizian", "year_label": "1555", "museum": "National Gallery of Art, Washington"},
- "turner-rain-steam-and-speed": {"title": "Regn, damp og fart", "artist": "J.M.W. Turner", "year_label": "1844", "museum": "National Gallery, London"},
- "turner-the-burning-of-the-houses-of-lords-and-commons": {"title": "Overhuset og Underhuset brenner", "artist": "J.M.W. Turner", "year_label": "1835", "museum": "Cleveland Museum of Art"},
- "uccello-the-battle-of-san-romano": {"title": "Slaget ved San Romano", "artist": "Paolo Uccello", "year_label": "1438", "museum": "National Gallery, London"},
- "vinci-lady-with-an-ermine": {"title": "Dame med hermelin", "artist": "Leonardo da Vinci", "year_label": "1490", "museum": "Czartoryski-museet, Kraków"},
- "vinci-the-virgin-of-the-rocks": {"title": "Madonna i grotten", "artist": "Leonardo da Vinci", "year_label": "1486", "museum": "Louvre, Paris"},
- "vrubel-the-demon-seated": {"title": "Sittende demon", "artist": "Mikhail Vrubel", "year_label": "1890", "museum": "Tretjakovgalleriet, Moskva"},
- "xi-early-spring": {"title": "Tidlig vår", "artist": "Guo Xi", "year_label": "1072", "museum": "Det nasjonale palassmuseet, Taipei"},
- "augustus-of-prima-porta": {"title": "Augustus fra Prima Porta", "artist": "Ukjent kunstner (Roma)", "year_label": "20", "museum": "Vatikanmuseene, Vatikanstaten"},
- "beardsley-the-peacock-skirt": {"title": "Påfuglskjørtet", "artist": "Aubrey Beardsley", "year_label": "1893", "museum": "Illustrasjon til «Salome» (i flere samlinger)"},
- "bellini-doge-leonardo-loredan": {"title": "Dogen Leonardo Loredan", "artist": "Giovanni Bellini", "year_label": "1501", "museum": "National Gallery, London"},
- "bellini-the-feast-of-the-gods": {"title": "Gudenes fest", "artist": "Giovanni Bellini og Tizian", "year_label": "1514", "museum": "National Gallery of Art, Washington"},
- "blake-the-ancient-of-days": {"title": "Den gamle av dager", "artist": "William Blake", "year_label": "1794", "museum": "British Museum, London"},
- "boccioni-the-street-enters-the-house": {"title": "Gata trenger inn i huset", "artist": "Umberto Boccioni", "year_label": "1911", "museum": "Sprengel Museum, Hannover"},
- "bonheur-ploughing-in-the-nivernais": {"title": "Pløying i Nivernais", "artist": "Rosa Bonheur", "year_label": "1849", "museum": "Musée d'Orsay, Paris"},
- "bonheur-the-horse-fair": {"title": "Hestemarkedet", "artist": "Rosa Bonheur", "year_label": "1853", "museum": "Metropolitan Museum of Art, New York"},
- "boucher-the-toilette-of-venus": {"title": "Venus pynter seg", "artist": "François Boucher", "year_label": "1751", "museum": "Metropolitan Museum of Art, New York"},
- "bouguereau-nymphs-and-satyr": {"title": "Nymfer og satyr", "artist": "William-Adolphe Bouguereau", "year_label": "1873", "museum": "Clark Art Institute, Williamstown"},
- "bryullov-the-last-day-of-pompeii": {"title": "Pompeiis siste dag", "artist": "Karl Brjullov", "year_label": "1833", "museum": "Det russiske museum, St. Petersburg"},
-"burne-jones-the-golden-stairs": {"title": "Den gylne trappen", "artist": "Edward Burne-Jones", "year_label": "1880", "museum": "Tate Britain, London"},
-"burne-jones-the-love-song": {"title": "Kjærlighetssangen", "artist": "Edward Burne-Jones", "year_label": "1877", "museum": "Metropolitan Museum of Art, New York"},
-"campin-merode-altarpiece": {"title": "Mérode-altertavlen", "artist": "Robert Campin (verksted)", "year_label": "1428", "museum": "Metropolitan Museum of Art (The Cloisters), New York"},
-"canaletto-piazza-san-marco": {"title": "Markusplassen", "artist": "Canaletto", "year_label": "1728", "museum": "Metropolitan Museum of Art, New York"},
-"canaletto-the-stonemason-s-yard": {"title": "Steinhoggerens gårdsplass", "artist": "Canaletto", "year_label": "1725", "museum": "National Gallery, London"},
- "canova-perseus-with-the-head-of-medusa": {"title": "Perseus med Medusas hode", "artist": "Antonio Canova", "year_label": "1806", "museum": "Metropolitan Museum of Art, New York"},
- "canova-the-three-graces": {"title": "De tre gratier", "artist": "Antonio Canova", "year_label": "1816", "museum": "Eremitasjen, St. Petersburg"},
- "capitoline-wolf": {"title": "Den kapitolinske ulvinnen", "artist": "Ukjent kunstner", "year_label": "450 f.Kr.", "museum": "De kapitolinske museer, Roma"},
- "caravaggio-the-crucifixion-of-saint-andrew": {"title": "Korsfestelsen av den hellige Andreas", "artist": "Caravaggio", "year_label": "1607", "museum": "Cleveland Museum of Art"},
- "caravaggio-the-musicians": {"title": "Musikantene", "artist": "Caravaggio", "year_label": "1597", "museum": "Metropolitan Museum of Art, New York"},
- "cassatt-little-girl-in-a-blue-armchair": {"title": "Liten jente i en blå lenestol", "artist": "Mary Cassatt", "year_label": "1878", "museum": "National Gallery of Art, Washington"},
- "cellini-perseus-with-the-head-of-medusa": {"title": "Perseus med Medusas hode", "artist": "Benvenuto Cellini", "year_label": "1554", "museum": "Loggia dei Lanzi, Firenze"},
- "cezanne-portrait-of-ambroise-vollard": {"title": "Portrett av Ambroise Vollard", "artist": "Paul Cézanne", "year_label": "1899", "museum": "Petit Palais, Paris"},
- "cezanne-the-large-bathers": {"title": "De store badende", "artist": "Paul Cézanne", "year_label": "1906", "museum": "Philadelphia Museum of Art"},
- "chardin-soap-bubbles": {"title": "Såpebobler", "artist": "Jean Siméon Chardin", "year_label": "1733", "museum": "Metropolitan Museum of Art, New York"},
-"charioteer-of-delphi": {"title": "Vognstyreren fra Delfi", "artist": "Ukjent kunstner (Hellas)", "year_label": "470 f.Kr.", "museum": "Det arkeologiske museet, Delfi"},
-"chavannes-the-poor-fisherman": {"title": "Den fattige fiskeren", "artist": "Pierre Puvis de Chavannes", "year_label": "1881", "museum": "Musée d'Orsay, Paris"},
-"church-heart-of-the-andes": {"title": "Andesfjellenes hjerte", "artist": "Frederic Edwin Church", "year_label": "1859", "museum": "Metropolitan Museum of Art, New York"},
-"clairin-portrait-of-sarah-bernhardt": {"title": "Portrett av Sarah Bernhardt", "artist": "Georges Clairin", "year_label": "1876", "museum": "Petit Palais, Paris"},
-"claudel-the-mature-age": {"title": "Den modne alder", "artist": "Camille Claudel", "year_label": "1899", "museum": "Musée d'Orsay, Paris"},
- "claudel-the-waltz": {"title": "Valsen", "artist": "Camille Claudel", "year_label": "1893", "museum": "Musée Rodin, Paris"},
- "cole-the-oxbow": {"title": "The Oxbow", "artist": "Thomas Cole", "year_label": "1836", "museum": "Metropolitan Museum of Art, New York"},
- "cole-the-voyage-of-life-youth": {"title": "Livets reise: Ungdommen", "artist": "Thomas Cole", "year_label": "1842", "museum": "National Gallery of Art, Washington"},
- "constable-the-hay-wain": {"title": "Høyvognen", "artist": "John Constable", "year_label": "1821", "museum": "National Gallery, London"},
- "courbet-a-burial-at-ornans": {"title": "Begravelsen i Ornans", "artist": "Gustave Courbet", "year_label": "1850", "museum": "Musée d'Orsay, Paris"},
- "david-cupid-and-psyche": {"title": "Amor og Psyke", "artist": "Jacques-Louis David", "year_label": "1817", "museum": "Cleveland Museum of Art"},
- "degas-l-absinthe": {"title": "Absinten", "artist": "Edgar Degas", "year_label": "1876", "museum": "Musée d'Orsay, Paris"},
- "delaunay-simultaneous-windows-on-the-city": {"title": "Simultane vinduer mot byen", "artist": "Robert Delaunay", "year_label": "1912", "museum": "Hamburger Kunsthalle"},
- "derby-an-experiment-on-a-bird-in-the-air-pump": {"title": "Eksperiment med en fugl i luftpumpen", "artist": "Joseph Wright of Derby", "year_label": "1768", "museum": "National Gallery, London"},
- "doesburg-counter-composition-v": {"title": "Kontrakomposisjon V", "artist": "Theo van Doesburg", "year_label": "1924", "museum": "Stedelijk Museum, Amsterdam"},
- "durer-the-rhinoceros": {"title": "Neshornet", "artist": "Albrecht Dürer", "year_label": "1515", "museum": "Metropolitan Museum of Art, New York"},
- "elder-children-s-games": {"title": "Barneleker", "artist": "Pieter Bruegel den eldre", "year_label": "1560", "museum": "Kunsthistorisches Museum, Wien"},
- "eyck-ghent-altarpiece": {"title": "Gentalteret", "artist": "Jan van Eyck", "year_label": "1432", "museum": "Sankt Bavo-katedralen, Gent"},
- "eyck-madonna-of-chancellor-rolin": {"title": "Kansler Rolins madonna", "artist": "Jan van Eyck", "year_label": "1435", "museum": "Louvre, Paris"},
- "eyck-the-annunciation": {"title": "Bebudelsen", "artist": "Jan van Eyck", "year_label": "1435", "museum": "National Gallery of Art, Washington"},
- "fragonard-young-girl-reading": {"title": "Ung jente som leser", "artist": "Jean-Honoré Fragonard", "year_label": "1769", "museum": "National Gallery of Art, Washington"},
- "francesca-flagellation-of-christ": {"title": "Kristi hudstrykning", "artist": "Piero della Francesca", "year_label": "1460", "museum": "Galleria Nazionale delle Marche, Urbino"},
- "gauguin-mahana-no-atua-day-of-the-god": {"title": "Mahana no atua (Gudens dag)", "artist": "Paul Gauguin", "year_label": "1894", "museum": "Art Institute of Chicago"},
- "gerome-bashi-bazouk": {"title": "Basjibosuk", "artist": "Jean-Léon Gérôme", "year_label": "1869", "museum": "Metropolitan Museum of Art, New York"},
- "gerome-the-snake-charmer": {"title": "Slangetemmeren", "artist": "Jean-Léon Gérôme", "year_label": "1879", "museum": "Clark Art Institute, Williamstown"},
-"giambologna-abduction-of-a-sabine-woman": {"title": "Sabinerinnerovet", "artist": "Giambologna", "year_label": "1583", "museum": "Loggia dei Lanzi, Firenze"},
-"gogh-the-large-plane-trees-road-menders-at-saint-remy": {"title": "De store platanene (Veiarbeidere i Saint-Rémy)", "artist": "Vincent van Gogh", "year_label": "1889", "museum": "Cleveland Museum of Art"},
-"goya-charles-iv-of-spain-and-his-family": {"title": "Karl IV av Spania og hans familie", "artist": "Francisco Goya", "year_label": "1800", "museum": "Pradomuseet, Madrid"},
-"goya-la-maja-desnuda": {"title": "Den nakne maja", "artist": "Francisco Goya", "year_label": "1800", "museum": "Pradomuseet, Madrid"},
-"great-buddha-of-kamakura": {"title": "Den store Buddhaen i Kamakura", "artist": "Ukjent kunstner (Japan)", "year_label": "1252", "museum": "Kōtoku-in, Kamakura"},
- "greco-laocoon": {"title": "Laokoon", "artist": "El Greco", "year_label": "1610", "museum": "National Gallery of Art, Washington"},
- "greco-the-assumption-of-the-virgin": {"title": "Marias himmelfart", "artist": "El Greco", "year_label": "1577", "museum": "Art Institute of Chicago"},
- "gris-man-in-a-cafe": {"title": "Mann på kafé", "artist": "Juan Gris", "year_label": "1912", "museum": "Philadelphia Museum of Art"},
- "gris-the-sunblind": {"title": "Persiennen", "artist": "Juan Gris", "year_label": "1914", "museum": "Tate Modern, London"},
- "grunewald-isenheim-altarpiece": {"title": "Isenheim-alteret", "artist": "Matthias Grünewald", "year_label": "1515", "museum": "Unterlinden-museet, Colmar"},
- "hammersh-i-interior-with-young-woman-seen-from-the-back": {"title": "Interiør med ung kvinne sett bakfra", "artist": "Vilhelm Hammershøi", "year_label": "1904", "museum": "Randers Kunstmuseum"},
- "hiroshige-plum-park-in-kameido": {"title": "Plommeparken i Kameido", "artist": "Utagawa Hiroshige", "year_label": "1857", "museum": "Metropolitan Museum of Art, New York"},
- "hobbema-the-avenue-at-middelharnis": {"title": "Alleen ved Middelharnis", "artist": "Meindert Hobbema", "year_label": "1689", "museum": "National Gallery, London"},
- "hodler-night": {"title": "Natten", "artist": "Ferdinand Hodler", "year_label": "1890", "museum": "Kunstmuseum Bern"},
- "hogarth-marriage-a-la-mode-the-tete-a-tete": {"title": "Ekteskap à la mode: Tête-à-tête", "artist": "William Hogarth", "year_label": "1743", "museum": "National Gallery, London"},
- "hokusai-kajikazawa-in-kai-province": {"title": "Kajikazawa i Kai-provinsen", "artist": "Katsushika Hokusai", "year_label": "1831", "museum": "Art Institute of Chicago"},
- "homer-breezing-up-a-fair-wind": {"title": "Det friskner til (God vind)", "artist": "Winslow Homer", "year_label": "1876", "museum": "National Gallery of Art, Washington"},
- "homer-the-gulf-stream": {"title": "Golfstrømmen", "artist": "Winslow Homer", "year_label": "1899", "museum": "Metropolitan Museum of Art, New York"},
- "hooch-the-courtyard-of-a-house-in-delft": {"title": "Gårdsrommet til et hus i Delft", "artist": "Pieter de Hooch", "year_label": "1658", "museum": "National Gallery, London"},
- "human-headed-winged-lion-lamassu": {"title": "Bevinget løve med menneskehode (lamassu)", "artist": "Ukjent kunstner (Assyria)", "year_label": "870 f.Kr.", "museum": "Metropolitan Museum of Art, New York"},
- "jawlensky-schokko-with-red-hat": {"title": "Schokko med rød hatt", "artist": "Alexej von Jawlensky", "year_label": "1909", "museum": "Columbus Museum of Art"},
- "kandinsky-several-circles": {"title": "Flere sirkler", "artist": "Vasilij Kandinskij", "year_label": "1926", "museum": "Solomon R. Guggenheim Museum, New York"},
- "kandinsky-the-blue-rider": {"title": "Den blå rytter", "artist": "Vasilij Kandinskij", "year_label": "1903", "museum": "Privat eie"},
- "kandinsky-yellow-red-blue": {"title": "Gul-rød-blå", "artist": "Vasilij Kandinskij", "year_label": "1925", "museum": "Centre Pompidou, Paris"},
- "khnopff-i-lock-my-door-upon-myself": {"title": "Jeg låser døren om meg selv", "artist": "Fernand Khnopff", "year_label": "1891", "museum": "Neue Pinakothek, München"}
+ "riace-bronzes": {
+  "title": "Riace-bronsene",
+  "artist": "Ukjent kunstner (Hellas)",
+  "year_label": "460 f.Kr.",
+  "museum": "Det arkeologiske nasjonalmuseet, Reggio Calabria"
+ },
+ "michelangelo-the-last-judgment": {
+  "title": "Dommedag",
+  "artist": "Michelangelo",
+  "year_label": "1541",
+  "museum": "Det sixtinske kapell, Vatikanstaten"
+ },
+ "manet-a-bar-at-the-folies-bergere": {
+  "title": "Baren på Folies-Bergère",
+  "artist": "Édouard Manet",
+  "year_label": "1882",
+  "museum": "Courtauld Gallery, London"
+ },
+ "millet-the-angelus": {
+  "title": "Angelus",
+  "artist": "Jean-François Millet",
+  "year_label": "1859",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "gogh-self-portrait-with-bandaged-ear": {
+  "title": "Selvportrett med bandasjert øre",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Courtauld Gallery, London"
+ },
+ "marc-the-yellow-cow": {
+  "title": "Den gule kua",
+  "artist": "Franz Marc",
+  "year_label": "1911",
+  "museum": "Solomon R. Guggenheim Museum, New York"
+ },
+ "younger-portrait-of-henry-viii": {
+  "title": "Portrett av Henrik VIII",
+  "artist": "Hans Holbein den yngre",
+  "year_label": "1537",
+  "museum": "Thyssen-Bornemisza-museet, Madrid"
+ },
+ "heda-still-life-with-a-gilt-cup": {
+  "title": "Stilleben med forgylt pokal",
+  "artist": "Willem Claesz. Heda",
+  "year_label": "1635",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "boucher-madame-de-pompadour": {
+  "title": "Madame de Pompadour",
+  "artist": "François Boucher",
+  "year_label": "1756",
+  "museum": "Alte Pinakothek, München"
+ },
+ "gan-night-shining-white": {
+  "title": "Nattskinnende hvit",
+  "artist": "Han Gan",
+  "year_label": "750",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "stella-brooklyn-bridge": {
+  "title": "Brooklyn Bridge",
+  "artist": "Joseph Stella",
+  "year_label": "1920",
+  "museum": "Yale University Art Gallery, New Haven"
+ },
+ "vermeer-young-woman-with-a-water-pitcher": {
+  "title": "Ung kvinne med vannmugge",
+  "artist": "Johannes Vermeer",
+  "year_label": "1662",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "equestrian-statue-of-marcus-aurelius": {
+  "title": "Rytterstatuen av Marcus Aurelius",
+  "artist": "Ukjent kunstner (Roma)",
+  "year_label": "175",
+  "museum": "De kapitolinske museer, Roma"
+ },
+ "wilton-diptych": {
+  "title": "Wilton-diptyken",
+  "artist": "Ukjent kunstner",
+  "year_label": "1397",
+  "museum": "National Gallery, London"
+ },
+ "goes-portinari-altarpiece": {
+  "title": "Portinari-altertavlen",
+  "artist": "Hugo van der Goes",
+  "year_label": "1475",
+  "museum": "Uffizi-galleriet, Firenze"
+ },
+ "hiroshige-naruto-whirlpool-awa-province": {
+  "title": "Naruto-virvelen i Awa-provinsen",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1855",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "ingres-the-turkish-bath": {
+  "title": "Det tyrkiske badet",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year_label": "1862",
+  "museum": "Louvre, Paris"
+ },
+ "monet-bridge-over-a-pond-of-water-lilies": {
+  "title": "Bro over en vannliljedam",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "delacroix-women-of-algiers-in-their-apartment": {
+  "title": "Kvinner fra Alger i sitt gemakk",
+  "artist": "Eugène Delacroix",
+  "year_label": "1834",
+  "museum": "Louvre, Paris"
+ },
+ "turner-the-slave-ship": {
+  "title": "Slaveskipet",
+  "artist": "J.M.W. Turner",
+  "year_label": "1840",
+  "museum": "Museum of Fine Arts, Boston"
+ },
+ "angelico-the-annunciation": {
+  "title": "Bebudelsen",
+  "artist": "Fra Angelico",
+  "year_label": "1443",
+  "museum": "Museo di San Marco, Firenze"
+ },
+ "malevich-suprematist-composition-white-on-white": {
+  "title": "Suprematistisk komposisjon: Hvitt på hvitt",
+  "artist": "Kazimir Malevitsj",
+  "year_label": "1918",
+  "museum": "Museum of Modern Art, New York"
+ },
+ "xi-old-trees-level-distance": {
+  "title": "Gamle trær, flat fjernsikt",
+  "artist": "Guo Xi",
+  "year_label": "1080",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "cezanne-boy-in-a-red-waistcoat": {
+  "title": "Gutt med rød vest",
+  "artist": "Paul Cézanne",
+  "year_label": "1890",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "delaroche-the-execution-of-lady-jane-grey": {
+  "title": "Henrettelsen av Lady Jane Grey",
+  "artist": "Paul Delaroche",
+  "year_label": "1833",
+  "museum": "National Gallery, London"
+ },
+ "duccio-madonna-and-child": {
+  "title": "Madonna med barnet",
+  "artist": "Duccio di Buoninsegna",
+  "year_label": "1300",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "mondrian-the-gray-tree": {
+  "title": "Det grå treet",
+  "artist": "Piet Mondrian",
+  "year_label": "1911",
+  "museum": "Kunstmuseum Den Haag"
+ },
+ "asselijn-the-threatened-swan": {
+  "title": "Den truede svanen",
+  "artist": "Jan Asselijn",
+  "year_label": "1650",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "bastien-lepage-joan-of-arc": {
+  "title": "Jeanne d'Arc",
+  "artist": "Jules Bastien-Lepage",
+  "year_label": "1879",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "blake-newton": {
+  "title": "Newton",
+  "artist": "William Blake",
+  "year_label": "1795",
+  "museum": "Tate Britain, London"
+ },
+ "klimt-judith-and-the-head-of-holofernes": {
+  "title": "Judit med Holofernes' hode",
+  "artist": "Gustav Klimt",
+  "year_label": "1901",
+  "museum": "Belvedere, Wien"
+ },
+ "raphael-the-transfiguration": {
+  "title": "Kristi forklarelse",
+  "artist": "Rafael",
+  "year_label": "1520",
+  "museum": "Vatikanmuseene, Vatikanstaten"
+ },
+ "rodin-the-kiss": {
+  "title": "Kysset",
+  "artist": "Auguste Rodin",
+  "year_label": "1889",
+  "museum": "Musée Rodin, Paris"
+ },
+ "botticelli-primavera": {
+  "title": "Primavera",
+  "artist": "Sandro Botticelli",
+  "year_label": "1482",
+  "museum": "Uffizi-galleriet, Firenze"
+ },
+ "courbet-sleep": {
+  "title": "Søvnen",
+  "artist": "Gustave Courbet",
+  "year_label": "1866",
+  "museum": "Petit Palais, Paris"
+ },
+ "courbet-young-ladies-on-the-banks-of-the-seine": {
+  "title": "Frøknene ved bredden av Seinen",
+  "artist": "Gustave Courbet",
+  "year_label": "1857",
+  "museum": "Petit Palais, Paris"
+ },
+ "david-the-death-of-socrates": {
+  "title": "Sokrates' død",
+  "artist": "Jacques-Louis David",
+  "year_label": "1787",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "gogh-almond-blossom": {
+  "title": "Mandelblomst",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Gogh-museet, Amsterdam"
+ },
+ "monet-poppy-field": {
+  "title": "Valmueåker",
+  "artist": "Claude Monet",
+  "year_label": "1873",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "pissarro-boulevard-montmartre-at-night": {
+  "title": "Boulevard Montmartre om natten",
+  "artist": "Camille Pissarro",
+  "year_label": "1897",
+  "museum": "National Gallery, London"
+ },
+ "schiele-seated-woman-with-bent-knee": {
+  "title": "Sittende kvinne med bøyd kne",
+  "artist": "Egon Schiele",
+  "year_label": "1917",
+  "museum": "Nasjonalgalleriet i Praha"
+ },
+ "veronese-the-wedding-at-cana": {
+  "title": "Bryllupet i Kana",
+  "artist": "Paolo Veronese",
+  "year_label": "1563",
+  "museum": "Louvre, Paris"
+ },
+ "aivazovsky-the-ninth-wave": {
+  "title": "Den niende bølgen",
+  "artist": "Ivan Ajvazovskij",
+  "year_label": "1850",
+  "museum": "Det russiske museum, St. Petersburg"
+ },
+ "alma-tadema-the-roses-of-heliogabalus": {
+  "title": "Heliogabalus’ roser",
+  "artist": "Lawrence Alma-Tadema",
+  "year_label": "1888",
+  "museum": "Pérez Simón-samlingen, Mexico"
+ },
+ "altdorfer-the-battle-of-alexander-at-issus": {
+  "title": "Aleksanders slag ved Issos",
+  "artist": "Albrecht Altdorfer",
+  "year_label": "1529",
+  "museum": "Alte Pinakothek, München"
+ },
+ "athenodoros-laocoon-and-his-sons": {
+  "title": "Laokoon og sønnene hans",
+  "artist": "Agesander, Athenodoros og Polydoros",
+  "year_label": "30 f.Kr.",
+  "museum": "Vatikanmuseene, Vatikanstaten"
+ },
+ "bosch-ship-of-fools": {
+  "title": "Narreskipet",
+  "artist": "Hieronymus Bosch",
+  "year_label": "1500",
+  "museum": "Louvre, Paris"
+ },
+ "bronzino-portrait-of-a-young-man": {
+  "title": "Portrett av en ung mann",
+  "artist": "Bronzino",
+  "year_label": "1535",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "bronzino-venus-cupid-folly-and-time": {
+  "title": "Venus, Amor, Dårskapen og Tiden",
+  "artist": "Bronzino",
+  "year_label": "1545",
+  "museum": "National Gallery, London"
+ },
+ "cot-springtime": {
+  "title": "Våren",
+  "artist": "Pierre-Auguste Cot",
+  "year_label": "1873",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "elder-landscape-with-the-fall-of-icarus": {
+  "title": "Landskap med Ikaros' fall",
+  "artist": "Pieter Bruegel den eldre (tilskrevet)",
+  "year_label": "1560",
+  "museum": "De kongelige kunstmuseene i Belgia, Brussel"
+ },
+ "friedrich-the-monk-by-the-sea": {
+  "title": "Munken ved havet",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Alte Nationalgalerie, Berlin"
+ },
+ "gogh-irises": {
+  "title": "Iriser",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "J. Paul Getty Museum, Los Angeles"
+ },
+ "gogh-self-portrait-1887": {
+  "title": "Selvportrett (1887)",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "goya-saturn-devouring-his-son": {
+  "title": "Saturn sluker sin sønn",
+  "artist": "Francisco Goya",
+  "year_label": "1823",
+  "museum": "Pradomuseet, Madrid"
+ },
+ "hiroshige-night-snow-at-kambara": {
+  "title": "Nattsnø i Kambara",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1833",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "klimt-mada-primavesi": {
+  "title": "Mäda Primavesi",
+  "artist": "Gustav Klimt",
+  "year_label": "1912",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "leochares-apollo-belvedere": {
+  "title": "Apollon Belvedere",
+  "artist": "Etter Leochares",
+  "year_label": "130",
+  "museum": "Vatikanmuseene, Vatikanstaten"
+ },
+ "modigliani-jeanne-hebuterne": {
+  "title": "Jeanne Hébuterne",
+  "artist": "Amedeo Modigliani",
+  "year_label": "1919",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "monet-the-japanese-footbridge": {
+  "title": "Den japanske gangbroen",
+  "artist": "Claude Monet",
+  "year_label": "1899",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "monet-the-magpie": {
+  "title": "Skjæra",
+  "artist": "Claude Monet",
+  "year_label": "1869",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "monet-water-lilies-agapanthus": {
+  "title": "Vannliljer (Agapanthus)",
+  "artist": "Claude Monet",
+  "year_label": "1920",
+  "museum": "Cleveland Museum of Art"
+ },
+ "redon-the-cyclops": {
+  "title": "Kyklopen",
+  "artist": "Odilon Redon",
+  "year_label": "1914",
+  "museum": "Kröller-Müller Museum, Otterlo"
+ },
+ "rembrandt-the-storm-on-the-sea-of-galilee": {
+  "title": "Stormen på Genesaretsjøen",
+  "artist": "Rembrandt",
+  "year_label": "1633",
+  "museum": "Isabella Stewart Gardner Museum, Boston"
+ },
+ "whistler-nocturne-in-black-and-gold-the-falling-rocket": {
+  "title": "Nocturne i svart og gull: Den fallende raketten",
+  "artist": "James McNeill Whistler",
+  "year_label": "1875",
+  "museum": "Detroit Institute of Arts"
+ },
+ "arcimboldo-summer": {
+  "title": "Sommeren",
+  "artist": "Giuseppe Arcimboldo",
+  "year_label": "1563",
+  "museum": "Kunsthistorisches Museum, Wien"
+ },
+ "bamberg-horseman": {
+  "title": "Rytteren i Bamberg",
+  "artist": "Ukjent kunstner (Tyskland)",
+  "year_label": "1235",
+  "museum": "Bamberg domkirke"
+ },
+ "bernini-david": {
+  "title": "David",
+  "artist": "Gian Lorenzo Bernini",
+  "year_label": "1624",
+  "museum": "Galleria Borghese, Roma"
+ },
+ "boccioni-states-of-mind-i-the-farewells": {
+  "title": "Sinnstilstander I: Avskjedene",
+  "artist": "Umberto Boccioni",
+  "year_label": "1911",
+  "museum": "Museum of Modern Art, New York"
+ },
+ "breton-the-song-of-the-lark": {
+  "title": "Lerkens sang",
+  "artist": "Jules Breton",
+  "year_label": "1884",
+  "museum": "Art Institute of Chicago"
+ },
+ "caillebotte-the-floor-scrapers": {
+  "title": "Gulvhøvlerne",
+  "artist": "Gustave Caillebotte",
+  "year_label": "1875",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "cassatt-the-child-s-bath": {
+  "title": "Barnets bad",
+  "artist": "Mary Cassatt",
+  "year_label": "1893",
+  "museum": "Art Institute of Chicago"
+ },
+ "cezanne-mont-sainte-victoire-and-the-viaduct-of-the-arc-river-valley": {
+  "title": "Mont Sainte-Victoire og viadukten i Arc-dalen",
+  "artist": "Paul Cézanne",
+  "year_label": "1885",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "degas-little-dancer-aged-fourteen": {
+  "title": "Den lille danserinnen på fjorten år",
+  "artist": "Edgar Degas",
+  "year_label": "1881",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "degas-the-star-l-etoile": {
+  "title": "Stjernen (L'Étoile)",
+  "artist": "Edgar Degas",
+  "year_label": "1877",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "durer-knight-death-and-the-devil": {
+  "title": "Ridderen, Døden og Djevelen",
+  "artist": "Albrecht Dürer",
+  "year_label": "1513",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "durer-melencolia-i": {
+  "title": "Melencolia I",
+  "artist": "Albrecht Dürer",
+  "year_label": "1514",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "eakins-the-gross-clinic": {
+  "title": "Gross-klinikken",
+  "artist": "Thomas Eakins",
+  "year_label": "1875",
+  "museum": "Philadelphia Museum of Art"
+ },
+ "elder-the-peasant-wedding": {
+  "title": "Bondebryllup",
+  "artist": "Pieter Bruegel den eldre",
+  "year_label": "1567",
+  "museum": "Kunsthistorisches Museum, Wien"
+ },
+ "fabriano-adoration-of-the-magi": {
+  "title": "Kongenes tilbedelse",
+  "artist": "Gentile da Fabriano",
+  "year_label": "1423",
+  "museum": "Uffizi-galleriet, Firenze"
+ },
+ "friedrich-the-abbey-in-the-oakwood": {
+  "title": "Klosteret i eikeskogen",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1810",
+  "museum": "Alte Nationalgalerie, Berlin"
+ },
+ "fuseli-the-nightmare": {
+  "title": "Marerittet",
+  "artist": "Henry Fuseli",
+  "year_label": "1781",
+  "museum": "Detroit Institute of Arts"
+ },
+ "gauguin-tahitian-women-on-the-beach": {
+  "title": "Tahitiske kvinner på stranden",
+  "artist": "Paul Gauguin",
+  "year_label": "1891",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "gogh-cafe-terrace-at-night": {
+  "title": "Kaféterrasse om natten",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Kröller-Müller Museum, Otterlo"
+ },
+ "gogh-self-portrait-with-a-straw-hat": {
+  "title": "Selvportrett med stråhatt",
+  "artist": "Vincent van Gogh",
+  "year_label": "1887",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "gogh-the-night-cafe": {
+  "title": "Nattkafeen",
+  "artist": "Vincent van Gogh",
+  "year_label": "1888",
+  "museum": "Yale University Art Gallery, New Haven"
+ },
+ "gogh-the-potato-eaters": {
+  "title": "Potetspiserne",
+  "artist": "Vincent van Gogh",
+  "year_label": "1885",
+  "museum": "Van Gogh-museet, Amsterdam"
+ },
+ "gogh-wheatfield-with-crows": {
+  "title": "Hveteåker med kråker",
+  "artist": "Vincent van Gogh",
+  "year_label": "1890",
+  "museum": "Van Gogh-museet, Amsterdam"
+ },
+ "heem-still-life-with-flowers-in-a-glass-vase": {
+  "title": "Stilleben med blomster i en glassvase",
+  "artist": "Jan Davidsz. de Heem",
+  "year_label": "1665",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "hunt-the-awakening-conscience": {
+  "title": "Den våknende samvittigheten",
+  "artist": "William Holman Hunt",
+  "year_label": "1853",
+  "museum": "Tate Britain, London"
+ },
+ "kirchner-self-portrait-as-a-soldier": {
+  "title": "Selvportrett som soldat",
+  "artist": "Ernst Ludwig Kirchner",
+  "year_label": "1915",
+  "museum": "Allen Memorial Art Museum, Oberlin"
+ },
+ "klimt-beethoven-frieze": {
+  "title": "Beethovenfrisen",
+  "artist": "Gustav Klimt",
+  "year_label": "1902",
+  "museum": "Secession, Wien"
+ },
+ "klimt-death-and-life": {
+  "title": "Død og liv",
+  "artist": "Gustav Klimt",
+  "year_label": "1915",
+  "museum": "Leopold Museum, Wien"
+ },
+ "kollwitz-woman-with-dead-child": {
+  "title": "Kvinne med dødt barn",
+  "artist": "Käthe Kollwitz",
+  "year_label": "1903",
+  "museum": "Etsning (i flere samlinger)"
+ },
+ "kuniyoshi-takiyasha-the-witch-and-the-skeleton-spectre": {
+  "title": "Heksa Takiyasha og skjelettspøkelset",
+  "artist": "Utagawa Kuniyoshi",
+  "year_label": "1844",
+  "museum": "Victoria and Albert Museum, London"
+ },
+ "leighton-flaming-june": {
+  "title": "Flaming June",
+  "artist": "Frederic Leighton",
+  "year_label": "1895",
+  "museum": "Museo de Arte de Ponce, Puerto Rico"
+ },
+ "leighton-the-accolade": {
+  "title": "Ridderslaget",
+  "artist": "Edmund Blair Leighton",
+  "year_label": "1901",
+  "museum": "Privat eie"
+ },
+ "mantegna-lamentation-over-the-dead-christ": {
+  "title": "Begråtelsen av den døde Kristus",
+  "artist": "Andrea Mantegna",
+  "year_label": "1480",
+  "museum": "Pinacoteca di Brera, Milano"
+ },
+ "masaccio-holy-trinity": {
+  "title": "Den hellige treenighet",
+  "artist": "Masaccio",
+  "year_label": "1427",
+  "museum": "Santa Maria Novella, Firenze"
+ },
+ "monet-la-grenouillere": {
+  "title": "La Grenouillère",
+  "artist": "Claude Monet",
+  "year_label": "1869",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "monet-rouen-cathedral-west-facade-sunlight": {
+  "title": "Katedralen i Rouen, vestfasaden i sollys",
+  "artist": "Claude Monet",
+  "year_label": "1894",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "mucha-the-seasons": {
+  "title": "Årstidene",
+  "artist": "Alfons Mucha",
+  "year_label": "1896",
+  "museum": "Plakatserie (i flere samlinger)"
+ },
+ "renoir-two-sisters-on-the-terrace": {
+  "title": "To søstre (På terrassen)",
+  "artist": "Pierre-Auguste Renoir",
+  "year_label": "1881",
+  "museum": "Art Institute of Chicago"
+ },
+ "sargent-el-jaleo": {
+  "title": "El Jaleo",
+  "artist": "John Singer Sargent",
+  "year_label": "1882",
+  "museum": "Isabella Stewart Gardner Museum, Boston"
+ },
+ "schiele-the-embrace": {
+  "title": "Omfavnelsen",
+  "artist": "Egon Schiele",
+  "year_label": "1917",
+  "museum": "Belvedere, Wien"
+ },
+ "sphinx-of-hatshepsut": {
+  "title": "Hatshepsuts sfinks",
+  "artist": "Ukjent kunstner (Egypt)",
+  "year_label": "1470 f.Kr.",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "stella-battle-of-lights-coney-island-mardi-gras": {
+  "title": "Battle of Lights, Coney Island, Mardi Gras",
+  "artist": "Joseph Stella",
+  "year_label": "1914",
+  "museum": "Yale University Art Gallery, New Haven"
+ },
+ "tohaku-pine-trees": {
+  "title": "Furutrær",
+  "artist": "Hasegawa Tōhaku",
+  "year_label": "1595",
+  "museum": "Tokyo nasjonalmuseum"
+ },
+ "waterhouse-hylas-and-the-nymphs": {
+  "title": "Hylas og nymfene",
+  "artist": "John William Waterhouse",
+  "year_label": "1896",
+  "museum": "Manchester Art Gallery"
+ },
+ "watts-hope": {
+  "title": "Håpet",
+  "artist": "George Frederic Watts",
+  "year_label": "1886",
+  "museum": "Tate Britain, London"
+ },
+ "zurbaran-agnus-dei": {
+  "title": "Agnus Dei",
+  "artist": "Francisco de Zurbarán",
+  "year_label": "1640",
+  "museum": "Pradomuseet, Madrid"
+ },
+ "avercamp-winter-landscape-with-ice-skaters": {
+  "title": "Vinterlandskap med skøyteløpere",
+  "artist": "Hendrick Avercamp",
+  "year_label": "1608",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "bernini-the-rape-of-proserpina": {
+  "title": "Bortføringen av Proserpina",
+  "artist": "Gian Lorenzo Bernini",
+  "year_label": "1622",
+  "museum": "Galleria Borghese, Roma"
+ },
+ "bierstadt-the-rocky-mountains-lander-s-peak": {
+  "title": "The Rocky Mountains, Lander's Peak",
+  "artist": "Albert Bierstadt",
+  "year_label": "1863",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "bingham-fur-traders-descending-the-missouri": {
+  "title": "Pelshandlere på vei nedover Missouri",
+  "artist": "George Caleb Bingham",
+  "year_label": "1845",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "bouguereau-the-birth-of-venus": {
+  "title": "Venus' fødsel",
+  "artist": "William-Adolphe Bouguereau",
+  "year_label": "1879",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "brun-marie-antoinette-and-her-children": {
+  "title": "Marie Antoinette og hennes barn",
+  "artist": "Élisabeth Vigée Le Brun",
+  "year_label": "1787",
+  "museum": "Slottet i Versailles"
+ },
+ "caillebotte-paris-street-rainy-day": {
+  "title": "Gate i Paris, regnvær",
+  "artist": "Gustave Caillebotte",
+  "year_label": "1877",
+  "museum": "Art Institute of Chicago"
+ },
+ "caravaggio-judith-beheading-holofernes": {
+  "title": "Judit halshugger Holofernes",
+  "artist": "Caravaggio",
+  "year_label": "1599",
+  "museum": "Palazzo Barberini, Roma"
+ },
+ "caravaggio-medusa": {
+  "title": "Medusa",
+  "artist": "Caravaggio",
+  "year_label": "1597",
+  "museum": "Uffizi-galleriet, Firenze"
+ },
+ "caravaggio-supper-at-emmaus": {
+  "title": "Måltidet i Emmaus",
+  "artist": "Caravaggio",
+  "year_label": "1601",
+  "museum": "National Gallery, London"
+ },
+ "cezanne-the-basket-of-apples": {
+  "title": "Eplekurven",
+  "artist": "Paul Cézanne",
+  "year_label": "1893",
+  "museum": "Art Institute of Chicago"
+ },
+ "chardin-the-ray": {
+  "title": "Skaten",
+  "artist": "Jean Siméon Chardin",
+  "year_label": "1728",
+  "museum": "Louvre, Paris"
+ },
+ "church-niagara": {
+  "title": "Niagara",
+  "artist": "Frederic Edwin Church",
+  "year_label": "1857",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "cot-the-storm": {
+  "title": "Stormen",
+  "artist": "Pierre-Auguste Cot",
+  "year_label": "1880",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "courbet-the-painter-s-studio": {
+  "title": "Malerens atelier",
+  "artist": "Gustave Courbet",
+  "year_label": "1855",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "courbet-the-stone-breakers": {
+  "title": "Steinhoggerne",
+  "artist": "Gustave Courbet",
+  "year_label": "1849",
+  "museum": "Ødelagt i 1945 (tidligere i Dresden)"
+ },
+ "courbet-woman-with-a-parrot": {
+  "title": "Kvinne med papegøye",
+  "artist": "Gustave Courbet",
+  "year_label": "1866",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "cross-the-evening-air": {
+  "title": "Aftenluften",
+  "artist": "Henri-Edmond Cross",
+  "year_label": "1893",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "david-antoine-laurent-lavoisier-and-his-wife": {
+  "title": "Antoine-Laurent Lavoisier og hans kone",
+  "artist": "Jacques-Louis David",
+  "year_label": "1788",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "david-the-coronation-of-napoleon": {
+  "title": "Napoleons kroning",
+  "artist": "Jacques-Louis David",
+  "year_label": "1807",
+  "museum": "Louvre, Paris"
+ },
+ "david-the-emperor-napoleon-in-his-study-at-the-tuileries": {
+  "title": "Keiser Napoleon i arbeidsværelset i Tuileriene",
+  "artist": "Jacques-Louis David",
+  "year_label": "1812",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "degas-the-millinery-shop": {
+  "title": "Hos modisten",
+  "artist": "Edgar Degas",
+  "year_label": "1885",
+  "museum": "Art Institute of Chicago"
+ },
+ "donatello-david": {
+  "title": "David",
+  "artist": "Donatello",
+  "year_label": "1440",
+  "museum": "Museo Nazionale del Bargello, Firenze"
+ },
+ "duccio-maesta": {
+  "title": "Maestà",
+  "artist": "Duccio di Buoninsegna",
+  "year_label": "1311",
+  "museum": "Museo dell'Opera del Duomo, Siena"
+ },
+ "durer-praying-hands": {
+  "title": "Bedende hender",
+  "artist": "Albrecht Dürer",
+  "year_label": "1508",
+  "museum": "Albertina, Wien"
+ },
+ "dying-gaul": {
+  "title": "Den døende galleren",
+  "artist": "Ukjent kunstner (romersk kopi)",
+  "year_label": "220 f.Kr.",
+  "museum": "De kapitolinske museer, Roma"
+ },
+ "elder-adam-and-eve": {
+  "title": "Adam og Eva",
+  "artist": "Lucas Cranach den eldre",
+  "year_label": "1526",
+  "museum": "Courtauld Gallery, London"
+ },
+ "elder-the-triumph-of-death": {
+  "title": "Dødens triumf",
+  "artist": "Pieter Bruegel den eldre",
+  "year_label": "1562",
+  "museum": "Pradomuseet, Madrid"
+ },
+ "fragonard-the-love-letter": {
+  "title": "Kjærlighetsbrevet",
+  "artist": "Jean-Honoré Fragonard",
+  "year_label": "1770",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "friedrich-the-sea-of-ice": {
+  "title": "Ishavet",
+  "artist": "Caspar David Friedrich",
+  "year_label": "1824",
+  "museum": "Hamburger Kunsthalle"
+ },
+ "gainsborough-mr-and-mrs-andrews": {
+  "title": "Herr og fru Andrews",
+  "artist": "Thomas Gainsborough",
+  "year_label": "1750",
+  "museum": "National Gallery, London"
+ },
+ "gauguin-ia-orana-maria-hail-mary": {
+  "title": "Ia Orana Maria (Hill deg, Maria)",
+  "artist": "Paul Gauguin",
+  "year_label": "1891",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "gauguin-the-yellow-christ": {
+  "title": "Den gule Kristus",
+  "artist": "Paul Gauguin",
+  "year_label": "1889",
+  "museum": "Buffalo AKG Art Museum, Buffalo"
+ },
+ "gerard-portrait-of-juliette-recamier": {
+  "title": "Portrett av Juliette Récamier",
+  "artist": "François Gérard",
+  "year_label": "1805",
+  "museum": "Musée Carnavalet, Paris"
+ },
+ "ghiberti-gates-of-paradise": {
+  "title": "Paradisporten",
+  "artist": "Lorenzo Ghiberti",
+  "year_label": "1452",
+  "museum": "Museo dell'Opera del Duomo, Firenze"
+ },
+ "giotto-ognissanti-madonna": {
+  "title": "Ognissanti-madonnaen",
+  "artist": "Giotto",
+  "year_label": "1310",
+  "museum": "Uffizi-galleriet, Firenze"
+ },
+ "gogh-the-bedroom": {
+  "title": "Soverommet",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Art Institute of Chicago"
+ },
+ "gogh-wheat-field-with-cypresses": {
+  "title": "Hveteåker med sypresser",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "goya-manuel-osorio-manrique-de-zuniga": {
+  "title": "Manuel Osorio Manrique de Zúñiga",
+  "artist": "Francisco Goya",
+  "year_label": "1788",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "goya-the-dog": {
+  "title": "Hunden",
+  "artist": "Francisco Goya",
+  "year_label": "1823",
+  "museum": "Pradomuseet, Madrid"
+ },
+ "hippopotamus-william": {
+  "title": "Flodhesten William",
+  "artist": "Ukjent kunstner (Egypt)",
+  "year_label": "1900 f.Kr.",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "hiroshige-shono-driving-rain": {
+  "title": "Slagregn i Shono",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1833",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "ingres-napoleon-i-on-his-imperial-throne": {
+  "title": "Napoleon I på keisertronen",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year_label": "1806",
+  "museum": "Musée de l'Armée, Paris"
+ },
+ "kandinsky-composition-vii": {
+  "title": "Komposisjon VII",
+  "artist": "Vasilij Kandinskij",
+  "year_label": "1913",
+  "museum": "Tretjakovgalleriet, Moskva"
+ },
+ "kirchner-potsdamer-platz": {
+  "title": "Potsdamer Platz",
+  "artist": "Ernst Ludwig Kirchner",
+  "year_label": "1914",
+  "museum": "Neue Nationalgalerie, Berlin"
+ },
+ "klimt-danae": {
+  "title": "Danaë",
+  "artist": "Gustav Klimt",
+  "year_label": "1907",
+  "museum": "Privat eie"
+ },
+ "klimt-the-tree-of-life-stoclet-frieze": {
+  "title": "Livets tre (Stocletfrisen)",
+  "artist": "Gustav Klimt",
+  "year_label": "1909",
+  "museum": "MAK, Wien"
+ },
+ "klint-the-swan-no-17": {
+  "title": "Svanen, nr. 17",
+  "artist": "Hilma af Klint",
+  "year_label": "1915",
+  "museum": "Hilma af Klint-stiftelsen, Stockholm"
+ },
+ "leger-the-city": {
+  "title": "Byen",
+  "artist": "Fernand Léger",
+  "year_label": "1919",
+  "museum": "Philadelphia Museum of Art"
+ },
+ "martorell-saint-george-and-the-dragon": {
+  "title": "Sankt Georg og dragen",
+  "artist": "Bernat Martorell",
+  "year_label": "1435",
+  "museum": "Art Institute of Chicago"
+ },
+ "masaccio-the-tribute-money": {
+  "title": "Skattens mynt",
+  "artist": "Masaccio",
+  "year_label": "1425",
+  "museum": "Brancacci-kapellet, Firenze"
+ },
+ "matisse-goldfish": {
+  "title": "Gullfisker",
+  "artist": "Henri Matisse",
+  "year_label": "1912",
+  "museum": "Pusjkinmuseet, Moskva"
+ },
+ "michelangelo-doni-tondo": {
+  "title": "Doni-tondoen",
+  "artist": "Michelangelo",
+  "year_label": "1507",
+  "museum": "Uffizi-galleriet, Firenze"
+ },
+ "michelangelo-dying-slave": {
+  "title": "Døende slave",
+  "artist": "Michelangelo",
+  "year_label": "1516",
+  "museum": "Louvre, Paris"
+ },
+ "michelangelo-moses": {
+  "title": "Moses",
+  "artist": "Michelangelo",
+  "year_label": "1515",
+  "museum": "San Pietro in Vincoli, Roma"
+ },
+ "monet-garden-at-sainte-adresse": {
+  "title": "Hagen i Sainte-Adresse",
+  "artist": "Claude Monet",
+  "year_label": "1867",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "monet-sunset-on-the-seine-at-lavacourt-winter-effect": {
+  "title": "Solnedgang over Seinen ved Lavacourt, vintereffekt",
+  "artist": "Claude Monet",
+  "year_label": "1880",
+  "museum": "Petit Palais, Paris"
+ },
+ "monet-the-houses-of-parliament-sunset": {
+  "title": "Parlamentsbygningen i London, solnedgang",
+  "artist": "Claude Monet",
+  "year_label": "1903",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "moreau-the-apparition": {
+  "title": "Åpenbaringen",
+  "artist": "Gustave Moreau",
+  "year_label": "1876",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "morisot-summer-s-day": {
+  "title": "Sommerdag",
+  "artist": "Berthe Morisot",
+  "year_label": "1879",
+  "museum": "National Gallery, London"
+ },
+ "moronobu-beauty-looking-back": {
+  "title": "Skjønnhet som ser seg tilbake",
+  "artist": "Hishikawa Moronobu",
+  "year_label": "1690",
+  "museum": "Nasjonalmuseet i Tokyo"
+ },
+ "mucha-job": {
+  "title": "JOB",
+  "artist": "Alfons Mucha",
+  "year_label": "1896",
+  "museum": "Plakat (i flere samlinger)"
+ },
+ "munch-madonna": {
+  "title": "Madonna",
+  "artist": "Edvard Munch",
+  "year_label": "1894",
+  "museum": "Munchmuseet, Oslo"
+ },
+ "munch-the-sick-child": {
+  "title": "Det syke barn",
+  "artist": "Edvard Munch",
+  "year_label": "1886",
+  "museum": "Nasjonalmuseet, Oslo"
+ },
+ "murillo-the-young-beggar": {
+  "title": "Den unge tiggeren",
+  "artist": "Bartolomé Esteban Murillo",
+  "year_label": "1650",
+  "museum": "Louvre, Paris"
+ },
+ "myron-discobolus-lancellotti": {
+  "title": "Diskobolos (Lancellotti)",
+  "artist": "Etter Myron",
+  "year_label": "140",
+  "museum": "Palazzo Massimo alle Terme, Roma"
+ },
+ "raphael-the-alba-madonna": {
+  "title": "Alba-madonnaen",
+  "artist": "Rafael",
+  "year_label": "1510",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "repin-ivan-the-terrible-and-his-son-ivan": {
+  "title": "Ivan den grusomme og hans sønn Ivan",
+  "artist": "Ilja Repin",
+  "year_label": "1885",
+  "museum": "Tretjakovgalleriet, Moskva"
+ },
+ "rossetti-lady-lilith": {
+  "title": "Lady Lilith",
+  "artist": "Dante Gabriel Rossetti",
+  "year_label": "1868",
+  "museum": "Delaware Art Museum, Wilmington"
+ },
+ "rousseau-surprised-tiger-in-a-tropical-storm": {
+  "title": "Overrasket! (Tiger i tropisk storm)",
+  "artist": "Henri Rousseau",
+  "year_label": "1891",
+  "museum": "National Gallery, London"
+ },
+ "rubens-daniel-in-the-lions-den": {
+  "title": "Daniel i løvehulen",
+  "artist": "Peter Paul Rubens",
+  "year_label": "1615",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "rude-la-marseillaise-departure-of-the-volunteers-of-1792": {
+  "title": "La Marseillaise (De frivilliges avmarsj i 1792)",
+  "artist": "François Rude",
+  "year_label": "1836",
+  "museum": "Triumfbuen, Paris"
+ },
+ "sargent-the-daughters-of-edward-darley-boit": {
+  "title": "Døtrene til Edward Darley Boit",
+  "artist": "John Singer Sargent",
+  "year_label": "1882",
+  "museum": "Museum of Fine Arts, Boston"
+ },
+ "sharaku-otani-oniji-iii-as-yakko-edobei": {
+  "title": "Ōtani Oniji III som yakko Edobei",
+  "artist": "Tōshūsai Sharaku",
+  "year_label": "1794",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "simberg-the-wounded-angel": {
+  "title": "Den sårede engelen",
+  "artist": "Hugo Simberg",
+  "year_label": "1903",
+  "museum": "Ateneum, Helsingfors"
+ },
+ "sluter-well-of-moses": {
+  "title": "Mosesbrønnen",
+  "artist": "Claus Sluter",
+  "year_label": "1405",
+  "museum": "Chartreuse de Champmol, Dijon"
+ },
+ "steen-the-merry-family": {
+  "title": "Den muntre familien",
+  "artist": "Jan Steen",
+  "year_label": "1668",
+  "museum": "Rijksmuseum, Amsterdam"
+ },
+ "steinlen-tournee-du-chat-noir": {
+  "title": "Tournée du Chat Noir",
+  "artist": "Théophile Steinlen",
+  "year_label": "1896",
+  "museum": "Plakat (i flere samlinger)"
+ },
+ "the-seated-scribe": {
+  "title": "Den sittende skriveren",
+  "artist": "Ukjent kunstner (Egypt)",
+  "year_label": "2500 f.Kr.",
+  "museum": "Louvre, Paris"
+ },
+ "titian-assumption-of-the-virgin": {
+  "title": "Marias himmelfart",
+  "artist": "Tizian",
+  "year_label": "1518",
+  "museum": "Frari-kirken, Venezia"
+ },
+ "titian-venus-with-a-mirror": {
+  "title": "Venus med speil",
+  "artist": "Tizian",
+  "year_label": "1555",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "turner-rain-steam-and-speed": {
+  "title": "Regn, damp og fart",
+  "artist": "J.M.W. Turner",
+  "year_label": "1844",
+  "museum": "National Gallery, London"
+ },
+ "turner-the-burning-of-the-houses-of-lords-and-commons": {
+  "title": "Overhuset og Underhuset brenner",
+  "artist": "J.M.W. Turner",
+  "year_label": "1835",
+  "museum": "Cleveland Museum of Art"
+ },
+ "uccello-the-battle-of-san-romano": {
+  "title": "Slaget ved San Romano",
+  "artist": "Paolo Uccello",
+  "year_label": "1438",
+  "museum": "National Gallery, London"
+ },
+ "vinci-lady-with-an-ermine": {
+  "title": "Dame med hermelin",
+  "artist": "Leonardo da Vinci",
+  "year_label": "1490",
+  "museum": "Czartoryski-museet, Kraków"
+ },
+ "vinci-the-virgin-of-the-rocks": {
+  "title": "Madonna i grotten",
+  "artist": "Leonardo da Vinci",
+  "year_label": "1486",
+  "museum": "Louvre, Paris"
+ },
+ "vrubel-the-demon-seated": {
+  "title": "Sittende demon",
+  "artist": "Mikhail Vrubel",
+  "year_label": "1890",
+  "museum": "Tretjakovgalleriet, Moskva"
+ },
+ "xi-early-spring": {
+  "title": "Tidlig vår",
+  "artist": "Guo Xi",
+  "year_label": "1072",
+  "museum": "Det nasjonale palassmuseet, Taipei"
+ },
+ "augustus-of-prima-porta": {
+  "title": "Augustus fra Prima Porta",
+  "artist": "Ukjent kunstner (Roma)",
+  "year_label": "20",
+  "museum": "Vatikanmuseene, Vatikanstaten"
+ },
+ "beardsley-the-peacock-skirt": {
+  "title": "Påfuglskjørtet",
+  "artist": "Aubrey Beardsley",
+  "year_label": "1893",
+  "museum": "Illustrasjon til «Salome» (i flere samlinger)"
+ },
+ "bellini-doge-leonardo-loredan": {
+  "title": "Dogen Leonardo Loredan",
+  "artist": "Giovanni Bellini",
+  "year_label": "1501",
+  "museum": "National Gallery, London"
+ },
+ "bellini-the-feast-of-the-gods": {
+  "title": "Gudenes fest",
+  "artist": "Giovanni Bellini og Tizian",
+  "year_label": "1514",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "blake-the-ancient-of-days": {
+  "title": "Den gamle av dager",
+  "artist": "William Blake",
+  "year_label": "1794",
+  "museum": "British Museum, London"
+ },
+ "boccioni-the-street-enters-the-house": {
+  "title": "Gata trenger inn i huset",
+  "artist": "Umberto Boccioni",
+  "year_label": "1911",
+  "museum": "Sprengel Museum, Hannover"
+ },
+ "bonheur-ploughing-in-the-nivernais": {
+  "title": "Pløying i Nivernais",
+  "artist": "Rosa Bonheur",
+  "year_label": "1849",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "bonheur-the-horse-fair": {
+  "title": "Hestemarkedet",
+  "artist": "Rosa Bonheur",
+  "year_label": "1853",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "boucher-the-toilette-of-venus": {
+  "title": "Venus pynter seg",
+  "artist": "François Boucher",
+  "year_label": "1751",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "bouguereau-nymphs-and-satyr": {
+  "title": "Nymfer og satyr",
+  "artist": "William-Adolphe Bouguereau",
+  "year_label": "1873",
+  "museum": "Clark Art Institute, Williamstown"
+ },
+ "bryullov-the-last-day-of-pompeii": {
+  "title": "Pompeiis siste dag",
+  "artist": "Karl Brjullov",
+  "year_label": "1833",
+  "museum": "Det russiske museum, St. Petersburg"
+ },
+ "burne-jones-the-golden-stairs": {
+  "title": "Den gylne trappen",
+  "artist": "Edward Burne-Jones",
+  "year_label": "1880",
+  "museum": "Tate Britain, London"
+ },
+ "burne-jones-the-love-song": {
+  "title": "Kjærlighetssangen",
+  "artist": "Edward Burne-Jones",
+  "year_label": "1877",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "campin-merode-altarpiece": {
+  "title": "Mérode-altertavlen",
+  "artist": "Robert Campin (verksted)",
+  "year_label": "1428",
+  "museum": "Metropolitan Museum of Art (The Cloisters), New York"
+ },
+ "canaletto-piazza-san-marco": {
+  "title": "Markusplassen",
+  "artist": "Canaletto",
+  "year_label": "1728",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "canaletto-the-stonemason-s-yard": {
+  "title": "Steinhoggerens gårdsplass",
+  "artist": "Canaletto",
+  "year_label": "1725",
+  "museum": "National Gallery, London"
+ },
+ "canova-perseus-with-the-head-of-medusa": {
+  "title": "Perseus med Medusas hode",
+  "artist": "Antonio Canova",
+  "year_label": "1806",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "canova-the-three-graces": {
+  "title": "De tre gratier",
+  "artist": "Antonio Canova",
+  "year_label": "1816",
+  "museum": "Eremitasjen, St. Petersburg"
+ },
+ "capitoline-wolf": {
+  "title": "Den kapitolinske ulvinnen",
+  "artist": "Ukjent kunstner",
+  "year_label": "450 f.Kr.",
+  "museum": "De kapitolinske museer, Roma"
+ },
+ "caravaggio-the-crucifixion-of-saint-andrew": {
+  "title": "Korsfestelsen av den hellige Andreas",
+  "artist": "Caravaggio",
+  "year_label": "1607",
+  "museum": "Cleveland Museum of Art"
+ },
+ "caravaggio-the-musicians": {
+  "title": "Musikantene",
+  "artist": "Caravaggio",
+  "year_label": "1597",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "cassatt-little-girl-in-a-blue-armchair": {
+  "title": "Liten jente i en blå lenestol",
+  "artist": "Mary Cassatt",
+  "year_label": "1878",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "cellini-perseus-with-the-head-of-medusa": {
+  "title": "Perseus med Medusas hode",
+  "artist": "Benvenuto Cellini",
+  "year_label": "1554",
+  "museum": "Loggia dei Lanzi, Firenze"
+ },
+ "cezanne-portrait-of-ambroise-vollard": {
+  "title": "Portrett av Ambroise Vollard",
+  "artist": "Paul Cézanne",
+  "year_label": "1899",
+  "museum": "Petit Palais, Paris"
+ },
+ "cezanne-the-large-bathers": {
+  "title": "De store badende",
+  "artist": "Paul Cézanne",
+  "year_label": "1906",
+  "museum": "Philadelphia Museum of Art"
+ },
+ "chardin-soap-bubbles": {
+  "title": "Såpebobler",
+  "artist": "Jean Siméon Chardin",
+  "year_label": "1733",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "charioteer-of-delphi": {
+  "title": "Vognstyreren fra Delfi",
+  "artist": "Ukjent kunstner (Hellas)",
+  "year_label": "470 f.Kr.",
+  "museum": "Det arkeologiske museet, Delfi"
+ },
+ "chavannes-the-poor-fisherman": {
+  "title": "Den fattige fiskeren",
+  "artist": "Pierre Puvis de Chavannes",
+  "year_label": "1881",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "church-heart-of-the-andes": {
+  "title": "Andesfjellenes hjerte",
+  "artist": "Frederic Edwin Church",
+  "year_label": "1859",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "clairin-portrait-of-sarah-bernhardt": {
+  "title": "Portrett av Sarah Bernhardt",
+  "artist": "Georges Clairin",
+  "year_label": "1876",
+  "museum": "Petit Palais, Paris"
+ },
+ "claudel-the-mature-age": {
+  "title": "Den modne alder",
+  "artist": "Camille Claudel",
+  "year_label": "1899",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "claudel-the-waltz": {
+  "title": "Valsen",
+  "artist": "Camille Claudel",
+  "year_label": "1893",
+  "museum": "Musée Rodin, Paris"
+ },
+ "cole-the-oxbow": {
+  "title": "The Oxbow",
+  "artist": "Thomas Cole",
+  "year_label": "1836",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "cole-the-voyage-of-life-youth": {
+  "title": "Livets reise: Ungdommen",
+  "artist": "Thomas Cole",
+  "year_label": "1842",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "constable-the-hay-wain": {
+  "title": "Høyvognen",
+  "artist": "John Constable",
+  "year_label": "1821",
+  "museum": "National Gallery, London"
+ },
+ "courbet-a-burial-at-ornans": {
+  "title": "Begravelsen i Ornans",
+  "artist": "Gustave Courbet",
+  "year_label": "1850",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "david-cupid-and-psyche": {
+  "title": "Amor og Psyke",
+  "artist": "Jacques-Louis David",
+  "year_label": "1817",
+  "museum": "Cleveland Museum of Art"
+ },
+ "degas-l-absinthe": {
+  "title": "Absinten",
+  "artist": "Edgar Degas",
+  "year_label": "1876",
+  "museum": "Musée d'Orsay, Paris"
+ },
+ "delaunay-simultaneous-windows-on-the-city": {
+  "title": "Simultane vinduer mot byen",
+  "artist": "Robert Delaunay",
+  "year_label": "1912",
+  "museum": "Hamburger Kunsthalle"
+ },
+ "derby-an-experiment-on-a-bird-in-the-air-pump": {
+  "title": "Eksperiment med en fugl i luftpumpen",
+  "artist": "Joseph Wright of Derby",
+  "year_label": "1768",
+  "museum": "National Gallery, London"
+ },
+ "doesburg-counter-composition-v": {
+  "title": "Kontrakomposisjon V",
+  "artist": "Theo van Doesburg",
+  "year_label": "1924",
+  "museum": "Stedelijk Museum, Amsterdam"
+ },
+ "durer-the-rhinoceros": {
+  "title": "Neshornet",
+  "artist": "Albrecht Dürer",
+  "year_label": "1515",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "elder-children-s-games": {
+  "title": "Barneleker",
+  "artist": "Pieter Bruegel den eldre",
+  "year_label": "1560",
+  "museum": "Kunsthistorisches Museum, Wien"
+ },
+ "eyck-ghent-altarpiece": {
+  "title": "Gentalteret",
+  "artist": "Jan van Eyck",
+  "year_label": "1432",
+  "museum": "Sankt Bavo-katedralen, Gent"
+ },
+ "eyck-madonna-of-chancellor-rolin": {
+  "title": "Kansler Rolins madonna",
+  "artist": "Jan van Eyck",
+  "year_label": "1435",
+  "museum": "Louvre, Paris"
+ },
+ "eyck-the-annunciation": {
+  "title": "Bebudelsen",
+  "artist": "Jan van Eyck",
+  "year_label": "1435",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "fragonard-young-girl-reading": {
+  "title": "Ung jente som leser",
+  "artist": "Jean-Honoré Fragonard",
+  "year_label": "1769",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "francesca-flagellation-of-christ": {
+  "title": "Kristi hudstrykning",
+  "artist": "Piero della Francesca",
+  "year_label": "1460",
+  "museum": "Galleria Nazionale delle Marche, Urbino"
+ },
+ "gauguin-mahana-no-atua-day-of-the-god": {
+  "title": "Mahana no atua (Gudens dag)",
+  "artist": "Paul Gauguin",
+  "year_label": "1894",
+  "museum": "Art Institute of Chicago"
+ },
+ "gerome-bashi-bazouk": {
+  "title": "Basjibosuk",
+  "artist": "Jean-Léon Gérôme",
+  "year_label": "1869",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "gerome-the-snake-charmer": {
+  "title": "Slangetemmeren",
+  "artist": "Jean-Léon Gérôme",
+  "year_label": "1879",
+  "museum": "Clark Art Institute, Williamstown"
+ },
+ "giambologna-abduction-of-a-sabine-woman": {
+  "title": "Sabinerinnerovet",
+  "artist": "Giambologna",
+  "year_label": "1583",
+  "museum": "Loggia dei Lanzi, Firenze"
+ },
+ "gogh-the-large-plane-trees-road-menders-at-saint-remy": {
+  "title": "De store platanene (Veiarbeidere i Saint-Rémy)",
+  "artist": "Vincent van Gogh",
+  "year_label": "1889",
+  "museum": "Cleveland Museum of Art"
+ },
+ "goya-charles-iv-of-spain-and-his-family": {
+  "title": "Karl IV av Spania og hans familie",
+  "artist": "Francisco Goya",
+  "year_label": "1800",
+  "museum": "Pradomuseet, Madrid"
+ },
+ "goya-la-maja-desnuda": {
+  "title": "Den nakne maja",
+  "artist": "Francisco Goya",
+  "year_label": "1800",
+  "museum": "Pradomuseet, Madrid"
+ },
+ "great-buddha-of-kamakura": {
+  "title": "Den store Buddhaen i Kamakura",
+  "artist": "Ukjent kunstner (Japan)",
+  "year_label": "1252",
+  "museum": "Kōtoku-in, Kamakura"
+ },
+ "greco-laocoon": {
+  "title": "Laokoon",
+  "artist": "El Greco",
+  "year_label": "1610",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "greco-the-assumption-of-the-virgin": {
+  "title": "Marias himmelfart",
+  "artist": "El Greco",
+  "year_label": "1577",
+  "museum": "Art Institute of Chicago"
+ },
+ "gris-man-in-a-cafe": {
+  "title": "Mann på kafé",
+  "artist": "Juan Gris",
+  "year_label": "1912",
+  "museum": "Philadelphia Museum of Art"
+ },
+ "gris-the-sunblind": {
+  "title": "Persiennen",
+  "artist": "Juan Gris",
+  "year_label": "1914",
+  "museum": "Tate Modern, London"
+ },
+ "grunewald-isenheim-altarpiece": {
+  "title": "Isenheim-alteret",
+  "artist": "Matthias Grünewald",
+  "year_label": "1515",
+  "museum": "Unterlinden-museet, Colmar"
+ },
+ "hammersh-i-interior-with-young-woman-seen-from-the-back": {
+  "title": "Interiør med ung kvinne sett bakfra",
+  "artist": "Vilhelm Hammershøi",
+  "year_label": "1904",
+  "museum": "Randers Kunstmuseum"
+ },
+ "hiroshige-plum-park-in-kameido": {
+  "title": "Plommeparken i Kameido",
+  "artist": "Utagawa Hiroshige",
+  "year_label": "1857",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "hobbema-the-avenue-at-middelharnis": {
+  "title": "Alleen ved Middelharnis",
+  "artist": "Meindert Hobbema",
+  "year_label": "1689",
+  "museum": "National Gallery, London"
+ },
+ "hodler-night": {
+  "title": "Natten",
+  "artist": "Ferdinand Hodler",
+  "year_label": "1890",
+  "museum": "Kunstmuseum Bern"
+ },
+ "hogarth-marriage-a-la-mode-the-tete-a-tete": {
+  "title": "Ekteskap à la mode: Tête-à-tête",
+  "artist": "William Hogarth",
+  "year_label": "1743",
+  "museum": "National Gallery, London"
+ },
+ "hokusai-kajikazawa-in-kai-province": {
+  "title": "Kajikazawa i Kai-provinsen",
+  "artist": "Katsushika Hokusai",
+  "year_label": "1831",
+  "museum": "Art Institute of Chicago"
+ },
+ "homer-breezing-up-a-fair-wind": {
+  "title": "Det friskner til (God vind)",
+  "artist": "Winslow Homer",
+  "year_label": "1876",
+  "museum": "National Gallery of Art, Washington"
+ },
+ "homer-the-gulf-stream": {
+  "title": "Golfstrømmen",
+  "artist": "Winslow Homer",
+  "year_label": "1899",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "hooch-the-courtyard-of-a-house-in-delft": {
+  "title": "Gårdsrommet til et hus i Delft",
+  "artist": "Pieter de Hooch",
+  "year_label": "1658",
+  "museum": "National Gallery, London"
+ },
+ "human-headed-winged-lion-lamassu": {
+  "title": "Bevinget løve med menneskehode (lamassu)",
+  "artist": "Ukjent kunstner (Assyria)",
+  "year_label": "870 f.Kr.",
+  "museum": "Metropolitan Museum of Art, New York"
+ },
+ "jawlensky-schokko-with-red-hat": {
+  "title": "Schokko med rød hatt",
+  "artist": "Alexej von Jawlensky",
+  "year_label": "1909",
+  "museum": "Columbus Museum of Art"
+ },
+ "kandinsky-several-circles": {
+  "title": "Flere sirkler",
+  "artist": "Vasilij Kandinskij",
+  "year_label": "1926",
+  "museum": "Solomon R. Guggenheim Museum, New York"
+ },
+ "kandinsky-the-blue-rider": {
+  "title": "Den blå rytter",
+  "artist": "Vasilij Kandinskij",
+  "year_label": "1903",
+  "museum": "Privat eie"
+ },
+ "kandinsky-yellow-red-blue": {
+  "title": "Gul-rød-blå",
+  "artist": "Vasilij Kandinskij",
+  "year_label": "1925",
+  "museum": "Centre Pompidou, Paris"
+ },
+ "khnopff-i-lock-my-door-upon-myself": {
+  "title": "Jeg låser døren om meg selv",
+  "artist": "Fernand Khnopff",
+  "year_label": "1891",
+  "museum": "Neue Pinakothek, München"
+ },
+ "khnopff-the-caress": {
+  "title": "Kjærtegnet",
+  "artist": "Fernand Khnopff",
+  "year_label": "1896",
+  "museum": "De kongelige kunstmuseene i Belgia, Brussel"
+ },
+ "klee-castle-and-sun": {
+  "title": "Slott og sol",
+  "artist": "Paul Klee",
+  "year_label": "1928",
+  "museum": "Privat eie"
+ },
+ "klint-the-ten-largest-no-7-adulthood": {
+  "title": "De ti største, nr. 7, Voksenalderen",
+  "artist": "Hilma af Klint",
+  "year_label": "1907",
+  "museum": "Hilma af Klint-stiftelsen, Stockholm"
+ },
+ "leger-three-women": {
+  "title": "Tre kvinner",
+  "artist": "Fernand Léger",
+  "year_label": "1921",
+  "museum": "Museum of Modern Art, New York"
+ },
+ "lehmbruck-kneeling-woman": {
+  "title": "Knelende kvinne",
+  "artist": "Wilhelm Lehmbruck",
+  "year_label": "1911",
+  "museum": "Lehmbruck Museum, Duisburg"
+ }
 }
