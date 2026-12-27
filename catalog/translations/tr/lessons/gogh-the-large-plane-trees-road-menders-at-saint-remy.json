@@ -1,0 +1,51 @@
+{
+ "teaser": "Tuvali tükenince bu sokak manzarasını desenli bir ev kumaşının üzerine resmetti.",
+ "lesson": [
+  {"type": "text", "text": "Kolunda sepetiyle bir kadın geçiyor. Siyahlar giymiş iki kadın durmuş konuşuyor. Ötede bir adam, bir taş levhanın üzerine iki büklüm eğilmiş. Ressamı fark eden yok. Yarım saniye sonra hepsi kıpırdamış olacak. Ama resim sokağı tam şu anda yakalıyor: 1889 sonlarında, sıradan bir iş günü öğleden sonrasında."},
+  {"type": "text", "text": "Burası Provence'ın küçük kasabası Saint-Rémy'nin ana bulvarı. İşçiler kaldırımı söküp yeniden döşüyor, her yer kum yığınları ve kesme taşlarla darmadağın. O sırada kasabanın hemen dışındaki akıl hastanesinde yaşayan Van Gogh'un, bir görevli eşliğinde yürüyerek kasabaya inmesine izin vardı. Şövalesini yol çalışmasının ortasına kurdu."},
+  {"type": "text", "text": "Kimlerin orada olduğunu çözmek biraz zaman alıyor, çünkü insanlar küçücük, ağaçlar devasa. Resme adını veren işçiler kendi şantiyelerinde neredeyse kaybolup gidiyor."},
+  {"type": "find", "text": "Mavi ceketli bir yol işçisi taş blokların arasında işine eğilmiş. Onu bulabilir misin?", "spots": [
+   {"title": "Çalışan adam", "text": "Koyu bir kasket, mavi bir sırt, kollar için birkaç fırça vuruşu: sokağın sağında soluk renkli taş blokların üzerine eğiliyor. Arkasında, resmin kenarından bir arabanın mavi tekerleği görünüyor."}
+  ]},
+  {"type": "text", "text": "Başlığın kahramanı o, ama payına bir düzine kadar fırça darbesi düşmüş. Van Gogh'un dikkatinin asıl nereye gittiği belli. Sahneyi kardeşi Theo'ya, dev çınarların altında kaldırımı onaran insanlar diye anlattı ve gözüne çarpanları saydı: kum yığınları, taşlar ve devasa gövdeler."},
+  {"type": "fact", "text": "Çınarlar kabuklarını pul pul döker; gövdeleri gri, krem ve yeşil lekelerle kalır, biraz kamuflaj gibi. Van Gogh bu doğal yamalı deseni mavi, leylak ve zeytin yeşili çizgilere dönüştürüyor."},
+  {"type": "text", "text": "Gövdeler mekânla zekice bir oyun oynuyor. Bildik bir sokak manzarasında gözün yol boyunca dosdoğru kaçış noktasına, yani paralel çizgilerin buluşuyormuş gibi göründüğü yere kayar. Burada ise yana yatmış devler yolu kesiyor ve aralarından bakman gerekiyor."},
+  {"type": "lines", "text": "Gövdeleri ve kestikleri sokağı gözünle izle.", "lines": [
+   {"label": "İlk dev", "text": "En yakındaki gövde sol üstten resme giriyor ve ön plana iniyor. Yanındaki ev kapısından kat kat geniş."},
+   {"label": "İkinci kolu", "text": "Aynı gövde çatallanıyor: birincinin yanında ikinci bir iri kol yükseliyor. İkisi birlikte, manzaranın neredeyse üçte birini kapatan bir kabuk duvarı örüyor."},
+   {"label": "Uzaktaki ağaçlar", "text": "Arkadaki ağaçlar başka yönlere eğilip dallanıyor. Böylece ağaçlar hizaya girmiş bir sıra gibi durmuyor, bir dans topluluğu gibi salınıyor."},
+   {"label": "Sokak", "text": "Yolun kendisi, gövdelerin arkasından geçen ince, sarı bir güneş şeridi. Kasabanın hayatı aralıklarda akıyor."}
+  ]},
+  {"type": "key", "text": "Boyut, ressamın neyi önemsediğini gösterir. Burada resmin çoğunu ağaçlar kaplıyor; adı başlıkta geçenler dahil bütün insanlar artan boşluklara sığdırılmış."},
+  {"type": "text", "text": "Bütün bu boyanın altında bir sır var. O haftalarda Van Gogh'un tuvali tükenmişti ve Theo'nun Paris'ten yollayacağı yeni ruloyu bekliyordu. Beklemedi. Üzerinde minik kırmızı baklava desenleri basılı, sıradan bir pamuklu kumaş parçası aldı ve resmi onun üstüne yaptı."},
+  {"type": "fact", "text": "Resmin aslına bakınca, kumaşı boş bıraktığı ya da boyayı ince sürdüğü yerlerde küçük kırmızı baklavalar hâlâ seçiliyor. Resmin tamamı yaklaşık 73'e 92 cm, yani küçük bir masa örtüsü kadar."},
+  {"type": "text", "text": "Açık havada hızlı çalıştı, çünkü mevsim geçip gidiyordu: tepedeki yapraklar çoktan sararıp turuncuya dönmüş. Acelesi her yerden belli: gövdelerin çevresine koyu dış çizgiler çekilmiş, zemin de kalın, kopuk fırça vuruşlarıyla çalkalanıyor."},
+  {"type": "tour", "title": "Gövdelerin arasındaki hayat", "text": "Kasaba hayatından dört hızlı eskiz, her biri yalnızca birkaç boya dokunuşu.", "spots": [
+   {"title": "Sepetli kadın", "text": "Sol kenarda koyu renk etekli, mavi üstlü bir kadın; kolunda yuvarlak, turuncu bir sepet taşıyor. Yüzünü sokağa doğru çevirmiş."},
+   {"title": "Siyahlı iki kadın", "text": "Büyük gövdenin yanında birbirine sokulmuşlar, belki sohbet ediyorlar. Yüzleri birer soluk boya lekesi."},
+   {"title": "Güneşteki işçiler", "text": "Ortadaki aydınlık boşlukta iki üç gri figür eğilmiş, yük çekiyor. O kadar hafif çizilmişler ki neredeyse kumun içinde eriyorlar."},
+   {"title": "Sokak lambası", "text": "Yeşil demirden bir havagazı lambası, modern kasaba hayatının tek işareti. Düz direği, yatık gövdeler arasında ender bir dikey çizgi."}
+  ]},
+  {"type": "text", "text": "Sonuçtan memnun kalınca, hastaneye döndüğünde sahneyi bir kez daha, bu sefer gerçek tuvale ve daha özenle resmetti. Daha sakin, daha bitmiş olan o ikinci versiyon bugün Washington'daki Phillips Koleksiyonu'nda. Cleveland'daki ise yerinde yapılanı; havasında yol çalışmasının tozu var."},
+  {"type": "explore", "spots": [
+   {"title": "Taş yığını", "text": "Her biri mavi gri bir çizgiyle çevrilmiş, içi krem ya da pembeyle doldurulmuş yuvarlak parke taşları. Yığın ön planı kırılan bir dalga gibi dolduruyor."},
+   {"title": "Kırmızı perdeler", "text": "Sarı ev cephesinde, yeşil panjurların arasında kırmızı beyaz perdeli bir pencere parlıyor. Şantiyenin hemen arkasında birileri yaşıyor."},
+   {"title": "Sonbahar tacı", "text": "Dalların arası kısa, kıvrık vuruşlarla yapılmış turuncu ve sarı yapraklarla tıka basa dolu; aralarda gökyüzünden ince mavi dilimler."},
+   {"title": "Kesme kaldırım taşları", "text": "İri, soluk bloklar döşenmeyi bekliyor; kalın beyaz boyayla, mor gölgelerle yapılmış. Sağ alt köşeden çapraz bir sıra halinde ilerliyorlar."},
+   {"title": "Çizgili kabuk", "text": "Gövdeden aşağı mavi, leylak, yeşil ve krem çizgiler iniyor, kenarlarında koyu dış çizgi. Kahverengi ise yok denecek kadar az."},
+   {"title": "Hendek", "text": "Yolun kazılmış bir şeridi, geri kalanından daha koyu ve çamurlu. Eski kaplama buradan sökülmüş."}
+  ]}
+ ],
+ "quiz": [
+  {"question": "Bu resim neyin üzerine yapıldı?", "options": ["Ahşap bir kapı panosuna", "Küçük kırmızı baklava desenli pamuklu kumaşa", "Paris'ten gönderilen ince keten tuvale"], "explanation": "Tuvali tükenmişti, o da desenli bir ev kumaşı kullandı."},
+  {"question": "Sahnedeki işçiler ne yapıyordu?", "options": ["Ana caddenin kaldırımını onarıyordu", "Zeytin topluyordu", "Çınar ağaçlarını kesiyordu"], "explanation": "Saint-Rémy'nin bulvarı sökülüp yeniden döşeniyordu."},
+  {"question": "Van Gogh bu resmi yaparken nerede yaşıyordu?", "options": ["Paris'te, kardeşinin yanında", "Arles'daki Sarı Ev'de", "Saint-Rémy'nin hemen dışındaki akıl hastanesinde"], "explanation": "Hastaneden kasabaya bir görevli eşliğinde yürüyordu."},
+  {"question": "Resmin büyük bölümünü ne kaplıyor?", "options": ["Yol işçileri", "Çınar ağaçlarının gövdeleri", "Gökyüzü"], "explanation": "Ağaçlar resme hâkim; insanlar aralıklara sığdırılmış."},
+  {"question": "Sahnenin daha bitmiş olan ikinci versiyonu nerede?", "options": ["Washington'daki Phillips Koleksiyonu'nda", "Paris'teki Louvre'da", "Hiçbir yerde: yok edildi"], "explanation": "Sahneyi gerçek tuvale yeniden resmetti; o versiyon Phillips Koleksiyonu'nda."}
+ ],
+ "facts": [
+  {"text": "Yol işçileri resimdeki en büyük figürlerdir.", "explanation": "Küçücükler; taşlarla gövdelerin arasında birkaç fırça vuruşuyla çizilmişler."},
+  {"text": "Van Gogh bu versiyonu açık havada, olay yerinde yaptı.", "explanation": "Sokakta, yol çalışmasının ortasında çalıştı; ikinci versiyonu sonradan yaptı."},
+  {"text": "Çınarların gövdeleri çoğunlukla kahverengiye boyanmıştır.", "explanation": "Lekeli kabuğu andıran mavi, leylak, yeşil ve krem çizgiler kullandı."}
+ ]
+}
