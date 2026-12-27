@@ -1,0 +1,51 @@
+{
+ "teaser": "Tizenhárom királyi személy, egy festő az árnyékban, és egy nyitott kérdés: kigúnyolja őket a festő?",
+ "lesson": [
+  {"type": "text", "text": "1967-ben a kolumbiai festő, Fernando Botero megfestette Az elnöki családot: felfújt elnök, tábornok, püspök, szőrmébe burkolt feleség, hátul pedig félig elbújva maga a művész a vásznával. A tréfa azért talál, mert egy 167 évvel korábban, Madridban kitalált receptet másol. Íme az eredeti."},
+  {"type": "text", "text": "Goya 1800-ban és 1801-ben festette. Épp akkor nevezték ki első udvari festőnek, ennél magasabb rangot művész nem érhetett el Spanyolországban. Az új tisztség legnagyobb próbája a IV. Károly spanyol királyt és rokonait ábrázoló csoportkép volt. A vászon körülbelül 2,8 méter magas és 3,4 méter széles."},
+  {"type": "text", "text": "Tizennégy ember áll a teremben. Tizenhárman selyemben, érdemszalagokkal és gyémántokkal pompáznak. A tizennegyedik egyszerű, sötét ruhát visel, és semmiféle címe nincs. Könnyű átsiklani fölötte, és valószínűleg pont ezt akarta."},
+  {"type": "find", "text": "Valaki itt nem tartozik a családhoz: félrehúzódva áll a sötétben. Észreveszed?", "spots": [
+   {"title": "Maga Goya", "text": "A festő a többiek mögött, árnyékban áll, és ránk néz. A bal szélen magas vásznának éle dől be a képbe. Figyeli a jelenetet, amelyet pénzért kell hízelgően megfestenie."}
+  ]},
+  {"type": "text", "text": "Azzal, hogy magát is belopta a képbe, Goya a példaképe, Velázquez előtt tisztelgett, aki 1656-ban a Las Meninason ugyanezt tette. Velázquez azonban büszkén áll a fényben, Goya viszont a homályban marad. Megmutatja, hogy ott volt, de ennél többet nem árul el magáról."},
+  {"type": "fact", "text": "Goya nem kérte, hogy a tizenhárom királyi modell hetekig együtt álljon neki. Elutazott az aranjuezi palotába, és mindegyik arcot külön festette meg, gyors olajvázlatokon, vörösesbarna alapra. Közülük öt ma is a Pradóban függ."},
+  {"type": "text", "text": "Amikor az arcok megvoltak, úgy rendezte el a családot, mint a meghajláshoz felsorakozó színészeket. A sorrend nem véletlen: elárulja, ki számított igazán az udvarban."},
+  {"type": "lines", "text": "Nézd, hogyan épül fel a sor.", "lines": [
+   {"label": "A közép", "text": "A kép kellős közepe nem a királyé, hanem Mária Lujza királynéé. Az udvarban sokan úgy hitték, hogy ő és a kegyence, Godoy irányítják az országot. Goya elrendezése egyetért velük."},
+   {"label": "A trónörökös köre", "text": "Bal oldalon a kékbe öltözött Ferdinánd trónörökös lép előre, vele az öccse, egy idős nagynéni és egy fiatal nő."},
+   {"label": "A király köre", "text": "Jobb oldalon IV. Károly áll a fivérével, egyik lányával és egy fiatal párral, akik kisbabát tartanak. A király elöl van, mégis oldalra szorult."},
+   {"label": "Fény balról", "text": "A fény valahonnan a bal szélen túlról érkezik, és súrolva éri az alakokat. Minden ékszert és érdemrendet lángra lobbant, a hátsó fal viszont homályban marad."}
+  ]},
+  {"type": "text", "text": "És most a kérdés, amely két évszázada kíséri a képet: kegyetlenek ezek a portrék? A király üres tekintetűnek, a királyné testesnek és keménynek látszik. Egy gyakran Théophile Gautier francia írónak tulajdonított mondás szerint olyanok, mint „a sarki fűszeres, aki épp megnyerte a lottót”."},
+  {"type": "text", "text": "A mai történészek többsége kétli, hogy Goya sértegetni akart volna: szüksége volt az állásra, és a családnak tetszett az eredmény. A királyné azt írta, hogy a róla készült vázlat sikerült a legjobban. Amit gúnynak olvasunk, talán csak őszinteség. Goya olyannak festette az arcokat, amilyennek látta őket, egy hízelgéshez szokott udvarban."},
+  {"type": "key", "text": "Goya a ruháknak megadott minden pompát, amit festék adhat, a bennük álló embereknek viszont egy szemernyivel sem több szépséget a valóságosnál. Ettől az ellentéttől hat olyan modernnek a kép."},
+  {"type": "text", "text": "A ruhákat érdemes lassan végigböngészni. A terem túlsó végéből hímzésnek, fátyolszövetnek és drágakőnek látszanak, közelről viszont pöttyökre, karcolásokra és festékpacákra esnek szét. És néhány arc mögött külön történet rejlik."},
+  {"type": "explore", "spots": [
+   {"title": "A királyné", "text": "Mária Lujza határozott, elégedett arccal fordítja el a fejét, hajában gyémántnyíl csillog. Karjával úgy öleli át a lányát, hogy a póz a Las Meninas kis infánsnőjét idézi."},
+   {"title": "A király", "text": "IV. Károly pirospozsgás és jóindulatú, a mellén királyi rendek csillagai és szalagjai. A vadászatot és az órajavítást sokkal jobban szerette, mint a kormányzást."},
+   {"title": "A rejtett arc", "text": "Ez a fiatal nő elfordul, így nem látjuk a vonásait. Valószínűleg a trónörökös leendő feleségét jelképezi, akit még nem választottak ki. Az arc üresen maradt, és később sem kellett pótolni."},
+   {"title": "A nagynéni", "text": "Mária Jozefa, a király idős nővére két váll között kukucskál ki, halántékán sötét szépségtapasszal. Nem sokkal a portré elkészülte után meghalt."},
+   {"title": "A trónörökös", "text": "A kék ruhás Ferdinánd körülbelül tizenhat éves volt. Nyolc évvel később letaszította a trónról a saját apját."},
+   {"title": "Festett arany", "text": "A királyné ruhája sárga, fehér és fekete foltok vihara, egyetlen megrajzolt szál sincs benne. A hímzést a szemed rakja össze magától."},
+   {"title": "A kisbaba", "text": "A terem legfiatalabbja a király unokája; édesanyja, a király egyik lánya tartja a karján. Ugyanolyan kék-fehér szalagot visel, mint a felnőtt férfiak."},
+   {"title": "Képek a falon", "text": "A család mögött két nagy, sötét festmény függ. Nehéz kivenni őket, és a kutatók máig vitatkoznak, mit ábrázolnak."}
+  ]},
+  {"type": "fact", "text": "A királyné kezét fogó piros ruhás kisfiú, Francisco de Paula, hatéves volt. Az udvari pletyka szerint gyanúsan hasonlított a királyné kegyencére, Godoyra, ezt a szóbeszédet azonban soha nem bizonyították."},
+  {"type": "text", "text": "A terem nyugalma nem tartott sokáig. 1808-ban Napóleon csapatai bevonultak Spanyolországba. Ferdinánd lemondásra kényszerítette az apját, majd mindkettejüket Franciaországba csalták, és rávették őket, hogy adják át a koronát Napóleon fivérének. Az egész csillogó sort a modellülés után nyolc éven belül lesöpörték a színpadról."},
+  {"type": "fact", "text": "Ez volt az utolsó csoportkép, amelyet a királyi család Goyától rendelt. Ő udvari festő maradt, de késői nagy művei nem szalagokról és gyémántokról szólnak, hanem háborúról, őrületről és félelemről."},
+  {"type": "text", "text": "Gondolj hát újra Botero kövér elnökére és a hátul bujkáló festőre. Egy hivatalos államportré betarthatja a műfaj minden szabályát, és mégis töprenghetsz, mit gondolt valójában a művész. Ez az ötlet itt kezdődik, egy árnyékban álló férfival és egy középen álló királynéval."}
+ ],
+ "quiz": [
+  {"question": "Ki áll a festmény közepén?", "options": ["IV. Károly király", "Mária Lujza királyné", "Goya"], "explanation": "A közép a királynéé, ami megfelel az udvarban betöltött valódi befolyásának."},
+  {"question": "Hová festette magát Goya?", "options": ["Hátra balra, árnyékba, a vászna mellé", "Egy fali tükörbe", "Előre, térdelve"], "explanation": "A sötétben áll, a trónörökös köre mögött."},
+  {"question": "Melyik korábbi festmény előtt tisztelgett Goya azzal, hogy magát is megfestette?", "options": ["A Mona Lisa előtt", "Az éjjeli őrjárat előtt", "Velázquez Las Meninas című képe előtt"], "explanation": "Velázquez 1656-ban a királyi udvartartás között festette meg magát."},
+  {"question": "Hogyan készítette elő Goya az arcokat?", "options": ["Csak emlékezetből", "Aranjuezben, minden modellről külön olajvázlattal", "Úgy, hogy hetekig mindenki együtt állt modellt"], "explanation": "Egyenként festett vázlatokat, ezek közül öt a Pradóban van."},
+  {"question": "Miért fordítja el az arcát az egyik fiatal nő?", "options": ["Valószínűleg egy még ki nem választott menyasszonyt jelképez", "Goya ellensége volt", "A vászon ott megsérült"], "explanation": "A trónörökös feleségét még nem választották ki, így nem lehetett arcot adni neki."},
+  {"question": "Mi történt a családdal 1808-ban?", "options": ["Beköltöztek a Pradóba", "Megrendeltek egy második portrét", "Elvesztették a trónt, miután Napóleon csapatai bevonultak Spanyolországba"], "explanation": "Apát és fiát is a koronáról való lemondásra kényszerítették."}
+ ],
+ "facts": [
+  {"text": "A mai történészek többsége szerint Goya a portrét a királyi család nyílt megsértésének szánta.", "explanation": "A család elégedett volt vele, és Goya rászorult a jóindulatukra."},
+  {"text": "Közelről nézve a ruhák hímzése laza festékfoltokból áll, nem megrajzolt szálakból.", "explanation": "Goya gyors érintésekkel sejtette a gazdag anyagokat, a többit a szem egészíti ki."},
+  {"text": "A kompozíció közepét a király foglalja el.", "explanation": "Középen a királyné áll, a király tőle jobbra."}
+ ]
+}
