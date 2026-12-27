@@ -1,0 +1,138 @@
+{
+  "teaser": "Deux peintres ont signé cette forêt, et l'acheteur a fait effacer un des noms.",
+  "lesson": [
+    {
+      "type": "text",
+      "text": "En 1889, à peine terminée, cette toile portait deux signatures. Bientôt, il n'en resta qu'une. Le collectionneur qui l'avait achetée, Pavel Tretiakov, avait fait gratter le second nom. À ses yeux, il avait acheté un tableau d'Ivan Chichkine, et de personne d'autre."
+    },
+    {
+      "type": "text",
+      "text": "Le nom effacé est celui de Constantin Savitski, un ami de Chichkine, peintre de personnages et d'animaux. Chichkine, lui, était le grand spécialiste russe des arbres, et les ours n'étaient pas son fort. D'après la plupart des récits, l'idée d'ajouter une famille d'ours venait de Savitski, qui les a peints lui-même."
+    },
+    {
+      "type": "fact",
+      "text": "Tretiakov a payé le tableau 4 000 roubles, une grosse somme à l'époque. Le nom de Savitski n'a jamais été remis sur la toile."
+    },
+    {
+      "type": "text",
+      "text": "Tretiakov n'avait pas tout à fait tort, même s'il s'est montré dur. Cache les animaux avec ton pouce : le tableau tient toujours. Chaque tronc, chaque touffe de mousse, chaque branche cassée : tout est observé avec une patience de botaniste. Chichkine passait ses étés à dessiner dans les bois. Pourtant, ce sont les ours qu'on retient, et presque tout le monde les compte mal."
+    },
+    {
+      "type": "find",
+      "text": "Les Russes appellent affectueusement ce tableau « Les Trois Ours ». Recompte : un petit s'est éloigné des autres et regarde fixement la brume. Où est-il ?",
+      "spots": [
+        {
+          "title": "Le quatrième ours",
+          "text": "Debout sur la partie la plus lointaine du tronc abattu, il tourne le dos à sa famille et lève le museau vers la lumière. Une mère et trois petits, cela fait bien quatre."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Cet ourson solitaire a une mission pour Chichkine. Il regarde là où le peintre veut t'emmener : dans le creux derrière les arbres, où les troncs pâlissent, bleuissent, puis s'évanouissent. C'est ce que les peintres appellent la perspective atmosphérique : ce qui est loin devient plus clair, plus bleu et plus flou, exactement comme l'air et la brume l'adoucissent pour de vrai."
+    },
+    {
+      "type": "text",
+      "text": "Ce qui est proche reçoit le traitement inverse : le premier plan est sombre, net et lourd. Et un élément unit toute la scène : un pin immense, brisé en deux par une tempête."
+    },
+    {
+      "type": "lines",
+      "text": "Trois directions mettent de l'ordre dans ce fouillis de branches.",
+      "lines": [
+        {
+          "label": "Le tronc brisé",
+          "text": "Le pin abattu monte du coin inférieur gauche jusqu'à sa cassure hérissée d'éclats. Deux oursons s'en servent comme d'une rampe, et ton œil aussi."
+        },
+        {
+          "label": "L'autre moitié",
+          "text": "La cime du même arbre gît au sol et penche dans le sens opposé. Ensemble, les deux morceaux dessinent un large V, avec la mère ourse au creux."
+        },
+        {
+          "label": "La lumière qui descend",
+          "text": "Le soleil touche d'abord le haut des arbres, puis s'enfonce dans la trouée brumeuse du milieu. La partie la plus claire du tableau n'est que de l'air."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "L'or chaud est donc tout en haut, sur la cime des pins, tandis que le sol reste dans une ombre froide. C'est exactement ainsi que le jour se lève au fond d'une forêt, et voilà pourquoi le titre n'a pas besoin d'horloge. L'arbre mort compte aussi : on est loin d'un parc bien entretenu. Ici, tout finit par tomber, pourrir et servir de terrain d'escalade."
+    },
+    {
+      "type": "fact",
+      "text": "Depuis le début du XXe siècle, les ours emballent l'un des chocolats les plus aimés de Russie, « Michka Kossolapy », l'« Ours pataud ». Bien des Russes ont vu le bonbon longtemps avant de voir le tableau."
+    },
+    {
+      "type": "text",
+      "text": "Cette célébrité a eu son revers. Imprimée sur des friandises, des calendriers et des tapis, l'image a fini par incarner un goût douillet et démodé, et les critiques s'en sont lassés. La vraie toile, c'est autre chose : plus de deux mètres de large, avec des aiguilles et de l'écorce qu'on croirait pouvoir toucher."
+    },
+    {
+      "type": "fact",
+      "text": "Chichkine n'a jamais cessé de peindre des arbres. En mars 1898, il est mort dans son atelier, assis à son chevalet, alors qu'il venait de commencer une nouvelle forêt."
+    },
+    {
+      "type": "text",
+      "text": "Reste une question que la signature effacée n'a jamais tranchée. Si la forêt est d'un homme, et si ce qui te la fait aimer est d'un autre, à qui est ce tableau ?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui a peint les ours ?",
+      "options": [
+        "Ivan Chichkine",
+        "Constantin Savitski",
+        "Pavel Tretiakov"
+      ],
+      "explanation": "Savitski, peintre de personnages et d'animaux, a ajouté la famille d'ours."
+    },
+    {
+      "question": "Qu'a fait l'acheteur de la signature de Savitski ?",
+      "options": [
+        "Il l'a fait effacer",
+        "Il l'a fait agrandir",
+        "Il l'a fait déplacer sur le cadre"
+      ],
+      "explanation": "Tretiakov a fait gratter le second nom sur la toile."
+    },
+    {
+      "question": "Combien d'ours y a-t-il dans le tableau ?",
+      "options": [
+        "Trois",
+        "Cinq",
+        "Quatre"
+      ],
+      "explanation": "Une mère et trois petits, malgré le surnom « Les Trois Ours »."
+    },
+    {
+      "question": "Qu'est-ce que la perspective atmosphérique ?",
+      "options": [
+        "Peindre depuis un point de vue élevé",
+        "Rendre le lointain plus clair, plus bleu et plus flou",
+        "N'utiliser que des couleurs chaudes"
+      ],
+      "explanation": "Elle imite la façon dont l'air et la brume adoucissent le lointain."
+    },
+    {
+      "question": "Dans le tableau, où le soleil arrive-t-il d'abord ?",
+      "options": [
+        "Sur le haut des arbres",
+        "Sur le sol de la forêt",
+        "Sur la mère ourse"
+      ],
+      "explanation": "La cime des pins est dorée alors que le sol est encore dans l'ombre."
+    }
+  ],
+  "facts": [
+    {
+      "text": "Le surnom populaire du tableau se trompe sur le nombre d'ours.",
+      "explanation": "On l'appelle « Les Trois Ours », mais il en montre quatre."
+    },
+    {
+      "text": "Chichkine a peint les ours lui-même, car les animaux étaient sa spécialité.",
+      "explanation": "Sa spécialité, c'étaient les arbres. Son ami Savitski a peint les ours."
+    },
+    {
+      "text": "Les ours figurent sur l'emballage d'un célèbre chocolat russe.",
+      "explanation": "La friandise « Michka Kossolapy » utilise cette image depuis plus d'un siècle."
+    }
+  ]
+}
