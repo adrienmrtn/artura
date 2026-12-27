@@ -1,0 +1,37 @@
+{
+"teaser": "Una vela, dos llamas y una mujer que nos ha vuelto la cara.",
+"lesson": [
+{"type":"text","text":"Dos: esas son las llamas que arden en este cuadro. Pero cuenta las velas de la habitación y solo encontrarás una. La segunda llama es un fantasma, un reflejo en un espejo. Georges de La Tour construyó un cuadro entero sobre ese desdoblamiento y sobre la oscuridad que lo rodea."},
+{"type":"text","text":"Más de la mitad del lienzo es casi negra. En medio de esa noche está sentada una joven con blusa blanca, falda roja y la larga melena suelta por la espalda. No nos mira. Vemos su pelo, la línea de una mejilla, la punta de la nariz y sus manos entrelazadas."},
+{"type":"text","text":"Es María Magdalena. La tradición de la Iglesia hizo de ella una mujer entregada al placer y al lujo que conoció a Jesús y lo dejó todo. A los pintores les encantaba el momento de esa transformación interior, la penitencia: el instante en que alguien mira su vida y decide vivir de otra manera."},
+{"type":"fact","text":"La Tour volvió una y otra vez a este tema: se conservan cuatro Magdalenas suyas, en Nueva York, París, Washington y Los Ángeles. En todas está la misma mujer, sola, de noche, con una llama y una calavera, y no hay dos compuestas igual."},
+{"type":"text","text":"¿Cómo se pinta una decisión, algo que ocurre dentro de una cabeza cuya cara no se ve? La Tour deja que los objetos hablen por ella. Unos están sobre la mesa; otros ya han sido desechados."},
+{"type":"find","text":"Se ha quitado las joyas, y no todas han ido a parar a la mesa. ¿Dónde han caído?","spots":[
+{"title":"Joyas en el suelo","text":"Abajo, en la sombra, cerca de sus pies, hay un pendiente y trozos de cadena de oro tirados como basura. Casi se te escapan, y de eso se trata: ya no cuentan."}
+]},
+{"type":"text","text":"Con las joyas por el suelo, la historia tiene un antes y un después. Lo que queda a la luz es unas pocas cosas, y cada una tenía un sentido claro para el público del siglo XVII."},
+{"type":"tour","title":"Lo que la luz conserva","text":"Recorre el camino del espejo a su regazo.","spots":[
+{"title":"Llama y reflejo","text":"La vela real está delante, en su candelero. Su gemela, más corta y algo más tenue, vive en el cristal. Una llama se consume y se apaga, así que representa una vida que pasa."},
+{"title":"El espejo","text":"Un pesado marco dorado, el objeto más caro de la estancia. Los espejos significaban vanidad, el amor por la propia belleza. Este ya no muestra el rostro de ella, solo la luz."},
+{"title":"Las perlas","text":"Una sarta de perlas yace amontonada junto al candelero, quitada y apartada a un lado. Todavía no la ha tirado al suelo con lo demás."},
+{"title":"Manos sobre calavera","text":"Sus dedos se entrelazan sobre una calavera apoyada en el regazo. Sostiene la muerte con calma, como un libro que ha terminado de leer. El gesto está más cerca de la oración que del miedo."}
+]},
+{"type":"key","text":"Una vela, un espejo, una calavera: los cuadros compuestos con objetos que recuerdan que la vida es breve se llaman vanitas, «vanidad» en latín. La Tour convierte esa vieja lista de símbolos en un solo momento de calma."},
+{"type":"text","text":"El estilo hace el resto. La Tour simplifica todo lo que toca la llama: la manga se vuelve un cilindro liso, la calavera un huevo, la falda una sola pendiente roja que baja hasta el suelo. No hay ceño preocupado ni lágrimas. De esa geometría nace el silencio."},
+{"type":"fact","text":"El truco de iluminar una escena con una sola llama visible venía de los seguidores del italiano Caravaggio, sobre todo de artistas holandeses que habían trabajado en Roma. La Tour, desde el pequeño ducado de Lorena, lo hizo tan suyo que la luz de vela se convirtió en su sello."},
+{"type":"text","text":"Cuando pintó estas escenas nocturnas, su tierra pasaba por años terribles de guerra y peste. Las imágenes de santos que miran la muerte de frente y eligen la calma tenían un atractivo evidente. Quizá por eso los coleccionistas le seguían pidiendo una Magdalena más."},
+{"type":"key","text":"Vuelve a las dos llamas: una es la cosa misma, la otra solo su imagen. Ella está vuelta hacia las dos, decidiendo qué clase de vida quiere. Y La Tour detiene el reloj justo antes de que lleguemos a conocer su rostro."}
+],
+"quiz": [
+{"question":"¿Por qué hay dos llamas en el cuadro?","options":["Hay dos velas sobre la mesa","Una vela se refleja en el espejo","Arde un candil detrás de la vela"],"explanation":"La segunda llama es el reflejo en el espejo de la única vela."},
+{"question":"¿Sobre qué apoya las manos María Magdalena?","options":["Una calavera","Una Biblia","Un joyero"],"explanation":"Sus manos entrelazadas descansan sobre una calavera en el regazo."},
+{"question":"¿Dónde han acabado algunas de sus joyas?","options":["Alrededor de su cuello","Dentro del marco del espejo","En el suelo, en la parte baja del cuadro"],"explanation":"Un pendiente y unas cadenas están tirados en la sombra, cerca de sus pies."},
+{"question":"¿Qué es una vanitas?","options":["El retrato de un santo","Un cuadro que recuerda que la vida es breve","Una pintura hecha de noche"],"explanation":"Velas, espejos y calaveras son símbolos típicos de la vanitas."},
+{"question":"¿Cuántas Magdalenas de La Tour se conservan?","options":["Cuatro","Una","Doce"],"explanation":"Están en Nueva York, París, Washington y Los Ángeles."}
+],
+"facts": [
+{"text":"María Magdalena mira de frente a quien contempla el cuadro.","explanation":"Está vuelta hacia otro lado, y apenas vemos el borde de su cara."},
+{"text":"La Tour pintó los pliegues y los objetos como formas simples y lisas.","explanation":"La manga, la calavera y la falda quedan reducidas a formas casi geométricas."},
+{"text":"El espejo del cuadro refleja el rostro de ella.","explanation":"Solo refleja la vela y su llama."}
+]
+}
