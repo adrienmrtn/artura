@@ -1,0 +1,36 @@
+{
+ "teaser": "Mees ärkab ja näeb, et surm kükitab tema peal. Genfi linn võttis pildi seinalt maha.",
+ "lesson": [
+  {"type": "text", "text": "1890. aastal oli Ferdinand Hodler 37-aastane, elas Genfis ja oli peaaegu rahatu: maalis silte ja osales igal auhinnarahaga võistlusel. Ühe naise, Augustine Dupiniga, oli tal kolmeaastane poeg, ja äsja oli ta abiellunud teisega, Bertha Stuckiga. See abielu kestis alla kahe aasta."},
+  {"type": "text", "text": "Ennekõike tundis ta hirmu. Tuberkuloos oli viinud isa, siis ema, siis kõik vennad ja õed. Kolmekümnendate alguses oli Hodler perest viimane. Hodler ütles kord, et tema kodus valitses üldine suremine, justkui oleks majas alati mõni surnu."},
+  {"type": "text", "text": "Ta pani kõik ühele kolme meetri laiusele lõuendile (116 × 299 cm): oma hirmu, iseenda ja, nagu räägitakse, oma elu kaks naist. Ta maalis magajad, kes lebavad paljal maapinnal tumedate tekkide all. Kuus puhkavad rahus, seitsmes mitte."},
+  {"type": "find", "text": "Sellel pildil on ainult ühel inimesel silmad lahti. Leia ta üles.", "spots": [
+   {"title": "Ärkav mees", "text": "Keskel tõstab habemega mees järsult pea, silmad pärani: see on Hodleri enda nägu. Ärgates avastab ta, et miski istub tema peal."}
+  ]},
+  {"type": "text", "text": "See on pealaest jalatallani musta riidesse mähitud kuju, kes kükitab mehe kohal. Nägu pole näha. Mees tõukab kuju kahe käega ja on näha, kuidas iga lihas tema kätes pingule tõmbub. Selle keha joonistas Hodler natuurist, kõva ja skulptuurse kontuuriga, nagu oli õppinud."},
+  {"type": "fact", "text": "Algsele raamile kirjutas Hodler prantsuskeelse lause. Umbkaudu ütleb see, et mõnigi, kes heidab õhtul rahulikult magama, ei ärka järgmisel hommikul enam üles."},
+  {"type": "text", "text": "Must kogu on niisiis surm või õudus, et surm tuleb öösel. Aga pane tähele, kuidas Hodler on inimesed luupainaja ümber paigutanud. See pole loomulik stseen: nad on laotud ridadesse, peaaegu nagu muster."},
+  {"type": "lines", "text": "Jälgi, kuidas magajad paiknevad.", "lines": [
+   {"label": "Ülemine rida", "text": "Vasakul paar ja paremal üksik mees lebavad samal kõrgusel, kehad pikuti üle pildi. Korduvad samad kolm tooni: kahvatu nahk, tume riie, kahvatu maapind."},
+   {"label": "Alumine rida", "text": "Teine magajate vöö kulgeb piki alumist serva: vasakul kägaras kogu, paremal paar. Rõhtsad kehad räägivad puhkusest, vaikusest ja rahust."},
+   {"label": "Must mass", "text": "Kõigi nende rõhtsate kehade keskel kerkib üks tume püstine plokk. See lõhub mustri nagu karje vaikuse."}
+  ]},
+  {"type": "text", "text": "Hiljem andis Hodler sellele võttele nime: parallelism. Ta pidas silmas sarnaste vormide kordamist kõrvuti, et tunne oleks tugevam, nii nagu rida ühesuguseid puid või häälte koor mõjub võimsamalt kui üksainus. „Öö“ on esimene maal, kus ta seda täiel määral proovis."},
+  {"type": "text", "text": "1891. aasta veebruaris esitas Hodler lõuendi Genfi linnanäitusele. Mõni päev enne avamist lasid linnavõimud selle maha võtta: koos lebavaid alasti paare peeti sündsusetuks. Suremine ei häirinud ilmselt kedagi."},
+  {"type": "fact", "text": "Hodler vastas sellega, et üüris lähedal saali ja küsis keelatud pildi vaatamise eest uksel ühe frangi. Reklaami tegi skandaal ise. Kunstnik teenis tublisti üle tuhande frangi, millest piisas, et saata hiiglaslik lõuend Pariisi."},
+  {"type": "text", "text": "Pariisis rippus maal sama aasta suurel näitusel ja üks korraldaja tõstis selle kiites esile: Pierre Puvis de Chavannes, prantsuse seinamaali suur vanameister. Vaevu toime tulevale Šveitsi maalijale oli see tunnustus pöördepunkt: tulid kutsed Münchenist, Berliinist ja Viinist."},
+  {"type": "key", "text": "„Öö“ muutis isikliku hirmu rangeks kompositsiooniks. Just rahulike magajate read teevad ühe ärkava mehe nii hirmutavaks."}
+ ],
+ "quiz": [
+  {"question": "Kelle näo andis Hodler keskel olevale hirmunud mehele?", "options": ["Oma isa näo", "Iseenda näo", "Palgatud modelli näo"], "explanation": "Ärkav mees on kunstniku autoportree."},
+  {"question": "Miks eemaldas Genf 1891. aastal maali näituselt?", "options": ["Alasti paare peeti sündsusetuks", "Maal oli saali jaoks liiga suur", "Maal solvas linnapead"], "explanation": "Võimudele ei meeldinud, et alasti paarid lebasid koos."},
+  {"question": "Mida tegi Hodler pärast keeldu?", "options": ["Hävitas lõuendi", "Maalis kujudele riided selga", "Näitas seda üüritud saalis ühe frangi eest"], "explanation": "Omal käel korraldatud näitamine maksis kinni pildi reisi Pariisi."},
+  {"question": "Mida tähendab Hodleri mõiste „parallelism“?", "options": ["Kahe lõuendi maalimist korraga", "Sarnaste vormide kordamist kõrvuti, et tunne oleks tugevam", "Ainult paralleelsete pintslitõmmete kasutamist"], "explanation": "Sarnased vormid, siin magajate read, korduvad ja võimendavad meeleolu."},
+  {"question": "Milline prantsuse maalikunstnik kiitis Pariisis maali „Öö“?", "options": ["Pierre Puvis de Chavannes", "Édouard Manet", "Paul Cézanne"], "explanation": "Puvis de Chavannes tõstis selle kiites esile."}
+ ],
+ "facts": [
+  {"text": "Tuberkuloos võttis Hodlerilt vanemad ning kõik vennad ja õed.", "explanation": "Kolmekümnendate alguses oli kunstnik perest ainsana elus."},
+  {"text": "Maalil „Öö“ magavad kõik kujud.", "explanation": "Keskel olev mees on õudusega ärganud."},
+  {"text": "Keskel oleval mustal kujul on selgelt maalitud nägu.", "explanation": "Kuju on üleni musta riidesse mähitud ja nägu pole näha."}
+ ]
+}

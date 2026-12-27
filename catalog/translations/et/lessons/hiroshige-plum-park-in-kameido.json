@@ -1,0 +1,37 @@
+{
+ "teaser": "Puutüvi varjab meelega vaadet ja taevas on läinud punaseks.",
+ "lesson": [
+  {"type": "text", "text": "Kui see puulõige jõudis 1857. aasta lõpus Edo poodidesse, andis publik kõige lihtsama hinnangu: ostis. Sari, kuhu leht kuulub, „Edo sada kuulsat vaadet“, läks nii hästi kaubaks, et kirjastaja lasi sel kasvada tublisti üle saja pildi."},
+  {"type": "text", "text": "Esimesed ostjad olid tavalised linlased linnas, mida praegu nimetatakse Tokyoks. Üks leht maksis umbes sama palju kui kausitäis nuudleid. Ja seda aeda nad tundsid: Kameido ploomiaed linna idaservas. Talve lõpus käidi seal hulgakesi aasta esimesi õisi vaatamas ja nende lõhna nautimas."},
+  {"type": "fact", "text": "Aia täht oli üks vana puu, hüüdnimega Magava Draakoni ploomipuu. Selle oksad vajusid maani, juurdusid ja tõusid taas, nii et puu näis roomavat mööda maad nagu draakon."},
+  {"type": "text", "text": "Ostja ootas niisiis kena vaadet tuntud puule. Hiroshige pakkus hoopis midagi veidrat: surus vaataja nina otse vastu koort. Puu on nii lähedal, et sa ei näe, kust see algab ega kus lõpeb."},
+  {"type": "tour", "title": "Lähedal ja kaugel", "text": "Hiiglaslik ja siis tilluke, vahepeal peaaegu mitte midagi.", "spots": [
+   {"title": "Liiga lähedal", "text": "Tume, kõverdunud tüvi täidab pildi alumise poole ja jookseb servadest välja. Kõigepealt näed lamedat kujundit, alles siis puud."},
+   {"title": "Õied", "text": "Valged kroonlehed kollase südamikuga peentel võrsetel, mis tõusevad vanast puust otse üles. Ploomipuu õitseb enne lehtimist, sellepärast ongi oksad paljad."},
+   {"title": "Külastajad", "text": "Tüve avas, nagu raamis, jalutavad madala aia taga tillukesed inimesed. Nad annavad mõõtkava ja on ainus vihje, et see on rahvarohke avalik aed."}
+  ]},
+  {"type": "text", "text": "Hüpe hiiglaslikust tillukesse ongi kogu trikk. Tolle aja Euroopa maalijad juhtisid pilgu pildi sisse samm-sammult, läbi keskplaani. Hiroshige kustutab keskpaiga. Miski on otse su näo ees ja miski kaugel, täpselt nagu siis, kui päriselt läbi okste piilud."},
+  {"type": "key", "text": "Kui panna esiplaanile suur, servadest lõigatud ese, tundub lame paberileht sügav. Fotograafid ja filmitegijad kasutavad seda võtet iga päev."},
+  {"type": "text", "text": "Nüüd taevas. Ükski loojang pole selline: üleval erk punane, mis sulab roosaks ja viljapuuaia taga puhtvalgeks. Trükkija pühkis värvi puuklotsile käsitsi nii, et see hajuks. Seda võtet nimetatakse bokashiks. Punane on siin soojuse ja meeleolu, mitte täpsuse pärast."},
+  {"type": "lines", "text": "Kogu kompositsioon püsib mõnel julgel joonel.", "lines": [
+   {"label": "Suur oks", "text": "Tumeda jämeda oksa ülaserv läheb üle terve pildi, tõustes paremale. See jagab pildi kaheks: üleval on soe pool, all jahe roheline."},
+   {"label": "Püstoks", "text": "Hall oks sööstab läbi punase taeva ja pildist üles välja. See seob alumise massi õitega ega lase suurel diagonaalil minema libiseda."},
+   {"label": "Vaikne joon", "text": "Kaugel taga kulgevad aed ja külastajate rida täiesti rõhtsalt. Just tänu sellele rahulikule joonele tunduvad esiplaani kõverad nii metsikud."}
+  ]},
+  {"type": "text", "text": "Kolmkümmend aastat hiljem oli just see leht Pariisis, Vincent van Goghi kogus. 1887. aastal kopeeris van Gogh selle õlivärvidega, tehes punase veel kuumemaks ja tüve veel tumedamaks. Nii õppis kunstnik, mida suudab pilt ilma varjude ja viisaka keskplaanita."},
+  {"type": "fact", "text": "Aeda ennast enam pole: 1910. aasta üleujutus rikkus ploomiaia ja Magav Draakon ei jäänud ellu. Puulõige elas oma motiivi üle."},
+  {"type": "text", "text": "Sellest sünnib kummaline mõte. Esimesed ostjad viisid lehe koju mälestuseks puust, mida võis igal kevadel vaatamas käia. Täna on puu vaid mälestus ja just lehte sõidetakse vaatama."}
+ ],
+ "quiz": [
+  {"question": "Kuidas võttis Edo publik vastu sarja, kuhu see leht kuulub?", "options": ["Ei teinud sellest väljagi", "Ostis nii palju, et sari kasvas üle saja pildi", "Protestis punase taeva vastu"], "explanation": "Müük läks nii hästi, et kirjastaja pikendas sarja."},
+  {"question": "Miks kutsuti puud Magava Draakoni ploomipuuks?", "options": ["Oksad vajusid maani, juurdusid ja tõusid taas", "Selle all seisis draakoni kuju", "See õitses ainult öösel"], "explanation": "Roomavad, uuesti juurduvad oksad meenutasid draakonit."},
+  {"question": "Mille jätab Hiroshige sügavuse loomiseks välja?", "options": ["Taeva", "Esiplaani", "Keskplaani"], "explanation": "Pilk hüppab hiiglaslikult lähedaselt tüvelt otse tillukeste kaugete inimesteni."},
+  {"question": "Mis on bokashi?", "options": ["Värv pühitakse klotsile käsitsi nii, et see hajub", "Üks ploomiõie sort", "Kirjastaja tempel"], "explanation": "Valgeks sulav punane taevas on käsitsi pühitud üleminek."},
+  {"question": "Mis juhtus ploomiaiaga?", "options": ["Sellest sai muuseum", "Van Gogh ostis selle ära", "1910. aasta üleujutus rikkus selle"], "explanation": "Aed ja selle kuulus puu hävisid 1910. aasta üleujutuse järel."}
+ ],
+ "facts": [
+  {"text": "Ploomipuu õitseb enne lehtede puhkemist.", "explanation": "Sellepärast istuvadki õied sellel pildil raagus okstel."},
+  {"text": "Punane taevas jäädvustab täpse loojangu, mida Hiroshige nägi.", "explanation": "Punane on trükitud üleminek, valitud meeleolu, mitte täpsuse pärast."},
+  {"text": "Vincent van Gogh tegi sellest puulõikest õlimaalis koopia.", "explanation": "Koopia valmis Pariisis 1887. aastal."}
+ ]
+}
