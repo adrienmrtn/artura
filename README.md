@@ -62,10 +62,16 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
 | `-demoEmpty YES` | Avec le précédent : profil vide, pour voir les états vides |
 | `-appTab review` | Onglet ouvert au lancement (`explore`, `review`, `games`, `profile`) |
 | `-feedSheet filter` | Feuille ouverte sur le fil (`filter`, `search`, `history`, `library`, `saved`) |
+| `-exploreFilter Museums` | Onglet Explorer sur ce filtre (`Movements`, `Artists`, `Periods`, `Museums`) |
+| `-museumMap YES` | Avec `-appTab explore` : carte des musées ouverte |
 | `-reviewMode practice` | Onglet Review sur « Practice » |
 | `-reviewSession YES` | Lance directement les cartes du jour |
 | `-profileSheet widget` | Ouvre la page du widget depuis le profil |
 | `-profileScroll bottom` | Profil ouvert en bas de page (réglages) |
+
+## Carte des musées
+
+*Explorer › Museums › Museums near you* (`Artura/Main/MuseumMapView.swift`) : carte MapKit des musées autour de l'utilisateur, avec nom, distance à vol d'oiseau et itinéraire dans Plans. Les musées viennent d'Apple Plans, sans clé d'API et sans lien avec le catalogue. La localisation n'est demandée qu'à l'ouverture de la carte ; elle n'est ni enregistrée ni envoyée dans les statistiques. Sans elle, on peut déplacer la carte et chercher dans la zone affichée.
 
 ## Widget
 

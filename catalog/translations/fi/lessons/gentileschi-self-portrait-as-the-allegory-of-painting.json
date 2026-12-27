@@ -1,0 +1,34 @@
+{
+ "teaser": "Tämän omakuvan saattoi maalata vain nainen, ja Artemisia tiesi sen.",
+ "lesson": [
+  {"type": "text", "text": "Vuonna 1639 Artemisia Gentileschi on neljänkymmenenviiden tienoilla ja kaukana kotoa. Hän on jättänyt Napolin ja tullut Lontooseen, kylmään protestanttiseen pääkaupunkiin, jonka kieltä hän ei luultavasti juuri puhu. Hänen isänsä Orazio, kuningas Kaarle I:n hovimaalari, on vanha, ja hänen voimansa hiipuvat. Isä kuolee sinä talvena, ja Artemisia jää vielä joksikin aikaa työskentelemään Englannin kruunulle."},
+  {"type": "text", "text": "Huvimatkalla Artemisia ei ollut. Noiden vuosien kirjeet ovat täynnä rahahuolia: myöhästyviä maksuja, tinkiviä tilaajia, myötäjäisiä tarvitseva tytär. Kuninkaan hovi tarjosi työtä. Siinä tilanteessa Artemisia maalaa kuvan ainoasta asiasta, johon voi luottaa: omasta taidostaan."},
+  {"type": "fact", "text": "Ajan maalarit käyttivät Cesare Ripan kirjoittamaa vertauskuvien käsikirjaa. Sen mukaan Maalaustaide tuli esittää kauniina naisena, jolla on villit hiukset, väriä vaihtava puku ja kultaketju, josta riippuu naamio."},
+  {"type": "text", "text": "Nyt näet, mitä Artemisia keksi. Maalaustaide kuviteltiin aina naiseksi. Miesmaalari saattoi esittää itsensä Maalaustaiteen rinnalla, kuin vieraana, mutta Artemisia voi yksinkertaisesti olla Maalaustaide. Kangas on yhtä aikaa omakuva ja allegoria, aatetta edustava hahmo, yhdessä ja samassa ruumiissa. Ripan ketjukin on mukana, vaikka sen riipus on melkein näkymättömissä."},
+  {"type": "find", "text": "Kultaketjussa roikkuu pieni riipus. Löydätkö sen?", "spots": [
+   {"title": "Naamio", "text": "Ketjun päässä riippuu pikkuruinen naamio, tummana ruskeaa vasten. Naamio jäljittelee kasvoja niin kuin maalaus jäljittelee elämää. Artemisia antaa sen heilahtaa vapaana, koska kumartuu työnsä puoleen."}
+  ]},
+  {"type": "text", "text": "Riipus heiluu irrallaan, koska koko keho on liikkeessä. Maalarien muotokuvissa istutaan yleensä tyynesti, katsotaan meihin ja pidetään sivellintä kohteliaasti koholla. Artemisia ei katso meihin lainkaan. Hän näyttää työn ruumiillisena ponnistuksena."},
+  {"type": "lines", "text": "Seuraa, miten keho venyy kankaan poikki.", "lines": [
+   {"label": "Siveltimestä palettiin", "text": "Pitkä kaari kulkee kohotetusta sivellinkädestä käsivartta alas ja rinnan yli käteen, joka pitelee palettia alhaalla. Ammatin kaksi työkalua ovat kaaren kaksi päätä."},
+   {"label": "Katse", "text": "Artemisia katsoo vasemmalle, kohti sivellintä ja sitä, mitä se on juuri koskettamassa. Näemme maalarin sivusta, kulmasta, josta yksi peili ei koskaan näytä sinulle itseäsi."},
+   {"label": "Valo", "text": "Valo lankeaa vasemmalta ylhäältä otsalle ja rinnalle. Maalarin mieli ja sydän ovat kuvan kaksi kirkkainta kohtaa."}
+  ]},
+  {"type": "text", "text": "Sivukuva on tekninen taidonnäyte. Nähdäkseen itsensä näin Artemisia luultavasti asetti kaksi peiliä kulmaan toisiinsa nähden ja maalasi heijastuksen heijastusta. Vihreä silkkihiha, joka välähtää taitteissaan violettina, on Ripan väriä vaihtava puku ja samalla sivellintaidon loistonumero."},
+  {"type": "fact", "text": "Ripa halusi Maalaustaiteen suun eteen myös siteen, koska kuvat eivät osaa puhua. Artemisia jätti suukapulan pois."},
+  {"type": "text", "text": "Maalauksen omisti kuningas Kaarle I. Kun hänet oli teloitettu 1649, hänen kokoelmansa myytiin, ja tämä kangas sen mukana. Se saatiin takaisin, kun monarkia palasi 1660, ja siitä lähtien se on kuulunut Britannian kuninkaalliseen kokoelmaan. Alas hämärään, pöydän reunaan, Artemisia jätti kolme kirjainta: A.G.F. eli Artemisia Gentileschi fecit, ”teki tämän”."},
+  {"type": "text", "text": "Entä tasainen punertavanruskea tausta? Se voi olla seinä. Tai tyhjä, pohjustettu kangas: seuraava maalaus, jota ei ole vielä aloitettu."},
+  {"type": "key", "text": "Sulauttamalla omakuvansa Maalaustaiteen naishahmoon Artemisia vaati itselleen jotain, mihin yksikään miespuolinen kollega ei pystynyt. Hän ei palvele taidetta, hän on taide."}
+ ],
+ "quiz": [
+  {"question": "Miksi Artemisia oli Lontoossa vuoden 1639 tienoilla?", "options": ["Hän pakeni oikeudenkäyntiä", "Hän oli tullut isänsä luo Kaarle I:n hoviin", "Hän opiskeli englantilaista muotokuvamaalausta"], "explanation": "Isä Orazio oli kuninkaan hovimaalari, ja tytär tuli työskentelemään samaan hoviin."},
+  {"question": "Miksei miesmaalari voinut tehdä juuri tällaista omakuvaa?", "options": ["Miehet eivät saaneet käyttää peilejä", "Omakuvat olivat Englannissa kiellettyjä", "Maalaustaide kuvattiin aina naisena"], "explanation": "Koska vertauskuva oli nainen, vain nainen saattoi olla sekä taiteilija että Maalaustaiteen hahmo."},
+  {"question": "Mitä kultaketjun päässä roikkuu?", "options": ["Pieni naamio", "Risti", "Avain"], "explanation": "Naamio edustaa jäljittelyä: maalaus jäljittelee elämää."},
+  {"question": "Minkä perinteisen ohjeen kohdan Artemisia jätti pois?", "options": ["Villit hiukset", "Siteen suun edestä", "Värikkään puvun"], "explanation": "Käsikirja vaati sidottua suuta, koska maalaus on mykkä, mutta Artemisia ei ottanut sitä mukaan."}
+ ],
+ "facts": [
+  {"text": "Tässä omakuvassa Artemisia katsoo suoraan katsojaan.", "explanation": "Katse suuntautuu vasemmalle, kohti sivellintä ja työtä."},
+  {"text": "Maalaus kuului Englannin kuninkaalle Kaarle I:lle.", "explanation": "Se oli hänen kokoelmassaan, myytiin teloituksen jälkeen ja saatiin myöhemmin takaisin kruunulle."},
+  {"text": "Artemisia tarvitsi luultavasti kaksi peiliä nähdäkseen itsensä tästä kulmasta.", "explanation": "Yksi peili ei näytä sinua sivulta, kun katsot muualle."}
+ ]
+}

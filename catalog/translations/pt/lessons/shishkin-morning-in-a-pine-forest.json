@@ -1,0 +1,138 @@
+{
+ "teaser": "Dois pintores assinaram esta floresta, e o comprador mandou apagar um dos nomes.",
+ "lesson": [
+  {
+   "type": "text",
+   "text": "Quando ficou pronta, em 1889, esta tela tinha duas assinaturas. Pouco depois, só uma. O colecionador que a comprou, Pavel Tretyakov, mandou apagar o segundo nome da tela. Para ele, tinha comprado um quadro de Ivan Shishkin e de mais ninguém."
+  },
+  {
+   "type": "text",
+   "text": "O nome apagado era o de Konstantin Savitsky, amigo de Shishkin, que pintava pessoas e animais. Shishkin era o grande especialista russo em árvores, e ursos não eram o seu forte. Segundo a maioria dos relatos, a ideia da família de ursos foi de Savitsky, e ele mesmo os pintou."
+  },
+  {
+   "type": "fact",
+   "text": "Tretyakov pagou 4.000 rublos pelo quadro, uma bela quantia na época. O nome de Savitsky nunca voltou para a tela."
+  },
+  {
+   "type": "text",
+   "text": "Tretyakov tinha certa razão, ainda que tenha sido duro. Tape os animais com o polegar: o quadro continua de pé. Cada tronco, cada tufo de musgo, cada galho quebrado foi observado com paciência de botânico. Shishkin passava os verões desenhando nos bosques. Mas é dos ursos que todo mundo se lembra, e quase todo mundo erra a conta."
+  },
+  {
+   "type": "find",
+   "text": "Os russos chamam carinhosamente este quadro de “Três Ursos”. Conte de novo: um filhote se afastou dos outros e está olhando para a névoa. Onde?",
+   "spots": [
+    {
+     "title": "O quarto urso",
+     "text": "Em pé na metade mais distante do tronco caído, de costas para a família, ele ergue o focinho para a luz. Uma mãe e três filhotes são quatro."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Esse filhote solitário tem uma função para Shishkin: ele olha para onde o pintor quer que você olhe, o vão atrás das árvores, onde os troncos ficam de um azul pálido e acabam se desfazendo. Os pintores chamam isso de perspectiva atmosférica: o que está longe fica mais claro, mais azulado e mais borrado, do mesmo jeito que o ar e a névoa de fato o suavizam."
+  },
+  {
+   "type": "text",
+   "text": "Já o que está perto recebe o tratamento contrário: o primeiro plano é escuro, nítido e pesado. E uma coisa amarra a cena inteira: um pinheiro enorme, partido em dois por uma tempestade."
+  },
+  {
+   "type": "lines",
+   "text": "Três direções organizam esse emaranhado de galhos.",
+   "lines": [
+    {
+     "label": "O tronco quebrado",
+     "text": "O pinheiro caído sobe do canto inferior esquerdo até a ponta estilhaçada. Dois filhotes o usam como rampa, e o seu olhar também."
+    },
+    {
+     "label": "A outra metade",
+     "text": "A copa da mesma árvore está no chão, inclinada para o lado oposto. Juntos, os dois pedaços formam um V bem aberto, com a mamãe ursa no meio."
+    },
+    {
+     "label": "A luz que desce",
+     "text": "A luz do sol chega primeiro ao alto das árvores e depois desce até a brecha enevoada do centro. A parte mais clara do quadro é ar vazio."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "O dourado quente fica lá em cima, nas copas dos pinheiros, enquanto o chão continua numa sombra fria. É exatamente assim que amanhece numa floresta fechada, e por isso o título dispensa relógio. A árvore morta também importa: isto não é um parque arrumadinho. Aqui as coisas caem, apodrecem e viram brinquedo de escalar."
+  },
+  {
+   "type": "fact",
+   "text": "Desde o começo dos anos 1900, os ursos embrulham um dos chocolates mais queridos da Rússia, o “Mishka Kosolapy”, ou “Ursinho Desajeitado”. Muitos russos viram o doce bem antes de ver o quadro."
+  },
+  {
+   "type": "text",
+   "text": "Essa fama foi uma faca de dois gumes. Estampada em doces, calendários e tapetes, a imagem virou sinônimo de gosto aconchegante e antiquado, e os críticos se cansaram dela. A tela de verdade é outra experiência: mais de dois metros de largura, com agulhas de pinheiro e cascas que dá quase para tocar."
+  },
+  {
+   "type": "fact",
+   "text": "Shishkin nunca parou de pintar árvores. Em março de 1898, morreu no ateliê, sentado diante do cavalete, logo depois de começar um novo quadro de floresta."
+  },
+  {
+   "type": "text",
+   "text": "Fica uma pergunta que a assinatura apagada nunca resolveu: se a floresta é de um homem e o motivo de você gostar dela é de outro, de quem é o quadro?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Quem pintou os ursos?",
+   "options": [
+    "Ivan Shishkin",
+    "Konstantin Savitsky",
+    "Pavel Tretyakov"
+   ],
+   "explanation": "Savitsky, que pintava figuras e animais, acrescentou a família de ursos."
+  },
+  {
+   "question": "O que o comprador fez com a assinatura de Savitsky?",
+   "options": [
+    "Mandou apagá-la",
+    "Mandou aumentá-la",
+    "Passou-a para a moldura"
+   ],
+   "explanation": "Tretyakov mandou apagar o segundo nome da tela."
+  },
+  {
+   "question": "Quantos ursos há no quadro?",
+   "options": [
+    "Três",
+    "Cinco",
+    "Quatro"
+   ],
+   "explanation": "São uma mãe e três filhotes, apesar do apelido “Três Ursos”."
+  },
+  {
+   "question": "O que é perspectiva atmosférica?",
+   "options": [
+    "Pintar a partir de um ponto de vista elevado",
+    "Deixar o que está longe mais claro, azulado e borrado",
+    "Usar somente cores quentes"
+   ],
+   "explanation": "Ela imita o modo como o ar e a névoa suavizam o que está distante."
+  },
+  {
+   "question": "Onde a luz do sol bate primeiro no quadro?",
+   "options": [
+    "No alto das árvores",
+    "No chão da floresta",
+    "Na mamãe ursa"
+   ],
+   "explanation": "As copas dos pinheiros estão douradas, e o chão ainda está na sombra."
+  }
+ ],
+ "facts": [
+  {
+   "text": "O apelido popular do quadro erra o número de ursos.",
+   "explanation": "Ele é chamado de “Três Ursos”, mas mostra quatro."
+  },
+  {
+   "text": "O próprio Shishkin pintou os ursos, porque animais eram sua especialidade.",
+   "explanation": "A especialidade dele eram as árvores. Os ursos são do amigo Savitsky."
+  },
+  {
+   "text": "Os ursos aparecem na embalagem de um famoso chocolate russo.",
+   "explanation": "O doce “Mishka Kosolapy” usa essa imagem há mais de um século."
+  }
+ ]
+}

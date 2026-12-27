@@ -1,0 +1,36 @@
+{
+ "teaser": "Ezt az erdőt két festő írta alá, de a vevő az egyik nevet letöröltette.",
+ "lesson": [
+  {"type": "text", "text": "Amikor ez a vászon 1889-ben elkészült, két aláírás díszelgett rajta. Hamarosan csak egy maradt: a gyűjtő, Pavel Tretyakov, aki megvette, letöröltette a festékről a második nevet. Ő úgy tekintette, hogy Ivan Siskin képét vette meg, senki másét."},
+  {"type": "text", "text": "Az eltüntetett név Konsztantyin Szavickijé, Siskin barátjáé, aki embereket és állatokat festett. Siskin Oroszországban a fák nagy specialistája volt, a medve viszont nem volt az erőssége. A legtöbb beszámoló szerint a medvecsalád ötlete Szavickijtól származott, és ő is festette meg a bocsokat meg az anyjukat."},
+  {"type": "fact", "text": "Tretyakov 4000 rubelt fizetett a képért, ami akkoriban komoly összeg volt. Szavickij neve azóta sem került vissza a vászonra."},
+  {"type": "text", "text": "Tretyakovnak volt némi igaza, bár elég kíméletlenül ítélt. Takard el az állatokat a hüvelykujjaddal: a kép így is megáll a lábán. Minden törzset, mohafoltot és letört ágat egy botanikus türelmével figyeltek meg, hiszen Siskin a nyarakat az erdőben rajzolva töltötte. Mégis a medvékre emlékszik mindenki, és szinte mindenki rosszul számolja őket."},
+  {"type": "find", "text": "Az oroszok kedveskedve „Három medvének” hívják ezt a képet. Számold meg újra! Az egyik bocs elkóborolt a többiektől, és a ködöt bámulja. Hol van?", "spots": [
+   {"title": "A negyedik medve", "text": "Két lábon áll a kidőlt törzs távolabbi felén, hátat fordítva a családjának, orrát a fény felé emeli. Az anyamedve és három bocs: az bizony négy."}
+  ]},
+  {"type": "text", "text": "A magányos bocsnak fontos feladata van: oda néz, ahová a festő a te szemedet is vinni akarja, a fák mögötti mélyedésbe, ahol a törzsek halványkékre váltanak, majd szétfoszlanak. Ez a levegőperspektíva: a távoli dolgokat világosabbra, kékebbre és elmosódottabbra festik, ahogy a levegő és a pára valóban meglágyítja őket."},
+  {"type": "text", "text": "A közeli dolgokkal épp fordítva bánik a festő: az előtér sötét, éles és súlyos. Az egész jelenetet pedig egyetlen dolog fogja össze: egy hatalmas fenyő, amelyet a vihar kettétört."},
+  {"type": "lines", "text": "Három irány tesz rendet ebben az ágkuszaságban.", "lines": [
+   {"label": "A tört törzs", "text": "A kidőlt fenyő bal lentről kapaszkodik fölfelé a szálkás törésig. Két bocs rámpának használja, és a szemed is."},
+   {"label": "A másik fele", "text": "Ugyanennek a fának a koronája a földön hever, és az ellenkező irányba lejt. A két darab együtt széles V betűt rajzol, a hajlatában az anyamedvével."},
+   {"label": "A hulló fény", "text": "A nap először a fák tetejét éri el, aztán leereszkedik a középső, párás résbe. A kép legfényesebb része a puszta levegő."}
+  ]},
+  {"type": "text", "text": "A meleg arany tehát fent ragyog, a fenyők koronáján, miközben a talaj még hideg árnyékban van. Sűrű erdőben pontosan ilyen a kora reggel, ezért óra sem kell hozzá, hogy értsük a címet. A holt fa is számít: ez nem holmi rendezett park. Itt a fák kidőlnek, elkorhadnak, és mászókának is jók."},
+  {"type": "fact", "text": "Az 1900-as évek eleje óta a medvék Oroszország egyik legkedveltebb csokoládéjának csomagolását díszítik: ez a Miska Koszolapij, vagyis az „Ügyetlen medve”. Sok orosz jóval előbb látta a cukorkapapírt, mint a festményt."},
+  {"type": "text", "text": "A hírnév kétélű fegyvernek bizonyult. Édességen, naptáron és szőnyegen sokszorosítva a kép a kedélyes, ódivatú ízlés jelképe lett, a kritikusok pedig ráuntak. Az igazi vászon viszont egészen más élmény: több mint két méter széles, a tűleveleit és a fakérget szinte meg lehet érinteni."},
+  {"type": "fact", "text": "Siskin sosem hagyta abba a fák festését. 1898 márciusában a műtermében halt meg, a festőállványa előtt ülve, miután épp belekezdett egy új erdei tájképbe."},
+  {"type": "text", "text": "Marad egy kérdés, amelyet a letörölt aláírás sem döntött el. Ha az erdő az egyik emberé, az pedig, amiért szereted, a másiké, akkor kié a festmény?"}
+ ],
+ "quiz": [
+  {"question": "Ki festette a medvéket?", "options": ["Ivan Siskin", "Konsztantyin Szavickij", "Pavel Tretyakov"], "explanation": "A medvecsaládot Szavickij festette, aki embereket és állatokat ábrázolt."},
+  {"question": "Mit tett a vevő Szavickij aláírásával?", "options": ["Letöröltette", "Megnagyobbíttatta", "Átrakatta a keretre"], "explanation": "Tretyakov letöröltette a második nevet a vászonról."},
+  {"question": "Hány medve van a képen?", "options": ["Három", "Öt", "Négy"], "explanation": "Az anyamedve és három bocs, a „Három medve” becenév ellenére."},
+  {"question": "Mi a levegőperspektíva?", "options": ["Festés magas nézőpontból", "A távoli dolgok halványabbra, kékebbre, elmosódottabbra festése", "Csak meleg színek használata"], "explanation": "Azt utánozza, ahogyan a levegő és a pára meglágyítja a távoli tárgyakat."},
+  {"question": "Hová esik először a napfény a képen?", "options": ["A fák tetejére", "Az erdő talajára", "Az anyamedvére"], "explanation": "A fenyők koronája aranylik, a talaj még árnyékban van."}
+ ],
+ "facts": [
+  {"text": "A festmény népszerű beceneve rosszul adja meg a medvék számát.", "explanation": "„Három medvének” hívják, pedig négy látható rajta."},
+  {"text": "Siskin maga festette a medvéket, mert az állatok voltak a szakterülete.", "explanation": "A fák voltak a szakterülete. A medvéket a barátja, Szavickij festette."},
+  {"text": "A medvék egy híres orosz csokoládé csomagolásán is szerepelnek.", "explanation": "A Miska Koszolapij több mint száz éve használja a képet."}
+ ]
+}

@@ -1,0 +1,43 @@
+{
+"teaser": "Négy madár, egy drót, egy hajtókar: tekerd meg, és döntsd el, dalt hallasz vagy sikolyt.",
+"lesson": [
+{"type":"text","text":"Weimar, 1922. Paul Klee a Bauhausban tanít, egy új német iskolában, amelynek merész terve van: művészek és gépek közösen formálják meg a modern világot. Körülötte a kollégák lámpákat, székeket, gyárakat rajzolnak. Mindennek hasznosnak kell lennie."},
+{"type":"text","text":"Klee ezzel a kis lappal válaszol. Ő is gépet rajzol: hajszálvékony, inog, és pontosan egy mozgó alkatrésze van. Mielőtt bármi mást tennél, próbáld kitalálni, hogyan kapcsolnád be."},
+{"type":"find","text":"Ezen a gépen nincs se gomb, se motor. Hová tennéd a kezed, hogy beinduljon?","spots":[
+{"title":"A hajtókar","text":"Fogantyú egy meghajlított rúdon, mint a zenedobozon vagy a kintornán. Ez a rajz legtömörebb, legerősebben árnyékolt része. Minden más ezen múlik."}
+]},
+{"type":"text","text":"A hajtóerő tehát te vagy. Tekerd meg a kart, és a hullámos drótnak forognia kell, a ráerősített lényeknek pedig vele kell mozdulniuk. Kövesd a drótot balra, és megtalálod az utasokat: négy teremtmény kapaszkodik rá vékony lábával."},
+{"type":"tour","title":"A négy dalnok","text":"Négy madár, négy egyéniség: ismerd meg őket balról jobbra.","spots":[
+{"title":"A felkiáltás","text":"A legmagasabb madár egyenesen az ég felé veti a fejét, csőréből fekete forma lövell ki, mint egy nyomtatott felkiáltójel. Látható hang."},
+{"title":"A fáradt","text":"Ennek lekonyul a feje, csőre a föld felé mutat, alatta pihés firka. A kórusban nem minden madárnak van kedve énekelni."},
+{"title":"A tágra nyílt szem","text":"Hatalmas kerek szem és nyitott csőr, benne kunkorral. A nyaka tekercsrugó: félig állat, félig pótalkatrész."},
+{"title":"A nyíl","text":"Az utolsó madár szakás vonalat lő ki a csőréből, akár egy nyilat. A dalból valami éles lett."}
+]},
+{"type":"text","text":"Eleven madarak ezek egy szerkezethez láncolva, vagy élőnek tettetett gépjátékok? Klee nem dönt helyetted. A német cím, Die Zwitscher-Maschine, egy vidám szót, a madárcsicsergést ragasztja egy rideghez, a „géphez”, és így is hagyja őket, összetapadva."},
+{"type":"fact","text":"Klee képzett hegedűművész volt, fiatalon elég jó ahhoz, hogy szülővárosa, Bern zenekarában játsszon. Élete során szinte minden nap gyakorolt, és a képeit gyakran úgy építette fel, ahogy a zeneszerző a partitúrát."},
+{"type":"text","text":"A vonalak karcosak és kicsit töredezettek, mégpedig szándékosan. Klee saját átrajzolási módszert talált ki: egy lapot bekent fekete olajfestékkel, festékes oldalával tiszta papírra fektette, és a tetején tűvel végigment egy rajzon. A vonal átnyomódott, és vele valami más is."},
+{"type":"tour","title":"A kéz nyomai","text":"Az átrajzolás véletlen nyomokat hagyott, és Klee mindet megtartotta.","spots":[
+{"title":"A maszatok","text":"Ahol a keze a lapon pihent, a fekete festék puha felhőként nyomódott át. Ezektől a foltoktól lesz a levegő koszos és mély."},
+{"title":"Kék és rózsaszín ég","text":"Átrajzolás után akvarellel mosta be a lapot: középen hűvös kék, fölötte rózsaszín pára. Lehetne hajnal, amikor a madarak rákezdik."},
+{"title":"A cím","text":"Klee felül, kézzel, régimódi német írással írta fel a nevet: Zwitscher-Maschine."}
+]},
+{"type":"text","text":"Most nézz a drót alá. Az egész alkotmány egy vékony lábakon álló rózsaszín téglalap fölött lebeg. Van, aki kis színpadot lát benne, más gödröt, amelynél a madarak a csali, a hajtókar pedig a csapda. Ugyanaz a rajz délben mulatságos, éjjel ijesztő lehet."},
+{"type":"key","text":"Klee megmutatja, hogy a vonal egymagában is hordozhat hangulatot. Egy imbolygó drót és négy csőr elég ahhoz, hogy hangot hallj, és eltöprengj, vidám-e vagy kétségbeesett."},
+{"type":"text","text":"A lapot az 1920-as években megvette Németország nemzeti képtára, a berlini Nemzeti Galéria. Aztán hatalomra jutottak a nácik. Gyűlölték a modern művészetet, „elfajzottnak”, azaz betegnek vagy romlottnak bélyegezték, és művek ezreit hordták ki a német múzeumokból. Ez is köztük volt."},
+{"type":"fact","text":"A náci állam egy műkereskedőn keresztül külföldre adta el az elkobzott rajzot. 1939-ben a New York-i Modern Művészeti Múzeum vette meg, és azóta is ott van."},
+{"type":"text","text":"A zenészek sem tudták békén hagyni: több zeneszerző is írt a címét viselő darabot, hogy megszólaltassa, amit a kép csak lerajzol. A legismertebb az amerikai Gunther Schuller műve, aki 1959-ben hét Klee-képet zenésített meg."},
+{"type":"text","text":"Térjünk vissza egy percre a Bauhausba. Egy iskola, amely hitt a hasznos gépekben, a tanárai között tartott valakit, aki haszontalan gépet rajzolt. Talán ezt kérdezte Klee a kollégáitól és tőlünk: mi lesz a dalból, ha egy kart tekerve is elő lehet állítani?"}
+],
+"quiz": [
+{"question":"Hogyan indítanád be a Csiripelő gépet?","options":["Egy pedál lenyomásával","A hajtókar megtekerésével","Egy madár hátán lévő kulcs felhúzásával"],"explanation":"A gép egyetlen kezelőszerve a jobb oldali hajtókar."},
+{"question":"Hol dolgozott Klee, amikor a művet készítette?","options":["A weimari Bauhaus iskolában","Egy párizsi műteremben","A Modern Művészeti Múzeumban"],"explanation":"A Bauhausban tanított, amely a művészetet és az ipart akarta egyesíteni."},
+{"question":"Miért töredezettek és maszatosak a vonalak?","options":["A papír tűzben sérült meg","Klee bal kézzel rajzolt","Fekete olajfestékkel bekent lapon keresztül rajzolta át a képet"],"explanation":"Az olajátnyomás a vonalat és a keze nyomását is rávitte a papírra."},
+{"question":"Mit tett a náci kormány a művel?","options":["Kiakasztotta Hitler irodájában","Elvitte egy berlini múzeumból, és külföldre eladta","Nyilvánosan elégette"],"explanation":"„Elfajzottként” elkobozták és eladták, majd 1939-ben a MoMA vette meg."},
+{"question":"Melyik másik művészetet űzte Klee komolyan?","options":["A hegedülést","A balettet","Az építészetet"],"explanation":"Képzett hegedűművész volt, és szinte naponta játszott."}
+],
+"facts": [
+{"text":"A képen látható gépet kis gőzgép hajtja.","explanation":"Az egyetlen erőforrása egy kézzel tekerhető kar."},
+{"text":"Zeneszerzők írtak zenét, amelyet ez a rajz ihletett.","explanation":"Többen is, köztük Gunther Schuller 1959-ben."},
+{"text":"Klee a Csiripelő gépet vastag olajfestékkel, nagy vászonra festette.","explanation":"Kisméretű papírmunka: átnyomott olajfesték-vonalak, tinta és akvarell."}
+]
+}

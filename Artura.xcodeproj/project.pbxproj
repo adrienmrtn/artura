@@ -392,6 +392,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/Artura-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Artura;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Artura uses your location to show the museums near you and how far they are. It does not store it.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This lets us measure which ads bring people to Artura. Your lessons and answers are never shared.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -424,6 +425,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/Artura-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Artura;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Artura uses your location to show the museums near you and how far they are. It does not store it.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This lets us measure which ads bring people to Artura. Your lessons and answers are never shared.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

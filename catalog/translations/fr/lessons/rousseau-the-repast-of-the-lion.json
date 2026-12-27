@@ -1,0 +1,38 @@
+{
+ "teaser": "Il a peint cette jungle paisible et fleurie l'année même où on l'a arrêté pour fraude bancaire.",
+ "lesson": [
+  {"type": "text", "text": "Drôle d'année pour Henri Rousseau que 1907. À 63 ans, deux fois veuf, il vit d'une petite pension dans une seule pièce, au cœur d'un quartier ouvrier de Paris. Sur sa porte, un écriteau propose des leçons de dessin, de peinture et de musique. Il paie souvent l'épicier en tableaux."},
+  {"type": "text", "text": "C'est aussi l'année où le vent tourne. Un collectionneur allemand lui rend visite, la mère d'un jeune peintre lui commande une grande jungle. Et au Salon d'Automne, une exposition en vogue, il présente très probablement cette toile : une forêt en fleurs, d'environ 114 sur 160 centimètres, sous un disque pâle, soleil ou lune."},
+  {"type": "fact", "text": "En décembre 1907, Rousseau est arrêté. Un de ses anciens élèves de musique l'avait convaincu d'ouvrir un compte en banque sous un faux nom, pour une escroquerie. Il passe des semaines en prison. À son procès, en 1909, son avocat le dit trop naïf pour être coupable, et la peine est prononcée avec sursis."},
+  {"type": "text", "text": "De ces ennuis, rien ne transparaît dans le tableau. On dirait une exposition florale : les fleurs et les feuilles occupent les trois quarts supérieurs de la toile. Tu pourrais les admirer une bonne minute avant de remarquer que le titre annonce tout autre chose."},
+  {"type": "find", "text": "Le tableau s'intitule Le Repas du lion. Mais alors, où est-il, ce repas ?", "spots": [
+   {"title": "Le lion et sa proie", "text": "Tapi en bas dans l'herbe, un petit lion serre dans sa gueule un félin tacheté, un jaguar, au pelage maculé de rouge. Le lion te fait face, comme interrompu."}
+  ]},
+  {"type": "text", "text": "Une mise à mort glissée au pied de la toile, comme une note de bas de page ! Les peintres de son temps qui montraient des combats de fauves en faisaient le cœur du drame, à grand renfort de muscles et de rugissements. Rousseau, lui, rapetisse la scène et laisse gagner le jardin. La violence est bien réelle, mais la forêt s'en moque."},
+  {"type": "text", "text": "Compare le lion à ce qui pousse autour : une seule fleur blanche est plus grande que tout son corps. Rousseau ne peint pas les plantes à leur taille réelle. Ce qu'il a vu dans les serres de Paris et les vitrines des fleuristes, il l'agrandit jusqu'à ce qu'une plante d'appartement puisse abriter un fauve."},
+  {"type": "fact", "text": "Ses animaux ont une source encore plus modeste. Après sa mort, on a retrouvé dans ses affaires un album de bêtes sauvages pour enfants, vendu par un grand magasin parisien. Plusieurs créatures de ses jungles reprennent pose pour pose les photos de ce livre."},
+  {"type": "text", "text": "Cette jungle est donc assemblée, pas observée : souvenirs de zoo, feuillages de serre, images imprimées. Ce qui fait tenir le tout, c'est sa méthode. Chaque feuille est une forme nette et séparée, avec un bord clair et un bord sombre. Puis il les range de l'avant vers l'arrière, comme les décors d'un théâtre miniature."},
+  {"type": "key", "text": "Les jungles de Rousseau parlent moins de danger que d'abondance. Son grand outil, c'est l'échelle : des fleurs énormes, un prédateur tout petit, et c'est la forêt qui devient le sujet."},
+  {"type": "text", "text": "Il ne lui reste alors que trois ans à vivre. À sa mort, en 1910, des peintres deux fois plus jeunes venaient déjà dans son unique pièce pour voir comment il s'y prenait. À toi maintenant de flâner dans la toile, plante après plante."},
+  {"type": "explore", "spots": [
+   {"title": "La fleur blanche", "text": "Une tour de pétales blancs haute comme un arbre, chaque pétale tracé d'un trait courbe distinct. Rien de tel ne pousse nulle part. Après le disque pâle, c'est ce qu'il y a de plus lumineux."},
+   {"title": "Les grappes jaunes", "text": "On dirait des fleurs, mais elles ont la forme de régimes de bananes, que Rousseau accroche où bon lui semble. Il tenait plus au motif qu'à la botanique."},
+   {"title": "Le disque pâle", "text": "Un demi-cercle blanc se lève, ou se couche, derrière une colline grise. Sans ombres ni reflets sur les feuilles, impossible de dire si c'est le soleil ou la lune."},
+   {"title": "La fleur bleue", "text": "Une fleur d'un bleu profond flotte au milieu du vert, juste au-dessus du lion. Elle sert de repère : le fauve et sa proie sont juste en dessous, au ras de l'herbe."},
+   {"title": "Le lotus orangé", "text": "Une fleur rose saumon aux pétales pointus, cousine des lotus qui rempliront ses jungles suivantes."},
+   {"title": "Les troncs noirs", "text": "Des troncs droits et sombres se dressent aux deux bords, comme les côtés d'un décor de théâtre. Ils ferment la scène et ramènent ton œil vers le centre."},
+   {"title": "La signature", "text": "« Henri Rousseau », en peinture claire sur l'herbe. Il signe de l'écriture ample et appliquée d'un homme qui se compte parmi les grands peintres de France."}
+  ]}
+ ],
+ "quiz": [
+  {"question": "Qu'est-il arrivé à Rousseau en décembre 1907 ?", "options": ["Il a reçu une médaille au Salon", "Il a été arrêté dans une affaire de fraude bancaire", "Il est parti en Afrique"], "explanation": "Un ancien élève l'avait entraîné dans une escroquerie, et il a été arrêté."},
+  {"question": "Que mange le lion ?", "options": ["Un félin tacheté, un jaguar", "Une antilope", "Un singe"], "explanation": "En bas de la toile, le lion tient dans sa gueule un jaguar tacheté."},
+  {"question": "Comment Rousseau traite-t-il l'échelle dans ce tableau ?", "options": ["Tout est fidèle à la réalité", "Le lion est énorme et les plantes minuscules", "Les fleurs sont énormes et le lion petit"], "explanation": "La fleur blanche est plus grande que le corps entier du lion."},
+  {"question": "Qu'a-t-on retrouvé dans les affaires de Rousseau après sa mort ?", "options": ["Un journal de voyage sous les tropiques", "Un album d'animaux sauvages pour enfants", "Un lion empaillé"], "explanation": "Cet album vendu par un grand magasin lui servait de modèle pour ses animaux."}
+ ],
+ "facts": [
+  {"text": "Le lion et son repas occupent presque toute la toile.", "explanation": "Ils sont petits, tout en bas dans l'herbe ; fleurs et feuilles remplissent presque tout le tableau."},
+  {"text": "En 1907, Rousseau proposait des leçons de dessin, de peinture et de musique pour gagner de l'argent.", "explanation": "Un écriteau sur sa porte annonçait ces leçons, et il vivait d'une petite pension."},
+  {"text": "Les grappes jaunes dans les arbres ont la forme de régimes de bananes.", "explanation": "Rousseau a utilisé ces sortes de régimes comme des fleurs décoratives."}
+ ]
+}

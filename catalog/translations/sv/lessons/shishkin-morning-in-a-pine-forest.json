@@ -1,0 +1,36 @@
+{
+ "teaser": "Två målare signerade den här skogsbilden, men köparen lät sudda ut det ena namnet.",
+ "lesson": [
+  {"type": "text", "text": "När duken blev klar 1889 hade den två signaturer. Snart fanns bara en kvar. Samlaren Pavel Tretjakov, som hade köpt tavlan, lät ta bort det andra namnet ur färgen. Vad honom beträffade hade han köpt en målning av Ivan Sjisjkin och ingen annan."},
+  {"type": "text", "text": "Det utsuddade namnet var Konstantin Savitskijs. Han var vän med Sjisjkin och målade människor och djur. Sjisjkin var Rysslands store specialist på träd, men björnar var inte hans starka sida. Enligt de flesta uppgifter var det Savitskij som kom på idén med en björnfamilj, och han målade den själv."},
+  {"type": "fact", "text": "Tretjakov betalade 4 000 rubel för målningen, mycket pengar på den tiden. Savitskijs namn har aldrig satts tillbaka på duken."},
+  {"type": "text", "text": "Tretjakov hade en poäng, om än en hård sådan. Täck över djuren med tummen, och bilden står sig ändå. Varje stam, varje mosstuva och varje bruten gren är iakttagen med en botanikers tålamod. Somrarna ägnade Sjisjkin åt att teckna ute i skogen. Ändå är det björnarna alla minns, och nästan alla räknar fel på dem."},
+  {"type": "find", "text": "I Ryssland kallas målningen kärleksfullt för ”Tre björnar”. Räkna en gång till! En unge har gått ifrån de andra och står och stirrar in i dimman. Var?", "spots": [
+   {"title": "Den fjärde björnen", "text": "Den står upprätt på bortre halvan av den fallna stammen, vänd bort från familjen, med nosen lyft mot ljuset. En hona och tre ungar blir fyra."}
+  ]},
+  {"type": "text", "text": "Den ensamma ungen gör Sjisjkin en tjänst. Den tittar dit han vill att du ska titta: in i sänkan bakom träden, där stammarna blir ljust blå och sedan löses upp. Målare kallar det luftperspektiv. Det avlägsna görs ljusare, blåare och suddigare, precis som luft och dis verkligen mjukar upp det."},
+  {"type": "text", "text": "Det nära får motsatt behandling: förgrunden är mörk, skarp och tung. Och en sak knyter ihop hela scenen, en väldig tall som en storm har knäckt i två delar."},
+  {"type": "lines", "text": "Tre riktningar skapar ordning i virrvarret av grenar.", "lines": [
+   {"label": "Den brutna stammen", "text": "Den fallna tallen stiger snett uppåt från nere till vänster mot sin splittrade ände. Två ungar använder den som ramp, och det gör ditt öga också."},
+   {"label": "Andra halvan", "text": "Toppen av samma träd ligger på marken och lutar åt motsatt håll. Tillsammans bildar de två delarna ett brett V, med björnhonan nere i V:et."},
+   {"label": "Det fallande ljuset", "text": "Solen når trädtopparna först och sjunker sedan ner i den disiga gläntan i mitten. Bildens ljusaste ställe är tom luft."}
+  ]},
+  {"type": "text", "text": "Det varma guldet finns alltså högst upp, i tallarnas kronor, medan marken ännu ligger i kall skugga. Så ser den tidiga morgonen ut djupt inne i skogen, och därför behöver titeln inget klockslag. Det döda trädet betyder också något. Det här är ingen välansad park: här faller saker omkull, ruttnar och blir något att klättra på."},
+  {"type": "fact", "text": "Sedan början av 1900-talet har björnarna prytt omslaget till en av Rysslands mest älskade chokladbitar, ”Misjka kosolapyj”, ungefär ”Klumpiga björnen”. Många ryssar såg godiset långt innan de såg målningen."},
+  {"type": "text", "text": "Berömmelsen hade två sidor. Tryckt på godis, almanackor och mattor blev bilden en symbol för gammaldags mysig smak, och kritikerna tröttnade på den. Att möta originalet är något helt annat: över två meter brett, med barr och bark som du nästan kan ta på."},
+  {"type": "fact", "text": "Sjisjkin slutade aldrig måla träd. I mars 1898 dog han i sin ateljé, sittande vid staffliet, just när han hade börjat på en ny skogsbild."},
+  {"type": "text", "text": "Kvar finns en fråga som den utsuddade signaturen aldrig löste. Om skogen är målad av en man, och det du älskar den för är målat av en annan, vems tavla är det då?"}
+ ],
+ "quiz": [
+  {"question": "Vem målade björnarna?", "options": ["Ivan Sjisjkin", "Konstantin Savitskij", "Pavel Tretjakov"], "explanation": "Savitskij, som målade människor och djur, lade till björnfamiljen."},
+  {"question": "Vad gjorde köparen med Savitskijs signatur?", "options": ["Lät ta bort den", "Lät göra den större", "Flyttade den till ramen"], "explanation": "Tretjakov lät ta bort det andra namnet från duken."},
+  {"question": "Hur många björnar finns det på målningen?", "options": ["Tre", "Fem", "Fyra"], "explanation": "En hona och tre ungar, trots smeknamnet ”Tre björnar”."},
+  {"question": "Vad är luftperspektiv?", "options": ["Att måla från en hög utsiktspunkt", "Att göra det avlägsna ljusare, blåare och suddigare", "Att bara använda varma färger"], "explanation": "Det härmar hur luft och dis mjukar upp avlägsna föremål."},
+  {"question": "Var i bilden faller solljuset först?", "options": ["På trädtopparna", "På marken i skogen", "På björnhonan"], "explanation": "Tallkronorna lyser gyllene medan marken ännu ligger i skugga."}
+ ],
+ "facts": [
+  {"text": "Målningens populära smeknamn anger fel antal björnar.", "explanation": "Den kallas ”Tre björnar” men visar fyra."},
+  {"text": "Sjisjkin målade björnarna själv eftersom djur var hans specialitet.", "explanation": "Träd var hans specialitet. Vännen Savitskij målade björnarna."},
+  {"text": "Björnarna finns på omslaget till en berömd rysk chokladbit.", "explanation": "Godiset ”Misjka kosolapyj” har använt bilden i över hundra år."}
+ ]
+}

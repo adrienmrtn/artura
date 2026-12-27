@@ -1,0 +1,53 @@
+{
+ "teaser": "Predná časť mesta stojí v tieni a zadná žiari na slnku. To bol Vermeerov najodvážnejší nápad.",
+ "lesson": [
+  {"type": "text", "text": "Niečo je tu naopak. Domy, ktoré máš najbližšie, pri vode, stoja v tieni. Strechy ďaleko za nimi žiaria v plnom slnku. Maliari to zvyčajne robia opačne: jasné popredie a diaľka v opare. Vermeer však nad prednú časť mesta zavesil oblak a svetlo nechal dopadnúť až za ním."},
+  {"type": "text", "text": "Funguje to, lebo presne takto sa správa počasie. Práve prešiel dažďový mrak: jedna časť Delftu je ešte pod ním, druhá už schne na slnku. Nevidíš ani tak mesto, ako jednu konkrétnu chvíľu nad mestom."},
+  {"type": "text", "text": "Tú chvíľu možno dokonca odčítať. Vermeer do pohľadu namaľoval verejné hodiny, na budove brány blízko stredu protiľahlého brehu."},
+  {"type": "find", "text": "Na jednej z budov za vodou sú hodiny. Nájdeš ich?", "spots": [
+   {"title": "Hodiny", "text": "Sú na priečelí Schiedamskej brány, pod malou zvonicou. Ručičky ukazujú krátko po siedmej. A keďže slnko svieti sprava, teda z východu, je skoré ráno."}
+  ]},
+  {"type": "text", "text": "Sedem hodín ráno na začiatku 60. rokov 17. storočia. Nábrežie je takmer prázdne, pri člne čaká pár ľudí a na piesku sa zhovárajú dve ženy. Vermeer pravdepodobne pracoval na poschodí domu na druhej strane prístavu a hľadel na sever, na svoje rodné mesto."},
+  {"type": "fact", "text": "Na Vermeerove pomery je to veľký obraz: asi 97 na 116 cm. Väčšina jeho malieb je taká malá, že by sa dali odniesť pod pazuchou. Zdá sa, že najväčšie plátno týchto rokov si nechal pre vlastné mesto."},
+  {"type": "text", "text": "Viac ako polovicu plátna zaberá obloha. Mesto je iba úzky pás vtesnaný medzi mraky a vodu. O všetko podstatné sa postará niekoľko dlhých pruhov."},
+  {"type": "lines", "text": "Obraz je poskladaný z vrstiev, ako koláč pri pohľade zboku.", "lines": [
+   {"label": "Tmavý mrak", "text": "Pozdĺž horného okraja visí sivý oblak, ktorý vrhá tieň dole. Zároveň tlačí tvoj pohľad nadol k mestu ako privreté viečko."},
+   {"label": "Nábrežie v tieni", "text": "Pri hladine sa ťahá tmavý, takmer rovný pás hradieb, brán a lodných trupov. Pôsobí skoro ako silueta."},
+   {"label": "Slnečné mesto", "text": "Hneď za tým chytajú slnko strechy a kostolná veža. Najjasnejšie časti mesta sú najďalej, a tak sa tvoj pohľad vnára hlboko do mesta."},
+   {"label": "Blízky breh", "text": "Oblúk svetlého piesku, na ktorom stojíš. Je to jediná výrazná šikmá línia medzi samými vodorovnými a vedie ťa do obrazu."}
+  ]},
+  {"type": "text", "text": "Osvetlená veža patrí Novému kostolu, kde sú pochované kniežatá z rodu Oranžských, zakladateľov holandského štátu. Vermeer na ňu svieti ako reflektorom. Pohľad, ktorý vyzerá ako obyčajné pozorovanie, tak v sebe nesie aj tichú hrdosť."},
+  {"type": "fact", "text": "V roku 1654, niekoľko rokov pred vznikom obrazu, vybuchol v Delfte sklad pušného prachu. Tlaková vlna zrovnala so zemou celé ulice a zabila mnoho ľudí, medzi nimi aj maliara Carela Fabritia. Pokojné mesto na obraze bolo len nedávno nanovo postavené."},
+  {"type": "text", "text": "Zblízka sa pokoj mení na niečo oveľa živšie. Vermeer tu nekreslí tehly ani dosky. Farbu rozsýpa v zrnkách, hrudkách a drobných jasných bodkách, z ktorých sa loď či strecha stane až vtedy, keď odstúpiš."},
+  {"type": "tour", "title": "Farba, ktorá žiari", "text": "Tri miesta, kde štetec prestáva opisovať a začína iskriť.", "spots": [
+   {"title": "Lode na lov sleďov", "text": "Tmavé trupy sú posypané svetlými bodkami, akoby sa svetlo lesklo na mokrom dreve. Nie sú to nity ani laná. Je to čistý trblet, položený presne tam, kde ho oko čaká."},
+   {"title": "Drsné strechy", "text": "Tieto červené strechy majú hrboľatý, piesčitý povrch. Vermeer urobil zrnitou samotnú farbu, takže škridly zachytávajú skutočné svetlo ako ozajstné."},
+   {"title": "Natiahnuté odrazy", "text": "Veže brán sa zrkadlia vo vode, no ich odraz je pridlhý: tmavé tvary siahajú takmer až k tvojmu brehu. Vermeer ich natiahol, aby prepojil protiľahlý breh s blízkym."}
+  ]},
+  {"type": "text", "text": "Mäkké bodky pripomínajú to, čo vidno v camere obscure, tmavej skrinke so šošovkou, ktorá premieta obraz na plochu. Je to predchodkyňa fotoaparátu a neostré odlesky sa v nej rozlievajú do malých kotúčikov. Mnohí historici si myslia, že Vermeer takýto prístroj skúmal, no nijaký dokument to nedokazuje."},
+  {"type": "key", "text": "Pohľad na Delft nie je ani tak portrétom mesta, ako portrétom jeho počasia: jeden mrak, jedno vyjasnenie, jedno ráno, ktoré sa už nevráti."},
+  {"type": "fact", "text": "V roku 1696 ho vydražili za 200 guldenov, najviac zo všetkých Vermeerových obrazov v tej dražbe. V roku 1822 zaň holandský štát zaplatil 2 900 guldenov a kráľ ho poslal do múzea Mauritshuis v Haagu, kde visí dodnes."},
+  {"type": "explore", "spots": [
+   {"title": "Nový kostol", "text": "Svetlá veža sa kúpe v slnku a nemá zvony: okolo roku 1660 ich práve vymieňali. Táto medzera pomáha určiť, kedy obraz vznikol."},
+   {"title": "Rotterdamská brána", "text": "Opevnená brána s dvoma špicatými vežičkami, napoly v tieni. V 19. storočí ju zbúrali a obraz je dnes najlepším svedectvom o tom, ako vyzerala."},
+   {"title": "Kúsok žltej", "text": "Celkom vpravo žiaria osvetlené steny a strechy. Spisovateľ Marcel Proust preslávil „kúsok žltej steny“ na tomto obraze. Čitatelia sa dodnes prú, ktorý kúsok myslel."},
+   {"title": "Dve ženy", "text": "Rozprávajú sa na piesku, jedna má košík. Vermeer k nim najprv namaľoval aj muža a potom ho premaľoval. Pod farbou sa dodnes dá rozoznať jeho prízračná postava."},
+   {"title": "Cestujúci", "text": "Pri člne čaká malá skupinka. Bola to vtedajšia verejná doprava: lode ťahané koňmi spájali Delft s okolitými mestami podľa cestovného poriadku."},
+   {"title": "Most", "text": "Obe brány spája kamenný most. Popod jeho oblúk vteká kanál až do srdca mesta."}
+  ]},
+  {"type": "fact", "text": "Marcel Proust videl obraz v roku 1902 a už sa z toho nespamätal: nazval ho najkrajšou maľbou na svete. V jeho veľkom románe sa starý spisovateľ z posledných síl dovlečie na výstavu, aby ho uzrel ešte raz. Zahľadí sa na žltú stenu a pred obrazom zomrie."}
+ ],
+ "quiz": [
+  {"question": "Čo je na svetle v Pohľade na Delft nezvyčajné?", "options": ["Najbližšie budovy sú v tieni a diaľka je na slnku", "Slnko je namaľované ako červený kotúč", "Nie sú tu vôbec žiadne tiene"], "explanation": "Mrak tieni prednú časť mesta, kým slnko dopadá až za ním."},
+  {"question": "Koľko hodín ukazujú hodiny na bráne?", "options": ["Dvanásť napoludnie", "Krátko po siedmej ráno", "Polnoc"], "explanation": "Ručičky na Schiedamskej bráne ukazujú tesne po siedmej."},
+  {"question": "Akú časť plátna zaberá obloha?", "options": ["Iba úzky pás", "Asi štvrtinu", "Viac ako polovicu"], "explanation": "Mesto je úzky pruh medzi obrovskou oblohou a vodou."},
+  {"question": "Čo urobil Vermeer s odrazmi veží brány?", "options": ["Vynechal ich", "Natiahol ich takmer až k blízkemu brehu", "Vyfarbil ich jasnočervenou"], "explanation": "Dlhé odrazy spájajú protiľahlý breh s popredím."},
+  {"question": "Ktorý spisovateľ ho nazval najkrajšou maľbou na svete?", "options": ["Marcel Proust", "Charles Dickens", "Lev Tolstoj"], "explanation": "Proust obraz videl v roku 1902 a dostal ho aj do svojho románu."},
+  {"question": "Čo je camera obscura?", "options": ["Druh laku", "Tmavá skrinka so šošovkou, ktorá premieta obraz", "Maliarska stolička"], "explanation": "Optický prístroj, predchodca fotoaparátu, ktorý Vermeer možno skúmal."}
+ ],
+ "facts": [
+  {"text": "Pohľad na Delft patrí k najmenším Vermeerovým obrazom.", "explanation": "Meria asi 97 na 116 cm, na Vermeera je to veľký obraz."},
+  {"text": "Osvetlená kostolná veža je zobrazená bez zvonov.", "explanation": "Zvony okolo roku 1660 vymieňali, čo pomáha obraz datovať."},
+  {"text": "Existuje písomný dôkaz, že Vermeer používal cameru obscuru.", "explanation": "Mnohí historici to tušia, no nijaký dokument to nepotvrdzuje."}
+ ]
+}

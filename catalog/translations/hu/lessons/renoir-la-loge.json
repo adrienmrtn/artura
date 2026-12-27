@@ -1,0 +1,42 @@
+{
+ "teaser": "Egy este a színházban: egy férfi, egy nő, és egyikük sem a színpadot nézi.",
+ "lesson": [
+  {"type": "text", "text": "Ketten a színház egyik legjobb helyéért fizettek. Égnek a lámpák, az este elkezdődött, és egyikük sem a darabot figyeli. Ez a furcsaság áll A páholy középpontjában. A kép francia címe, La Loge, a színházi páholyt jelenti."},
+  {"type": "text", "text": "Akkor hová néznek? Mindketten más irányt választottak, és Renoir az egész képet úgy építette fel, hogy ezt biztosan észrevedd."},
+  {"type": "lines", "text": "Három vonal vezeti a szemet, és egyik sem a színpad felé.", "lines": [
+   {"label": "A férfi tekintete", "text": "A férfi hátrahajtja a fejét, és színházi látcsövét magasra, oldalra irányítja. A felső páholyokat pásztázza: a többi nézőt tanulmányozza."},
+   {"label": "Fekete nyilak", "text": "A ruha merész csíkjai kétoldalt felfelé futnak, és a nő álla alatt találkoznak. Úgy működnek, mint az arcra célzó nyilak, és ez az arc egyenesen rád néz."},
+   {"label": "A mellvéd", "text": "A páholy bársonyos pereme átlósan metszi át a sarkot. Ahhoz, hogy innen lásd a párt, a nézőtér fölött kellene lebegned, vagy egy szemközti páholyban ülnöd."}
+  ]},
+  {"type": "text", "text": "Ez az utolsó vonal elárulja a titkot: a szemközti páholy közönsége mi vagyunk, és pontosan azt tesszük, amit a férfi. Az 1870-es évek Párizsában előadás közben sem sötétült el a nézőtér, a páholy pedig olyan volt, mint egy kirakat. Az ember azért ment színházba, hogy lássa, ki van ott, és hogy őt is lássák a legszebb ruhájában."},
+  {"type": "text", "text": "A férfi a látcsövét használja. A nő sem jött üres kézzel, bár egy kicsit keresned kell, hogy meglásd, mit hozott."},
+  {"type": "find", "text": "A nőnek is van színházi látcsöve. Vajon hol?", "spots": [
+   {"title": "A leengedett látcső", "text": "Kis arany látcső, amelyet fehér kesztyűs kezében lazán tart a mellvéden, az arany karkötő alatt. Letette: ma este az a szerepe, hogy őt nézzék."}
+  ]},
+  {"type": "text", "text": "1874 látogatói nem tudták, mire véljék ezt a nőt. Előkelő hölgy a férje oldalán? Vagy egy cocotte, ahogy Párizsban a rangjához képest túl drágán öltöztetett kitartott nőket hívták? Az erős smink és a gyöngyök zuhataga találgatásra késztette a kritikusokat, Renoir pedig sosem döntötte el a kérdést."},
+  {"type": "fact", "text": "Aznap egyik modell sem volt színházban: Renoir a műtermében állította be a jelenetet. A nő Nini Lopez, a festő egyik kedvenc modellje a Montmartre-ról, a mögötte ülő úr pedig Renoir öccse, Edmond, aki újságíró volt."},
+  {"type": "text", "text": "És ott van a fekete. Az impresszionisták arról híresek, hogy száműzték a feketét a palettájukról, az árnyékokat pedig kékekből és lilákból keverték. Renoir itt az ellenkezőjét tette. Egy neki tulajdonított mondás szerint a fekete a színek királynője, és ez a ruha a bizonyíték."},
+  {"type": "tour", "title": "Éles és lágy", "text": "Renoir minden gondosságát a nőre fordítja, a férfira szinte semmit sem.", "spots": [
+   {"title": "A nő arca", "text": "Púderfehér bőr, kékkel árnyékolt szemek, apró piros száj, fényt fogó fülbevaló. Ez a vászon legkidolgozottabb része, és az egyetlen, ahol minden körvonal tiszta."},
+   {"title": "A csíkok", "text": "Minden fekete sávot hosszú, folyékony ecsetvonásokkal vittek fel a fehérre és a halványkékre. A szélek puhák, pihések maradnak, így a szövet mintha együtt mozdulna a nő lélegzetével."},
+   {"title": "A mellre tűzött virág", "text": "Rózsaszín rózsák és sötét levelek a ruha mellrészén, néhány vastag festékpöttyből. Egy rózsa a hajában is ott van. Közelről szinte elvont foltok."},
+   {"title": "Edmond", "text": "Az arcát félig eltakarja a látcső, és Renoir szándékosan hagyta elmosódva: pár vonás árnyék, bajusz, fehér kesztyű. Ő itt mellékszereplő."}
+  ]},
+  {"type": "key", "text": "A páholyban a nézőkből lesz a látványosság. Renoir azt sugallja: a modern Párizsban egymás nézése lett az igazi szórakozás."},
+  {"type": "text", "text": "A kép történelmi eseményen szerepelt: annak a csoportnak az első kiállításán, amelyet hamarosan impresszionistáknak neveztek. A tárlat 1874 áprilisában nyílt meg Nadar fényképész egykori műtermében. A művek nagy részét kigúnyolták, ez a kép viszont, felismerhető témájával és csillogásával, azon kevesek közé tartozott, amelyek tetszettek a kritikusoknak."},
+  {"type": "fact", "text": "A dicséret ellenére a kép a kiállításon nem talált vevőre. Renoir végül 425 frankért engedte át egy père Martin néven ismert kisebb műkereskedőnek. Később azt mesélte, hogy pontosan ennyi lakbérrel tartozott."},
+  {"type": "text", "text": "1925-ben Samuel Courtauld angol gyáriparos megvette A páholyt a gyűjteménye számára, amelyből a londoni Courtauld Gallery lett. Courtauld a vagyonát a viszkóz, vagyis a műselyem gyártásából szerezte. Egy szövetgyártó tehát olyan képre költötte a pénzét, amely nagyrészt festett szövet."}
+ ],
+ "quiz": [
+  {"question": "Mit néz a páholyban ülő férfi?", "options": ["A lenti színpadot", "A többi nézőt, a színházban magasabban", "A mellette ülő nőt"], "explanation": "A látcsöve felfelé és oldalra, a többi páholy felé irányul."},
+  {"question": "Ki állt modellt az úr alakjához?", "options": ["Renoir öccse, Edmond", "Père Martin, a műkereskedő", "Nadar, a fényképész"], "explanation": "Edmond Renoir újságíró volt, és a bátyja műtermében ült modellt."},
+  {"question": "Mi a szokatlan Renoir színhasználatában ezen a képen?", "options": ["Egyáltalán nem használ fehéret", "Mindent pirosra fest", "Bőven használ feketét, amelyet az impresszionisták többnyire kerültek"], "explanation": "A csíkos ruha merész fekete sávokra épül."},
+  {"question": "Hol állították ki először A páholyt?", "options": ["Az első impresszionista kiállításon, 1874-ben", "A párizsi Operában", "A Courtauld Galleryben"], "explanation": "1874 áprilisában Nadar egykori műtermében függött."},
+  {"question": "Hol van a nő színházi látcsöve?", "options": ["A szeme elé emelve", "A kesztyűs kezében, a mellvéden", "A férfi ölében"], "explanation": "Leengedte: azért van itt, hogy őt nézzék."}
+ ],
+ "facts": [
+  {"text": "Renoir a párt élő modellek után, egy előadás közben festette meg.", "explanation": "A jelenetet a műtermében állította be egy modellel és az öccsével."},
+  {"text": "Renoir 425 frankért, a lakbére összegéért adta el a képet.", "explanation": "Egy père Martin nevű kisebb műkereskedő vette meg ennyiért."},
+  {"text": "Az 1870-es években Párizsban a nézőtér előadás közben is ki volt világítva.", "explanation": "Ezért szolgáltak a páholyok a mutatkozásra legalább annyira, mint a nézésre."}
+ ]
+}

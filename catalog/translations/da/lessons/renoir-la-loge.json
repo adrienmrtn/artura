@@ -1,0 +1,42 @@
+{
+ "teaser": "En aften i teatret, og ingen af dem ser på scenen.",
+ "lesson": [
+  {"type": "text", "text": "To mennesker har betalt for nogle af teatrets bedste pladser. Lysene er tændt, aftenen er i gang, og ingen af dem følger med i stykket. Det er det mærkelige ved Logen, eller La Loge, som billedet hedder på fransk: logen i et teater."},
+  {"type": "text", "text": "Men hvor kigger de så hen? De har valgt hver sin retning, og Renoir bruger hele billedets opbygning på at få dig til at lægge mærke til det."},
+  {"type": "lines", "text": "Tre linjer, og ingen af dem peger mod en scene.", "lines": [
+   {"label": "Hans blik", "text": "Manden lægger hovedet tilbage og retter teaterkikkerten højt op og ud til siden. Han afsøger teatrets øverste loger og studerer de andre tilskuere."},
+   {"label": "De sorte pile", "text": "De kraftige striber på kvindens kjole løber opad fra begge sider og mødes under hagen. De virker som pile rettet mod hendes ansigt, som ser lige ud på dig."},
+   {"label": "Brystningen", "text": "Logens fløjlskant skærer skråt hen over hjørnet. Skulle du se parret herfra, måtte du enten svæve ude i salen eller sidde i en loge lige overfor."}
+  ]},
+  {"type": "text", "text": "Den sidste linje afslører det hele: Vi er publikum i logen overfor, og vi gør præcis det samme som manden. I 1870'ernes Paris var der lys i salen under forestillingen, og en loge var et udstillingsvindue. Man gik i teatret for at se, hvem der var der, og for at blive set i sit fineste tøj."},
+  {"type": "text", "text": "Han bruger sin teaterkikkert. Hun er også mødt op med udstyret i orden, men du må lede lidt for at finde det."},
+  {"type": "find", "text": "Hun har sin egen teaterkikkert. Hvor er den?", "spots": [
+   {"title": "Den sænkede kikkert", "text": "En lille gylden kikkert, løst i hendes hvidbehandskede hånd på brystningen, under et guldarmbånd. Hun har lagt den fra sig. Hendes rolle i aften er at blive set på."}
+  ]},
+  {"type": "text", "text": "Publikum i 1874 vidste ikke rigtig, hvad de skulle tro om hende. Var hun en elegant dame ude med sin mand? Eller en cocotte, pariserordet for en kvinde, der blev forsørget af en mand og klædte sig over sin stand? Den kraftige sminke og lavinen af perler holdt kritikerne i uvished, og Renoir afgjorde aldrig sagen."},
+  {"type": "fact", "text": "Ingen af de to var i teatret den dag, for Renoir stillede scenen op i sit atelier. Kvinden var Nini Lopez, en yndlingsmodel fra Montmartre, og herren bag hende var malerens lillebror Edmond, der var journalist."},
+  {"type": "text", "text": "Og så er der det sorte. Impressionisterne er kendt for at forvise sort fra paletten og blande skygger af blåt og violet. Her gjorde Renoir det modsatte. Han skal have kaldt sort for farvernes dronning, og denne kjole er hans bevis."},
+  {"type": "tour", "title": "Skarpt og blødt", "text": "Renoir bruger al sin omhu på hende og næsten ingen på ham.", "spots": [
+   {"title": "Hendes ansigt", "text": "Pudderhvid hud, øjne med blå skygger, en lille rød mund og en ørering, der fanger lyset. Det er lærredets mest gennemarbejdede område og det eneste sted, hvor alle konturer står klart."},
+   {"title": "Striberne", "text": "Hvert sort bånd er lagt på i lange, flydende strøg over hvidt og lyseblåt. Kanterne er bløde og fjerlette, så stoffet ser ud til at bevæge sig, når hun trækker vejret."},
+   {"title": "Buketten", "text": "Lyserøde roser og mørke blade er hæftet fast på kjolens liv, skabt med få tykke klatter. Endnu en rose sidder i håret. Tæt på er de næsten abstrakte."},
+   {"title": "Edmond", "text": "Hans ansigt er halvt skjult af teaterkikkerten og med vilje holdt uskarpt. Et par strøg giver skygge, overskæg og hvid handske. Han har en birolle."}
+  ]},
+  {"type": "key", "text": "La Loge gør tilskuerne til selve forestillingen. I det moderne Paris, antyder Renoir, var den rigtige underholdning blevet at kigge på hinanden."},
+  {"type": "text", "text": "Billedet hang fremme ved en historisk begivenhed: den første udstilling med den gruppe, der snart skulle få navnet impressionisterne. Den åbnede i april 1874 i fotografen Nadars tidligere atelier. De fleste værker blev hånet, men dette, med sit genkendelige motiv og sin glamour, var blandt de få, anmelderne kunne lide."},
+  {"type": "fact", "text": "De pæne ord skaffede ikke billedet en køber på udstillingen. Til sidst overlod Renoir det til en mindre kunsthandler, kendt som père Martin, for 425 francs. Senere fortalte han, at det var præcis, hvad han skyldte i husleje."},
+  {"type": "text", "text": "I 1925 købte den engelske industrimand Samuel Courtauld La Loge til den samling, der blev til Courtauld Gallery i London. Hans formue stammede fra produktionen af rayon, en slags kunstsilke. En stoffabrikant havde altså brugt sine penge på et billede, der mest består af malet stof."}
+ ],
+ "quiz": [
+  {"question": "Hvad kigger manden i logen på?", "options": ["Scenen nedenfor", "Andre tilskuere højere oppe i teatret", "Kvinden ved siden af ham"], "explanation": "Hans teaterkikkert peger op og ud til siden, mod de andre loger."},
+  {"question": "Hvem stod model til herren?", "options": ["Renoirs bror Edmond", "Kunsthandleren père Martin", "Fotografen Nadar"], "explanation": "Edmond Renoir, der var journalist, sad model i broderens atelier."},
+  {"question": "Hvad er usædvanligt ved Renoirs brug af farver her?", "options": ["Han bruger slet ikke hvidt", "Han maler det hele i rødt", "Han bruger meget sort, som impressionisterne ellers undgik"], "explanation": "Den stribede kjole er bygget op af kraftige sorte bånd."},
+  {"question": "Hvor blev La Loge udstillet første gang?", "options": ["På den første impressionistudstilling i 1874", "I Pariseroperaen", "I Courtauld Gallery"], "explanation": "Det hang i Nadars tidligere atelier i april 1874."},
+  {"question": "Hvor er kvindens teaterkikkert?", "options": ["Løftet op til øjnene", "I hendes behandskede hånd, der hviler på brystningen", "På mandens skød"], "explanation": "Hun har sænket den: Hun er her for at blive set."}
+ ],
+ "facts": [
+  {"text": "Renoir malede parret efter levende model under en forestilling.", "explanation": "Scenen blev stillet op i hans atelier med en model og hans bror."},
+  {"text": "Renoir solgte maleriet for 425 francs, det samme som hans husleje.", "explanation": "En mindre kunsthandler, kaldet père Martin, købte det for det beløb."},
+  {"text": "I 1870'ernes Paris var der lys i teatersalen under forestillingen.", "explanation": "Derfor var logen lige så meget et sted at blive set som et sted at se fra."}
+ ]
+}

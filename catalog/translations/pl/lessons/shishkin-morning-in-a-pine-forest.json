@@ -1,0 +1,36 @@
+{
+ "teaser": "Ten las podpisało dwóch malarzy, ale nabywca kazał jedno z nazwisk zetrzeć.",
+ "lesson": [
+  {"type": "text", "text": "W 1889 roku, gdy ten obraz był gotowy, widniały na nim dwa podpisy. Wkrótce został jeden. Kolekcjoner Pawieł Trietiakow, który kupił płótno, kazał zetrzeć z płótna drugie nazwisko. Uważał, że nabył dzieło Iwana Szyszkina i nikogo więcej."},
+  {"type": "text", "text": "Usunięte nazwisko należało do Konstantina Sawickiego, przyjaciela Szyszkina, który malował ludzi i zwierzęta. Szyszkin był w Rosji wielkim specjalistą od drzew, ale niedźwiedzie nie były jego mocną stroną. Według większości relacji to Sawicki wpadł na pomysł niedźwiedziej rodziny i sam ją namalował."},
+  {"type": "fact", "text": "Trietiakow zapłacił za obraz 4000 rubli, wtedy niemałą sumę. Nazwisko Sawickiego nigdy nie wróciło na płótno."},
+  {"type": "text", "text": "Trietiakow miał trochę racji, choć potraktował sprawę surowo. Zasłoń zwierzęta kciukiem, a obraz nadal się obroni. Każdy pień, kępę mchu i złamaną gałąź oddano tu z cierpliwością botanika, bo Szyszkin każde lato spędzał na rysowaniu w lesie. A jednak wszyscy pamiętają właśnie niedźwiedzie i prawie wszyscy źle je liczą."},
+  {"type": "find", "text": "W Rosji ten obraz nazywa się czule „Trzy niedźwiedzie”. Policz jeszcze raz! Jeden maluch odłączył się od reszty i wpatruje się w mgłę. Gdzie jest?", "spots": [
+   {"title": "Czwarty niedźwiedź", "text": "Stoi na tylnych łapach na dalszej części zwalonego pnia, odwrócony od rodziny, z nosem uniesionym ku światłu. Mama i trzy młode to razem cztery."}
+  ]},
+  {"type": "text", "text": "Ten samotny maluch ma u Szyszkina swoje zadanie: patrzy tam, gdzie malarz chce skierować twój wzrok: w kotlinę za drzewami, gdzie pnie robią się bladoniebieskie, a potem się rozpływają. To perspektywa powietrzna: dalekie rzeczy maluje się jaśniejsze, bardziej niebieskie i rozmyte, bo tak naprawdę zmiękczają je powietrze i mgła."},
+  {"type": "text", "text": "Z tym, co blisko, jest odwrotnie: pierwszy plan jest ciemny, ostry i ciężki. Całą scenę spina zaś jedna rzecz: ogromna sosna przełamana na pół przez burzę."},
+  {"type": "lines", "text": "Trzy kierunki porządkują tę plątaninę gałęzi.", "lines": [
+   {"label": "Złamany pień", "text": "Zwalona sosna wznosi się z lewej u dołu aż po roztrzaskany koniec. Dwa niedźwiadki wspinają się po niej jak po pochylni, a razem z nimi twój wzrok."},
+   {"label": "Druga połowa", "text": "Wierzchołek tego samego drzewa leży na ziemi i opada w przeciwną stronę. Obie części tworzą szerokie V, a w jego zagłębieniu stoi niedźwiedzica."},
+   {"label": "Spływające światło", "text": "Słońce najpierw dosięga czubków drzew, a potem spływa w zamgloną lukę pośrodku. Najjaśniejsze miejsce na obrazie to puste powietrze."}
+  ]},
+  {"type": "text", "text": "Ciepłe złoto leży więc wysoko, na koronach sosen, a ziemia wciąż tkwi w chłodnym cieniu. Tak właśnie wygląda wczesny poranek w głębi lasu i dlatego tytuł obywa się bez zegara. Martwe drzewo też jest ważne: to nie wypielęgnowany park. Tu drzewa padają, próchnieją i służą do wspinaczki."},
+  {"type": "fact", "text": "Od początku XX wieku niedźwiedzie zdobią papierki jednej z ulubionych rosyjskich czekoladek, „Miszka kosołapy”, czyli „Niezdarny miś”. Wiele osób w Rosji poznało cukierek na długo przed obrazem."},
+  {"type": "text", "text": "Ta sława okazała się bronią obosieczną. Drukowany na słodyczach, kalendarzach i kilimach obraz stał się symbolem przytulnego, staroświeckiego gustu, a krytycy mieli go dość. Prawdziwe płótno to jednak inne przeżycie: ma ponad dwa metry szerokości, a igieł i kory chciałoby się dotknąć."},
+  {"type": "fact", "text": "Szyszkin nigdy nie przestał malować drzew. W marcu 1898 roku zmarł w pracowni, siedząc przy sztalugach, tuż po rozpoczęciu nowego leśnego obrazu."},
+  {"type": "text", "text": "Zostaje pytanie, którego starty podpis nie rozstrzygnął. Jeśli las namalował jeden człowiek, a to, za co kochasz obraz, drugi, to czyje to dzieło?"}
+ ],
+ "quiz": [
+  {"question": "Kto namalował niedźwiedzie?", "options": ["Iwan Szyszkin", "Konstantin Sawicki", "Pawieł Trietiakow"], "explanation": "Sawicki, malarz postaci i zwierząt, dodał niedźwiedzią rodzinę."},
+  {"question": "Co nabywca zrobił z podpisem Sawickiego?", "options": ["Kazał go zetrzeć", "Kazał go powiększyć", "Przeniósł go na ramę"], "explanation": "Trietiakow kazał usunąć z płótna drugie nazwisko."},
+  {"question": "Ile niedźwiedzi widać na obrazie?", "options": ["Trzy", "Pięć", "Cztery"], "explanation": "To mama i trzy młode, wbrew przydomkowi „Trzy niedźwiedzie”."},
+  {"question": "Na czym polega perspektywa powietrzna?", "options": ["Na malowaniu z wysokiego punktu widzenia", "Na tym, że dalekie rzeczy są jaśniejsze, bardziej niebieskie i rozmyte", "Na używaniu wyłącznie ciepłych barw"], "explanation": "Naśladuje to, jak powietrze i mgła zmiękczają odległe przedmioty."},
+  {"question": "Gdzie na obrazie światło słońca pada najpierw?", "options": ["Na czubki drzew", "Na leśne poszycie", "Na niedźwiedzicę"], "explanation": "Korony sosen są już złote, a ziemia nadal leży w cieniu."}
+ ],
+ "facts": [
+  {"text": "Popularny przydomek obrazu podaje złą liczbę niedźwiedzi.", "explanation": "Mówi się „Trzy niedźwiedzie”, a są cztery."},
+  {"text": "Szyszkin sam namalował niedźwiedzie, bo specjalizował się w zwierzętach.", "explanation": "Specjalizował się w drzewach, a niedźwiedzie namalował jego przyjaciel Sawicki."},
+  {"text": "Te niedźwiedzie trafiły na papierki słynnej rosyjskiej czekoladki.", "explanation": "Cukierek „Miszka kosołapy” korzysta z tego obrazu od ponad stu lat."}
+ ]
+}

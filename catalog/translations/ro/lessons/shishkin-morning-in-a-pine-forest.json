@@ -1,0 +1,36 @@
+{
+ "teaser": "Doi pictori au semnat pădurea aceasta, dar cumpărătorul a pus să fie șters unul dintre nume.",
+ "lesson": [
+  {"type": "text", "text": "Terminată în 1889, pânza purta două semnături. Curând a rămas cu una singură: colecționarul Pavel Tretiakov, care a cumpărat-o, a pus să fie șters al doilea nume de pe vopsea. În ochii lui, cumpărase un tablou de Ivan Șișkin și de nimeni altcineva."},
+  {"type": "text", "text": "Numele dispărut era al lui Konstantin Savițki, un prieten al lui Șișkin care picta oameni și animale. Șișkin era marele specialist al Rusiei în copaci, iar urșii nu erau punctul lui forte. După cele mai multe relatări, ideea unei familii de urși a venit de la Savițki, care i-a și pictat cu mâna lui."},
+  {"type": "fact", "text": "Tretiakov a plătit pentru tablou 4.000 de ruble, o sumă mare pe atunci. Numele lui Savițki nu a mai fost pus niciodată la loc pe pânză."},
+  {"type": "text", "text": "Tretiakov avea dreptate, chiar dacă judeca aspru. Acoperă animalele cu degetul mare și tabloul tot rezistă: fiecare trunchi, fiecare petic de mușchi, fiecare creangă ruptă sunt observate cu răbdarea unui botanist. Șișkin își petrecea verile desenând prin păduri. Totuși, urșii sunt cei pe care îi ține minte toată lumea, iar aproape toți îi numără greșit."},
+  {"type": "find", "text": "Rușii numesc cu drag tabloul „Trei urși”. Mai numără o dată: un pui s-a îndepărtat de ceilalți și se uită țintă în ceață. Unde e?", "spots": [
+    {"title": "Al patrulea urs", "text": "Stă drept pe jumătatea mai îndepărtată a trunchiului prăbușit, întors cu spatele la ai lui, cu botul ridicat spre lumină. O ursoaică și trei pui fac patru."}
+  ]},
+  {"type": "text", "text": "Puiul singuratic are un rol: se uită exact unde vrea Șișkin să te uiți, în golul din spatele copacilor, unde trunchiurile devin albăstrui și apoi se topesc. Pictorii numesc asta perspectivă atmosferică: lucrurile îndepărtate se fac mai deschise, mai albastre și mai neclare, așa cum le estompează în realitate aerul și ceața."},
+  {"type": "text", "text": "Cu lucrurile apropiate se întâmplă invers: prim-planul e întunecat, clar și greu. Iar un singur element leagă toată scena: un pin uriaș, frânt în două de o furtună."},
+  {"type": "lines", "text": "În încâlceala de crengi fac ordine trei direcții.", "lines": [
+    {"label": "Trunchiul frânt", "text": "Pinul căzut urcă din stânga jos până la capătul făcut țăndări. Doi pui îl folosesc ca pe o rampă, la fel și privirea ta."},
+    {"label": "Cealaltă jumătate", "text": "Vârful aceluiași copac zace la pământ, înclinat în sens opus. Cele două bucăți formează un V larg, iar ursoaica stă în adâncitura lui."},
+    {"label": "Lumina care coboară", "text": "Soarele atinge întâi vârfurile copacilor, apoi coboară în golul cețos din mijloc. Cea mai luminoasă parte a tabloului e aerul gol."}
+  ]},
+  {"type": "text", "text": "Așadar, auriul cald e sus, pe coroanele pinilor, în timp ce pământul e încă în umbra rece. Exact așa arată dimineața devreme într-o pădure adâncă, de aceea titlul nu are nevoie de ceas. Contează și copacul mort: aici nu e un parc îngrijit. Aici totul cade, putrezește și ajunge loc de cățărat."},
+  {"type": "fact", "text": "De la începutul anilor 1900, urșii apar pe ambalajul uneia dintre cele mai îndrăgite bomboane de ciocolată din Rusia, „Mișka Kosolapîi”, adică „Ursul cel stângaci”. Mulți ruși au văzut bomboana cu mult înainte de a vedea tabloul."},
+  {"type": "text", "text": "Faima a avut și un revers. Tipărită pe dulciuri, calendare și covoare, imaginea a ajuns să însemne gust cuminte și demodat, iar criticii s-au săturat de ea. Pânza adevărată e însă altceva: are peste doi metri lățime, iar acele de pin și scoarța aproape că pot fi atinse."},
+  {"type": "fact", "text": "Șișkin n-a încetat niciodată să picteze copaci. În martie 1898 a murit în atelier, așezat la șevalet, după ce abia începuse un nou tablou cu o pădure."},
+  {"type": "text", "text": "Rămâne o întrebare pe care semnătura ștearsă n-a lămurit-o: dacă pădurea e făcută de un om, iar motivul pentru care o iubești de altul, al cui e tabloul?"}
+ ],
+ "quiz": [
+  {"question": "Cine a pictat urșii?", "options": ["Ivan Șișkin", "Konstantin Savițki", "Pavel Tretiakov"], "explanation": "Savițki, pictor de oameni și animale, a adăugat familia de urși."},
+  {"question": "Ce a făcut cumpărătorul cu semnătura lui Savițki?", "options": ["A pus să fie ștearsă", "A pus să fie mărită", "A mutat-o pe ramă"], "explanation": "Tretiakov a pus să fie șters al doilea nume de pe pânză."},
+  {"question": "Câți urși sunt în tablou?", "options": ["Trei", "Cinci", "Patru"], "explanation": "O ursoaică și trei pui, în ciuda poreclei „Trei urși”."},
+  {"question": "Ce este perspectiva atmosferică?", "options": ["Pictarea dintr-un punct de vedere înalt", "Redarea depărtării mai deschis, albăstrui și neclar", "Folosirea doar a culorilor calde"], "explanation": "Imită felul în care aerul și ceața estompează lucrurile îndepărtate."},
+  {"question": "Unde cade mai întâi lumina soarelui în tablou?", "options": ["Pe vârfurile copacilor", "Pe solul pădurii", "Pe ursoaică"], "explanation": "Coroanele pinilor sunt aurii, în timp ce solul e încă în umbră."}
+ ],
+ "facts": [
+  {"text": "Porecla tabloului greșește numărul urșilor.", "explanation": "I se spune „Trei urși”, dar în el sunt patru."},
+  {"text": "Șișkin a pictat singur urșii, fiindcă animalele erau specialitatea lui.", "explanation": "Specialitatea lui erau copacii. Urșii i-a pictat prietenul său Savițki."},
+  {"text": "Urșii apar pe ambalajul unei celebre ciocolate rusești.", "explanation": "Bomboana „Mișka Kosolapîi” folosește imaginea de peste un secol."}
+ ]
+}

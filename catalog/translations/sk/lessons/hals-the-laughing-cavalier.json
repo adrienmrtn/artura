@@ -1,0 +1,56 @@
+{
+ "teaser": "Nesmeje sa a nie je to kavalier. Kto je teda ten muž s čipkovým golierom?",
+ "lesson": [
+  {"type": "text", "text": "Haarlem, rok 1624. Frans Hals má niečo cez štyridsať. Prvá žena mu zomrela pred deviatimi rokmi, znova sa oženil a v dome pribúdajú deti. V mestských záznamoch ho po celý život sprevádzajú drobné nezaplatené účty. Na predaj má jedinú vec, no tú nikto v Nizozemskej republike nepredáva lepšie: tvár, ktorá vyzerá ako živá."},
+  {"type": "text", "text": "Meno si urobil pred ôsmimi rokmi veľkým skupinovým portrétom dôstojníkov mestskej stráže na hostine. Haarlem bohatol na ľane a pive a tunajší obchodníci chceli mať svoju podobizeň na stene. V tom roku prišiel do ateliéru mladý muž v jednom z najdrahších kabátcov, aké Hals kedy maľoval. Maliar o ňom na plátno poznačil dve veci."},
+  {"type": "find", "text": "Na obraze je napísaný vek portrétovaného a rok. Kde?",
+   "spots": [
+    {"title": "Pravý horný roh", "text": "Tenké tmavé písmená: AETA SVAE 26, A° 1624. Je to skrátená latinčina a znamená „vo veku 26 rokov, v roku 1624“. Vek aj rok tu sú, meno nie."}
+   ]},
+  {"type": "text", "text": "Vieme teda, že mal dvadsaťšesť, a dlho to bolo všetko. Jeden novší návrh hovorí, že ide o Tielemana Roostermana, zámožného haarlemského obchodníka s látkami, ktorého Hals o desať rokov maľoval znova. K oblečeniu by to sedelo, ale nič to nedokazuje. Obraz nám však prezrádza, ako vystupoval, a vidno to z jeho pózy."},
+  {"type": "lines", "text": "Hals buduje jeho sebavedomie šikmými líniami. Nič tu nie je vodorovné.",
+   "lines": [
+    {"label": "Klobúk", "text": "Široká čierna strecha sa dvíha doprava ako nadvihnuté obočie. Na sivej stene rámuje tvár tmavou svätožiarou."},
+    {"label": "Od hlavy k lakťu", "text": "Telo sa od teba odvracia, hlava sa však obracia späť. Dlhý sklon od očí k lakťu dáva portrétu švih."},
+    {"label": "Ruka vbok", "text": "Ruka opretá o bok, lakeť vystrčený k okraju plátna. Na dobových portrétoch je to postoj muža, ktorý si verí a dáva to poriadne najavo."}
+   ]},
+  {"type": "text", "text": "A ešte jeden trik: Hals ho maľuje mierne zdola. Vidíš mu spodok brady a jeho oči hľadia ponad fúzy dolu k tebe. Keďže sa díva priamo na maliara, zdá sa, že ťa pohľadom sleduje po celej miestnosti. Návštevníci londýnskej galérie to skúšajú každý deň."},
+  {"type": "key", "text": "Pred Halsom pôsobili portréty skôr strojene a nehybne. U neho portrétovaný vyzerá ako zastihnutý mimochodom: práve sa k tebe obracia a chce niečo povedať."},
+  {"type": "text", "text": "Teraz kabátec. Zdiaľky sa rukáv na čiernom podklade len trblieta zlatom. Vo výšivke však nie sú iba lístky a závity. Je to súbor malých obrázkov, emblémov, ktoré vzdelaný divák v roku 1624 vedel čítať ako slová."},
+  {"type": "tour", "title": "Čítame rukáv", "text": "Hodváb je vyšívaný zlatou, bielou a červenou niťou. Skús nájsť tri emblémy.",
+   "spots": [
+    {"title": "Merkúrova palica", "text": "Prút s okrídlenou čiapkou navrchu. Patrí Merkúrovi, rímskemu bohu obchodu a šťastia. Pre obchodníka priliehavý znak."},
+    {"title": "Uzol lásky", "text": "Zlatá šnúrka zviazaná do uzla so štyrmi lístkami, znamenie vernej lásky. Po rukáve ich je roztrúsených niekoľko."},
+    {"title": "Plamene a šípy", "text": "Ohnivé jazýčky a neďaleko tenké šípy. Horiace srdcia a Amorove šípy patrili k bežnej reči lásky."}
+   ]},
+  {"type": "text", "text": "Čiže láska a šťastie. Niektorí historici uvažovali, či obraz neoslavoval zásnuby, no žiadny párový portrét nevesty nepoznáme. Isté je posolstvo o peniazoch: hodváb, zlatá niť a toľko čipky stáli celý majetok a on ich vystavuje práve tam, kde sú tvojmu oku najbližšie."},
+  {"type": "fact", "text": "Vincent van Gogh o dve a pol storočia neskôr Halsa pozorne študoval. Bratovi napísal, že Frans Hals musel mať dvadsaťsedem druhov čiernej. Čo tým myslel, ukazuje plášť prehodený okolo pása tohto muža."},
+  {"type": "text", "text": "Hals pracoval rýchlo a kládol mokrú farbu do mokrej, bez čakania, kým vrstvy uschnú. Dobre však vedel, kde si dať záležať: emblémy sú precízne, lebo zákazník platil za to, aby sa dali prečítať. Inde sa štetec pohybuje voľne. Poprechádzaj sa po plátne a porovnávaj."},
+  {"type": "explore", "spots": [
+    {"title": "Fúzy", "text": "Navoskované končeky sa vykrúcajú hore k očiam, pery pod nimi sú zavreté. Slávny úsmev je v skutočnosti z veľkej časti len tento oblúk fúzov."},
+    {"title": "Oči", "text": "Mierne prižmúrené, s ťažkými viečkami, pozerajú dolu na teba. Je to najpokojnejšie a najstarostlivejšie namaľované miesto obrazu."},
+    {"title": "Golier", "text": "Mäkký, splývavý čipkový golier, v roku 1624 čerstvá móda. Jeho spenený okraj tvoria krátke dotyky bielej a sivej."},
+    {"title": "Manžeta", "text": "Znova čipka, tentoraz na zápästí. Tu Hals vzor naozaj vykreslil, krúžok po krúžku, bielou na čiernej."},
+    {"title": "Zlatá hlavica", "text": "V ohybe lakťa trčí hlavica rapiera, zaoblený koniec rukoväte meča. Je ozbrojený ako každý pán z lepšej spoločnosti."},
+    {"title": "Oranžová látka", "text": "Pod hlavicou pár širokých ťahov oranžovej a hnedej. Nijaký detail, a predsa v tom vidíš zriasený hodváb."},
+    {"title": "Jeho tieň", "text": "Na stenu vpravo dopadá mäkký tieň. Prezrádza, že svetlo prichádza zľava, a postavu vysúva z pozadia dopredu."}
+   ]},
+  {"type": "text", "text": "Hals maľoval ešte po osemdesiatke a zomrel v roku 1666, keď už žil z malej podpory od mesta. Potom sa vkus zmenil v jeho neprospech. Dve storočia pripadal jeho rýchly rukopis zberateľom, ktorí mali radi uhladenú maľbu, odbytý a jeho obrazy sa predávali za pár grošov."},
+  {"type": "fact", "text": "Tento portrét to zvrátil za jediné popoludnie. Na parížskej dražbe v roku 1865 ho chceli anglický zberateľ lord Hertford aj bankár James de Rothschild. Vyhral Hertford, ktorý zaplatil 51 000 frankov, viac než šesťnásobok odhadu. Ich súboj sa dostal do novín a s ním aj maliar."},
+  {"type": "text", "text": "Hals bol odrazu moderný. Mladí maliari ako Édouard Manet v ňom videli dôkaz, že viditeľné, rýchle ťahy štetca môžu hrať hlavnú úlohu. Keď v 70. rokoch 19. storočia vystavili Hertfordovu zbierku v robotníckej štvrti Londýna, pred neznámym mladíkom sa stáli rady. Odvtedy zostal v Londýne, vo Wallace Collection."},
+  {"type": "fact", "text": "Práve tam dostal prezývku. Plátno bolo zapísané jednoducho ako portrét muža, no viktoriánski návštevníci a novinári mu začali hovoriť Smejúci sa kavalier a v roku 1888 už to bol oficiálny názov. Pritom klamú obe slová: ústa má zavreté a nič nehovorí, že by niekedy vytiahol do vojny ako jazdec."}
+ ],
+ "quiz": [
+  {"question": "Čo sa dozvieme z nápisu v pravom hornom rohu?", "options": ["Meno portrétovaného", "Vek portrétovaného a rok", "Cenu portrétu"], "explanation": "Stojí tam „vo veku 26 rokov, v roku 1624“, meno chýba."},
+  {"question": "Na čo väčšinou odkazujú emblémy na rukáve?", "options": ["Na lásku a šťastie", "Na bitky, v ktorých bojoval", "Na jeho rodový erb"], "explanation": "Merkúrova palica, uzly lásky, plamene a šípy hovoria o šťastí a láske."},
+  {"question": "Prečo sa zdá, že ťa jeho oči sledujú?", "options": ["Hals použil zrkadlo", "Oči neskôr niekto premaľoval", "Díva sa priamo na maliara"], "explanation": "Kto sa pozerá rovno von z obrazu, zachytí tvoj pohľad z každého miesta."},
+  {"question": "Čo povedal Van Gogh o Halsovi?", "options": ["Že maľoval príliš pomaly", "Že musel mať dvadsaťsedem druhov čiernej", "Že čiernu nikdy nepoužíval"], "explanation": "Van Gogh obdivoval, aké rozmanité čierne má Hals na obrazoch."},
+  {"question": "Čo sa stalo na parížskej dražbe v roku 1865?", "options": ["Dvaja zberatelia oň bojovali a cena vyletela", "Nikto naň neponúkol ani frank", "Pred predajom ho ukradli"], "explanation": "Lord Hertford prebil Jamesa de Rothschilda a zaplatil viac než šesťnásobok odhadu."},
+  {"question": "Prečo je slávny názov zavádzajúci?", "options": ["Je to kráľ, nie kavalier", "Obraz nenamaľoval Hals", "Usmieva sa so zavretými ústami a nič neukazuje, že bol vojakom"], "explanation": "Viktoriánska prezývka sa mýli v oboch slovách."}
+ ],
+ "facts": [
+  {"text": "Názov „Smejúci sa kavalier“ dal obrazu sám Hals.", "explanation": "Meno vzniklo vo viktoriánskom Londýne, o viac než dve storočia neskôr."},
+  {"text": "Vieme, že portrétovaný mal 26 rokov.", "explanation": "Hals napísal na plátno jeho vek aj rok 1624."},
+  {"text": "Halsova sláva po jeho smrti ani na chvíľu nepohasla.", "explanation": "Asi dve storočia bol jeho voľný rukopis v nemilosti a ceny nízke."}
+ ]
+}
