@@ -1,0 +1,36 @@
+{
+ "teaser": "Ant šio miško paveikslo pasirašė du dailininkai, bet pirkėjas liepė vieną pavardę nuvalyti.",
+ "lesson": [
+  {"type": "text", "text": "1889 metais baigtoje drobėje puikavosi du parašai. Netrukus liko tik vienas: paveikslą įsigijęs kolekcininkas Pavelas Tretjakovas liepė antrąją pavardę nuvalyti. Jo supratimu, jis įsigijo Ivano Šiškino, ir niekieno kito, paveikslą."},
+  {"type": "text", "text": "Nuvalytoji pavardė priklausė Konstantinui Savickiui, Šiškino bičiuliui, tapiusiam žmones ir gyvūnus. Šiškinas buvo didysis Rusijos medžių žinovas, o meškos nebuvo jo stiprioji pusė. Daugumos pasakojimų teigimu, įkurdinti čia meškų šeimyną sugalvojo Savickis ir pats ją nutapė."},
+  {"type": "fact", "text": "Už paveikslą Tretjakovas sumokėjo 4000 rublių, tiems laikams didelę sumą. Savickio pavardė į drobę taip ir nebuvo sugrąžinta."},
+  {"type": "text", "text": "Tretjakovas buvo teisus, nors ir griežtokas. Uždenk žvėris nykščiu, ir paveikslas vis tiek išlaiko savo jėgą: kiekvienas kamienas, samanų lopas ir nulaužta šaka įdėmiai ištyrinėti su botaniko kantrybe. Vasaras Šiškinas leisdavo piešdamas miškuose. Vis dėlto visi prisimena būtent meškas ir beveik visi jas suskaičiuoja neteisingai."},
+  {"type": "find", "text": "Rusai šį paveikslą meiliai vadina „Trimis meškomis“. Suskaičiuok iš naujo: vienas meškiukas atsiskyrė nuo kitų ir spokso į rūką. Kur jis?", "spots": [
+   {"title": "Ketvirtoji meška", "text": "Jis stovi išsitiesęs ant tolimosios nuvirtusio kamieno dalies, nusisukęs nuo šeimos, ir kelia nosį į šviesą. Meška motina ir trys jaunikliai: iš viso keturios meškos."}
+  ]},
+  {"type": "text", "text": "Tas vienišas meškiukas Šiškinui labai reikalingas: jis žiūri ten, kur turi pažvelgti ir tu, į daubą už medžių. Ten kamienai pabąla, pamėlsta ir galiausiai ištirpsta. Dailininkai tai vadina orine perspektyva: tolimi daiktai tapomi šviesesni, melsvesni ir neryškesni, nes būtent taip juos sušvelnina oras ir migla."},
+  {"type": "text", "text": "Su tuo, kas arti, dailininkas elgiasi priešingai: pirmasis planas tamsus, aštrus ir sunkus. O visą sceną sujungia vienas dalykas: audros perlaužta milžiniška pušis."},
+  {"type": "lines", "text": "Šį šakų raizginį sutvarko trys kryptys.", "lines": [
+   {"label": "Nulūžęs kamienas", "text": "Nuvirtusi pušis kyla iš apatinio kairiojo kampo iki suskilusio galo. Du meškiukai ja lipa tarsi nuožulniu tiltu, ir tavo žvilgsnis taip pat."},
+   {"label": "Antroji pusė", "text": "To paties medžio viršūnė guli ant žemės ir leidžiasi priešinga kryptimi. Abi dalys sudaro plačią V raidę, o jos įduboje stovi meška motina."},
+   {"label": "Krintanti šviesa", "text": "Saulė pirmiausia pasiekia viršūnes, o paskui leidžiasi į miglotą tarpą viduryje. Šviesiausia paveikslo vieta yra tuščias oras."}
+  ]},
+  {"type": "text", "text": "Taigi šiltas auksas spindi viršuje, pušų vainikuose, o žemę dar gaubia šaltas šešėlis. Lygiai toks ir būna ankstyvas rytas tankiame miške, todėl pavadinimui pagrįsti nereikia jokio laikrodžio. Svarbus ir negyvas medis: čia ne iššukuotas parkas, čia viskas virsta, pūva ir tampa laipynėmis."},
+  {"type": "fact", "text": "Nuo XX a. pradžios šios meškos puošia vieno mėgstamiausių Rusijos šokoladinių saldainių „Miška kosolapyj“, tai yra „Nerangusis meškiukas“, popierėlį. Daugelis rusų saldainį pamatė gerokai anksčiau nei paveikslą."},
+  {"type": "text", "text": "Ši šlovė turėjo ir kitą pusę. Atspaustas ant saldumynų, kalendorių ir kilimų, paveikslas tapo jaukaus, senamadiško skonio ženklu, ir kritikams jis įgriso. Tačiau tikroji drobė palieka visai kitą įspūdį: ji platesnė nei du metrai, o spyglius ir žievę, rodos, galėtum paliesti."},
+  {"type": "fact", "text": "Šiškinas niekada nesiliovė tapyti medžių. 1898 metų kovą jis mirė savo dirbtuvėje, sėdėdamas prie molberto, ką tik pradėjęs naują miško paveikslą."},
+  {"type": "text", "text": "Lieka klausimas, kurio nuvalytas parašas taip ir neišsprendė: jeigu mišką nutapė vienas žmogus, o tai, dėl ko jį pamėgai, kitas, kieno tada šis paveikslas?"}
+ ],
+ "quiz": [
+  {"question": "Kas nutapė meškas?", "options": ["Ivanas Šiškinas", "Konstantinas Savickis", "Pavelas Tretjakovas"], "explanation": "Meškų šeimyną pridėjo Savickis, tapęs žmones ir gyvūnus."},
+  {"question": "Ką pirkėjas padarė su Savickio parašu?", "options": ["Liepė jį nuvalyti", "Liepė jį padidinti", "Perkėlė jį ant rėmo"], "explanation": "Tretjakovas liepė antrąją pavardę nuvalyti nuo drobės."},
+  {"question": "Kiek meškų yra paveiksle?", "options": ["Trys", "Penkios", "Keturios"], "explanation": "Motina ir trys jaunikliai, nors pravardė sako „Trys meškos“."},
+  {"question": "Kas yra orinė perspektyva?", "options": ["Tapymas žvelgiant iš aukštai", "Kai toli esantys daiktai tapomi blyškesni, melsvesni ir neryškesni", "Tapymas vien šiltomis spalvomis"], "explanation": "Taip pamėgdžiojama, kaip oras ir migla sušvelnina tolimus daiktus."},
+  {"question": "Kur paveiksle pirmiausia krinta saulės šviesa?", "options": ["Ant medžių viršūnių", "Ant miško paklotės", "Ant meškos motinos"], "explanation": "Pušų viršūnės jau auksinės, o žemė dar skendi šešėlyje."}
+ ],
+ "facts": [
+  {"text": "Liaudiškas paveikslo pavadinimas klaidingai nurodo meškų skaičių.", "explanation": "Jis vadinamas „Trimis meškomis“, o jų yra keturios."},
+  {"text": "Šiškinas meškas nutapė pats, nes gyvūnai buvo jo specialybė.", "explanation": "Jo specialybė buvo medžiai, o meškas nutapė bičiulis Savickis."},
+  {"text": "Šios meškos puošia garsaus rusiško šokoladinio saldainio popierėlį.", "explanation": "Saldainis „Miška kosolapyj“ šį vaizdą naudoja jau daugiau nei šimtmetį."}
+ ]
+}
