@@ -297,7 +297,10 @@ final class ContentStore: ObservableObject {
         }
         updateWidget()
         let age = CatalogCache.indexAge
-        let old = !usesCatalog || age == nil || (age ?? 0) > 6 * 3600
+        // No online text in the current language (language changed in the iPhone's Settings, or its download failed):
+        // the catalog is not complete, whatever its age.
+        let untranslated = !AppLanguage.isEnglish && translation == nil
+        let old = !usesCatalog || age == nil || (age ?? 0) > 6 * 3600 || untranslated
         guard !refreshing, old || !dailyDownloaded else { return }
         refreshing = true
         Task { @MainActor in
@@ -310,13 +313,14 @@ final class ContentStore: ObservableObject {
                 if let days = await days { applyDaily(days) }
                 return
             }
+            let language = AppLanguage.code
             async let index: ContentBundle? = try? await RemoteCatalog.index(palettes: Self.palettes)
             async let texts: RemoteTranslation? = Self.downloadTranslation()
             let fresh = await index
             // Before the catalog, so the feed is built once, with the right artwork on top.
             if let days = await days { applyDaily(days) }
             let online = await texts
-            if let online, !online.artworks.isEmpty {
+            if let online, !online.artworks.isEmpty, language == AppLanguage.code {
                 CatalogCache.saveTranslation(online)
                 translation = online
             }

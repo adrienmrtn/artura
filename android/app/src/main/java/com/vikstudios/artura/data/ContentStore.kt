@@ -151,7 +151,10 @@ class ContentStore(private val context: Context) {
         }
         updateWidget()
         val age = CatalogCache.indexAge
-        val old = !usesCatalog || age == null || age > 6 * 3600
+        // No online text in the current language (language changed in the phone's settings, or its download failed):
+        // the catalog is not complete, whatever its age.
+        val untranslated = !AppLanguage.isEnglish && translation == null
+        val old = !usesCatalog || age == null || age > 6 * 3600 || untranslated
         if (refreshing || !(old || !dailyDownloaded)) return
         refreshing = true
         scope.launch {
@@ -161,13 +164,14 @@ class ContentStore(private val context: Context) {
                     days.await()?.let { applyDaily(it) }
                     return@launch
                 }
+                val language = AppLanguage.code
                 val index = async(Dispatchers.IO) { runCatching { RemoteCatalog.index(palettes) }.getOrNull() }
                 val texts = async(Dispatchers.IO) { downloadTranslation() }
                 val fresh = index.await()
                 // Before the catalog, so the feed is built once, with the right artwork on top.
                 days.await()?.let { applyDaily(it) }
                 val online = texts.await()
-                if (online != null && online.artworks.isNotEmpty()) {
+                if (online != null && online.artworks.isNotEmpty() && language == AppLanguage.code) {
                     withContext(Dispatchers.IO) { CatalogCache.saveTranslation(online) }
                     translation = online
                 }
