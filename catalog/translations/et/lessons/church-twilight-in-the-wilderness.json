@@ -1,0 +1,36 @@
+{
+ "teaser": "Leegitsev taevas, järv, mets ja mitte ühtegi inimest.",
+ "lesson": [
+  {"type": "text", "text": "Null: nii palju on sellel maalil inimesi. Pole ka ühtegi onni, paati, rada, tara ega korstnasuitsu vinet. 1860. aastal leidus Ameerika maastikumaalidel peaaegu alati mõni märk, et inimene on seal käinud, olgu või kirvega raiutud känd. Frederic Church eemaldas need kõik."},
+  {"type": "text", "text": "Järele jääb järv metsaste küngaste vahel päikeseloojangu viimasel minutil. Päike ise on juba mäeharja taha vajunud. Selle valgus paiskub silmapiiri alt üles ja süütab pilvede alaküljed punaselt põlema, maa aga vajub peaaegu musta pimedusse."},
+  {"type": "text", "text": "Pealkiri räägib põlisloodusest ja Church tundis päris põlisloodust. Aastaid veetis ta suvesid Maine'is, matkates ja visandades Katahdini mäe ümbruses ning rannikul. Ühe kindla järve portree see maal siiski pole: Church pani selle oma New Yorgi ateljees kokku paljudest väikestest taeva ja puude õlivisanditest."},
+  {"type": "fact", "text": "Churchil oli kombeks päikeseloojangu ajal värvidega õue tormata. Taevaetüüdid valmisid mõne minutiga väikestele papitükkidele, sest pilve värv võib täielikult muutuda selle ajaga, mis kulub värvi segamiseks."},
+  {"type": "text", "text": "Ühe elusolendi jättis maalija pildile siiski alles. See on palju väiksem, kui võiks oodata rohkem kui pooleteise meetri laiuselt lõuendilt."},
+  {"type": "find", "text": "Kusagil sellel maastikul istub üksainus lind ja vaatab koos sinuga päikeseloojangut. Kus?", "spots": [
+   {"title": "Vaatleja", "text": "Päris vasakul, kuivanud puu kõige tipus, istub tilluke tume lind. Ta on ainus tunnistaja pildi sees."}
+  ]},
+  {"type": "text", "text": "Tänu sellele linnule pole tühjus enam lihtsalt tühjus: keegi vaatab seda, ja ka sina vaatad, kõrgelt vee kohalt; paremal on kaljune astang. Pööra nüüd pilk sellele, mis võtab enda alla kaks kolmandikku lõuendist: taevale. See paistab metsik, kuid on rangelt korrastatud."},
+  {"type": "lines", "text": "Kolm joont hoiavad seda loojangut koos.", "lines": [
+   {"label": "Punane diagonaal", "text": "Pilved on pikkade rööpsete vöötidena, mis tõusevad viltu paremale. Alt vaadates näivad sellised vöödid lehvikuna laiali minevat kohast, kus päike loojus, ja tõmbavad pilgu sinna tagasi."},
+   {"label": "Tume silmapiir", "text": "Künkad on lame, peaaegu detailideta siluett. Nende taustal näib kollane ava keskel palju heledam, kui ükski värv tegelikult on."},
+   {"label": "Järve vastukaja", "text": "Taeva puna laskub teist korda vette. Järv on nagu peegel pildi tumedas pooles, nii et kuma ei jää ülaossa lõksu."}
+  ]},
+  {"type": "text", "text": "Pane tähele, milliseid värve Church punase kõrvale seab: kitsad külma sinirohelise taeva siilud üleval vasakul ja paremal. Punane ja roheline on vastandvärvid ning kumbki muudab teise tugevamaks. Ilma nende jahedate laikudeta muutuks taevas poriseks."},
+  {"type": "fact", "text": "Nii tugevad punased ja oranžid olid osalt keemia kingitus. Churchi eluajal tõid värvivalmistajad turule uusi metallipõhiseid pigmente, sealhulgas säravaid kaadmiumkollaseid ja -oranže, mida varasematel maalijatel polnud."},
+  {"type": "key", "text": "Draama sünnib siin kontrastist, mitte lisatud sündmustest. Church seadis väga hele taeva peaaegu musta, vaikiva maa vastu ega pannud nende vahele midagi."},
+  {"type": "text", "text": "Maali näidati New Yorgis 1860. aastal ja seda imetleti kohe. Vähem kui aasta hiljem käis Ühendriikides juba kodusõda. Paljud hilisemad vaatajad on lugenud sellest veripunasest taevast hoiatust, justkui oleks riigi puutumatus Eedenis käes viimane rahulik õhtu."},
+  {"type": "text", "text": "Kas Church pidas seda silmas? Ühtegi sellekohast selgitust ta ei jätnud. Võib-olla tahtis ta lihtsalt kõige võimsamat päikeseloojangut, mida eales lõuendile on maalitud. Maali ees seistes otsustad ise, kumba pilti sa näed: vaikset õhtut või tormi eelõhtut."}
+ ],
+ "quiz": [
+  {"question": "Mis sellel maastikul puudub, mis on 1860. aasta kohta ebatavaline?", "options": ["Igasugune jälg inimesest", "Igasugune vesi", "Igasugused puud"], "explanation": "Pole inimesi, hooneid, paate ega radu."},
+  {"question": "Kus on maalil päike?", "options": ["Kõrgel pilvede kohal", "Peegeldub järves", "Juba silmapiiri all, valgustades pilvi altpoolt"], "explanation": "Päike on mäeharja taha loojunud ja valgus langeb pilvedele altpoolt."},
+  {"question": "Kuidas muutis Church punased pilved veelgi intensiivsemaks?", "options": ["Lisas lehtkulda", "Seadis nende kõrvale jaheda sinirohelise taeva laike", "Lakkis üksnes taevast"], "explanation": "Punane ja roheline on vastandvärvid ja võimendavad teineteist."},
+  {"question": "Milline piirkond oli maastiku eeskujuks?", "options": ["Kaljumäestik", "Andid", "Maine'i metsad ja järved"], "explanation": "Church tegi aastaid visandeid Maine'is, Katahdini mäe ümbruses ja rannikul."},
+  {"question": "Kes on maali ainus elusolend?", "options": ["Väike lind kuivanud puul", "Hirv veepiiril", "Kalamees kanuus"], "explanation": "Tilluke lind istub päris vasakul raagus puu tipus."}
+ ],
+ "facts": [
+  {"text": "Church maalis selle vaate kohapeal, ühe õhtuga, ühe Maine'i järve ääres.", "explanation": "Ta komponeeris maali New Yorgi ateljees paljude kiirete õuevisandite põhjal."},
+  {"text": "Järv kordab maali tumedamas alumises pooles taeva puna.", "explanation": "Vesi on nagu peegel, mis kannab kuma alla."},
+  {"text": "Church kirjutas, et maal on kodusõja ettekuulutus.", "explanation": "Selline tõlgendus pärineb hilisematelt vaatajatelt, maalijalt sellist ütlust pole."}
+ ]
+}
