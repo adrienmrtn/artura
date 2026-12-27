@@ -17,6 +17,7 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -88,25 +89,28 @@ fun FullScreenCover(
 @Composable
 fun CoverLayer(host: CoverHost) {
     host.entries.forEachIndexed { index, entry ->
-        val isTop = index == host.entries.lastIndex
-        BackHandler(enabled = isTop && entry.state.targetState) { if (entry.dismissable) entry.onDismiss() }
-        LaunchedEffect(entry.state.isIdle, entry.state.currentState) {
-            if (entry.removing && entry.state.isIdle && !entry.state.currentState) host.entries.remove(entry)
-        }
-        AnimatedVisibility(
-            visibleState = entry.state,
-            enter = slideInVertically(Anim.glide()) { it } + fadeIn(Anim.gentle()),
-            exit = slideOutVertically(Anim.gentle()) { it } + fadeOut(Anim.gentle()),
-            modifier = Modifier.zIndex(10f + index),
-        ) {
-            Box(
-                Modifier
-                    .fillMaxSize()
-                    .then(if (entry.transparent) Modifier else Modifier.background(Palette.bg))
-                    // Touches never reach the screen below.
-                    .clickable(remember { MutableInteractionSource() }, null) {}
+        // Each cover keeps its own state when another one closes or takes its place.
+        key(entry.key) {
+            val isTop = index == host.entries.lastIndex
+            BackHandler(enabled = isTop && entry.state.targetState) { if (entry.dismissable) entry.onDismiss() }
+            LaunchedEffect(entry.state.isIdle, entry.state.currentState) {
+                if (entry.removing && entry.state.isIdle && !entry.state.currentState) host.entries.remove(entry)
+            }
+            AnimatedVisibility(
+                visibleState = entry.state,
+                enter = slideInVertically(Anim.glide()) { it } + fadeIn(Anim.gentle()),
+                exit = slideOutVertically(Anim.gentle()) { it } + fadeOut(Anim.gentle()),
+                modifier = Modifier.zIndex(10f + index),
             ) {
-                entry.content()
+                Box(
+                    Modifier
+                        .fillMaxSize()
+                        .then(if (entry.transparent) Modifier else Modifier.background(Palette.bg))
+                        // Touches never reach the screen below.
+                        .clickable(remember { MutableInteractionSource() }, null) {}
+                ) {
+                    entry.content()
+                }
             }
         }
     }
