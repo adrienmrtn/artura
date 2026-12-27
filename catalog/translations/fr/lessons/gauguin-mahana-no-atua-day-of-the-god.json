@@ -1,0 +1,43 @@
+{
+ "teaser": "Une cérémonie tahitienne peinte à Paris, de mémoire, à coups de livres et d'imagination.",
+ "lesson": [
+  {"type": "text", "text": "15 000 kilomètres : c'est à peu près la distance entre la plage que tu vois et la pièce où on l'a peinte. Gauguin a réalisé « Le Jour de Dieu » à Paris, en 1894, sans le moindre palmier à l'horizon."},
+  {"type": "text", "text": "L'année précédente, il était rentré de son premier séjour à Tahiti, sûr que ses toiles des îles allaient le rendre célèbre. Raté. Exposées dans une grande galerie parisienne, la plupart n'ont pas trouvé preneur. Les chiens rouges et le sol violet laissaient les critiques perplexes."},
+  {"type": "fact", "text": "À Paris, Gauguin peint les murs de son atelier en jaune de chrome éclatant et y accroche des objets polynésiens et ses toiles invendues. Chaque semaine, il y reçoit des poètes et des musiciens."},
+  {"type": "text", "text": "Ce tableau n'est donc pas le compte rendu d'une scène vue. C'est Tahiti reconstruite avec des souvenirs, des livres sur la religion polynésienne et beaucoup d'invention. Cette liberté se lit dans l'ordre très ferme de la composition, presque une scène de théâtre à trois niveaux."},
+  {"type": "lines", "text": "Trois niveaux, et un axe qui les tient ensemble.", "lines": [
+   {"label": "Le rite", "text": "Au-dessus de cette ligne, tout est cérémonie : ciel, mer, idole immense, petites figures qui portent des offrandes, font de la musique et dansent."},
+   {"label": "La rive rose", "text": "Entre les deux lignes s'étend une bande de sable rose. Trois figures nues s'y reposent, bien plus grandes que les gens derrière elles, et apparemment indifférentes à la fête."},
+   {"label": "L'axe", "text": "L'idole et la femme assise sont superposées. Le tableau s'équilibre autour d'elles, comme la composition d'un autel."},
+   {"label": "Le bassin", "text": "Sous la rive, l'eau. Ici, les choses reconnaissables s'arrêtent et la couleur pure prend le relais."}
+  ]},
+  {"type": "text", "text": "L'idole du haut est une création de Gauguin. Il l'a nommée Hina, une déesse polynésienne liée à la lune, mais Tahiti n'avait pas de statues géantes de ce genre. Il l'a composée d'après des descriptions écrites et des photographies de sculptures asiatiques qu'il possédait."},
+  {"type": "text", "text": "Autour d'elle, la vie continue en miniature : deux femmes en blanc portent un plateau sur la tête, quelqu'un joue de la flûte, deux femmes en rouge dansent côte à côte. Gauguin sème ces scènes le long de l'horizon comme sur une frise, cette longue bande sculptée qui court autour d'un temple."},
+  {"type": "find", "text": "Quelqu'un traverse ce paysage à cheval. Arrives-tu à repérer cette silhouette ?", "spots": [
+   {"title": "Le cavalier", "text": "Tout à droite, un minuscule cheval sombre et son cavalier passent sur la plage jaune, une pirogue sur l'eau juste derrière. Ils creusent la distance dans un tableau par ailleurs très plat."}
+  ]},
+  {"type": "text", "text": "Reviens maintenant devant, où l'échelle change d'un coup. Les trois figures sur le sable rose sont l'énigme du tableau. Gauguin ne les a jamais expliquées, ce qui n'a découragé personne d'essayer."},
+  {"type": "tour", "title": "Trois corps", "text": "Gauche, centre, droite : lis-les à la suite.", "spots": [
+   {"title": "En boule, vers nous", "text": "Une figure est couchée sur le côté, genoux repliés, comme un enfant qui dort. Son visage est tourné vers toi et un pied effleure l'eau."},
+   {"title": "Assise, bien droite", "text": "Une femme assise sur la rive peigne ses longs cheveux avec ses doigts, les deux pieds dans le bassin. Derrière elle, une forme verte se déploie comme une auréole."},
+   {"title": "En boule, de dos", "text": "La troisième figure est repliée plus serré, dos à nous, la tête rentrée. Elle fait pendant à la première, en version fermée."}
+  ]},
+  {"type": "key", "text": "On lit souvent dans ces trois figures de la rive la naissance, la vie et la mort. Gauguin a laissé la question ouverte : il voulait que la peinture suggère, comme un rêve, au lieu d'expliquer."},
+  {"type": "text", "text": "Et puis il y a l'eau, un bon tiers de la toile. Aucun vrai lagon ne ressemble à ça : de l'orange, du jaune, du rose et du bleu profond flottent en îlots aux bords mous, qui ne reflètent rien qu'on puisse nommer. La forme et la couleur ont largué les amarres de la description."},
+  {"type": "fact", "text": "En 1894, Gauguin a passé un certain temps sur des béquilles. Cet été-là, en Bretagne, il s'est battu avec des marins dans le port de Concarneau. Il en est sorti avec une cheville gravement fracturée, qui n'a jamais bien guéri."},
+  {"type": "text", "text": "Dix ans plus tard, des peintres étudieront justement ces zones-là. Quand Henri Matisse et ses amis choquent Paris en 1905 avec leurs aplats de couleurs irréelles, ils s'appuient sur ce que Gauguin avait fait dans le tiers inférieur de toiles comme celle-ci."},
+  {"type": "text", "text": "En 1895, Gauguin repart pour le Pacifique et ne reviendra jamais. « Le Jour de Dieu », facile à emporter avec ses 68 sur 91 cm, est resté. Il se trouve aujourd'hui à l'Art Institute of Chicago, à des milliers de kilomètres de Tahiti comme de l'atelier où il est né."}
+ ],
+ "quiz": [
+  {"question": "Où « Le Jour de Dieu » a-t-il été peint ?", "options": ["Sur une plage de Tahiti", "À Paris", "À Chicago"], "explanation": "Gauguin l'a peint dans son atelier parisien en 1894, entre ses deux séjours dans le Pacifique."},
+  {"question": "Qu'est-ce qui est vrai à propos de la grande idole du haut ?", "options": ["Gauguin l'a copiée sur une statue dressée à Tahiti", "Elle représente une sainte française", "Gauguin l'a inventée à partir de textes et de photos de sculptures asiatiques"], "explanation": "Tahiti n'avait pas de telles statues géantes : il l'a composée lui-même."},
+  {"question": "Comment interprète-t-on souvent les trois figures de la rive rose ?", "options": ["Comme la naissance, la vie et la mort", "Comme trois déesses", "Comme des portraits des enfants de Gauguin"], "explanation": "C'est une lecture courante, que Gauguin n'a jamais confirmée."},
+  {"question": "Qu'a de surprenant l'eau du premier plan ?", "options": ["Elle est peinte entièrement en gris", "Elle reflète nettement l'idole", "Elle est faite de formes colorées flottantes qui ne reflètent rien de reconnaissable"], "explanation": "Des taches orange, jaunes, roses et bleues remplacent tout reflet réaliste."},
+  {"question": "Quel peintre a ensuite prolongé cette voie des couleurs plates et irréelles ?", "options": ["Henri Matisse", "Claude Monet", "Edgar Degas"], "explanation": "En 1905, Matisse et ses amis ont poussé plus loin ce type de couleur."}
+ ],
+ "facts": [
+  {"text": "L'exposition parisienne des toiles tahitiennes de Gauguin a connu un succès commercial immédiat.", "explanation": "La plupart des tableaux sont restés invendus et les critiques étaient perplexes."},
+  {"text": "L'idole et la femme assise sont placées exactement l'une au-dessus de l'autre.", "explanation": "Elles forment un axe vertical au milieu du tableau."},
+  {"text": "Gauguin a peint cette scène sur place, pendant une vraie cérémonie.", "explanation": "Il l'a peinte à Paris, de mémoire, avec des livres et de l'imagination."}
+ ]
+}
