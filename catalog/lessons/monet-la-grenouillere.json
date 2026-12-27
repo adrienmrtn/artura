@@ -115,7 +115,7 @@
      ],
      "closed": false,
      "label": "The right gangplank",
-     "text": "A second walkway comes from the floating café. People are crossing it in single file."
+     "text": "A second walkway comes from the floating café. A man in a top hat stands on it, alone."
     },
     {
      "points": [
@@ -159,15 +159,15 @@
      "zoom": 3,
      "r": 0.1,
      "title": "The café sign",
-     "text": "Capital letters run along the railing of the floating café. The legible part spells “canot,” French for a rowboat: this is where you rented one."
+     "text": "Capital letters run along the railing of the floating café. Half legible, they seem to read “location canots,” French for “boats for hire.”"
     },
     {
      "x": 0.67,
      "y": 0.32,
      "zoom": 3.4,
      "r": 0.06,
-     "title": "Woman in blue",
-     "text": "A lone figure in a dark blue dress and hat steps onto the gangplank, seen from behind. She is five or six strokes of paint.",
+     "title": "The top hat",
+     "text": "A man alone on the gangplank: top hat, dark blue coat, pale trousers. A handful of brushstrokes, and he is there.",
      "shape": "rect"
     },
     {
@@ -206,7 +206,7 @@
   },
   {
    "type": "text",
-   "text": "The grand Salon version never happened. Five years later, in 1874, Monet and Renoir helped organize an independent exhibition, and a critic mocked the group as “Impressionists.” By then the quick sketch from the frog pond was no longer a step toward a painting. It was the painting."
+   "text": "The grand Salon success never came: in 1870 the jury turned Monet down. Four years later, in 1874, Monet and Renoir helped organize an independent exhibition, and a critic mocked the group as “Impressionists.” By then the quick sketch from the frog pond was no longer a step toward a painting. It was the painting."
   }
  ],
  "quiz": [
@@ -248,7 +248,7 @@
     "Studies for a mural"
    ],
    "answer": 1,
-   "explanation": "He saw them as preparation for a large Salon painting that never came."
+   "explanation": "He dreamed of a big, polished picture for the Salon."
   },
   {
    "question": "Which invention made fast outdoor oil painting practical?",
@@ -283,9 +283,9 @@
    "explanation": "He stays back from the crowd and lets the water dominate."
   },
   {
-   "text": "Monet went on to paint a large, polished version for the Salon.",
+   "text": "In 1870 the Salon welcomed Monet with open arms.",
    "isTrue": false,
-   "explanation": "The Salon picture never happened; the sketch itself became the finished work."
+   "explanation": "The jury turned him down: it was the quick sketch that made history."
   }
  ]
 }

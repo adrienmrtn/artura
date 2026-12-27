@@ -1,5 +1,5 @@
 {
-  "teaser": "Five people, one coin, and three thefts happening at the same time.",
+  "teaser": "Five people, one coin, and two thefts happening at the same time.",
   "focus": [0.5, 0.45],
   "review_notes": "Date: the Met gives 'probably 1630s'; the catalog year 1632 is an estimate.\nSize about 102 x 123 cm (40 x 48 in).\nSignature reads 'G. de La Tour Fecit Luneuillæ Lothar' (made at Lunéville, Lorraine).\nStory that the picture was recognized in a family château by a French prisoner of war (Jacques Celier) who had seen a book on La Tour: reported by the Met's provenance, please confirm before publishing.\nMet purchase in 1960 and the questions put to culture minister André Malraux in the French parliament: well documented.\nThe word 'MERDE' found in the lace of the second woman's shawl, judged a later addition and removed in 1982: confirm wording with Met catalogue.\nThe canvas is believed to have been cut down on the left side.\nThe 'echo' opening (heist films, street pickpocket teams) is a general comparison, not a documented influence.",
   "lesson": [
@@ -10,7 +10,7 @@
       {"x": 0.4, "y": 0.2, "zoom": 2.8, "r": 0.09, "title": "The young man", "text": "His head faces us, his eyes slide toward the old woman. He looks suspicious of her, and of her alone. That is exactly the mistake the others are counting on."},
       {"x": 0.76, "y": 0.32, "zoom": 2.8, "r": 0.09, "title": "The fortune teller", "text": "Deep wrinkles, a hooked nose, a mouth half open in mid-speech. La Tour paints her as a bundle of lines, the opposite of the smooth faces beside her. Her job is to hold his attention."},
       {"x": 0.6, "y": 0.21, "zoom": 3, "r": 0.08, "title": "The sidelong glance", "text": "A perfect oval face, completely still, with the pupils pushed to the corners of the eyes. She is watching the boy's face to make sure he is not watching her hands."},
-      {"x": 0.19, "y": 0.22, "zoom": 2.8, "r": 0.08, "title": "The profile", "text": "A woman with black hair, seen strictly from the side, leaning in behind the victim's shoulder. Her eyes are lowered toward his waist."}
+      {"x": 0.19, "y": 0.22, "zoom": 2.8, "r": 0.08, "title": "The profile", "text": "A woman with black hair, seen strictly from the side, just behind the victim's shoulder. She looks straight ahead, as if nothing were happening."}
     ]},
     {"type": "text", "text": "Those crossed glances tell you who is working with whom. The four women are one team. The old one talks. The others harvest. The boy stands in the middle with his hand on his hip, proud of his own caution."},
     {"type": "find", "text": "On the left, a hand is slipping something out of the young man's pocket. Where?", "spots": [
@@ -22,11 +22,11 @@
     {"type": "tour", "title": "The other side", "text": "Follow the gold chain that crosses the boy's chest down to where it ends.", "spots": [
       {"x": 0.58, "y": 0.76, "zoom": 4, "r": 0.06, "title": "The cut", "text": "The pale girl holds his chain in one hand and small cutters in the other. She is snipping off the gold medal that hangs from it, without lowering her eyes."},
       {"x": 0.605, "y": 0.87, "zoom": 4, "r": 0.04, "shape": "arrow", "title": "The medal", "text": "The prize itself: a gold medallion dangling at the end of the chain, about to drop into her palm."},
-      {"x": 0.585, "y": 0.52, "zoom": 3.5, "r": 0.07, "title": "The coin", "text": "The old woman pinches a coin above his open palm. This small bright disk is the center of the trick. While everyone is supposed to watch it, the real action happens lower down."}
+      {"x": 0.585, "y": 0.52, "zoom": 3.5, "r": 0.07, "title": "The coin", "text": "The old woman pinches a coin above his open palm. This small disk, seen almost edge-on, is the center of the trick. While everyone is supposed to watch it, the real action happens lower down."}
     ]},
-    {"type": "key", "text": "The painting works like the con it shows. La Tour puts faces and a shining coin at eye level to hold your attention, and hides the story in the hands below."},
+    {"type": "key", "text": "The painting works like the con it shows. La Tour puts faces and a coin at eye level to hold your attention, and hides the story in the hands below."},
     {"type": "text", "text": "Is it a sermon or a comedy? Probably both. Viewers of the time knew the Bible story of the prodigal son, the rich boy who wastes his inheritance in bad company. They also enjoyed street theater, with its stock characters of the fool and the swindler. The costumes here are stage-bright, not everyday clothes."},
-    {"type": "text", "text": "The style matters as much as the plot. This is a daylight picture: flat, clear light with almost no shadow, colors like enamel, outlines as crisp as cut paper. La Tour is better known for night scenes lit by a single candle. Works like this one show the other half of him."},
+    {"type": "text", "text": "The style matters as much as the plot. This is a daylight picture: flat, clear light with few shadows, colors like enamel, outlines as crisp as cut paper. La Tour is better known for night scenes lit by a single candle. Works like this one show the other half of him."},
     {"type": "fact", "text": "After La Tour died in 1652, his name was forgotten for more than two and a half centuries. His paintings hung under other artists' names until a German art historian reconnected a few of them in 1915. This one only surfaced in the 1940s, in a French family home."},
     {"type": "text", "text": "Then came the quarrel. In 1960 the Metropolitan Museum in New York announced it had bought the painting. France was furious that such a rare picture had been allowed to leave, and the culture minister, the writer André Malraux, had to explain the export to parliament."},
     {"type": "explore", "spots": [
@@ -46,7 +46,7 @@
     {"question": "Where did La Tour say he painted the picture?", "options": ["Rome", "Paris", "Lunéville, in Lorraine"], "answer": 2, "explanation": "The signature in the top right corner names Lunéville."},
     {"question": "Which earlier painter made the fortune teller subject popular?", "options": ["Caravaggio", "Rembrandt", "Poussin"], "answer": 0, "explanation": "Caravaggio painted a fortune teller stealing a ring around 1595."},
     {"question": "Why did the painting cause a scandal in 1960?", "options": ["It was stolen from the Louvre", "It was damaged in transport", "France had let it leave for a New York museum"], "answer": 2, "explanation": "The Met's purchase angered the French public and reached parliament."},
-    {"question": "How is the light in this painting?", "options": ["A single candle in the dark", "Clear, even daylight", "Moonlight through a window"], "answer": 1, "explanation": "It is one of La Tour's daylight pictures, with almost no shadow."}
+    {"question": "How is the light in this painting?", "options": ["A single candle in the dark", "Clear, even daylight", "Moonlight through a window"], "answer": 1, "explanation": "It is one of La Tour's daylight pictures, with few shadows."}
   ],
   "facts": [
     {"text": "The young man is robbed by a single thief.", "isTrue": false, "explanation": "Several women work together: one takes his purse, another cuts his medal."},

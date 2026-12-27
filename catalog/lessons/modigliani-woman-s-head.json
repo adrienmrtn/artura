@@ -6,8 +6,8 @@
     {"type": "text", "text": "How far can you stretch a face before it stops being a face? Try it in your head: pull the nose down to twice its length, shrink the mouth to a button, close the eyes. Amedeo Modigliani tried it in limestone, and the face held."},
     {"type": "text", "text": "You probably know him as a painter of long-necked women with almond eyes. In 1912 he hardly painted at all. For about five years, from 1909 to 1914, this young Italian in Paris wanted to be one thing only: a sculptor."},
     {"type": "fact", "text": "Stone was expensive and Modigliani was broke. According to friends, he went out at night to building sites in Paris and carried off blocks of limestone meant for new apartment houses."},
-    {"type": "text", "text": "The head is about 68 centimeters high (27 in), cut from one narrow block. Nearly all of it is nose. So where did the rest of the face go? One feature is so small you might miss it."},
-    {"type": "find", "text": "Where is her mouth?", "spots": [{"x": 0.5, "y": 0.512, "zoom": 4, "r": 0.04, "title": "The mouth", "text": "Tucked right under the nose: two tiny lips in a small raised rectangle, narrower than the nose above. Below it stretches a long, empty chin."}]},
+    {"type": "text", "text": "The head is about 68 centimeters high (27 in), cut from one narrow block. Most of the face is nose. So where did the rest of the face go? One feature is so small you might miss it."},
+    {"type": "find", "text": "Where is her mouth?", "spots": [{"x": 0.5, "y": 0.512, "zoom": 4, "r": 0.04, "title": "The mouth", "text": "Tucked right under the nose: two tiny lips in a small raised rectangle, no wider than the nose above. Below it stretches a long, empty chin."}]},
     {"type": "text", "text": "A mouth that small cannot speak, and the eyes have no pupils. The head is sealed, like an idol. Modigliani was looking hard at art made far from Europe: masks from West Africa, Egyptian and Cambodian carvings he studied in Paris museums."},
     {"type": "text", "text": "From those he took a principle rather than a look. A face does not need to imitate flesh. It can be built from a few clear signs, arranged in order. The order here is strict."},
     {"type": "lines", "text": "Three lines hold this face together.", "lines": [
@@ -27,14 +27,14 @@
       {"x": 0.49, "y": 0.41, "zoom": 2.6, "r": 0.07, "shape": "rect", "title": "The nose", "text": "A straight, sharp-edged bar, more than twice as long as a real nose would be on this face. It works like the spine of the whole head."},
       {"x": 0.395, "y": 0.34, "zoom": 3.4, "r": 0.04, "title": "The rough side", "text": "At the temples the stone is left broken and lumpy. Only the front is finished. You see how the smooth face was freed from a raw block."},
       {"x": 0.5, "y": 0.7, "zoom": 2.4, "r": 0.09, "shape": "rect", "title": "The neck", "text": "A plain cylinder, flaring slightly as it meets the base. This is the neck that will reappear in dozens of his painted portraits."},
-      {"x": 0.5, "y": 0.84, "zoom": 2.2, "r": 0.13, "title": "The base", "text": "The head grows out of a rough cube of the same stone, with chisel marks left showing. Pedestal and sculpture are one piece."}
+      {"x": 0.5, "y": 0.84, "zoom": 2.2, "r": 0.13, "title": "The base", "text": "The head grows out of a cube of the same stone, smooth on top and rough at the bottom. Pedestal and sculpture are one piece."}
     ]},
     {"type": "fact", "text": "In 2010 another of his limestone heads sold in Paris for about 43 million euros. And in 1984, three heads dredged from a canal in his hometown, Livorno, were hailed as lost Modiglianis, until students showed they had carved one with a power drill as a prank."}
   ],
   "quiz": [
     {"question": "What did Modigliani want to be between 1909 and 1914?", "options": ["A poet", "A sculptor", "An architect"], "answer": 1, "explanation": "For about five years he put painting aside for sculpture."},
     {"question": "What is “direct carving”?", "options": ["Cutting straight into the block yourself, with no model to copy", "Casting bronze in a single pour", "Modeling clay for craftsmen to copy"], "answer": 0, "explanation": "Brancusi encouraged him to carve the stone himself."},
-    {"question": "Which feature of the face is tiny and tucked under the nose?", "options": ["The ears", "The eyes", "The mouth"], "answer": 2, "explanation": "The mouth is a small rectangle with two lips, narrower than the nose."},
+    {"question": "Which feature of the face is tiny and tucked under the nose?", "options": ["The ears", "The eyes", "The mouth"], "answer": 2, "explanation": "The mouth is a small rectangle with two lips, no wider than the nose."},
     {"question": "Why did he give up sculpture?", "options": ["Dust harmed his lungs and stone was costly", "Critics laughed at the heads", "He lost his tools in a fire"], "answer": 0, "explanation": "Tuberculosis, the cost of stone and the war pushed him back to painting."},
     {"question": "How did he light the heads in his studio at night?", "options": ["With a skylight", "With candles fixed on top of them", "With colored lanterns"], "answer": 1, "explanation": "Friends remembered a candle on each head, like a temple."},
     {"question": "Which art did he study for these heads?", "options": ["Dutch still lifes", "Impressionist landscapes", "African masks and Egyptian and Cambodian carvings"], "answer": 2, "explanation": "He studied them in Paris museums."}

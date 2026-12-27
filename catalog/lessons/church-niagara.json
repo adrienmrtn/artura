@@ -7,7 +7,7 @@
     {"type": "text", "text": "By 1857 Niagara Falls had been painted hundreds of times. Almost every version put the falls far off, behind trees, rocks and tiny tourists that gave the eye a safe place to rest. Church, a 31-year-old New Yorker already known for his landscapes, thought those pictures made the place look small."},
     {"type": "text", "text": "He went to the falls several times in 1856 and filled sketchbooks with pencil drawings and small oil studies from every side. Back in his New York studio he chose the Canadian shore, at the edge of the Horseshoe Falls, and then left the shore out. He also picked a strange canvas: about one meter high and 2.3 meters wide (3.5 by 7.5 feet), more than twice as long as it is tall."},
     {"type": "lines", "text": "That long shape is what makes the trick work. Three sweeps organize it.", "lines": [
-      {"points": [[0.0, 0.41], [1.0, 0.41]], "closed": false, "label": "The far shore", "text": "A ruler-straight horizon runs the full width, well above the middle. It is the only calm line in the picture, and it tells you how flat and wide this country is."},
+      {"points": [[0.0, 0.41], [1.0, 0.41]], "closed": false, "label": "The far shore", "text": "A ruler-straight horizon runs the full width, a little above the middle. It is the only calm line in the picture, and it tells you how flat and wide this country is."},
       {"points": [[0.06, 0.45], [0.3, 0.43], [0.62, 0.44], [0.85, 0.45], [1.0, 0.48]], "closed": false, "label": "The brink", "text": "The lip of the falls bends away from you on the left and comes back toward you on the right: the horseshoe. The actual drop takes up only a thin band of the canvas."},
       {"points": [[1.0, 0.52], [0.7, 0.63], [0.4, 0.74], [0.12, 0.83], [0.0, 0.87]], "closed": false, "label": "The pull", "text": "The near edge of the rapids cuts across the lower half on a long diagonal. Your eye slides down it from right to left, the same way the water goes over."}
     ]},
@@ -21,7 +21,7 @@
       {"x": 0.37, "y": 0.67, "zoom": 3.2, "r": 0.06, "title": "The rainbow's foot", "text": "A short piece of rainbow rises out of the mist. It is transparent: you can see the falling water through it."}
     ]},
     {"type": "fact", "text": "The painting toured Britain soon after. The critic John Ruskin, the most feared art writer of the day, is said to have taken the rainbow for real light coming through the gallery window and to have gone to check."},
-    {"type": "text", "text": "The rainbow is broken in two. You saw its foot in the mist, and the other end reappears high in the sky at the upper left. The arc between them is missing, as it would be in nature when the spray thins out. One more thing in the picture is easy to overlook, and it is the only sign that people exist."},
+    {"type": "text", "text": "The rainbow is broken in two. You saw its foot in the mist, and the other end reappears high in the sky at the upper left. The arc between them is missing, as it would be in nature when the spray thins out. One more thing in the picture is easy to overlook, and people built it."},
     {"type": "find", "text": "There is one building in this entire landscape. Can you spot it?", "spots": [
       {"x": 0.124, "y": 0.415, "zoom": 4.2, "r": 0.03, "shape": "arrow", "title": "Terrapin Tower", "text": "A pale stone tower stands at the very brink on the far side, in front of the trees. Tourists climbed it for the view. Next to the falls it is the size of a pin."}
     ]},
@@ -33,7 +33,7 @@
   "quiz": [
     {"question": "What did Church leave out that earlier painters of Niagara always included?", "options": ["The sky", "A foreground of land to stand on", "The Horseshoe Falls"], "answer": 1, "explanation": "The water begins right at the frame, with no bank or rock in front."},
     {"question": "How was the painting first shown in New York?", "options": ["Alone in a dealers' gallery, for a 25 cent fee", "For free in a church", "At the Corcoran Gallery"], "answer": 0, "explanation": "Two dealers exhibited it by itself and charged admission."},
-    {"question": "What is the only building in the landscape?", "options": ["A hotel on the right bank", "A mill in the rapids", "A small tower at the brink on the far side"], "answer": 2, "explanation": "The tiny Terrapin Tower stands on the far edge of the falls."},
+    {"question": "What stands, tiny, at the brink on the far side?", "options": ["A hotel", "A mill", "A small stone tower"], "answer": 2, "explanation": "It is Terrapin Tower, which tourists climbed for the view."},
     {"question": "What is unusual about the canvas?", "options": ["It is round", "It is more than twice as wide as it is tall", "It is painted on both sides"], "answer": 1, "explanation": "It measures about 1 meter by 2.3 meters."},
     {"question": "What did the Corcoran Gallery pay in 1876?", "options": ["12,500 dollars, a record for an American painting", "25 cents", "4,500 dollars"], "answer": 0, "explanation": "The 12,500 dollar price was a record at the time."}
   ],

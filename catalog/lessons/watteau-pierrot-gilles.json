@@ -9,21 +9,21 @@
     {"type": "text", "text": "He is Pierrot, a stock character of the commedia dell'arte, the Italian street comedy where each role always wears the same costume and behaves the same way. Pierrot is the naive servant, the one the others trick. So why does he look so tall and so serious here? The answer is in where Watteau puts your eyes."},
     {"type": "lines", "text": "Three lines show how the picture is built around your point of view.", "lines": [
       {"points": [[0.45, 0.07], [0.44, 0.96]], "closed": false, "label": "One straight column", "text": "From hat to shoes, the body runs straight down the canvas, slightly left of center. The row of buttons follows it. No twist, no gesture, no lean."},
-      {"points": [[0.13, 0.62], [0.60, 0.70], [0.67, 0.72], [0.83, 0.73]], "closed": false, "label": "Everyone else", "text": "The four other heads all sit below Pierrot's hands. They seem to be standing in a hollow behind the mound he is on."},
+      {"points": [[0.13, 0.62], [0.60, 0.70], [0.67, 0.72], [0.83, 0.73]], "closed": false, "label": "Everyone else", "text": "The four other heads sit no higher than Pierrot's hands. They seem to be standing in a hollow behind the mound he is on."},
       {"points": [[0.27, 0.33], [0.36, 0.08], [0.54, 0.06], [0.64, 0.33]], "closed": false, "label": "Alone in the sky", "text": "His head and shoulders rise into empty blue. Nothing touches them. You are looking up at him, the way you look up at an actor from the front row."}
     ]},
     {"type": "text", "text": "That low viewpoint is the trick. Painters used it for kings and saints, to make them tower over us. Watteau gives it to the lowest character in the troupe. The mound becomes a kind of stage, the hollow behind it a kind of backstage, and you are the audience he has to face."},
     {"type": "text", "text": "And he faces you with nothing to hide behind. No prop, no joke, no partner. All he has is the costume, and the costume does not help him much."},
     {"type": "tour", "title": "A suit that does not fit", "text": "Follow the white from top to bottom. Watteau makes every part of it slightly wrong.", "spots": [
-      {"x": 0.45, "y": 0.17, "zoom": 3.2, "r": 0.1, "title": "The face", "text": "A round hat like a halo, pink ears, heavy eyelids. The mouth is closed and gives nothing away. People have read sadness, shyness, boredom and patience in it."},
+      {"x": 0.45, "y": 0.17, "zoom": 3.2, "r": 0.1, "title": "The face", "text": "A round hat like a halo, heavy eyelids. The mouth is closed and gives nothing away. People have read sadness, shyness, boredom and patience in it."},
       {"x": 0.32, "y": 0.4, "zoom": 2.6, "r": 0.09, "title": "The sleeve", "text": "The sleeves are far too long, so the satin bunches up in thick rings at the elbow. Watteau paints each fold with gray shadow and a streak of pure white."},
       {"x": 0.44, "y": 0.56, "zoom": 2.4, "r": 0.16, "title": "The hands", "text": "Two pink hands hang open at his sides, fingers loose. They are doing nothing, which is the hardest thing to ask of an actor on a stage."},
       {"x": 0.43, "y": 0.93, "zoom": 2.8, "r": 0.13, "title": "The shoes", "text": "The trousers stop well above the ankle. Below them, gray stockings and white shoes tied with salmon ribbons, the only bright color on him, turned out like a dancer's."}
     ]},
     {"type": "key", "text": "Watteau took a comic type everyone laughed at and painted him life-size, from below, standing still. The comedy drains away and a person is left."},
     {"type": "fact", "text": "Watteau was ill for most of his short career, very likely with tuberculosis, a lung disease with no cure then. He died in 1721 at 36, about two years after painting this. Friends described him as restless, shy and never satisfied with his work."},
-    {"type": "text", "text": "Now drop your eyes to the others. Three of them are caught up in their own business on the right, and a man in black grins on the left. None of them looks at Pierrot, and none of them looks at you. One creature in the picture does."},
-    {"type": "find", "text": "Apart from Pierrot, a single eye in this painting looks straight out at you. Whose is it?", "spots": [
+    {"type": "text", "text": "Now drop your eyes to the others. Three of them are caught up in their own business on the right, and a man in black grins on the left. None of them seems to care about Pierrot. One creature in the picture, though, looks straight at you."},
+    {"type": "find", "text": "Apart from Pierrot's eyes, one animal's eye in this painting looks straight out at you. Whose is it?", "spots": [
       {"x": 0.3, "y": 0.795, "zoom": 3.6, "r": 0.06, "title": "The donkey", "text": "A dark, wet eye, low down beside Pierrot's knee, with pink ribbons tied on its head. The donkey carries the man in black. Like Pierrot, it is the one that gets led around."}
     ]},
     {"type": "text", "text": "Many viewers feel that eye is the saddest thing in the painting. Pierrot and the donkey share the same patience. The rider in black with the white ruff is usually read as the Doctor, the pompous know-it-all of the troupe. On the other side, a man in red pulls on the rope to drag animal and rider forward."},
@@ -42,7 +42,7 @@
   "quiz": [
     {"question": "What is unusual about this painting compared with most of Watteau's work?", "options": ["It is painted on wood", "It is very large, with a nearly life-size figure", "It has no landscape"], "answer": 1, "explanation": "Watteau usually painted small pictures; this one is about 1.85 meters tall."},
     {"question": "From where does the viewer see Pierrot?", "options": ["From below, as from the front row", "From above, as from a balcony", "From far away across a park"], "answer": 0, "explanation": "The low viewpoint lifts his head and shoulders into the sky."},
-    {"question": "Besides Pierrot, who looks straight out of the painting?", "options": ["The man in red", "The woman", "The donkey"], "answer": 2, "explanation": "The donkey's dark eye, beside Pierrot's knee, meets ours."},
+    {"question": "Besides Pierrot, which of these also looks straight out of the painting?", "options": ["The man in red", "The woman", "The donkey"], "answer": 2, "explanation": "The donkey's dark eye, beside Pierrot's knee, meets ours."},
     {"question": "What is the commedia dell'arte?", "options": ["Italian street comedy with fixed characters and costumes", "A school of French court painters", "A type of oil paint"], "answer": 0, "explanation": "Each role, like Pierrot or the Doctor, kept the same costume and behavior."},
     {"question": "What name did the painting carry for about two centuries?", "options": ["Harlequin", "Gilles", "Leander"], "answer": 1, "explanation": "It was long called “Gilles,” after another white-clad fairground clown."}
   ],
