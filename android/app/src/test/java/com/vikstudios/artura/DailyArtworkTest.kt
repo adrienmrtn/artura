@@ -6,6 +6,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import androidx.test.core.app.ApplicationProvider
 import com.vikstudios.artura.app.AppGraph
+import com.vikstudios.artura.core.AppLanguage
 import com.vikstudios.artura.data.Artwork
 import com.vikstudios.artura.data.CatalogCache
 import com.vikstudios.artura.data.ContentBundle
@@ -85,6 +86,18 @@ class DailyArtworkTest {
         assertEquals("day2", DailyCatalog.artwork(context, today.plusDays(2))?.id)
         // After the prepared days: the bundled artworks again.
         assertTrue(DailyCatalog.artwork(context, today.plusDays(3))!!.id in bundled.map { it.id })
+    }
+
+    @Test fun theWidgetSpeaksTheLanguageOfTheApp() {
+        AppLanguage.init(context)
+        try {
+            AppLanguage.set("fr")
+            assertEquals("ŒUVRE DU JOUR", DailyCatalog.text(context, "ARTWORK OF THE DAY"))
+            assertTrue("La Nuit étoilée" in DailyCatalog.artworks(context).map { it.title })
+        } finally {
+            AppLanguage.set("en")
+        }
+        assertEquals("ARTWORK OF THE DAY", DailyCatalog.text(context, "ARTWORK OF THE DAY"))
     }
 
     @Test fun picturesAreReducedAndOldOnesRemoved() {
