@@ -39,6 +39,9 @@ private struct EdgeToEdge: ViewModifier {
         content
             .environment(\.sideInsets, side)
             .ignoresSafeArea(.container, edges: .horizontal)
+            // The place given, whatever the content takes: measured on a content too wide, the sides would read
+            // zero, the content would fit again, the sides would come back… without end.
+            .frame(minWidth: 0, maxWidth: .infinity)
             .background { SideReader { insets, _ in side = insets } }
     }
 }

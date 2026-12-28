@@ -170,8 +170,24 @@ struct HomeFeedView: View {
 
     // MARK: Top bar
 
+    /// The buttons come closer on a narrow screen (iPhone Duo closed: its clock takes one side). The history, also
+    /// in the library, is the first to go.
     private var topBar: some View {
-        HStack(spacing: 8) {
+        ViewThatFits(in: .horizontal) {
+            bar(spacing: 8)
+            bar(spacing: 3)
+            bar(spacing: 3, history: false)
+        }
+        .padding(.horizontal, 16)
+        .padding(.top, 6)
+        .padding(.bottom, 10)
+        .pageColumn(FeedCard.wideColumn)
+        // Blue header behind the buttons, up to the top of the screen.
+        .background(Palette.sky.ignoresSafeArea(edges: .top))
+    }
+
+    private func bar(spacing: CGFloat, history: Bool = true) -> some View {
+        HStack(spacing: spacing) {
             barButton(pro.isPro ? "crown.fill" : "crown", label: pro.isPro ? L("Artura Pro is active") : L("Discover Artura Pro"),
                       tint: pro.isPro ? Palette.yellow : Palette.ink) {
                 if !pro.isPro { showPaywall = true }
@@ -184,17 +200,13 @@ struct HomeFeedView: View {
                 Spacer(minLength: 0)
             }
 
-            barButton("clock.arrow.circlepath", label: L("History")) { sheet = .library(.history) }
+            if history {
+                barButton("clock.arrow.circlepath", label: L("History")) { sheet = .library(.history) }
+            }
             barButton("line.3.horizontal.decrease", label: filter.isActive ? L("Filter, %@ active", "\(filter.count)") : L("Filter"),
                       badge: filter.count) { sheet = .filter }
             barButton("magnifyingglass", label: L("Search")) { sheet = .search }
         }
-        .padding(.horizontal, 16)
-        .padding(.top, 6)
-        .padding(.bottom, 10)
-        .pageColumn(FeedCard.wideColumn)
-        // Blue header behind the buttons, up to the top of the screen.
-        .background(Palette.sky.ignoresSafeArea(edges: .top))
     }
 
     private func barButton(_ symbol: String, label: String, tint: Color = Palette.ink, badge: Int = 0,

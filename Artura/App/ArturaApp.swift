@@ -167,7 +167,7 @@ struct RootView: View {
                     .transition(.opacity)
             }
         }
-        .frame(maxWidth: .infinity)
+        .frame(minWidth: 0, maxWidth: .infinity)
         .background(Palette.bg.ignoresSafeArea())
         .background { SideReader { side = $0; screenWidth = $1 } }
         .animation(.gentle, value: user.profile.onboarded)
