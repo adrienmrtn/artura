@@ -13,8 +13,9 @@ struct PillButtonStyle: ButtonStyle {
         configuration.label
             .font(.bodyStrong)
             .foregroundStyle(foreground)
+            .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity)
-            .frame(height: height)
+            .frame(minHeight: height)
             .background(Capsule().fill(fill))
             .offset(y: configuration.isPressed ? 3 : 0)
             .background(Capsule().fill(lip).offset(y: 3))
@@ -62,7 +63,7 @@ struct TextLinkButton: View {
                 .font(.figtree(15, .semibold))
                 .foregroundStyle(Palette.blueText)
                 .frame(maxWidth: .infinity)
-                .frame(height: 48)
+                .frame(minHeight: 48)
         }
         .buttonStyle(.pressable)
     }
@@ -120,6 +121,9 @@ struct StreakChip: View {
             Text(days == 1 ? L("1 day") : L("%@ days", "\(days)"))
                 .font(.figtree(14, .semibold))
                 .foregroundStyle(Palette.ink)
+                // One line, whatever the room left between the buttons.
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
         }
         .padding(.horizontal, 12)
         .frame(height: 36)
@@ -226,12 +230,18 @@ struct SkyHeader<Content: View>: View {
     var body: some View {
         ZStack(alignment: .topLeading) {
             Palette.sky
-            Capsule().fill(Palette.skyLight).frame(width: 70, height: 26)
-                .offset(x: drift ? 258 : 244, y: 52)
-            Circle().fill(Palette.cloud).frame(width: 120, height: 120).offset(x: -30, y: height - 64)
-            Circle().fill(Palette.cloud).frame(width: 110, height: 110).offset(x: 290, y: height - 58)
-            Circle().fill(Palette.cloud).frame(width: 90, height: 90).offset(x: 350, y: height - 76)
-            content()
+            GeometryReader { geo in
+                // Wider than a phone: the clouds on the right stay at the edge.
+                let more = max(0, geo.size.width - 440)
+                ZStack(alignment: .topLeading) {
+                    Capsule().fill(Palette.skyLight).frame(width: 70, height: 26)
+                        .offset(x: (drift ? 258 : 244) + more * 0.8, y: 52)
+                    Circle().fill(Palette.cloud).frame(width: 120, height: 120).offset(x: -30, y: height - 64)
+                    Circle().fill(Palette.cloud).frame(width: 110, height: 110).offset(x: 290 + more, y: height - 58)
+                    Circle().fill(Palette.cloud).frame(width: 90, height: 90).offset(x: 350 + more, y: height - 76)
+                }
+            }
+            ZStack(alignment: .topLeading) { content() }.pageColumn()
         }
         .frame(height: height)
         .frame(maxWidth: .infinity)
@@ -272,7 +282,7 @@ private struct ProLock: ViewModifier {
     @EnvironmentObject private var pro: ProStore
     let title: String
     /// The text under the title, given the length of the free trial in days.
-    let message: (Int) -> String
+    let message: (Int?) -> String
     @State private var showPaywall = false
 
     func body(content: Content) -> some View {
@@ -302,7 +312,7 @@ private struct ProLock: ViewModifier {
                             .font(.figtree(14))
                             .foregroundStyle(Palette.muted)
                             .fixedSize(horizontal: false, vertical: true)
-                        Button(L("Try %@ days free", "\(pro.trialDays)")) {
+                        Button(pro.trialLabel) {
                             Haptics.tap()
                             showPaywall = true
                         }
@@ -314,6 +324,7 @@ private struct ProLock: ViewModifier {
                     .background(RoundedRectangle(cornerRadius: 24).fill(Palette.bg))
                     .shadow(color: .black.opacity(0.12), radius: 24, y: 8)
                     .padding(.horizontal, 28)
+                    .pageColumn(480)
                 }
                 .onAppear { Analytics.track("pro_lock_viewed", ["title": title]) }
                 .fullScreenCover(isPresented: $showPaywall) {
@@ -325,8 +336,8 @@ private struct ProLock: ViewModifier {
 
 extension View {
     /// Reserves this screen for Artura Pro: blurred, with a padlock card, for everyone else.
-    /// `message` gets the length of the free trial in days.
-    func proLocked(title: String, message: @escaping (Int) -> String) -> some View {
+    /// `message` gets the length of the free trial in days, nil when there is none to promise.
+    func proLocked(title: String, message: @escaping (Int?) -> String) -> some View {
         modifier(ProLock(title: title, message: message))
     }
 }

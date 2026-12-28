@@ -40,7 +40,8 @@ enum GameKind: String, Identifiable, CaseIterable {
 
 struct GamesView: View {
     @EnvironmentObject private var user: UserStore
-    @State private var game: GameKind?
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var game: GameKind? = AppDebug.string("openGame").flatMap(GameKind.init)
 
     /// The daily challenge rotates through the four games.
     private var daily: GameKind {
@@ -53,7 +54,7 @@ struct GamesView: View {
             VStack(alignment: .leading, spacing: 12) {
                 ZStack(alignment: .topLeading) {
                     ArtImage(name: "ill_musee", anchor: UnitPoint(x: 0.5, y: 0.1))
-                        .frame(height: 160)
+                        .frame(height: sizeClass == .regular ? 230 : 160)
                         .clipShape(ArcHeaderShape())
                     // White pill over the illustration in both appearances, so the text stays dark.
                     Text(L("Games"))
@@ -64,6 +65,7 @@ struct GamesView: View {
                         .background(Capsule().fill(.white))
                         .padding(.leading, 16)
                         .padding(.top, 60)
+                        .pageColumn()
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
@@ -80,12 +82,16 @@ struct GamesView: View {
                 .padding(.horizontal, 24)
                 .padding(.top, -20)
                 .padding(.bottom, 24)
+                .pageColumn()
             }
         }
         .scrollIndicators(.hidden)
         .ignoresSafeArea(edges: .top)
         .proLocked(title: L("Games are part of Artura Pro"),
-                   message: { L("To unlock the games, activate Artura Pro. You can try it free for %@ days!", "\($0)") })
+                   message: { days in
+                       days.map { L("To unlock the games, activate Artura Pro. You can try it free for %@ days!", "\($0)") }
+                           ?? L("To unlock the games, activate Artura Pro.")
+                   })
         .fullScreenCover(item: $game) { kind in
             GameHost(kind: kind)
         }
@@ -211,9 +217,11 @@ struct GameHost: View {
                     }
                     .id(round)
                 }
+                .pageColumn()
                 .transition(.opacity)
             }
         }
+        .edgeToEdge()
         .onAppear { Haptics.soft() }
     }
 

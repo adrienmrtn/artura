@@ -1,5 +1,11 @@
 package com.vikstudios.artura.games
 
+import kotlinx.coroutines.delay
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.unit.Dp
+import com.vikstudios.artura.core.isShortScreen
 import com.vikstudios.artura.core.PhysicalDirection
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
@@ -99,7 +105,7 @@ fun TrueFalseGame(onFinish: (Int, Int) -> Unit) {
         if (card == null) return@Column
         RoundHeader(L("Card %@ of %@", "${index + 1}", "${deck.size}"), score)
 
-        Box(Modifier.fillMaxWidth().heightIn(max = 430.dp).weight(1f, fill = false)) {
+        Box(Modifier.fillMaxWidth().heightIn(max = if (isShortScreen()) Dp.Infinity else 430.dp).weight(1f, fill = false)) {
             if (index + 1 < deck.size) {
                 Box(Modifier.matchParentSize().graphicsLayer { scaleX = 0.94f; scaleY = 0.94f; translationY = 14.dp.toPx() }
                     .clip(RoundedCornerShape(24.dp)).background(Palette.line))
@@ -170,12 +176,16 @@ private fun FactCard(fact: Fact, artwork: Artwork, answer: Boolean?, trueStamp: 
         modifier.fillMaxWidth().shadow(14.dp, RoundedCornerShape(24.dp), ambientColor = Color.Black.copy(alpha = 0.08f), spotColor = Color.Black.copy(alpha = 0.12f))
             .clip(RoundedCornerShape(24.dp)).background(Palette.card),
     ) {
-        Box(Modifier.fillMaxWidth().height(200.dp)) {
+        Box(Modifier.fillMaxWidth().height(if (isShortScreen()) 110.dp else 200.dp)) {
             ArtImage(artwork.image, Modifier.matchParentSize())
             Stamp(L("True"), Palette.green, Modifier.align(Alignment.TopStart).padding(14.dp).graphicsLayer { alpha = trueStamp })
             Stamp(L("False"), Palette.red, Modifier.align(Alignment.TopEnd).padding(14.dp).graphicsLayer { alpha = falseStamp })
         }
-        Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        // Too long for the card (large text): it scrolls inside, and the card still swipes sideways.
+        val scroll = rememberScrollState()
+        LaunchedEffect(answer) { if (answer != null) { delay(300); scroll.animateScrollTo(scroll.maxValue) } }
+        Column(Modifier.weight(1f, fill = false).verticalScroll(scroll, enabled = scroll.maxValue > 0).padding(18.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(artwork.title, style = figtree(13, FontWeight.SemiBold), color = Palette.blueText)
             Text(fact.text, style = figtree(20, FontWeight.SemiBold), color = Palette.ink)
             AnimatedContent(answer != null, transitionSpec = { (fadeIn() + slideInVertically { 30 }) togetherWith fadeOut() }, label = "verdict") { answered ->

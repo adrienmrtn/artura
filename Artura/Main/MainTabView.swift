@@ -83,10 +83,12 @@ struct MainTabView: View {
             }
             .padding(.horizontal, 8)
             .padding(.top, 6)
+            .pageColumn()
             .background(Palette.bg.ignoresSafeArea(edges: .bottom))
             .overlay(alignment: .top) { Rectangle().fill(Color(light: 0xEFE9E5, dark: 0x2E2B29)).frame(height: 1) }
         }
         .background(Palette.bg)
+        .edgeToEdge()
         .onAppear {
             content.activateCatalog()
             // A special offer may appear a few seconds after arriving (see `PromoCenter`).
@@ -102,14 +104,17 @@ struct CourseFlow: View {
     @EnvironmentObject private var content: ContentStore
     @Environment(\.dismiss) private var dismiss
     let artwork: Artwork
+    /// Opened from the widget or a reminder: read in full, whatever was read before today.
+    private let alwaysFree: Bool
 
     @State private var ready: Artwork?
     @State private var failed = false
     @State private var attempt = 0
     @StateObject private var opened: OpenLesson
 
-    init(artwork: Artwork) {
+    init(artwork: Artwork, alwaysFree: Bool = false) {
         self.artwork = artwork
+        self.alwaysFree = alwaysFree
         _opened = StateObject(wrappedValue: OpenLesson(artwork.id))
         _ready = State(initialValue: artwork.lesson.isEmpty ? nil : artwork)
     }
@@ -118,12 +123,13 @@ struct CourseFlow: View {
         ZStack {
             Palette.bg.ignoresSafeArea()
             if let ready {
-                CourseContent(artwork: ready)
+                CourseContent(artwork: ready, alwaysFree: alwaysFree || artwork.id == content.artworkOfTheDay?.id)
                     .transition(.opacity)
             } else {
                 waiting
             }
         }
+        .edgeToEdge()
         .onAppear { Haptics.press() }
         .task(id: attempt) {
             guard ready == nil else { return }
@@ -178,6 +184,7 @@ struct CourseFlow: View {
         }
         .padding(.horizontal, 24)
         .padding(.top, 8)
+        .pageColumn()
     }
 }
 
@@ -196,6 +203,8 @@ private struct CourseContent: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.requestReview) private var requestReview
     let artwork: Artwork
+    /// The artwork of the day, and the one of the widget or a reminder, are always free.
+    let alwaysFree: Bool
 
     @State private var phase = 0
     @State private var score = 0
@@ -252,7 +261,7 @@ private struct CourseContent: View {
         .onAppear {
             user.markOpened(artwork.id)
             RatingPrompt.noteOpened(artwork.id)
-            if !pro.isPro { freeToday = user.claimFreeLesson(artwork.id) }
+            if !pro.isPro { freeToday = user.claimFreeLesson(artwork.id) || alwaysFree }
         }
         .fullScreenCover(item: $wall) { kind in
             switch kind {
@@ -327,6 +336,7 @@ struct ResultView: View {
             .multilineTextAlignment(.center)
             .padding(.horizontal, 24)
             .padding(.bottom, 16)
+            .pageColumn()
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Palette.bg)

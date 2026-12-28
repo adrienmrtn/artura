@@ -331,6 +331,11 @@ class UserStore(context: Context) {
     // MARK: Account (progress saved online)
 
     private var uploadJob: Job? = null
+    /**
+     * The account whose saved progress was brought in since the app was opened. Nothing is sent before that:
+     * this phone's profile could be an empty one, and would take the place of the saved one.
+     */
+    private var mergedAccount: String? = null
 
     /** Sends the profile a couple of seconds after the last change (several changes, one request). */
     private fun scheduleUpload() {
@@ -340,7 +345,8 @@ class UserStore(context: Context) {
         uploadJob = scope.launch {
             delay(2000)
             val session = SupabaseAuth.validSession() ?: return@launch
-            runCatching { ProgressSync.push(snapshot, session) }
+            if (mergedAccount == session.userId) runCatching { ProgressSync.push(snapshot, session) }
+            else pullAndMerge(session)
         }
     }
 
@@ -393,19 +399,19 @@ class UserStore(context: Context) {
     }
 
     private suspend fun pullAndMerge(session: SupabaseAuth.Session) {
-        val remote = runCatching { ProgressSync.pull(session) }.getOrElse { return }
-        if (remote == null) {
-            runCatching { ProgressSync.push(profile, session) }
-            return
-        }
-        val merged = profile.merged(remote)
-        if (merged != profile) profile = merged
-        if (merged != remote) runCatching { ProgressSync.push(merged, session) }
+        mergeProgress(
+            pull = { ProgressSync.pull(session) },
+            pulled = { mergedAccount = session.userId },
+            local = { profile },
+            keep = { profile = it },
+            push = { ProgressSync.push(it, session) },
+        )
     }
 
     /** Signs out: the progress stays on this phone, and stays saved online for the next sign-in. */
     suspend fun signOut() {
         uploadJob?.cancel()
+        mergedAccount = null
         SupabaseAuth.signOut()
         RevenueCatBridge.forget()
         accountProvider = null
@@ -416,6 +422,7 @@ class UserStore(context: Context) {
     suspend fun deleteAccount() {
         uploadJob?.cancel()
         SupabaseAuth.deleteAccount()
+        mergedAccount = null
         RevenueCatBridge.forget()
         accountProvider = null
         update { it.copy(appleUserId = null, googleUserId = null) }
@@ -427,6 +434,20 @@ class UserStore(context: Context) {
         private val dayFormatter = DateTimeFormatter.ofPattern("yyyy-MM-dd")
         fun dayKey(date: LocalDate): String = date.format(dayFormatter)
     }
+}
+
+/**
+ * Brings the progress saved online in, then saves the result. When [pull] fails (offline, an answer that can't be
+ * read), nothing is sent: a failure does not mean that nothing is saved. Tried again at the next change or return.
+ */
+internal suspend fun mergeProgress(
+    pull: suspend () -> Profile?, pulled: () -> Unit, local: () -> Profile, keep: (Profile) -> Unit, push: suspend (Profile) -> Unit,
+) {
+    val remote = runCatching { pull() }.getOrElse { return }
+    pulled()
+    val merged = if (remote == null) local() else local().merged(remote)
+    if (merged != local()) keep(merged)
+    if (merged != remote) runCatching { push(merged) }
 }
 
 /** Formats minutes since midnight (0..<1440) as a time in the app's language, e.g. "8:30 AM" in English, "08:30" in French. */

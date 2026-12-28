@@ -1,5 +1,6 @@
 package com.vikstudios.artura.widget
 
+import kotlinx.coroutines.flow.update
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
@@ -38,7 +39,7 @@ object WidgetFeed {
     private val serializer = MapSerializer(String.serializer(), DailyArtwork.serializer())
 
     private val changes = MutableStateFlow(0)
-    /** Goes up each time the prepared days change: a widget being drawn reads them again. */
+    /** Goes up each time the prepared days, or the day, change: a widget being drawn reads them again. */
     val revision: StateFlow<Int> get() = changes
 
     private fun folder(context: Context) = File(context.filesDir, "Widget").apply { mkdirs() }
@@ -73,12 +74,7 @@ object WidgetFeed {
         remote.firstOrNull()?.let { savePicture(context, it) }
         coroutineContext.ensureActive()
         replace(daysFile(context)) { it.writeText(AppJson.encodeToString(serializer, prepared)) }
-        changes.value += 1
-        try {
-            DailyArtworkWidget().updateAll(context)
-        } catch (e: CancellationException) {
-            throw e
-        } catch (_: Exception) {}
+        redraw(context)
 
         remote.drop(1).forEach {
             coroutineContext.ensureActive()
@@ -88,6 +84,16 @@ object WidgetFeed {
         // The pictures of past days are not needed any more.
         val kept = remote.map { "${it.id}.jpg" }.toSet()
         folder(context).listFiles().orEmpty().filter { it.name.endsWith(".jpg") && it.name !in kept }.forEach { it.delete() }
+    }
+
+    /** Draws the widgets on the home screen again, even those Glance still keeps alive. */
+    suspend fun redraw(context: Context) {
+        changes.update { it + 1 }
+        try {
+            DailyArtworkWidget().updateAll(context)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) {}
     }
 
     /** Downloads and reduces a picture, unless it is already there. */

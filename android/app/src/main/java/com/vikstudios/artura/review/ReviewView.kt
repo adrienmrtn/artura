@@ -1,5 +1,6 @@
 package com.vikstudios.artura.review
 
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -79,7 +80,10 @@ import com.vikstudios.artura.main.CourseFlow
 fun ReviewView() {
     ProLocked(
         title = L("Training is part of Artura Pro"),
-        message = { L("To unlock training, activate Artura Pro. You can try it free for %@ days!", "$it") },
+        message = { days ->
+            if (days != null) L("To unlock training, activate Artura Pro. You can try it free for %@ days!", "$days")
+            else L("To unlock training, activate Artura Pro.")
+        },
     ) { ReviewContent() }
 }
 
@@ -119,7 +123,7 @@ private fun ReviewContent() {
             }
         }
         Column(
-            Modifier.offset(y = (-16).dp).padding(horizontal = 24.dp).padding(bottom = 24.dp),
+            Modifier.pageColumn().offset(y = (-16).dp).padding(horizontal = 24.dp).padding(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             SegmentedPicker(modes, if (practice) modes[1] else modes[0], onSelect = { practice = it == modes[1] })

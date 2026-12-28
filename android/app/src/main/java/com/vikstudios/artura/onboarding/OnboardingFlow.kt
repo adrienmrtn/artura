@@ -1,5 +1,7 @@
 package com.vikstudios.artura.onboarding
 
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.animation.SizeTransform
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
@@ -62,12 +64,12 @@ import kotlinx.coroutines.launch
 /** The onboarding steps, in order. Names match the iOS cases (also used by the `onbStep` debug argument). */
 @Suppress("EnumEntryName")
 enum class OnbStep {
-    welcome, language, hello, daily, pocketMuseum, photo, quotes,
+    welcome, language, hello, daily, pocketMuseum, quotes,
     questionsIntro, nameStep, gender, motivation, arts, recognize, knowledge, museum, heardFrom,
     testIntro, flashTest, flashResult,
     study, learnToLook, abilities, chooseCourse, lesson, afterLesson,
     phoneTime, phoneResult, attention, projection, graph,
-    streak, reminder, widget, madeBy, loading, plan, socialProof, account,
+    streak, reminder, widget, madeBy, loading, plan, account,
     gift, trialNotif, trialTimeline, trial;
 
     val showsBar: Boolean
@@ -114,10 +116,14 @@ fun OnboardingFlow() {
     val step = s.step
 
     val course = content.artwork(user.profile.firstCourse) ?: content.artwork("nuit") ?: content.artworks.firstOrNull()
-    val offer: TrialOffer? = TrialOffer.of(pro.yearly) ?: TrialOffer.preview(3)
+    // The yearly plan, with its free trial (0 days: none, the paywall then shows its price alone). Null until Google
+    // Play has answered: the paywall loads it, or says that it is unavailable.
+    val offer: TrialOffer? = OnboardingDebug.previewOffer(3) ?: TrialOffer.of(pro.yearly, allowNoTrial = true)
+    // The gift, the reminder and the timeline tell a free trial: only when there is one.
+    val trialOffer = offer?.takeIf { it.trialDays > 0 }
     // Exit offer (the offering's "exit" package, see PlanSet): more free days and/or a lower price. None if the offering has none.
     val extendedOffer: TrialOffer? = if (pro.plans.exit == null) null
-        else TrialOffer.of(pro.yearlyExtended, allowNoTrial = true) ?: TrialOffer.preview(7, gift = true)
+        else OnboardingDebug.previewOffer(7, gift = true) ?: TrialOffer.of(pro.yearlyExtended, allowNoTrial = true)
 
     fun move(target: OnbStep) {
         Analytics.track("onboarding_step", mapOf(
@@ -146,7 +152,9 @@ fun OnboardingFlow() {
 
     fun next() {
         val target = OnbStep.entries.getOrNull(s.step.ordinal + 1)
-        if (s.step == OnbStep.account && (offer == null || pro.isPro)) finish()
+        if (s.step == OnbStep.account && pro.isPro) finish()
+        // No free trial to give: straight to the paywall.
+        else if (s.step == OnbStep.account && trialOffer == null) go(OnbStep.trial)
         else if (target != null) go(target)
         else finish()
     }
@@ -197,7 +205,9 @@ fun OnboardingFlow() {
                 val outX = with(density) { (-32 * side).dp.roundToPx() }
                 (slideInHorizontally(tween(550, delayMillis = 100, easing = Anim.glideEasing)) { inX } +
                     fadeIn(tween(550, delayMillis = 100, easing = Anim.glideEasing))) togetherWith
-                    (slideOutHorizontally(tween(180)) { outX } + fadeOut(tween(180)))
+                    (slideOutHorizontally(tween(180)) { outX } + fadeOut(tween(180))) using
+                    // The pictures wider than the column (tablets) are not cut while the screens change.
+                    SizeTransform(clip = false)
             },
             modifier = Modifier.weight(1f).fillMaxWidth(),
             label = "onboarding",
@@ -247,7 +257,6 @@ private fun Screen(
         OnbStep.hello -> HelloScreen(next)
         OnbStep.daily -> DailyScreen(next)
         OnbStep.pocketMuseum -> PocketMuseumScreen(next)
-        OnbStep.photo -> PhotoScreen(next)
         OnbStep.quotes -> QuotesScreen(onBack = back, onNext = next)
         OnbStep.questionsIntro -> QuestionsIntroScreen(next)
         OnbStep.nameStep -> NameScreen(next)
@@ -293,14 +302,22 @@ private fun Screen(
         OnbStep.madeBy -> MadeByScreen(next)
         OnbStep.loading -> LoadingScreen(onNext = next)
         OnbStep.plan -> PlanScreen(onNext = next)
-        OnbStep.socialProof -> SocialProofScreen(onNext = next)
         OnbStep.account -> AccountScreen(onBack = back, onNext = next, login = OnbState.loginShortcut)
-        OnbStep.gift -> if (offer != null) GiftScreen(offer = offer, onNext = next)
-        OnbStep.trialNotif -> if (offer != null) TrialNotifScreen(
-            offer = offer, reminder = OnbState.trialReminder, onReminderChange = { OnbState.trialReminder = it }, onNext = next)
-        OnbStep.trialTimeline -> if (offer != null) TrialTimelineScreen(offer = offer, onNext = next)
-        OnbStep.trial -> if (offer != null) TrialScreen(
+        OnbStep.gift -> if (offer != null && offer.trialDays > 0) GiftScreen(offer = offer, onNext = next) else NoTrial(go)
+        OnbStep.trialNotif -> if (offer != null && offer.trialDays > 0) TrialNotifScreen(
+            offer = offer, reminder = OnbState.trialReminder, onReminderChange = { OnbState.trialReminder = it }, onNext = next) else NoTrial(go)
+        OnbStep.trialTimeline -> if (offer != null && offer.trialDays > 0) TrialTimelineScreen(offer = offer, onNext = next) else NoTrial(go)
+        OnbStep.trial -> TrialScreen(
             offer = offer, extendedOffer = extendedOffer, reminder = OnbState.trialReminder, onFinish = finish)
+    }
+}
+
+/** The plan has just changed to one without a free trial (RevenueCat's answer): on to the paywall. */
+@Composable
+private fun NoTrial(go: (OnbStep) -> Unit) {
+    LaunchedEffect(Unit) {
+        delay(450)
+        go(OnbStep.trial)
     }
 }
 
@@ -316,7 +333,8 @@ object OnboardingDebug {
         }
 
     /** Sample offer, to view the trial screens without a loaded Play product. */
-    fun previewOffer(days: Int): TrialOffer? = if (flag("onbPreviewOffer")) TrialOffer.preview(days) else null
+    fun previewOffer(days: Int, gift: Boolean = false): TrialOffer? =
+        if (flag("onbPreviewOffer")) TrialOffer.preview(if (flag("onbNoTrial")) 0 else days, gift) else null
 
     /** True if the launch argument `<key> YES` is present (always false outside debug). */
     fun flag(key: String) = AppDebug.flag(key)

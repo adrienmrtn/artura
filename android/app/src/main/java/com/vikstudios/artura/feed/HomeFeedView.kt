@@ -1,5 +1,8 @@
 package com.vikstudios.artura.feed
 
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.BoxWithConstraints
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
@@ -217,7 +220,7 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
             // Blue header behind the buttons, up to the top of the screen.
             Spacer(Modifier.windowInsetsTopHeight(WindowInsets.statusBars))
             Row(
-                Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 6.dp, bottom = 10.dp),
+                Modifier.pageColumn(1040.dp).padding(horizontal = 16.dp).padding(top = 6.dp, bottom = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
@@ -305,14 +308,9 @@ fun FeedCard(artwork: Artwork, isDaily: Boolean = false, showHint: Boolean = fal
         }
     }
 
-    Column(Modifier.fillMaxSize().padding(horizontal = 24.dp).padding(bottom = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        // Room for the top bar, which floats above the feed.
-        Spacer(Modifier.height(68.dp))
-
+    val painting: @Composable (Modifier) -> Unit = { modifier ->
         Box(
-            Modifier
-                .fillMaxWidth()
-                .weight(1f)
+            modifier
                 .heightIn(min = 160.dp)
                 .clip(RoundedCornerShape(28.dp))
                 .semantics { contentDescription = "${artwork.title}, ${artwork.artist}" }
@@ -355,13 +353,15 @@ fun FeedCard(artwork: Artwork, isDaily: Boolean = false, showHint: Boolean = fal
                     .shadow(0.dp),
             )
         }
+    }
 
+    val texts: @Composable (Boolean) -> Unit = { sideBySide ->
         Column(Modifier.padding(top = 14.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(artwork.title, style = figtree(26, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center,
-                maxLines = 2, overflow = TextOverflow.Ellipsis)
+                maxLines = if (sideBySide) 4 else 2, overflow = TextOverflow.Ellipsis)
             Text(artwork.meta, style = figtree(15, FontWeight.Medium), color = Palette.muted, textAlign = TextAlign.Center)
             Text(artwork.teaser, style = figtree(15), color = Palette.muted, textAlign = TextAlign.Center,
-                maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
+                maxLines = if (sideBySide) 4 else 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
         }
 
         PillButton(Modifier.padding(top = 14.dp), onClick = onOpen) {
@@ -392,13 +392,39 @@ fun FeedCard(artwork: Artwork, isDaily: Boolean = false, showHint: Boolean = fal
                 description = if (saved) L("Remove from saved") else L("Save for later"),
             )
         }
+    }
 
-        // Swipe hint under the first card.
-        Icon(
-            Icons.Rounded.KeyboardArrowUp, null, tint = Palette.muted,
-            modifier = Modifier.padding(top = 4.dp).height(22.dp).width(30.dp)
-                .graphicsLayer { translationY = nudge * density; alpha = if (showHint) 0.8f else 0f },
-        )
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        // Wide and not very tall (open foldable, tablet on its side): the painting on one side, its texts on the other.
+        val sideBySide = maxWidth >= 700.dp && maxWidth > maxHeight
+        Column(
+            Modifier.fillMaxSize().pageColumn(if (sideBySide) 1040.dp else 640.dp).padding(horizontal = 24.dp).padding(bottom = 6.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            // Room for the top bar, which floats above the feed.
+            Spacer(Modifier.height(68.dp))
+
+            if (sideBySide) {
+                Row(
+                    Modifier.weight(1f).padding(top = 16.dp),
+                    horizontalArrangement = Arrangement.spacedBy(32.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    painting(Modifier.weight(1f).fillMaxHeight())
+                    Column(Modifier.width(360.dp), horizontalAlignment = Alignment.CenterHorizontally) { texts(true) }
+                }
+            } else {
+                painting(Modifier.fillMaxWidth().weight(1f))
+                texts(false)
+            }
+
+            // Swipe hint under the first card.
+            Icon(
+                Icons.Rounded.KeyboardArrowUp, null, tint = Palette.muted,
+                modifier = Modifier.padding(top = 4.dp).height(22.dp).width(30.dp)
+                    .graphicsLayer { translationY = nudge * density; alpha = if (showHint) 0.8f else 0f },
+            )
+        }
     }
 
     val target = zoomed
@@ -419,7 +445,7 @@ fun FeedEndCard(filtered: Boolean, empty: Boolean, onClearFilter: () -> Unit, on
     val detail = if (filtered) L("Clear the filter to see every artwork again.")
     else L("A new artwork arrives tomorrow. Until then, review what you've learned.")
 
-    Column(Modifier.fillMaxSize().padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(Modifier.fillMaxSize().pageColumn().padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f).heightIn(min = 70.dp))
         MascotBubble(150.dp) {
             Text(title, style = figtree(24, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center)

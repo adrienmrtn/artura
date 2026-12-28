@@ -10,49 +10,57 @@ struct PaletteGame: View {
     @State private var index = 0
     @State private var selected: String?
     @State private var score = 0
+    @State private var short = false
 
     private var current: Artwork? { rounds.indices.contains(index) ? rounds[index] : nil }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        VStack(spacing: 0) {
             if let current {
-                HStack {
-                    TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
-                    Spacer()
-                    Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
-                        .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
-                        .contentTransition(.numericText())
-                }
-                Text(L("Which palette matches this painting?")).font(.aTitleSmall).foregroundStyle(Palette.ink)
-                    .fixedSize(horizontal: false, vertical: true)
+                FitScroll {
+                    VStack(alignment: .leading, spacing: 14) {
+                        HStack {
+                            TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
+                            Spacer()
+                            Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
+                                .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
+                                .contentTransition(.numericText())
+                        }
+                        Text(L("Which palette matches this painting?")).font(.aTitleSmall).foregroundStyle(Palette.ink)
+                            .fixedSize(horizontal: false, vertical: true)
 
-                ArtImage(name: current.image)
-                    .frame(height: 240)
-                    .clipShape(RoundedRectangle(cornerRadius: 20))
-                    .id(current.id)
-                    .transition(.opacity)
+                        ArtImage(name: current.image)
+                            .frame(height: short ? 170 : 240)
+                            .clipShape(RoundedRectangle(cornerRadius: 20))
+                            .id(current.id)
+                            .transition(.opacity)
 
-                Text("\(current.title) · \(current.artist)").font(.aCaption).foregroundStyle(Palette.muted)
+                        Text("\(current.title) · \(current.artist)").font(.aCaption).foregroundStyle(Palette.muted)
 
-                VStack(spacing: 10) {
-                    ForEach(options) { option in
-                        paletteButton(option, correct: current)
+                        VStack(spacing: 10) {
+                            ForEach(options) { option in
+                                paletteButton(option, correct: current)
+                            }
+                        }
+
                     }
+                    .padding(.horizontal, 24)
                 }
-
-                Spacer(minLength: 0)
+                .id(short ? index : 0)
 
                 if selected != nil {
                     Button(index >= rounds.count - 1 ? L("See my score") : L("Next")) { advance() }
                         .buttonStyle(.primary)
+                        .padding(.horizontal, 24)
+                        .padding(.top, 14)
                         .transition(.opacity.combined(with: .offset(y: 16)))
                 }
             }
         }
-        .padding(.horizontal, 24)
         .padding(.top, 12)
         .padding(.bottom, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .shortScreen($short)
         .onAppear(perform: start)
     }
 

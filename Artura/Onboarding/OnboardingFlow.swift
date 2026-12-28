@@ -2,7 +2,7 @@ import SwiftUI
 
 enum OnbStep: Int, CaseIterable {
     // 1 · The promise
-    case welcome, language, hello, daily, pocketMuseum, photo, quotes
+    case welcome, language, hello, daily, pocketMuseum, quotes
     // 2 · Getting to know each other
     case questionsIntro, name, gender, motivation, arts, recognize, knowledge, museum, heardFrom
     // 3 · The test
@@ -12,7 +12,7 @@ enum OnbStep: Int, CaseIterable {
     // 5 · The turning point: that time can become knowledge
     case phoneTime, phoneResult, attention, projection, graph
     // 6 · The commitment
-    case streak, reminder, widget, madeBy, loading, plan, socialProof, account
+    case streak, reminder, widget, madeBy, loading, plan, account
     // 7 · The gift: the free trial
     case gift, trialNotif, trialTimeline, trial
 
@@ -112,16 +112,22 @@ struct OnboardingFlow: View {
         content.artwork(user.profile.firstCourse) ?? content.artwork("nuit") ?? content.artworks.first
     }
 
-    /// Trial offer shown at the end. Until the StoreKit product is loaded, sample prices keep the flow visible.
+    /// The yearly plan, with the free trial this visitor can really have (0 days: none, the paywall then shows its
+    /// price alone). Nil until the App Store has answered: the paywall loads it, or says that it is unavailable.
     private var offer: TrialOffer? {
-        TrialOffer(pro.yearly) ?? TrialOffer(previewDays: 3)
+        OnboardingDebug.previewOffer(days: 3) ?? pro.offer(pro.yearly, allowNoTrial: true)
+    }
+
+    /// The gift, the reminder and the timeline tell a free trial: only when there is one.
+    private var trialOffer: TrialOffer? {
+        offer.flatMap { $0.trialDays > 0 ? $0 : nil }
     }
 
     /// Exit offer, shown once when the visitor is about to leave: more free days and/or a lower yearly price
     /// (the offering's "exit" package, see `PlanSet`). nil when the offering has none.
     private var extendedOffer: TrialOffer? {
         guard pro.plans.exit != nil else { return nil }
-        return TrialOffer(pro.yearlyExtended, allowNoTrial: true) ?? TrialOffer(previewDays: 7, gift: true)
+        return OnboardingDebug.previewOffer(days: 7, gift: true) ?? pro.offer(pro.yearlyExtended, allowNoTrial: true)
     }
 
     // MARK: Navigation
@@ -153,9 +159,11 @@ struct OnboardingFlow: View {
     }
 
     private func next() {
-        // After the account comes the gift, if there is a trial offer to present.
-        if step == .account, offer == nil || pro.isPro {
+        if step == .account, pro.isPro {
             finish()
+        } else if step == .account, trialOffer == nil {
+            // No free trial to give: straight to the paywall.
+            go(.trial)
         } else if let target = OnbStep(rawValue: step.rawValue + 1) {
             go(target)
         } else {
@@ -196,7 +204,6 @@ struct OnboardingFlow: View {
         case .hello: HelloScreen(onNext: next)
         case .daily: DailyScreen(onNext: next)
         case .pocketMuseum: PocketMuseumScreen(onNext: next)
-        case .photo: PhotoScreen(onNext: next)
         case .quotes: QuotesScreen(onBack: back, onNext: next)
         case .questionsIntro: QuestionsIntroScreen(onNext: next)
         case .name: NameScreen(onNext: next)
@@ -238,19 +245,21 @@ struct OnboardingFlow: View {
         case .madeBy: MadeByScreen(onNext: next)
         case .loading: LoadingScreen(onNext: next)
         case .plan: PlanScreen(onNext: next)
-        case .socialProof: SocialProofScreen(onNext: next)
         case .account: AccountScreen(login: loginShortcut, onBack: back, onNext: next)
         case .gift:
-            if let offer { GiftScreen(offer: offer, onNext: next) }
+            if let trialOffer { GiftScreen(offer: trialOffer, onNext: next) } else { noTrial }
         case .trialNotif:
-            if let offer { TrialNotifScreen(offer: offer, reminder: $trialReminder, onNext: next) }
+            if let trialOffer { TrialNotifScreen(offer: trialOffer, reminder: $trialReminder, onNext: next) } else { noTrial }
         case .trialTimeline:
-            if let offer { TrialTimelineScreen(offer: offer, onNext: next) }
+            if let trialOffer { TrialTimelineScreen(offer: trialOffer, onNext: next) } else { noTrial }
         case .trial:
-            if let offer {
-                TrialScreen(offer: offer, extendedOffer: extendedOffer, reminder: trialReminder, onFinish: finish)
-            }
+            TrialScreen(offer: offer, extendedOffer: extendedOffer, reminder: trialReminder, onFinish: finish)
         }
+    }
+
+    /// The plan has just changed to one without a free trial (RevenueCat's answer): on to the paywall.
+    private var noTrial: some View {
+        Color.clear.onAppear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) { go(.trial) } }
     }
 }
 
@@ -304,10 +313,10 @@ enum OnboardingDebug {
     }
 
     /// Sample offer, to view the trial screens without a loaded StoreKit product.
-    static func previewOffer(days: Int) -> TrialOffer? {
+    static func previewOffer(days: Int, gift: Bool = false) -> TrialOffer? {
         #if DEBUG
         guard UserDefaults.standard.bool(forKey: "onbPreviewOffer") else { return nil }
-        return TrialOffer(previewDays: days)
+        return TrialOffer(previewDays: UserDefaults.standard.bool(forKey: "onbNoTrial") ? 0 : days, gift: gift)
         #else
         return nil
         #endif
@@ -509,6 +518,7 @@ struct HeroScaffold<Content: View>: View {
             ArtImage(name: image, zoom: drift ? 1.07 : 1)
                 .frame(height: imageHeight)
                 .clipShape(ArcHeaderShape())
+                .bleeds()
                 .ignoresSafeArea(edges: .top)
 
             VStack(spacing: 10) {

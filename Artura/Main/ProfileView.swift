@@ -98,6 +98,7 @@ struct ProfileView: View {
                 .padding(.horizontal, 24)
                 .padding(.top, -30)
                 .padding(.bottom, 24)
+                .pageColumn()
             }
         }
         .defaultScrollAnchor(AppDebug.string("profileScroll") == "bottom" ? .bottom : .top)
@@ -206,7 +207,7 @@ struct ProfileView: View {
                 HStack {
                     Text("Artura Pro").font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
                     Spacer()
-                    Text(pro.isPro ? L("Active") : L("Try %@ days free", "\(pro.trialDays)")).font(.aSmall)
+                    Text(pro.isPro ? L("Active") : pro.trialLabel).font(.aSmall)
                         .foregroundStyle(pro.isPro ? Palette.green : Palette.blueText)
                 }
                 .frame(minHeight: 56)

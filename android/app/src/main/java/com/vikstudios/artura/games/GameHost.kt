@@ -1,5 +1,6 @@
 package com.vikstudios.artura.games
 
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -120,7 +121,7 @@ fun GameHost(kind: GameKind, onDismiss: () -> Unit) {
                 onDone = onDismiss,
             )
         } else {
-            Column(Modifier.fillMaxSize().background(Palette.bg).statusBarsPadding().navigationBarsPadding()) {
+            Column(Modifier.fillMaxSize().background(Palette.bg).pageColumn().statusBarsPadding().navigationBarsPadding()) {
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                     Box(
                         Modifier.size(44.dp).clip(CircleShape).background(Palette.card).pressable { onDismiss() },

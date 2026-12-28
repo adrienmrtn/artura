@@ -1,5 +1,11 @@
 package com.vikstudios.artura.learn
 
+import com.vikstudios.artura.onboarding.LegalLinks
+import com.vikstudios.artura.onboarding.PlanButton
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
+import com.vikstudios.artura.core.findActivity
+import com.vikstudios.artura.core.pageColumn
 import android.app.Activity
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -105,7 +111,7 @@ fun LessonPaywall(
 
     fun purchase() {
         val product = pro.yearly ?: return
-        val activity = context as? Activity ?: return
+        val activity = context.findActivity() ?: return
         scope.launch {
             if (pro.purchase(activity, product)) { Haptics.success(); onUnlocked() }
         }
@@ -113,7 +119,7 @@ fun LessonPaywall(
 
     Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding(), horizontalAlignment = Alignment.CenterHorizontally) {
         // The painting of the lesson, under the arc
-        Box(Modifier.fillMaxWidth().height(if (showsNextLessonTimer) 250.dp else 300.dp), contentAlignment = Alignment.BottomCenter) {
+        Box(Modifier.fillMaxWidth().height(if (isShortScreen()) 160.dp else if (showsNextLessonTimer) 250.dp else 300.dp), contentAlignment = Alignment.BottomCenter) {
             ArtImage(artwork.image, Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = artwork.focusPoint)
             Box(
                 Modifier.offset(y = (-12).dp).size(56.dp).clip(CircleShape).background(Palette.blue).border(4.dp, Palette.bg, CircleShape),
@@ -121,8 +127,9 @@ fun LessonPaywall(
             ) { Icon(Icons.Rounded.Lock, null, tint = Color.White, modifier = Modifier.size(22.dp)) }
         }
 
+        FitScroll(horizontalAlignment = Alignment.CenterHorizontally, lift = 24.dp) {
         Column(
-            Modifier.padding(horizontal = 24.dp).offset(y = (-24).dp).appearUp(0.05),
+            Modifier.pageColumn().padding(horizontal = 24.dp).appearUp(0.05),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Text(title, style = figtree(28, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
@@ -131,7 +138,7 @@ fun LessonPaywall(
         }
 
         Column(
-            Modifier.padding(horizontal = 24.dp).fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Palette.card).padding(16.dp),
+            Modifier.pageColumn().padding(horizontal = 24.dp).padding(top = 24.dp).clip(RoundedCornerShape(16.dp)).background(Palette.card).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Text(L("With Artura Pro, you also unlock:"), style = figtree(15, FontWeight.SemiBold), color = Palette.ink)
@@ -143,19 +150,16 @@ fun LessonPaywall(
             }
         }
 
-        Spacer(Modifier.weight(1f).heightIn(min = 8.dp))
+        }
 
-        Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally,
+        Column(Modifier.pageColumn().padding(horizontal = 24.dp).padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(2.dp)) {
             pro.lastError?.let {
                 Text(it, style = AType.caption, color = Palette.red, textAlign = TextAlign.Center, modifier = Modifier.padding(bottom = 4.dp))
             }
-            PillButton(Modifier.graphicsLayer { alpha = if (yearly == null) 0.4f else 1f },
-                enabled = yearly != null && !pro.isPurchasing, onClick = { purchase() }) {
-                if (pro.isPurchasing) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
-                else Text(if (trial == null) L("Unlock Artura Pro") else L("Start free trial"), style = AType.bodyStrong, color = Color.White)
-            }
-            Text(priceLine ?: L("Price unavailable"), style = figtree(14), color = Palette.muted, modifier = Modifier.padding(top = 8.dp))
+            PlanButton(yearly, if (trial == null) L("Unlock Artura Pro") else L("Start free trial")) { purchase() }
+            Text(priceLine ?: if (pro.isLoading) "" else L("Price unavailable"), style = figtree(14), color = Palette.muted,
+                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp))
             TextLinkButton(closeTitle, Modifier.graphicsLayer { alpha = closeAlpha }) {
                 if (canClose) {
                     Analytics.track("paywall_closed", mapOf("kind" to "lesson", "title" to title, "artwork" to artwork.id))
@@ -163,13 +167,11 @@ fun LessonPaywall(
                     onClose()
                 }
             }
-            Box(Modifier.heightIn(min = 36.dp).pressable {
+            LegalLinks {
                 scope.launch {
                     pro.restore()
                     if (pro.isPro) { Haptics.success(); onUnlocked() }
                 }
-            }, contentAlignment = Alignment.Center) {
-                Text(L("Restore purchases"), style = figtree(12), color = Palette.muted)
             }
         }
     }
@@ -193,7 +195,7 @@ private fun NextLessonTimer(modifier: Modifier = Modifier) {
         }
     }
     Row(
-        modifier.height(34.dp).clip(CircleShape).background(Palette.mist).padding(horizontal = 14.dp),
+        modifier.heightIn(min = 34.dp).clip(CircleShape).background(Palette.mist).padding(horizontal = 14.dp),
         horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(Icons.Rounded.AccessTimeFilled, null, tint = Palette.blueText, modifier = Modifier.size(15.dp))

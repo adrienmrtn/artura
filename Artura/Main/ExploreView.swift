@@ -85,6 +85,7 @@ struct ExploreView: View {
                 .padding(.horizontal, 24)
                 .padding(.top, -30)
                 .padding(.bottom, 24)
+                .pageColumn()
             }
         }
         .scrollIndicators(.hidden)

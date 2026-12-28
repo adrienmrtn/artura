@@ -18,20 +18,24 @@ import com.vikstudios.artura.data.Artwork
 import com.vikstudios.artura.services.Analytics
 
 /**
- * The lesson asked for from the widget. It waits until the app can show it: after the launch screen, the
+ * The lesson asked for from the widget or a reminder. It waits until the app can show it: after the launch screen, the
  * onboarding, the catalog. It then opens above whatever is on screen, which is found again on closing.
  */
 object LessonLink {
-    /** Id of the artwork to open. */
+    /** Stands for the artwork of the day the app is opened, whatever it is (reminders without a name). */
+    const val today = "today"
+
+    /** Id of the artwork to open, or `today`. */
     var requested by mutableStateOf<String?>(null)
 
     /** The lessons on screen. */
     val open = mutableStateListOf<String>()
 
-    /** What a tap on the widget starts: the app already open is brought back, not opened twice. */
-    fun intent(context: Context, id: String): Intent = Intent(context, MainActivity::class.java)
+    /** What a tap on the widget or a reminder starts: the app already open is brought back, not opened twice. */
+    fun intent(context: Context, id: String, from: String = "widget"): Intent = Intent(context, MainActivity::class.java)
         .setAction(Intent.ACTION_VIEW)
         .setData(Uri.Builder().scheme("artura").authority("artwork").appendPath(id).build())
+        .putExtra("from", from)
         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
 
     fun read(intent: Intent?) {
@@ -40,12 +44,12 @@ object LessonLink {
         // Reopened from the recent apps: the same intent comes back, the tap is an old one.
         if (intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0) return
         val id = link.lastPathSegment ?: return
-        Analytics.track("widget_opened", mapOf("artwork" to id))
+        Analytics.track(if (intent.getStringExtra("from") == "reminder") "reminder_opened" else "widget_opened", mapOf("artwork" to id))
         requested = id
     }
 }
 
-/** Shows the lesson asked for from the widget once the app is `ready`. Placed once, at the root. */
+/** Shows the lesson asked for from the widget or a reminder once the app is `ready`. Placed once, at the root. */
 @Composable
 fun LinkedLesson(ready: Boolean) {
     val content = LocalContent.current
@@ -54,9 +58,9 @@ fun LinkedLesson(ready: Boolean) {
     LaunchedEffect(LessonLink.requested, ready, content.artworks.size) {
         val id = LessonLink.requested ?: return@LaunchedEffect
         if (!ready) return@LaunchedEffect
-        val artwork = content.artwork(id) ?: return@LaunchedEffect
+        val artwork = (if (id == LessonLink.today) content.artworkOfTheDay else content.artwork(id)) ?: return@LaunchedEffect
         // Already reading it: the lesson stays where it was.
-        if (id !in LessonLink.open) {
+        if (artwork.id !in LessonLink.open) {
             lesson = artwork
             visible = true
         }
@@ -65,6 +69,6 @@ fun LinkedLesson(ready: Boolean) {
     val shown = lesson ?: return
     // A new cover for each artwork, so that it opens above the others.
     key(shown.id) {
-        FullScreenCover(visible, onDismiss = { visible = false }) { CourseFlow(shown) { visible = false } }
+        FullScreenCover(visible, onDismiss = { visible = false }) { CourseFlow(shown, alwaysFree = true) { visible = false } }
     }
 }

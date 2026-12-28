@@ -1,5 +1,7 @@
 package com.vikstudios.artura.games
 
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -94,11 +96,12 @@ fun PaletteGame(onFinish: (Int, Int) -> Unit) {
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         if (current == null) return@Column
+        FitScroll(verticalArrangement = Arrangement.spacedBy(14.dp), key = index) {
         RoundHeader(L("Round %@ of %@", "${index + 1}", "${rounds.size}"), score)
         Text(L("Which palette matches this painting?"), style = AType.titleSmall, color = Palette.ink)
 
         AnimatedContent(current, transitionSpec = { fadeIn(Anim.gentle()) togetherWith fadeOut(Anim.gentle()) }, label = "painting") { art ->
-            ArtImage(art.image, Modifier.fillMaxWidth().height(240.dp).clip(RoundedCornerShape(20.dp)))
+            ArtImage(art.image, Modifier.fillMaxWidth().height(if (isShortScreen()) 160.dp else 240.dp).clip(RoundedCornerShape(20.dp)))
         }
         Text("${current.title} · ${current.artist}", style = AType.caption, color = Palette.muted)
 
@@ -122,7 +125,7 @@ fun PaletteGame(onFinish: (Int, Int) -> Unit) {
             }
         }
 
-        Spacer(Modifier.weight(1f))
+        }
 
         AnimatedVisibility(selected != null, enter = buttonEnter) {
             PillButton(if (index >= rounds.size - 1) L("See my score") else L("Next")) { advance() }

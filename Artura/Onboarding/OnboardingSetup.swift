@@ -667,99 +667,6 @@ struct PlanScreen: View {
     }
 }
 
-// MARK: Social proof: learners and reviews
-
-struct SocialProofScreen: View {
-    let onNext: () -> Void
-    @State private var stars = 0
-
-    var body: some View {
-        OnbScaffold(title: L("You're in good company"),
-                    cta: L("Join them"), onNext: onNext) {
-            // The number, between two laurels
-            VStack(spacing: 10) {
-                HStack(spacing: 12) {
-                    Image(systemName: "laurel.leading")
-                        .font(.system(size: 54, weight: .regular))
-                        .foregroundStyle(Palette.yellow)
-                    VStack(spacing: 0) {
-                        Text("+ \(SocialProof.learners)")
-                            .font(.figtree(38, .bold))
-                            .foregroundStyle(Palette.ink)
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.7)
-                        Text(L("learners"))
-                            .font(.figtree(17, .semibold))
-                            .foregroundStyle(Palette.muted)
-                    }
-                    Image(systemName: "laurel.trailing")
-                        .font(.system(size: 54, weight: .regular))
-                        .foregroundStyle(Palette.yellow)
-                }
-                HStack(spacing: 8) {
-                    Text(SocialProof.rating)
-                        .font(.figtree(17, .bold))
-                        .foregroundStyle(Palette.ink)
-                    HStack(spacing: 3) {
-                        ForEach(0..<5, id: \.self) { i in
-                            Image(systemName: "star.fill")
-                                .font(.system(size: 15))
-                                .foregroundStyle(Palette.yellow)
-                                .scaleEffect(i < stars ? 1 : 0.5)
-                                .opacity(i < stars ? 1 : 0)
-                        }
-                    }
-                    Text(L("on the App Store"))
-                        .font(.figtree(15))
-                        .foregroundStyle(Palette.muted)
-                }
-            }
-            .padding(.vertical, 20)
-            .frame(maxWidth: .infinity)
-            .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Palette.mistLight))
-            .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).stroke(Palette.mist, lineWidth: 1))
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(L("More than %@ learners, rated %@ out of 5 on the App Store", SocialProof.learners, SocialProof.rating))
-            .enter(2)
-
-            VStack(spacing: 10) {
-                ForEach(Array(SocialProof.reviews.enumerated()), id: \.offset) { i, review in
-                    HStack(alignment: .top, spacing: 12) {
-                        ArtImage(name: avatarImages[i % avatarImages.count])
-                            .frame(width: 40, height: 40)
-                            .clipShape(Circle())
-                        VStack(alignment: .leading, spacing: 5) {
-                            HStack(spacing: 2) {
-                                ForEach(0..<5, id: \.self) { _ in
-                                    Image(systemName: "star.fill")
-                                        .font(.system(size: 10))
-                                        .foregroundStyle(Palette.yellow)
-                                }
-                            }
-                            Text(L("“%@”", review))
-                                .font(.figtree(15, .medium))
-                                .foregroundStyle(Palette.ink)
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
-                        Spacer(minLength: 0)
-                    }
-                    .padding(14)
-                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Palette.card))
-                    .enter(Double(i) * 1.5 + 4)
-                }
-            }
-        }
-        .onAppear {
-            for i in 1...5 {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.6 + 0.14 * Double(i)) {
-                    withAnimation(.snappy) { stars = i }
-                    Haptics.whisper()
-                }
-            }
-        }
-    }
-}
-
 // MARK: Account
 
 struct AccountScreen: View {
@@ -769,14 +676,16 @@ struct AccountScreen: View {
     let onNext: () -> Void
 
     @State private var message: String?
+    @State private var short = false
 
     var body: some View {
         VStack(spacing: 0) {
             // Grainy illustration at the top, under a tilted arc.
             ZStack(alignment: .top) {
                 ArtImage(name: "ill_galerie", anchor: UnitPoint(x: 0.5, y: 0.7))
-                    .frame(height: 320)
+                    .frame(height: short ? 190 : 320)
                     .clipShape(ArcHeaderShape())
+                    .bleeds()
                     .ignoresSafeArea(edges: .top)
                 HStack {
                     Button(action: onBack) {
@@ -795,22 +704,12 @@ struct AccountScreen: View {
                 .padding(.top, 8)
             }
 
-            VStack(spacing: 8) {
-                Text(L("Keep your streak and your collection"))
-                    .font(.figtree(28, .semibold))
-                    .foregroundStyle(Palette.ink)
-                    .fixedSize(horizontal: false, vertical: true)
-                Text(L("An account so you don't lose anything if you change phones."))
-                    .font(.aBody)
-                    .foregroundStyle(Palette.muted)
-                    .fixedSize(horizontal: false, vertical: true)
+            if short {
+                FitScroll { introduction.padding(.top, 24) }.padding(.top, -24)
+            } else {
+                introduction
+                Spacer(minLength: 16)
             }
-            .multilineTextAlignment(.center)
-            .padding(.horizontal, 24)
-            .padding(.top, -24)
-            .enter(1)
-
-            Spacer(minLength: 16)
 
             VStack(spacing: 8) {
                 if let message {
@@ -842,7 +741,25 @@ struct AccountScreen: View {
         }
         .padding(.bottom, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .shortScreen($short)
         .background(Palette.bg)
+    }
+
+    private var introduction: some View {
+        VStack(spacing: 8) {
+            Text(L("Keep your streak and your collection"))
+                .font(.figtree(28, .semibold))
+                .foregroundStyle(Palette.ink)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(L("An account so you don't lose anything if you change phones."))
+                .font(.aBody)
+                .foregroundStyle(Palette.muted)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .multilineTextAlignment(.center)
+        .padding(.horizontal, 24)
+        .padding(.top, -24)
+        .enter(1)
     }
 }
 

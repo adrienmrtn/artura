@@ -1,5 +1,6 @@
 package com.vikstudios.artura.widget
 
+import android.appwidget.AppWidgetManager
 import com.vikstudios.artura.main.LessonLink
 import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.LocalContext
@@ -56,7 +57,7 @@ import kotlinx.coroutines.withContext
 // The "Artwork of the day" home screen widget (port of ArturaWidget.swift and DailyArtworkWidgetView.swift).
 // The app prepares the artworks of the coming days (WidgetFeed); until it has been opened once, they come from
 // the bundled content.json.
-// It is redrawn every hour (appwidget-provider updatePeriodMillis): the artwork changes with the day.
+// It is redrawn at midnight (WidgetMidnight), and every hour in case that alarm is late (updatePeriodMillis).
 
 class DailyArtworkWidget : GlanceAppWidget() {
     companion object {
@@ -183,5 +184,11 @@ private fun loadPicture(context: Context, artwork: DailyArtwork): Bitmap? {
 
 class DailyArtworkWidgetReceiver : GlanceAppWidgetReceiver() {
     override val glanceAppWidget: GlanceAppWidget = DailyArtworkWidget()
+
+    // When a widget is added, after a reboot, and every hour.
+    override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
+        super.onUpdate(context, appWidgetManager, appWidgetIds)
+        WidgetMidnight.schedule(context)
+    }
 }
 

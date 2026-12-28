@@ -18,6 +18,9 @@ struct LessonView: View {
     let onBack: () -> Void
     let onFinish: () -> Void
 
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    /// Height of the part that scrolls.
+    @State private var readingHeight: CGFloat = 0
     @State private var revealed = 0
     @State private var taps = 0
     /// Interactive block opened full screen on the painting.
@@ -58,6 +61,7 @@ struct LessonView: View {
                 }
             }
             .padding(.horizontal, 24)
+            .pageColumn()
 
             ScrollViewReader { proxy in
                 ScrollView {
@@ -67,10 +71,14 @@ struct LessonView: View {
                             Text(artwork.title).font(.figtree(28, .semibold)).foregroundStyle(Palette.ink)
                             Text("\(artwork.meta) · \(artwork.museum)").font(.aSmall).foregroundStyle(Palette.muted)
                         }
-                        ArtImage(name: artwork.image)
-                            .frame(height: 270)
-                            .clipShape(RoundedRectangle(cornerRadius: 16))
-                            .zoomable(artwork)
+                        if sizeClass == .regular {
+                            WholePainting(artwork: artwork, maxHeight: min(560, max(270, readingHeight * 0.62)))
+                        } else {
+                            ArtImage(name: artwork.image)
+                                .frame(height: 270)
+                                .clipShape(RoundedRectangle(cornerRadius: 16))
+                                .zoomable(artwork)
+                        }
                         if let credit = artwork.credit {
                             Text(credit).font(.figtree(11)).foregroundStyle(Palette.muted)
                         }
@@ -91,8 +99,10 @@ struct LessonView: View {
                     }
                     .padding(.horizontal, 24)
                     .padding(.top, 4)
+                    .pageColumn()
                 }
                 .scrollIndicators(.hidden)
+                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { readingHeight = $0 }
                 .onChange(of: revealed) { _, newValue in
                     guard newValue > 0 else { return }
                     // The block just revealed moves to the center right away.
@@ -129,6 +139,7 @@ struct LessonView: View {
             .buttonStyle(.primary)
             .padding(.horizontal, 24)
             .padding(.bottom, 16)
+            .pageColumn()
         }
         .padding(.top, 8)
         .background(Palette.bg)
@@ -141,6 +152,8 @@ struct LessonView: View {
                     withAnimation(.easeInOut(duration: 0.3)) { self.studio = nil }
                 }
                 .id(studio)
+                .insideSides()
+                .background(Color(hex: 0x0E0D0C).ignoresSafeArea())
                 .transition(.opacity)
             }
         }
@@ -197,7 +210,7 @@ struct LessonView: View {
         case "image":
             VStack(alignment: .leading, spacing: 6) {
                 ArtImage(name: artwork.image, zoom: block.zoom ?? 2, anchor: block.unitAnchor)
-                    .frame(height: 220)
+                    .frame(height: sizeClass == .regular ? 340 : 220)
                     .clipShape(RoundedRectangle(cornerRadius: 16))
                     .zoomable(artwork)
                 if let caption = block.caption {

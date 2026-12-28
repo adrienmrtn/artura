@@ -36,7 +36,6 @@ import com.vikstudios.artura.onboarding.NameScreen
 import com.vikstudios.artura.onboarding.OnboardingFlow
 import com.vikstudios.artura.onboarding.PhoneResultScreen
 import com.vikstudios.artura.onboarding.PhoneTimeScreen
-import com.vikstudios.artura.onboarding.PhotoScreen
 import com.vikstudios.artura.onboarding.ProjectionScreen
 import com.vikstudios.artura.onboarding.QuotesScreen
 import com.vikstudios.artura.onboarding.StreakScreen
@@ -84,7 +83,6 @@ class OnboardingACaptures {
     @Test fun language() = shot("onbA_language") { LanguageScreen {} }
     @Test fun hello() = shot("onbA_hello", 9000) { HelloScreen {} }
     @Test fun daily() = shot("onbA_daily") { DailyScreen {} }
-    @Test fun photo() = shot("onbA_photo") { PhotoScreen {} }
     @Test fun quotes() = shot("onbA_quotes") { QuotesScreen(onBack = {}, onNext = {}) }
     @Test fun name() = shot("onbA_name") { NameScreen {} }
     @Test fun gender() = shot("onbA_gender", profile = { it.copy(gender = "femme") }) { GenderScreen {} }

@@ -1,4 +1,5 @@
 import SwiftUI
+import UserNotifications
 
 @main
 struct ArturaApp: App {
@@ -12,6 +13,8 @@ struct ArturaApp: App {
 
     init() {
         FontRegistrar.registerAll()
+        // Before the app has finished launching: iOS then gives it the reminder that opened it.
+        UNUserNotificationCenter.current().delegate = ReminderTap.shared
     }
 
     var body: some Scene {
@@ -65,6 +68,10 @@ struct RootView: View {
     @AppStorage(Appearance.key) private var appearance: Appearance = .light
     @Environment(\.appLanguage) private var language
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var side = SideInsets()
+    @State private var screenWidth: CGFloat = 0
+    private var wide: Bool { sizeClass == .regular }
     @State private var splash = !OnboardingDebug.flag("noSplash")
 
     var body: some View {
@@ -90,8 +97,11 @@ struct RootView: View {
                 Analytics.flush()
                 // A new day, perhaps: the feed and the widget show its artwork.
                 content.becameActive()
+                Reminder.restore(on: user.profile.reminderOn, minutes: user.profile.reminderMinutes)
                 // Progress saved from another phone comes back here too.
                 Task { await user.refreshFromAccount() }
+                // The App Store was out of reach: the prices are asked again.
+                if pro.products.isEmpty { Task { await pro.loadProducts() } }
             }
         }
         .task {
@@ -100,7 +110,7 @@ struct RootView: View {
             try? await Task.sleep(nanoseconds: 2_400_000_000)
             withAnimation(.easeInOut(duration: 0.45)) { splash = false }
         }
-        // The widget was tapped: its lesson, as soon as the app can show it.
+        // The widget or a reminder was tapped: its lesson, as soon as the app can show it.
         .onAppear(perform: openLinkedLesson)
         .onChange(of: link.requested) { _, _ in openLinkedLesson() }
         .onChange(of: splash) { _, _ in openLinkedLesson() }
@@ -123,7 +133,7 @@ struct RootView: View {
         // Once the main app has appeared and loaded the saved catalog.
         DispatchQueue.main.async {
             link.open(from: content) { artwork in
-                CourseFlow(artwork: artwork)
+                CourseFlow(artwork: artwork, alwaysFree: true)
                     .environmentObject(content)
                     .environmentObject(user)
                     .environmentObject(pro)
@@ -148,14 +158,18 @@ struct RootView: View {
                     .id(language)
                     .transition(.opacity.combined(with: .scale(scale: 1.03)))
             } else {
+                // On a wide screen, the onboarding keeps a phone width, centered. The rest uses the whole screen.
                 OnboardingFlow()
+                    .environment(\.bleedWidth, wide ? screenWidth : nil)
+                    .frame(maxWidth: wide ? 520 : .infinity)
+                    .padding(.leading, wide ? max(0, side.trailing - side.leading) : 0)
+                    .padding(.trailing, wide ? max(0, side.leading - side.trailing) : 0)
                     .transition(.opacity)
             }
         }
-        // On iPad, the interface keeps a phone width, centered.
-        .frame(maxWidth: 520)
         .frame(maxWidth: .infinity)
         .background(Palette.bg.ignoresSafeArea())
+        .background { SideReader { side = $0; screenWidth = $1 } }
         .animation(.gentle, value: user.profile.onboarded)
     }
 }

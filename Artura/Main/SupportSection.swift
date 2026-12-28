@@ -158,6 +158,8 @@ struct SupportSection: View {
             .padding(.horizontal, 16)
             .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
 
+            LegalLinks()
+
             // Test builds only (Xcode, TestFlight): opens the special offer whatever the rules say.
             if PromoCenter.isTestBuild {
                 Text("Tests").font(.aHeading).foregroundStyle(Palette.ink).padding(.top, 4)

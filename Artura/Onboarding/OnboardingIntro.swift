@@ -100,47 +100,16 @@ struct LanguageScreen: View {
 
 struct DailyScreen: View {
     let onNext: () -> Void
+    @State private var short = false
 
     var body: some View {
         VStack(spacing: 0) {
-            FloatingWall()
-                .enter()
-
-            VStack(spacing: 12) {
-                Text(L("One masterpiece a day"))
-                    .font(.figtree(34, .bold))
-                    .foregroundStyle(Palette.ink)
-                    .enter(2)
-                Text(L("Get cultured without even noticing."))
-                    .font(.figtree(17))
-                    .foregroundStyle(Palette.muted)
-                    .enter(3)
+            if short {
+                FitScroll { VStack(spacing: 0) { announcement }.padding(.bottom, 12) }
+            } else {
+                announcement
+                Spacer(minLength: 16)
             }
-            .multilineTextAlignment(.center)
-            .padding(.horizontal, 24)
-            .padding(.top, 26)
-
-            HStack(spacing: 12) {
-                proof(value: SocialProof.learners, label: L("people already learning")) {
-                    Image(systemName: "person.2.fill")
-                        .font(.system(size: 14, weight: .semibold))
-                        .foregroundStyle(Palette.blue)
-                }
-                proof(value: SocialProof.rating, label: L("average rating")) {
-                    HStack(spacing: 2) {
-                        ForEach(0..<5, id: \.self) { _ in
-                            Image(systemName: "star.fill")
-                                .font(.system(size: 11))
-                                .foregroundStyle(Palette.yellow)
-                        }
-                    }
-                }
-            }
-            .padding(.horizontal, 24)
-            .padding(.top, 24)
-            .enter(5)
-
-            Spacer(minLength: 16)
 
             Button(L("Continue")) { onNext() }
                 .buttonStyle(.primary)
@@ -149,7 +118,42 @@ struct DailyScreen: View {
         .padding(.top, 8)
         .padding(.bottom, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .shortScreen($short)
         .background(Palette.bg)
+    }
+
+    @ViewBuilder private var announcement: some View {
+        FloatingWall(tile: short ? 62 : 80)
+            .enter()
+
+        VStack(spacing: 12) {
+            Text(L("One masterpiece a day"))
+                .font(.figtree(34, .bold))
+                .foregroundStyle(Palette.ink)
+                .enter(2)
+            Text(L("Get cultured without even noticing."))
+                .font(.figtree(17))
+                .foregroundStyle(Palette.muted)
+                .enter(3)
+        }
+        .multilineTextAlignment(.center)
+        .padding(.horizontal, 24)
+        .padding(.top, 26)
+
+        HStack(spacing: 12) {
+            proof(value: SocialProof.rating, label: L("average rating")) {
+                HStack(spacing: 2) {
+                    ForEach(0..<5, id: \.self) { _ in
+                        Image(systemName: "star.fill")
+                            .font(.system(size: 11))
+                            .foregroundStyle(Palette.yellow)
+                    }
+                }
+            }
+        }
+        .padding(.horizontal, 24)
+        .padding(.top, 24)
+        .enter(5)
     }
 
     private func proof<Mark: View>(value: String, label: String, @ViewBuilder mark: () -> Mark) -> some View {
@@ -181,20 +185,6 @@ struct PocketMuseumScreen: View {
         StoryScaffold(image: "ill_musee",
                       title: L("Artura is a museum in your pocket."),
                       subtitle: L("Built for art lovers, and for everyone who wants to become one."),
-                      onNext: onNext)
-    }
-}
-
-// MARK: At the museum too
-
-struct PhotoScreen: View {
-    let onNext: () -> Void
-
-    var body: some View {
-        StoryScaffold(image: "ill_photo",
-                      tag: L("At the museum?"),
-                      title: L("Snap any artwork. Artura explains it."),
-                      subtitle: L("And save the ones you want to remember to your collection."),
                       onNext: onNext)
     }
 }
@@ -284,7 +274,7 @@ struct QuotesScreen: View {
         .padding(.horizontal, 24)
         .padding(.bottom, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .background(Color.black.ignoresSafeArea())
+        .background(Color.black.bleeds().ignoresSafeArea())
         .contentShape(Rectangle())
         .onTapGesture(perform: advance)
         .accessibilityAddTraits(.isButton)

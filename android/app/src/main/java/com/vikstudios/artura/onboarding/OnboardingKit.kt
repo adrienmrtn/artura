@@ -1,5 +1,6 @@
 package com.vikstudios.artura.onboarding
 
+import com.vikstudios.artura.core.bleeds
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.LinearEasing
@@ -120,17 +121,9 @@ fun Modifier.enter(order: Double = 0.0): Modifier = composed {
 
 // MARK: - Featured numbers
 
-/** Numbers shown in the onboarding. To be replaced with the real ones (users, store rating) before release. */
+/** Number shown in the onboarding: the rating on the App Store (4.76 on 28 December 2026). */
 object SocialProof {
-    const val learners = "100,000"
     const val rating = "4.8"
-    /** Sample reviews: to be replaced with real reviews. */
-    val reviews: List<String>
-        get() = listOf(
-            L("Five minutes in the morning, and I finally see paintings differently."),
-            L("The mini-games really help me remember names and dates."),
-            L("I knew nothing about art. Now I look forward to the notification."),
-        )
 }
 
 // MARK: - The character: the Mona Lisa
@@ -637,7 +630,7 @@ fun HeroScaffold(
 ) {
     val zoom = breathing(1.07f, 8000)
     Column(Modifier.fillMaxSize().background(Palette.bg), horizontalAlignment = Alignment.CenterHorizontally) {
-        ArtImage(image, Modifier.fillMaxWidth().height(imageHeight).clip(ArcHeaderShape), zoom = zoom)
+        ArtImage(image, Modifier.bleeds().fillMaxWidth().height(imageHeight).clip(ArcHeaderShape), zoom = zoom)
         Column(
             Modifier.padding(horizontal = 24.dp).offset(y = (-28).dp),
             horizontalAlignment = Alignment.CenterHorizontally,

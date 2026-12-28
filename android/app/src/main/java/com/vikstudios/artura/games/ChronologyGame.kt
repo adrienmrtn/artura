@@ -1,5 +1,8 @@
 package com.vikstudios.artura.games
 
+import androidx.compose.ui.platform.LocalConfiguration
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectDragGestures
@@ -61,9 +64,14 @@ fun ChronologyGame(onFinish: (Int, Int) -> Unit) {
     // Reordering: the row being dragged, and how far it moved since its last swap.
     var dragging by remember { mutableStateOf<String?>(null) }
     var dragY by remember { mutableFloatStateOf(0f) }
-    val step = with(LocalDensity.current) { (80 + 10).dp.toPx() }
+    // Small phone: lower rows. Large text: taller ones, the list then scrolls.
+    val configuration = LocalConfiguration.current
+    val picture = if (isShortScreen()) 48.dp else 64.dp
+    val row = (if (configuration.screenHeightDp < 700) 66.dp else 80.dp) * configuration.fontScale.coerceIn(1f, 1.6f)
+    val step = with(LocalDensity.current) { (row + 10.dp).toPx() }
 
     Column(Modifier.fillMaxSize().padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        FitScroll(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Column(Modifier.padding(horizontal = 24.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(L("From oldest to newest"), style = AType.titleSmall, color = Palette.ink)
             Text(
@@ -84,14 +92,14 @@ fun ChronologyGame(onFinish: (Int, Int) -> Unit) {
                         .offset { IntOffset(0, if (isDragged) dragY.roundToInt() else 0) }
                         .shadow(lift, RoundedCornerShape(16.dp))
                         .fillMaxWidth()
-                        .height(80.dp)
+                        .height(row)
                         .clip(RoundedCornerShape(16.dp))
                         .background(if (checked) (if (wellPlaced) Palette.greenSoft else Palette.redSoft) else Palette.card)
                         .padding(8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
-                    ArtImage(art.image, Modifier.size(64.dp).clip(RoundedCornerShape(12.dp)), small = true)
+                    ArtImage(art.image, Modifier.size(picture).clip(RoundedCornerShape(12.dp)), small = true)
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Text(art.title, style = figtree(15, FontWeight.SemiBold), color = Palette.ink, maxLines = 2)
                         Text(if (checked) "${art.artist} · ${art.yearLabel}" else art.artist, style = AType.caption, color = Palette.muted, maxLines = 1)
@@ -133,7 +141,7 @@ fun ChronologyGame(onFinish: (Int, Int) -> Unit) {
             }
         }
 
-        Spacer(Modifier.weight(1f))
+        }
 
         PillButton(
             if (checked) L("See my score") else L("Check the order"),

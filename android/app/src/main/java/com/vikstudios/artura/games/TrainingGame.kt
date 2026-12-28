@@ -1,5 +1,7 @@
 package com.vikstudios.artura.games
 
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -103,13 +105,15 @@ fun TrainingGame(onFinish: (Int, Int) -> Unit) {
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             if (round == null) return@Column
+            val short = isShortScreen()
+            FitScroll(verticalArrangement = Arrangement.spacedBy(14.dp), showsEnd = picked != null) {
             // Game type, then question number out of the day's total, e.g. "Palette · 3 of 30"
             RoundHeader(L("%@ · %@ of %@", round.kind, "${offset + index + 1}", "${offset + rounds.size}"), score)
             Text(round.prompt, style = AType.titleSmall, color = Palette.ink)
 
             if (round.image != null) {
                 val zoom by animateFloatAsState(if (picked == null) round.zoom else 1f, tween(300), label = "zoom")
-                ArtImage(round.image, Modifier.fillMaxWidth().height(if (round.statement == null) 230.dp else 170.dp).clip(RoundedCornerShape(20.dp)),
+                ArtImage(round.image, Modifier.fillMaxWidth().height(if (round.statement == null) (if (short) 140.dp else 230.dp) else (if (short) 110.dp else 170.dp)).clip(RoundedCornerShape(20.dp)),
                     zoom = zoom, anchor = round.anchor)
             }
             if (round.statement != null) {
@@ -153,7 +157,7 @@ fun TrainingGame(onFinish: (Int, Int) -> Unit) {
                 )
             }
 
-            Spacer(Modifier.weight(1f))
+            }
 
             AnimatedVisibility(picked != null, enter = fadeIn(tween(150))) {
                 PillButton(if (isLast) L("Finish practice") else L("Next")) { advance() }

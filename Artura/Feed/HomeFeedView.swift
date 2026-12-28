@@ -45,7 +45,7 @@ struct HomeFeedView: View {
     @State private var sheet: FeedSheet? = FeedSheet.debugInitial
     @State private var showPaywall = AppDebug.string("paywall") == "plans"
     /// Lesson paywall opened at launch, from the `-paywall quiz` / `-paywall lesson` debug argument (screenshots).
-    @State private var debugWall = ["quiz", "lesson"].contains(AppDebug.string("paywall") ?? "")
+    @State private var debugWall = ["quiz", "lesson"].contains(AppDebug.string("paywall") ?? "") || AppDebug.flag("openQuiz")
     /// The artwork the feed is resting on.
     @State private var current: String?
 
@@ -63,6 +63,7 @@ struct HomeFeedView: View {
                             FeedCard(artwork: art,
                                      isDaily: !filter.isActive && art.id == content.artworkOfTheDay?.id,
                                      showHint: index == 0 && items.count > 1,
+                                     sideBySide: geo.size.width >= 700 && geo.size.width > geo.size.height,
                                      onOpen: { course = art })
                                 .frame(width: geo.size.width, height: geo.size.height)
                                 // The next paintings load while this one is on screen: no waiting when scrolling.
@@ -114,16 +115,20 @@ struct HomeFeedView: View {
         }
         .fullScreenCover(isPresented: $debugWall) {
             if let artwork = content.artwork("nuit") ?? content.artworks.first {
-                let quiz = AppDebug.string("paywall") == "quiz"
-                LessonPaywall(artwork: artwork,
-                              title: quiz ? L("The quiz is part of Artura Pro") : L("You've already read today's lesson"),
-                              subtitle: quiz
-                                  ? L("Test what you just read about %@, and remember it for good.", artwork.title)
-                                  : L("Unlock Artura Pro to go on with %@, or come back tomorrow.", artwork.title),
-                              closeTitle: quiz ? L("Not now") : L("Leave this lesson"),
-                              showsNextLessonTimer: !quiz,
-                              onClose: { debugWall = false },
-                              onUnlocked: { debugWall = false })
+                if AppDebug.flag("openQuiz") {
+                    QuizView(artwork: artwork, onBack: { debugWall = false }, onFinish: { _ in debugWall = false })
+                } else {
+                    let quiz = AppDebug.string("paywall") == "quiz"
+                    LessonPaywall(artwork: artwork,
+                                  title: quiz ? L("The quiz is part of Artura Pro") : L("You've already read today's lesson"),
+                                  subtitle: quiz
+                                      ? L("Test what you just read about %@, and remember it for good.", artwork.title)
+                                      : L("Unlock Artura Pro to go on with %@, or come back tomorrow.", artwork.title),
+                                  closeTitle: quiz ? L("Not now") : L("Leave this lesson"),
+                                  showsNextLessonTimer: !quiz,
+                                  onClose: { debugWall = false },
+                                  onUnlocked: { debugWall = false })
+                }
             }
         }
         .sheet(item: $sheet) { item in
@@ -173,9 +178,11 @@ struct HomeFeedView: View {
             }
             barButton("books.vertical", label: L("My library")) { sheet = .library(.favorites) }
 
-            Spacer(minLength: 0)
-            StreakChip(days: user.streak)
-            Spacer(minLength: 0)
+            HStack(spacing: 0) {
+                Spacer(minLength: 0)
+                StreakChip(days: user.streak)
+                Spacer(minLength: 0)
+            }
 
             barButton("clock.arrow.circlepath", label: L("History")) { sheet = .library(.history) }
             barButton("line.3.horizontal.decrease", label: filter.isActive ? L("Filter, %@ active", "\(filter.count)") : L("Filter"),
@@ -185,6 +192,7 @@ struct HomeFeedView: View {
         .padding(.horizontal, 16)
         .padding(.top, 6)
         .padding(.bottom, 10)
+        .pageColumn(FeedCard.wideColumn)
         // Blue header behind the buttons, up to the top of the screen.
         .background(Palette.sky.ignoresSafeArea(edges: .top))
     }
@@ -242,6 +250,9 @@ struct FeedCard: View {
     var isDaily: Bool = false
     /// Shows the "swipe up" hint (first card only).
     var showHint: Bool = false
+    /// The painting and its texts side by side, on a screen wider than tall (open iPhone Duo, iPad on its side).
+    var sideBySide: Bool = false
+    static let wideColumn: CGFloat = 1040
     let onOpen: () -> Void
 
     @State private var burst = false
@@ -259,123 +270,157 @@ struct FeedCard: View {
             // Room for the top bar, which floats above the feed.
             Color.clear.frame(height: 68)
 
-            ArtImage(name: artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
-                .frame(minHeight: 160, maxHeight: .infinity)
-                .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-                .overlay(alignment: .topLeading) {
-                    if isDaily {
-                        // White pill over the artwork in both appearances.
-                        TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
+            if sideBySide {
+                // Wide and not very tall: the painting on one side, what it is on the other.
+                HStack(spacing: 32) {
+                    painting
+                    VStack(spacing: 0) {
+                        Spacer(minLength: 0)
+                        texts
+                        openButton
+                        actions
+                        Spacer(minLength: 0)
                     }
+                    .frame(maxWidth: 360)
                 }
-                .overlay(alignment: .topTrailing) {
-                    if read {
-                        HStack(spacing: 5) {
-                            Image(systemName: "checkmark").font(.system(size: 11, weight: .bold))
-                            Text(L("Read")).font(.figtree(13, .semibold))
-                        }
-                        .foregroundStyle(.white)
-                        .padding(.horizontal, 10)
-                        .frame(height: 28)
-                        .background(Capsule().fill(Palette.green))
-                        .padding(12)
-                    }
-                }
-                .overlay {
-                    // Heart that pops when the artwork is liked with a double tap.
-                    Image(systemName: "heart.fill")
-                        .font(.system(size: 96))
-                        .foregroundStyle(.white)
-                        .shadow(color: .black.opacity(0.25), radius: 12, y: 4)
-                        .scaleEffect(burst ? 1 : 0.4)
-                        .opacity(burst ? 0.95 : 0)
-                        .allowsHitTesting(false)
-                }
-                .contentShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-                .onTapGesture(count: 2) { likeWithBurst() }
-                .onTapGesture {
-                    // A tap opens the painting full screen, where it can be zoomed.
-                    Haptics.tap()
-                    zoomed = ZoomTarget(artwork)
-                }
-                .zoomViewer($zoomed)
-                .accessibilityElement(children: .ignore)
-                .accessibilityLabel("\(artwork.title), \(artwork.artist)")
-                .accessibilityHint(L("Opens the painting full screen"))
-                .accessibilityAddTraits(.isButton)
-
-            VStack(spacing: 6) {
-                Text(artwork.title)
-                    .font(.figtree(26, .semibold))
-                    .foregroundStyle(Palette.ink)
-                    .multilineTextAlignment(.center)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.8)
-                Text(artwork.meta)
-                    .font(.figtree(15, .medium))
-                    .foregroundStyle(Palette.muted)
-                Text(artwork.teaser)
-                    .font(.figtree(15))
-                    .foregroundStyle(Palette.muted)
-                    .multilineTextAlignment(.center)
-                    .lineLimit(2)
-                    .padding(.top, 2)
+                .padding(.top, 16)
+            } else {
+                painting
+                texts
+                openButton
+                actions
             }
-            .padding(.top, 14)
 
-            Button {
-                onOpen()
-            } label: {
-                HStack(spacing: 8) {
-                    Text(read ? L("Read the story again") : L("Discover the story"))
-                    Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
-                }
-            }
-            .buttonStyle(.primary)
-            .padding(.top, 14)
-
-            HStack(spacing: 18) {
-                ArtworkShareLink(artwork: artwork) {
-                    RoundActionLabel(symbol: "square.and.arrow.up")
-                }
-                Button {
-                    Haptics.press()
-                    withAnimation(.bouncy) { user.toggleFavorite(artwork.id) }
-                } label: {
-                    RoundActionLabel(symbol: liked ? "heart.fill" : "heart", tint: liked ? Palette.orange : Palette.ink)
-                        .scaleEffect(liked ? 1.06 : 1)
-                }
-                .buttonStyle(.pressable)
-                .accessibilityLabel(liked ? L("Remove from favorites") : L("Add to favorites"))
-                Button {
-                    Haptics.press()
-                    withAnimation(.bouncy) { user.toggleSaved(artwork.id) }
-                } label: {
-                    RoundActionLabel(symbol: saved ? "bookmark.fill" : "bookmark", tint: saved ? Palette.blue : Palette.ink)
-                        .scaleEffect(saved ? 1.06 : 1)
-                }
-                .buttonStyle(.pressable)
-                .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
-            }
-            .padding(.top, 12)
-
-            // Swipe hint under the first card.
-            Image(systemName: "chevron.compact.up")
-                .font(.system(size: 22, weight: .semibold))
-                .foregroundStyle(Palette.muted)
-                .offset(y: nudge ? -3 : 3)
-                .opacity(showHint ? 0.8 : 0)
-                .frame(height: 22)
-                .padding(.top, 4)
-                .accessibilityHidden(true)
+            swipeHint
         }
         .padding(.horizontal, 24)
         .padding(.bottom, 6)
+        .pageColumn(sideBySide ? Self.wideColumn : 640)
         .onAppear {
             guard !reduceMotion else { return }
             withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
             withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) { nudge = true }
         }
+    }
+
+    private var painting: some View {
+        ArtImage(name: artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
+            .frame(minHeight: 160, maxHeight: .infinity)
+            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+            .overlay(alignment: .topLeading) {
+                if isDaily {
+                    // White pill over the artwork in both appearances.
+                    TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
+                }
+            }
+            .overlay(alignment: .topTrailing) {
+                if read {
+                    HStack(spacing: 5) {
+                        Image(systemName: "checkmark").font(.system(size: 11, weight: .bold))
+                        Text(L("Read")).font(.figtree(13, .semibold))
+                    }
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, 10)
+                    .frame(height: 28)
+                    .background(Capsule().fill(Palette.green))
+                    .padding(12)
+                }
+            }
+            .overlay {
+                // Heart that pops when the artwork is liked with a double tap.
+                Image(systemName: "heart.fill")
+                    .font(.system(size: 96))
+                    .foregroundStyle(.white)
+                    .shadow(color: .black.opacity(0.25), radius: 12, y: 4)
+                    .scaleEffect(burst ? 1 : 0.4)
+                    .opacity(burst ? 0.95 : 0)
+                    .allowsHitTesting(false)
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+            .onTapGesture(count: 2) { likeWithBurst() }
+            .onTapGesture {
+                // A tap opens the painting full screen, where it can be zoomed.
+                Haptics.tap()
+                zoomed = ZoomTarget(artwork)
+            }
+            .zoomViewer($zoomed)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("\(artwork.title), \(artwork.artist)")
+            .accessibilityHint(L("Opens the painting full screen"))
+            .accessibilityAddTraits(.isButton)
+    }
+
+    private var texts: some View {
+        VStack(spacing: 6) {
+            Text(artwork.title)
+                .font(.figtree(26, .semibold))
+                .foregroundStyle(Palette.ink)
+                .multilineTextAlignment(.center)
+                .lineLimit(sideBySide ? 4 : 2)
+                .minimumScaleFactor(0.8)
+            Text(artwork.meta)
+                .font(.figtree(15, .medium))
+                .foregroundStyle(Palette.muted)
+            Text(artwork.teaser)
+                .font(.figtree(15))
+                .foregroundStyle(Palette.muted)
+                .multilineTextAlignment(.center)
+                .lineLimit(sideBySide ? 5 : 2)
+                .padding(.top, 2)
+        }
+        .padding(.top, 14)
+    }
+
+    private var openButton: some View {
+        Button {
+            onOpen()
+        } label: {
+            HStack(spacing: 8) {
+                Text(read ? L("Read the story again") : L("Discover the story"))
+                Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
+            }
+        }
+        .buttonStyle(.primary)
+        .padding(.top, 14)
+    }
+
+    private var actions: some View {
+        HStack(spacing: 18) {
+            ArtworkShareLink(artwork: artwork) {
+                RoundActionLabel(symbol: "square.and.arrow.up")
+            }
+            Button {
+                Haptics.press()
+                withAnimation(.bouncy) { user.toggleFavorite(artwork.id) }
+            } label: {
+                RoundActionLabel(symbol: liked ? "heart.fill" : "heart", tint: liked ? Palette.orange : Palette.ink)
+                    .scaleEffect(liked ? 1.06 : 1)
+            }
+            .buttonStyle(.pressable)
+            .accessibilityLabel(liked ? L("Remove from favorites") : L("Add to favorites"))
+            Button {
+                Haptics.press()
+                withAnimation(.bouncy) { user.toggleSaved(artwork.id) }
+            } label: {
+                RoundActionLabel(symbol: saved ? "bookmark.fill" : "bookmark", tint: saved ? Palette.blue : Palette.ink)
+                    .scaleEffect(saved ? 1.06 : 1)
+            }
+            .buttonStyle(.pressable)
+            .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
+        }
+        .padding(.top, 12)
+    }
+
+    private var swipeHint: some View {
+        // Swipe hint under the first card.
+        Image(systemName: "chevron.compact.up")
+            .font(.system(size: 22, weight: .semibold))
+            .foregroundStyle(Palette.muted)
+            .offset(y: nudge ? -3 : 3)
+            .opacity(showHint ? 0.8 : 0)
+            .frame(height: 22)
+            .padding(.top, 4)
+            .accessibilityHidden(true)
     }
 
     private func likeWithBurst() {
@@ -447,5 +492,6 @@ struct FeedEndCard: View {
             Spacer(minLength: 24)
         }
         .padding(.horizontal, 24)
+        .pageColumn()
     }
 }

@@ -27,6 +27,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 import java.math.BigDecimal
 import java.math.RoundingMode
 import java.text.NumberFormat
@@ -103,6 +104,9 @@ class ProStore(private val context: Context) {
     }
 
     var products by mutableStateOf<List<Product>>(emptyList())
+        internal set // internal: the capture tests show plans without Google Play
+    /** The plans are being asked to Google Play. */
+    var isLoading by mutableStateOf(false)
         private set
     var isPro by mutableStateOf(false)
         internal set // internal: the capture tests open Pro screens as a subscriber
@@ -123,8 +127,14 @@ class ProStore(private val context: Context) {
     /** Exit offer of the onboarding paywall (null: none). */
     val yearlyExtended get() = plans.exit?.let { find(it, PlanSet.BUILT_IN.exit) }
 
-    /** Free trial of the yearly plan, for the texts that announce it ("Try 3 days free"). */
-    val trialDays get() = yearly?.trialDays ?: 3
+    /**
+     * Free trial of the yearly plan, for the texts that announce it ("Try 3 days free"). Null: nothing to promise.
+     * Google Play only returns the offers this Google account can have: someone who has already used it gets none.
+     */
+    val trialDays: Int? get() = yearly?.trialDays
+
+    /** "Try 3 days free", or "Unlock Artura Pro" without a free trial. */
+    val trialLabel: String get() = trialDays?.let { L("Try %@ days free", "$it") } ?: L("Unlock Artura Pro")
 
     /** Products sold by the special offers (see [PromoCenter]), loaded with the plans. */
     private var extraIds: Set<String> = emptySet()
@@ -147,7 +157,7 @@ class ProStore(private val context: Context) {
     }
 
     // The subscription must never close the app: an error while talking to Google Play is logged, and the
-    // app goes on with what it has (sample prices, not subscribed).
+    // app goes on with what it has (the last known subscription, no price).
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main + CoroutineExceptionHandler { _, error ->
         Log.e("ProStore", "Google Play Billing error", error)
     })
@@ -157,25 +167,42 @@ class ProStore(private val context: Context) {
     private val client: BillingClient = BillingClient.newBuilder(context)
         .setListener { result, purchases -> onPurchases(result, purchases) }
         .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
+        .enableAutoServiceReconnection()
         .build()
 
-    /** A Google Play subscription is active on this Google account. */
-    private var storePro = false
+    private val prefs = context.getSharedPreferences("pro", Context.MODE_PRIVATE)
+    /** A Google Play subscription is active on this Google account. Kept from one launch to the next: Google Play can be out of reach. */
+    private var storePro = prefs.getBoolean("store", false)
     /** The Artura account has Pro from the web (see [RevenueCatBridge.webPro]). */
     private var webPro = false
+    /** The connection to Google Play Billing being opened, null when there is none. */
+    private var connecting: CompletableDeferred<Boolean>? = null
 
     init {
+        isPro = storePro
+        Analytics.isPro = storePro
         RevenueCatBridge.configure(context)
         setPro(web = RevenueCatBridge.savedWebPro)
         RevenueCatBridge.onWebPro = { setPro(web = it) }
         scope.launch { setPro(web = RevenueCatBridge.webPro()) }
-        connect()
+        // Separately: plans that fail to load do not hide an active subscription.
+        scope.launch { loadProducts() }
+        scope.launch { refreshEntitlements() }
+    }
+
+    /** The app comes back to the front: what Google Play could not answer is asked again, and a subscription bought or ended elsewhere is seen. */
+    fun appStarted() {
+        if (products.isEmpty()) scope.launch { loadProducts() }
+        scope.launch { refreshEntitlements() }
     }
 
     /** Artura Pro: a Google Play subscription, or Pro bought on the web with the account. */
     private fun setPro(store: Boolean? = null, web: Boolean? = null) {
         val before = storePro || webPro
-        store?.let { storePro = it }
+        store?.let {
+            if (it != storePro) prefs.edit().putBoolean("store", it).apply()
+            storePro = it
+        }
         web?.let { webPro = it }
         val pro = storePro || webPro
         // Only on a change: the capture tests set isPro themselves.
@@ -185,23 +212,41 @@ class ProStore(private val context: Context) {
         }
     }
 
-    private fun connect() {
-        runCatching {
-            client.startConnection(object : BillingClientStateListener {
-                override fun onBillingSetupFinished(result: BillingResult) {
-                    if (result.responseCode == BillingClient.BillingResponseCode.OK) {
-                        // Separately: plans that fail to load do not hide an active subscription.
-                        scope.launch { loadProducts() }
-                        scope.launch { refreshEntitlements() }
-                    }
-                }
-                override fun onBillingServiceDisconnected() {}
-            })
-        }.onFailure { Log.e("ProStore", "Google Play Billing could not start", it) }
+    /** Waits for Google Play Billing, connecting again if it was lost or never answered. False: out of reach for now. */
+    private suspend fun ready(): Boolean {
+        if (client.isReady) return true
+        val connection = connecting ?: connect()
+        val connected = withTimeoutOrNull(10_000) { connection.await() }
+        if (connected == null && connecting === connection) connecting = null
+        return connected == true
     }
 
-    /** Never throws: the screens call it too, and show sample prices while there are no products. */
+    private fun connect(): CompletableDeferred<Boolean> {
+        val connection = CompletableDeferred<Boolean>()
+        connecting = connection
+        fun over(connected: Boolean) {
+            scope.launch { if (connecting === connection) connecting = null }
+            connection.complete(connected)
+        }
+        runCatching {
+            client.startConnection(object : BillingClientStateListener {
+                override fun onBillingSetupFinished(result: BillingResult) =
+                    over(result.responseCode == BillingClient.BillingResponseCode.OK)
+                // The next request connects again (see [ready]).
+                override fun onBillingServiceDisconnected() = over(false)
+            })
+        }.onFailure {
+            Log.e("ProStore", "Google Play Billing could not start", it)
+            over(false)
+        }
+        return connection
+    }
+
+    /** Never throws: the screens call it too, and say that the price is unavailable while there are no products. */
     suspend fun loadProducts() {
+        // One request at a time: a second screen waits for the first one's answer ([isLoading]).
+        if (isLoading) return
+        isLoading = true
         try {
             // First the plans known on this phone, so the paywalls never wait for RevenueCat…
             queryProducts()
@@ -218,21 +263,29 @@ class ProStore(private val context: Context) {
             throw e
         } catch (e: Throwable) {
             Log.e("ProStore", "Loading the plans failed", e)
+            plansMissing()
+        } finally {
+            isLoading = false
         }
     }
 
+    private fun plansMissing() {
+        // The plans already known stay.
+        if (products.isEmpty()) lastError = L("Couldn't load the plans.")
+    }
+
     private suspend fun queryProducts() {
-        if (!client.isReady) return
+        if (!ready()) return plansMissing()
         val ids = (plans.ids + PlanSet.BUILT_IN.ids + extraIds).distinct()
         val params = QueryProductDetailsParams.newBuilder().setProductList(ids.map {
             QueryProductDetailsParams.Product.newBuilder().setProductId(it).setProductType(BillingClient.ProductType.SUBS).build()
         }).build()
         val result = client.queryProductDetails(params)
-        if (result.billingResult.responseCode != BillingClient.BillingResponseCode.OK) {
-            lastError = L("Couldn't load the plans.")
-            return
-        }
-        products = result.productDetailsList.orEmpty().mapNotNull { runCatching { product(it) }.getOrNull() }
+        val loaded = if (result.billingResult.responseCode != BillingClient.BillingResponseCode.OK) emptyList()
+            else result.productDetailsList.orEmpty().mapNotNull { runCatching { product(it) }.getOrNull() }
+        if (loaded.isEmpty()) return plansMissing()
+        products = loaded
+        if (lastError == L("Couldn't load the plans.")) lastError = null
     }
 
     /** Picks the offer with a free trial when there is one, else the base plan. */
@@ -263,17 +316,12 @@ class ProStore(private val context: Context) {
     }
 
     private suspend fun queryEntitlements() {
-        if (!client.isReady) return
+        if (!ready()) return
         val result = client.queryPurchasesAsync(QueryPurchasesParams.newBuilder().setProductType(BillingClient.ProductType.SUBS).build())
-        var pro = false
-        for (purchase in result.purchasesList) {
-            // Every Artura subscription unlocks Artura Pro, including the test plans of the offerings.
-            if (purchase.purchaseState == Purchase.PurchaseState.PURCHASED && purchase.products.isNotEmpty()) {
-                pro = true
-                acknowledge(purchase)
-            }
-        }
+        val active = activePurchases(result.billingResult.responseCode, result.purchasesList) ?: return
+        val pro = active.isNotEmpty()
         setPro(store = pro)
+        active.forEach { acknowledge(it) }
         // Subscriptions started before RevenueCat was added: sent to it once.
         if (pro) RevenueCatBridge.syncExistingPurchasesOnce()
     }
@@ -295,6 +343,10 @@ class ProStore(private val context: Context) {
         }
         isPurchasing = true
         try {
+            if (!ready()) {
+                lastError = L("The purchase failed. Try again in a moment.")
+                return false
+            }
             val deferred = CompletableDeferred<Boolean>()
             pendingPurchase = deferred
             pendingProduct = product
@@ -349,11 +401,20 @@ class ProStore(private val context: Context) {
     }
 
     suspend fun restore() {
-        if (!client.isReady) connect()
         refreshEntitlements()
         RevenueCatBridge.sync()
     }
 
+    companion object {
+        /**
+         * The active subscriptions in Google Play's answer. Null when it is an error: it says nothing about the
+         * subscription, and the known status stays.
+         */
+        internal fun activePurchases(responseCode: Int, purchases: List<Purchase>): List<Purchase>? =
+            if (responseCode != BillingClient.BillingResponseCode.OK) null
+            // Every Artura subscription unlocks Artura Pro, including the test plans of the offerings.
+            else purchases.filter { it.purchaseState == Purchase.PurchaseState.PURCHASED && it.products.isNotEmpty() }
+    }
 }
 
 /** What the free trial screens display: price and duration, read from the Play product. */
@@ -378,7 +439,7 @@ class TrialOffer private constructor(
                 p.format(BigDecimal.ZERO), p.price)
         }
 
-        /** Sample values, used while the Play product is not available. Nothing can be bought with it: the trial button just opens the app. */
+        /** Sample values, for the screenshots only (`onbPreviewOffer`, capture tests): never a price made up in the real app. */
         fun preview(days: Int, gift: Boolean = false) = TrialOffer(
             null, days,
             if (gift) "$17.99" else "$29.99",

@@ -1,5 +1,9 @@
 package com.vikstudios.artura.services
 
+import java.time.LocalDate
+import com.vikstudios.artura.widget.WidgetMidnight
+import com.vikstudios.artura.widget.WidgetFeed
+import com.vikstudios.artura.main.LessonLink
 import android.Manifest
 import android.app.AlarmManager
 import android.app.NotificationChannel
@@ -26,6 +30,8 @@ object Reminder {
     private const val trialCode = 2
     private const val prefsKey = "artura.reminder.minutes"
 
+    private fun prefs(context: Context) = context.getSharedPreferences("artura", Context.MODE_PRIVATE)
+
     /** Android 13+ asks for the permission at run time; the screen calls `PermissionRequester` and reports the answer here. */
     fun isAllowed(context: Context): Boolean =
         Build.VERSION.SDK_INT < 33 ||
@@ -42,7 +48,7 @@ object Reminder {
 
     /** Schedules the daily notification at the chosen time (minutes since midnight). */
     fun scheduleDaily(context: Context, minutes: Int) {
-        context.getSharedPreferences("artura", Context.MODE_PRIVATE).edit().putInt(prefsKey, minutes).apply()
+        prefs(context).edit().putInt(prefsKey, minutes).apply()
         val alarms = context.getSystemService(AlarmManager::class.java)
         val next = Calendar.getInstance().apply {
             set(Calendar.HOUR_OF_DAY, minutes / 60)
@@ -55,7 +61,7 @@ object Reminder {
     }
 
     fun cancelDaily(context: Context) {
-        context.getSharedPreferences("artura", Context.MODE_PRIVATE).edit().remove(prefsKey).apply()
+        prefs(context).edit().remove(prefsKey).apply()
         context.getSystemService(AlarmManager::class.java).cancel(pending(context, "daily", dailyCode))
     }
 
@@ -66,22 +72,37 @@ object Reminder {
         alarms.set(AlarmManager.RTC_WAKEUP, at, pending(context, "trial", trialCode))
     }
 
-    /** After a reboot, alarms are gone: put the daily one back. */
+    /**
+     * Alarms are gone after a reboot or an update of the app, and at the wrong hour once the clock or the time
+     * zone has changed: put the daily one back.
+     */
     fun restore(context: Context) {
-        val prefs = context.getSharedPreferences("artura", Context.MODE_PRIVATE)
+        val prefs = prefs(context)
         if (prefs.contains(prefsKey)) scheduleDaily(context, prefs.getInt(prefsKey, 510))
+    }
+
+    /** The daily alarm rang: set again from the chosen time, which a change to summer or winter time shifts. */
+    fun rang(context: Context, kind: String) {
+        val prefs = prefs(context)
+        if (kind != "trial" && prefs.contains(prefsKey)) scheduleDaily(context, prefs.getInt(prefsKey, 510))
     }
 
     fun show(context: Context, kind: String) {
         AppLanguage.init(context)
         ensureChannel(context)
         if (!isAllowed(context)) return
-        val (title, body) = if (kind == "trial")
-            L("Your free trial ends tomorrow") to L("Keep going with Artura Pro, or cancel in one tap.")
-        else
-            L("Your artwork of the day is waiting") to L("Five minutes to look, understand, and remember.")
-        val open = PendingIntent.getActivity(context, 0, Intent(context, MainActivity::class.java)
-            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP), PendingIntent.FLAG_IMMUTABLE)
+        // The artwork the app has prepared for today, as on the widget. A tap opens its lesson.
+        val artwork = if (kind == "trial") null else WidgetFeed.load(context)[LocalDate.now().toString()]
+        val (title, body) = when {
+            kind == "trial" -> L("Your free trial ends tomorrow") to L("Keep going with Artura Pro, or cancel in one tap.")
+            artwork != null -> L("Your artwork of the day is waiting") to "${artwork.title} · ${artwork.artist}"
+            else -> L("Your artwork of the day is waiting") to L("Five minutes to look, understand, and remember.")
+        }
+        val tap = if (kind == "trial") Intent(context, MainActivity::class.java)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+        else LessonLink.intent(context, artwork?.id ?: LessonLink.today, from = "reminder")
+        val open = PendingIntent.getActivity(context, if (kind == "trial") trialCode else dailyCode, tap,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val notification = NotificationCompat.Builder(context, channelId)
             .setSmallIcon(R.drawable.ic_notification)
             .setContentTitle(title)
@@ -98,8 +119,17 @@ object Reminder {
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         when (intent.action) {
-            Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED -> Reminder.restore(context)
-            else -> Reminder.show(context, intent.getStringExtra("kind") ?: "daily")
+            Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED,
+            Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED -> {
+                Reminder.restore(context)
+                // Perhaps another day already.
+                WidgetMidnight.redraw(context, goAsync())
+            }
+            else -> {
+                val kind = intent.getStringExtra("kind") ?: "daily"
+                Reminder.show(context, kind)
+                Reminder.rang(context, kind)
+            }
         }
     }
 }

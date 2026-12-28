@@ -13,6 +13,7 @@ struct PromoOfferScreen: View {
     @State private var canClose = false
     @State private var confirming = false
     @State private var shine = false
+    @State private var short = false
 
     /// Delay before the close button appears, in seconds.
     private let closeDelay: Double = 5
@@ -81,10 +82,30 @@ struct PromoOfferScreen: View {
             }
             .padding(.leading, 6)
 
+            if short {
+                // Small phone or large text: a small tree, the offer scrolls, the button stays below.
+                FitScroll { pitch }
+                actions.padding(.top, 8)
+            } else {
+                pitch
+                Spacer(minLength: 18)
+                    .frame(maxHeight: 30)
+                actions
+                Spacer(minLength: 0)
+            }
+        }
+        .frame(maxWidth: 520)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .shortScreen($short)
+        .background(Color.white.ignoresSafeArea())
+    }
+
+    private var pitch: some View {
+        VStack(spacing: 0) {
             Image("ill_xmas_tree")
                 .resizable()
                 .scaledToFit()
-                .frame(maxWidth: 330, maxHeight: 330)
+                .frame(maxWidth: short ? 150 : 330, maxHeight: short ? 150 : 330)
                 .padding(.top, -6)
                 .layoutPriority(-1)
                 .accessibilityHidden(true)
@@ -119,15 +140,7 @@ struct PromoOfferScreen: View {
 
             price
                 .padding(.top, 18)
-
-            Spacer(minLength: 18)
-                .frame(maxHeight: 30)
-
-            actions
-            Spacer(minLength: 0)
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.white.ignoresSafeArea())
     }
 
     /// "Merry Christmas from [logo] Artura": the logo sits in the sentence, wherever the language puts the name.
@@ -208,7 +221,8 @@ struct PromoOfferScreen: View {
             .underline()
             .foregroundStyle(Palette.muted)
             .tint(Palette.muted)
-            .frame(height: 40)
+            .multilineTextAlignment(.center)
+            .frame(minHeight: 40)
         }
         .padding(.horizontal, 22)
     }

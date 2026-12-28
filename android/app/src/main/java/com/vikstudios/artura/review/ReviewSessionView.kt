@@ -1,5 +1,7 @@
 package com.vikstudios.artura.review
 
+import com.vikstudios.artura.core.isWideScreen
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
@@ -99,7 +101,7 @@ fun ReviewSessionView(deck: ReviewDeck, onDismiss: () -> Unit) {
                 onDone = onDismiss,
             )
         } else {
-            Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()) {
+            Column(Modifier.fillMaxSize().pageColumn().statusBarsPadding().navigationBarsPadding()) {
                 // Header
                 Row(
                     Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 8.dp),
@@ -141,6 +143,7 @@ fun ReviewSessionView(deck: ReviewDeck, onDismiss: () -> Unit) {
 
 @Composable
 private fun Question(card: ReviewCard, picked: String?, onPick: (ReviewCard.Choice) -> Unit) {
+    val taller = if (isWideScreen()) 1.4f else 1f
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 8.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -148,7 +151,7 @@ private fun Question(card: ReviewCard, picked: String?, onPick: (ReviewCard.Choi
         TagPill(card.kind)
         Text(card.prompt, style = AType.titleSmall, color = Palette.ink)
         card.image?.let {
-            ArtImage(it, Modifier.fillMaxWidth().height(if (card.statement == null) 200.dp else 150.dp).clip(RoundedCornerShape(20.dp)),
+            ArtImage(it, Modifier.fillMaxWidth().height((if (card.statement == null) 200.dp else 150.dp) * taller).clip(RoundedCornerShape(20.dp)),
                 anchor = card.anchor)
         }
         card.statement?.let { Text(it, style = figtree(19, FontWeight.SemiBold), color = Palette.ink) }

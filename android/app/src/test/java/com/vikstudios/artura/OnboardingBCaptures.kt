@@ -17,7 +17,6 @@ import com.vikstudios.artura.onboarding.MadeByScreen
 import com.vikstudios.artura.onboarding.PaywallScreen
 import com.vikstudios.artura.onboarding.PlanScreen
 import com.vikstudios.artura.onboarding.ReminderScreen
-import com.vikstudios.artura.onboarding.SocialProofScreen
 import com.vikstudios.artura.onboarding.TrialClock
 import com.vikstudios.artura.onboarding.TrialNotifScreen
 import com.vikstudios.artura.onboarding.TrialScreen
@@ -90,7 +89,6 @@ class OnboardingBCaptures {
     @Test fun madeBy() = capture("onb_made_by") { MadeByScreen {} }
     @Test fun loading() = capture("onb_loading") { LoadingScreen {} }
     @Test fun plan() = capture("onb_plan") { PlanScreen {} }
-    @Test fun socialProof() = capture("onb_social_proof") { SocialProofScreen {} }
     @Test fun account() = capture("onb_account") { AccountScreen({}, {}) }
     @Test fun gift() = capture("onb_gift") { GiftScreen(TrialOffer.preview(3)) {} }
     @Test fun giftBoxes() = capture("onb_giftbox") {

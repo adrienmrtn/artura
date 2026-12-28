@@ -17,6 +17,7 @@ struct TrueFalseGame: View {
     @State private var answer: Bool?
     @State private var score = 0
     @State private var armed = false
+    @State private var short = false
 
     private var card: Card? { deck.indices.contains(index) ? deck[index] : nil }
     private var isCorrect: Bool { answer != nil && answer == card?.fact.isTrue }
@@ -67,7 +68,7 @@ struct TrueFalseGame: View {
                         .id(card.id)
                         .transition(.asymmetric(insertion: .scale(scale: 0.94).combined(with: .opacity), removal: .opacity))
                 }
-                .frame(maxHeight: 430)
+                .frame(maxHeight: short ? .infinity : 430)
                 .physicalDirection()
 
                 Spacer(minLength: 0)
@@ -93,6 +94,7 @@ struct TrueFalseGame: View {
         .padding(.top, 12)
         .padding(.bottom, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .shortScreen($short)
         .onAppear {
             if deck.isEmpty {
                 deck = content.allFacts.shuffled().prefix(8).map { Card(fact: $0.fact, artwork: $0.artwork) }
@@ -103,9 +105,23 @@ struct TrueFalseGame: View {
     private func cardView(_ card: Card) -> some View {
         VStack(alignment: .leading, spacing: 0) {
             ArtImage(name: card.artwork.image)
-                .frame(height: 200)
+                .frame(height: short ? 110 : 200)
                 .overlay(alignment: .topLeading) { stamp(L("True"), Palette.green).opacity(stampOpacity(true)).padding(14) }
                 .overlay(alignment: .topTrailing) { stamp(L("False"), Palette.red).opacity(stampOpacity(false)).padding(14) }
+            // Too long for the card (large text): it scrolls inside, and the picture still swipes.
+            ViewThatFits(in: .vertical) {
+                cardText(card)
+                ScrollView { cardText(card) }
+            }
+            Spacer(minLength: 0)
+        }
+        .frame(maxWidth: .infinity)
+        .background(Palette.card)
+        .clipShape(RoundedRectangle(cornerRadius: 24))
+        .shadow(color: .black.opacity(0.08), radius: 14, y: 6)
+    }
+
+    private func cardText(_ card: Card) -> some View {
             VStack(alignment: .leading, spacing: 10) {
                 Text(card.artwork.title).font(.figtree(13, .semibold)).foregroundStyle(Palette.blueText)
                 Text(card.fact.text)
@@ -128,12 +144,7 @@ struct TrueFalseGame: View {
                 }
             }
             .padding(18)
-            Spacer(minLength: 0)
-        }
-        .frame(maxWidth: .infinity)
-        .background(Palette.card)
-        .clipShape(RoundedRectangle(cornerRadius: 24))
-        .shadow(color: .black.opacity(0.08), radius: 14, y: 6)
+            .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     private func stamp(_ text: String, _ color: Color) -> some View {

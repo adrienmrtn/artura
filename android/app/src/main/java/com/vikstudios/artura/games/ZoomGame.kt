@@ -1,5 +1,7 @@
 package com.vikstudios.artura.games
 
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -93,10 +95,11 @@ fun ZoomGame(onFinish: (Int, Int) -> Unit) {
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         if (current == null) return@Column
+        FitScroll(verticalArrangement = Arrangement.spacedBy(14.dp), key = index) {
         RoundHeader(L("Round %@ of %@", "${index + 1}", "${rounds.size}"), score)
         Text(L("Which artwork is this detail from?"), style = AType.titleSmall, color = Palette.ink)
 
-        Box(Modifier.fillMaxWidth().height(290.dp).clip(RoundedCornerShape(20.dp))) {
+        Box(Modifier.fillMaxWidth().height(if (isShortScreen()) 160.dp else 290.dp).clip(RoundedCornerShape(20.dp))) {
             ArtImage(current.image, Modifier.fillMaxSize(), zoom = zoom, anchor = current.focusPoint)
             androidx.compose.animation.AnimatedVisibility(
                 selected == null && zoomStep < zooms.size - 1,
@@ -138,7 +141,7 @@ fun ZoomGame(onFinish: (Int, Int) -> Unit) {
             }
         }
 
-        Spacer(Modifier.weight(1f))
+        }
 
         AnimatedVisibility(selected != null, enter = buttonEnter) {
             PillButton(if (index >= rounds.size - 1) L("See my score") else L("Next")) { advance() }

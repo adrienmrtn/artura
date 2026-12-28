@@ -1,5 +1,8 @@
 package com.vikstudios.artura.main
 
+import android.content.res.Configuration
+import android.view.ContextThemeWrapper
+import com.vikstudios.artura.core.findActivity
 import android.app.TimePickerDialog
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -73,6 +76,7 @@ import com.vikstudios.artura.core.Palette
 import com.vikstudios.artura.core.figtree
 import com.vikstudios.artura.core.pressable
 import com.vikstudios.artura.feed.AppLinks
+import com.vikstudios.artura.onboarding.LegalLinks
 import com.vikstudios.artura.onboarding.PaywallScreen
 import com.vikstudios.artura.onboarding.SignInButtons
 import com.vikstudios.artura.services.SupabaseAuth
@@ -182,6 +186,8 @@ fun SupportSection() {
                 openLink(context, AppLinks.otherApps)
             }
         }
+
+        LegalLinks()
 
         // Test builds only (debug): opens the special offer whatever the rules say.
         if (PromoCenter.isTestBuild) {
@@ -312,8 +318,12 @@ private fun SettingRow(
 }
 
 private fun pickTime(context: Context, minutes: Int, onPick: (Int) -> Unit) {
-    val themed = AppLanguage.wrap(context)
-    TimePickerDialog(themed, { _, h, m -> onPick(h * 60 + m) }, minutes / 60, minutes % 60, DateFormat.is24HourFormat(context)).show()
+    // On the Activity (a context made with createConfigurationContext has no window: the dialog crashed),
+    // in the app's language and appearance.
+    val themed = ContextThemeWrapper(context.findActivity() ?: return, 0)
+    themed.applyOverrideConfiguration(Configuration().apply { setLocale(AppLanguage.locale) })
+    val theme = if (Palette.isDark) android.R.style.Theme_DeviceDefault_Dialog_Alert else android.R.style.Theme_DeviceDefault_Light_Dialog_Alert
+    TimePickerDialog(themed, theme, { _, h, m -> onPick(h * 60 + m) }, minutes / 60, minutes % 60, DateFormat.is24HourFormat(context)).show()
 }
 
 private fun mail(context: Context, subject: String) {

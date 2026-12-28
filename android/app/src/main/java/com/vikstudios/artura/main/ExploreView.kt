@@ -1,5 +1,6 @@
 package com.vikstudios.artura.main
 
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -157,7 +158,7 @@ fun ExploreView() {
             }
         }
 
-        val pad = Modifier.padding(horizontal = 24.dp).offset(y = (-16).dp)
+        val pad = Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-16).dp)
         if (searching) {
             if (results.isEmpty()) {
                 item { Text(L("No artwork matches “%@”.", query), style = AType.body, color = Palette.muted, modifier = pad.padding(top = 24.dp)) }

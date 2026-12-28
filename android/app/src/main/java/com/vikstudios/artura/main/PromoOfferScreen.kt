@@ -1,5 +1,9 @@
 package com.vikstudios.artura.main
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.findActivity
 import android.app.Activity
 import android.provider.Settings
 import androidx.activity.compose.BackHandler
@@ -162,7 +166,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
 
     // Dark status and navigation bar icons on the white page, whatever the appearance.
     DisposableEffect(Unit) {
-        val window = (view.context as? Activity)?.window
+        val window = view.context.findActivity()?.window
         val bars = window?.let { WindowCompat.getInsetsController(it, view) }
         val lightStatus = bars?.isAppearanceLightStatusBars
         val lightNavigation = bars?.isAppearanceLightNavigationBars
@@ -187,7 +191,7 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
     }
 
     fun buy() {
-        val activity = context as? Activity ?: return
+        val activity = context.findActivity() ?: return
         Analytics.track("promo_purchase_started", properties)
         scope.launch {
             if (pro.purchase(activity, product)) {
@@ -236,12 +240,17 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
                 ) { Icon(Icons.Rounded.Close, null, tint = Light.muted, modifier = Modifier.size(22.dp)) }
             }
 
-            // The illustration gives way first when the screen is short.
+            val short = isShortScreen()
+            // The illustration gives way first when the screen is short; then the offer scrolls, the button stays below.
+            Column(
+                if (short) Modifier.weight(1f).verticalScroll(rememberScrollState()) else Modifier.weight(1f, fill = false),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
             val tree = drawableId("ill_xmas_tree")
             if (tree != 0) {
                 Image(
                     painterResource(tree), null, contentScale = ContentScale.Fit,
-                    modifier = Modifier.weight(1f, fill = false).offset(y = (-6).dp)
+                    modifier = (if (short) Modifier.size(150.dp) else Modifier.weight(1f, fill = false)).offset(y = (-6).dp)
                         .sizeIn(maxWidth = 330.dp, maxHeight = 330.dp).aspectRatio(1f, matchHeightConstraintsFirst = true),
                 )
             }
@@ -278,7 +287,9 @@ fun PromoOfferScreen(offer: PromoPresentation, onClose: () -> Unit) {
                 Text(L("that's %@ a month", monthly), style = figtree(15, FontWeight.Medium), color = Light.muted)
             }
 
-            Spacer(Modifier.height(24.dp))
+            }
+
+            Spacer(Modifier.height(if (short) 10.dp else 24.dp))
 
             // The action
             Column(Modifier.padding(horizontal = 22.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -366,7 +377,7 @@ private fun ShineButton(enabled: Boolean, animated: Boolean, onClick: () -> Unit
     val shine = if (animated) glow else 0f
 
     Box(
-        Modifier.fillMaxWidth().height(60.dp)
+        Modifier.fillMaxWidth().heightIn(min = 60.dp)
             .graphicsLayer {
                 val s = if (pressed) press else press * (1f + 0.025f * shine)
                 scaleX = s; scaleY = s
@@ -397,7 +408,7 @@ private fun ShineButton(enabled: Boolean, animated: Boolean, onClick: () -> Unit
 @Composable
 private fun LegalLinks(onRestore: () -> Unit) {
     val uri = LocalUriHandler.current
-    Row(Modifier.fillMaxWidth().height(40.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 40.dp), verticalAlignment = Alignment.CenterVertically) {
         LegalLink(L("Terms"), Modifier.weight(1f)) { uri.openUri(Legal.terms) }
         LegalLink(L("Restore Purchase"), Modifier.weight(1f), onRestore)
         Legal.privacy?.let { url -> LegalLink(L("Privacy Policy"), Modifier.weight(1f)) { uri.openUri(url) } }
@@ -406,9 +417,9 @@ private fun LegalLinks(onRestore: () -> Unit) {
 
 @Composable
 private fun LegalLink(title: String, modifier: Modifier, onClick: () -> Unit) {
-    Box(modifier.height(40.dp).pressable(onClick = onClick), contentAlignment = Alignment.Center) {
+    Box(modifier.heightIn(min = 40.dp).pressable(onClick = onClick), contentAlignment = Alignment.Center) {
         Text(title, style = figtree(13).copy(textDecoration = TextDecoration.Underline), color = Light.muted,
-            textAlign = TextAlign.Center, maxLines = 1)
+            textAlign = TextAlign.Center, maxLines = 2)
     }
 }
 

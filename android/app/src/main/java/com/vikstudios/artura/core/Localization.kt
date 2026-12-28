@@ -123,8 +123,6 @@ object AppLanguage {
     /** Android key → iOS key of the same sentence about the App Store. */
     private val storeKeys = mapOf(
         "Secured with Google Play" to "Secured with App Store",
-        "on Google Play" to "on the App Store",
-        "More than %@ learners, rated %@ out of 5 on Google Play" to "More than %@ learners, rated %@ out of 5 on the App Store",
     )
 
     private fun toGooglePlay(text: String): String = text

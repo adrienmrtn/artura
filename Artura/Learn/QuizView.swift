@@ -7,10 +7,14 @@ struct QuizView: View {
     /// Called at the end with the number of correct answers.
     let onFinish: (Int) -> Void
 
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var screenHeight: CGFloat = 0
+    @State private var feedbackHeight: CGFloat = 0
     @State private var index = 0
     @State private var selected: Int? = nil
     @State private var score = 0
     @State private var shake: CGFloat = 0
+    @State private var short = false
 
     private var question: QuizQuestion { artwork.quiz[index] }
     private var isLast: Bool { index >= artwork.quiz.count - 1 }
@@ -29,39 +33,56 @@ struct QuizView: View {
                 .padding(.leading, -12)
                 ProgressTrack(value: Double(index + (selected == nil ? 0 : 1)) / Double(artwork.quiz.count))
             }
+            .padding(.horizontal, 24)
 
-            VStack(alignment: .leading, spacing: 8) {
-                TagPill(text: L("Question %@ of %@", "\(index + 1)", "\(artwork.quiz.count)"))
-                Text(question.question)
-                    .font(.aTitleSmall)
-                    .foregroundStyle(Palette.ink)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .id("q\(index)")
-            .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
+            FitScroll(showsEnd: short && selected != nil) {
+                VStack(alignment: .leading, spacing: 14) {
 
-            ArtImage(name: artwork.image)
-                .frame(height: 190)
-                .clipShape(RoundedRectangle(cornerRadius: 16))
-                .zoomable(artwork)
+                    VStack(alignment: .leading, spacing: 8) {
+                        TagPill(text: L("Question %@ of %@", "\(index + 1)", "\(artwork.quiz.count)"))
+                        Text(question.question)
+                            .font(.aTitleSmall)
+                            .foregroundStyle(Palette.ink)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .id("q\(index)")
+                    .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
 
-            VStack(spacing: 10) {
-                ForEach(Array(question.options.enumerated()), id: \.offset) { i, option in
-                    optionButton(i, option)
+                    if sizeClass == .regular {
+                        WholePainting(artwork: artwork, maxHeight: screenHeight > 800 ? 360 : short ? 150 : 190)
+                    } else {
+                        ArtImage(name: artwork.image)
+                            .frame(height: short ? 120 : 190)
+                            .clipShape(RoundedRectangle(cornerRadius: 16))
+                            .zoomable(artwork)
+                    }
+
+                    VStack(spacing: 10) {
+                        ForEach(Array(question.options.enumerated()), id: \.offset) { i, option in
+                            optionButton(i, option)
+                        }
+                    }
+                    .offset(x: shake)
+                    .id("o\(index)")
                 }
+                .padding(.horizontal, 24)
+                .padding(.bottom, short ? 16 : 0)
             }
-            .offset(x: shake)
-            .id("o\(index)")
-
-            Spacer(minLength: 0)
+            .id(short ? index : 0)
+            // The answers stay reachable above the feedback when there is no room for both.
+            .padding(.bottom, short && selected != nil ? feedbackHeight : 0)
         }
-        .padding(.horizontal, 24)
         .padding(.top, 8)
+        .pageColumn()
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { screenHeight = $0 }
+        .shortScreen($short)
         .background(Palette.bg)
         .overlay(alignment: .bottom) {
             if selected != nil {
-                feedback.transition(.move(edge: .bottom))
+                feedback
+                    .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { feedbackHeight = $0 }
+                    .transition(.move(edge: .bottom))
             }
         }
     }
@@ -101,14 +122,22 @@ struct QuizView: View {
         .disabled(answered)
     }
 
+    private var explanation: some View {
+        Text(question.explanation)
+            .font(.aSmall)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
     private var feedback: some View {
         VStack(alignment: .leading, spacing: 12) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(isCorrect ? L("Good eye!") : L("Not quite"))
                     .font(.figtree(17, .semibold))
-                Text(question.explanation)
-                    .font(.aSmall)
-                    .fixedSize(horizontal: false, vertical: true)
+                if short {
+                    CappedScroll(maxHeight: max(80, screenHeight * 0.3)) { explanation }
+                } else {
+                    explanation
+                }
             }
             .foregroundStyle(Palette.ink)
             Button(isLast ? L("Finish quiz") : L("Next question")) {
@@ -120,6 +149,7 @@ struct QuizView: View {
         .padding(.top, 34)
         .padding(.bottom, 16)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .pageColumn()
         .background(ArcTopShape().fill(Palette.mist).ignoresSafeArea(edges: .bottom))
     }
 

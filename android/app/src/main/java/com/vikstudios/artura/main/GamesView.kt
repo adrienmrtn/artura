@@ -1,5 +1,7 @@
 package com.vikstudios.artura.main
 
+import com.vikstudios.artura.core.isWideScreen
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -60,7 +62,10 @@ import com.vikstudios.artura.games.GameKind
 fun GamesView() {
     ProLocked(
         title = L("Games are part of Artura Pro"),
-        message = { L("To unlock the games, activate Artura Pro. You can try it free for %@ days!", "$it") },
+        message = { days ->
+            if (days != null) L("To unlock the games, activate Artura Pro. You can try it free for %@ days!", "$days")
+            else L("To unlock the games, activate Artura Pro.")
+        },
     ) { GamesContent() }
 }
 
@@ -72,16 +77,18 @@ private fun GamesContent() {
     val daily = GameKind.listed[(ContentStore.dayOrdinal() % GameKind.listed.size).toInt()]
 
     Column(Modifier.fillMaxSize().background(Palette.bg).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.fillMaxWidth().height(160.dp)) {
+        Box(Modifier.fillMaxWidth().height(if (isWideScreen()) 230.dp else 160.dp)) {
             ArtImage("ill_musee", Modifier.matchParentSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.1f))
-            Box(
-                Modifier.padding(start = 16.dp, top = 60.dp).height(40.dp).clip(CircleShape).background(Palette.bg).padding(horizontal = 16.dp),
-                contentAlignment = Alignment.Center,
-            ) { Text(L("Games"), style = figtree(22, FontWeight.SemiBold), color = Palette.ink) }
+            Box(Modifier.pageColumn()) {
+                Box(
+                    Modifier.padding(start = 16.dp, top = 60.dp).height(40.dp).clip(CircleShape).background(Palette.bg).padding(horizontal = 16.dp),
+                    contentAlignment = Alignment.Center,
+                ) { Text(L("Games"), style = figtree(22, FontWeight.SemiBold), color = Palette.ink) }
+            }
         }
 
         Column(
-            Modifier.padding(horizontal = 24.dp).offset(y = (-20).dp).padding(bottom = 4.dp),
+            Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-20).dp).padding(bottom = 4.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             WeekCard(user)

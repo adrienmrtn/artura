@@ -265,13 +265,15 @@ final class ContentStore: ObservableObject {
         activateCatalog()
     }
 
-    /// Gives the widget the artworks of the coming days. Nothing before the catalog: it has the bundled ones.
+    /// Gives the widget and the reminders the artworks of the coming days. Nothing before the catalog: it has the bundled ones.
     @MainActor
     private func updateWidget() {
         guard usesCatalog else { return }
-        WidgetFeed.update(DailyRule.days(WidgetFeed.daysAhead).compactMap { day in
+        let days = DailyRule.days(WidgetFeed.daysAhead).compactMap { day in
             artworkOfTheDay(on: day).map { (day: day, artwork: $0) }
-        })
+        }
+        WidgetFeed.update(days)
+        Reminder.update(days)
     }
 
     var allFacts: [(fact: Fact, artwork: Artwork)] {

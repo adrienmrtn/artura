@@ -1,5 +1,7 @@
 package com.vikstudios.artura.core
 
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.ui.unit.coerceAtLeast
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.runtime.CompositionLocalProvider
@@ -149,7 +151,7 @@ fun PillButton(
     onClick: () -> Unit,
 ) {
     PillButton(modifier, style, fill, lip, height, enabled, onClick) {
-        Text(title, style = AType.bodyStrong, color = foreground, textAlign = TextAlign.Center, maxLines = 2)
+        Text(title, style = AType.bodyStrong, color = foreground, textAlign = TextAlign.Center, maxLines = 3)
     }
 }
 
@@ -170,12 +172,12 @@ fun PillButton(
     Box(
         modifier
             .fillMaxWidth()
-            .height(height + 3.dp)
             .clickable(interactionSource = source, indication = null, enabled = enabled, onClick = onClick)
     ) {
-        Box(Modifier.fillMaxWidth().height(height).offset(y = 3.dp).clip(CircleShape).background(lip))
+        // The button grows with large text: `height` is its smallest.
+        Box(Modifier.matchParentSize().padding(top = 3.dp).clip(CircleShape).background(lip))
         Row(
-            Modifier.fillMaxWidth().height(height).offset(y = y).clip(CircleShape).background(fill).padding(horizontal = 20.dp),
+            Modifier.fillMaxWidth().padding(bottom = 3.dp).heightIn(min = height).offset(y = y).clip(CircleShape).background(fill).padding(horizontal = 20.dp),
             horizontalArrangement = Arrangement.Center,
             verticalAlignment = Alignment.CenterVertically,
             content = content,
@@ -185,7 +187,7 @@ fun PillButton(
 
 @Composable
 fun TextLinkButton(title: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    Box(modifier.fillMaxWidth().height(48.dp).pressable(onClick = onClick), contentAlignment = Alignment.Center) {
+    Box(modifier.fillMaxWidth().heightIn(min = 48.dp).pressable(onClick = onClick), contentAlignment = Alignment.Center) {
         Text(title, style = figtree(15, FontWeight.SemiBold), color = Palette.blueText, textAlign = TextAlign.Center)
     }
 }
@@ -223,7 +225,7 @@ fun StreakChip(days: Int) {
         horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         Icon(Icons.Rounded.LocalFireDepartment, null, tint = Palette.orange, modifier = Modifier.size(20.dp))
-        Text(if (days == 1) L("1 day") else L("%@ days", "$days"), style = figtree(14, FontWeight.SemiBold), color = Palette.ink)
+        Text(if (days == 1) L("1 day") else L("%@ days", "$days"), style = figtree(14, FontWeight.SemiBold), color = Palette.ink, maxLines = 1)
     }
 }
 
@@ -351,12 +353,14 @@ fun RemoteImage(
 fun SkyHeader(height: Dp = 196.dp, content: @Composable () -> Unit) {
     val drift by rememberInfiniteTransition(label = "sky").animateFloat(
         0f, 1f, infiniteRepeatable(tween(4000), RepeatMode.Reverse), label = "drift")
-    Box(Modifier.fillMaxWidth().height(height).clip(ArcHeaderShape).background(Palette.sky)) {
-        Box(Modifier.offset(x = (244 + 14 * drift).dp, y = 52.dp).size(70.dp, 26.dp).clip(CircleShape).background(Palette.skyLight))
+    BoxWithConstraints(Modifier.fillMaxWidth().height(height).clip(ArcHeaderShape).background(Palette.sky)) {
+        // Wider than a phone: the clouds on the right stay at the edge.
+        val more = (maxWidth - 440.dp).coerceAtLeast(0.dp)
+        Box(Modifier.offset(x = (244 + 14 * drift).dp + more * 0.8f, y = 52.dp).size(70.dp, 26.dp).clip(CircleShape).background(Palette.skyLight))
         Box(Modifier.offset(x = (-30).dp, y = height - 64.dp).size(120.dp).clip(CircleShape).background(Palette.cloud))
-        Box(Modifier.offset(x = 290.dp, y = height - 58.dp).size(110.dp).clip(CircleShape).background(Palette.cloud))
-        Box(Modifier.offset(x = 350.dp, y = height - 76.dp).size(90.dp).clip(CircleShape).background(Palette.cloud))
-        content()
+        Box(Modifier.offset(x = 290.dp + more, y = height - 58.dp).size(110.dp).clip(CircleShape).background(Palette.cloud))
+        Box(Modifier.offset(x = 350.dp + more, y = height - 76.dp).size(90.dp).clip(CircleShape).background(Palette.cloud))
+        Box(Modifier.fillMaxHeight().pageColumn()) { content() }
     }
 }
 
@@ -380,9 +384,9 @@ fun Modifier.appearUp(delay: Double = 0.0): Modifier = composed {
  * (iOS `.proLocked`). Does nothing for subscribers.
  */
 @Composable
-fun ProLocked(title: String, message: (trialDays: Int) -> String, content: @Composable () -> Unit) {
+fun ProLocked(title: String, message: (trialDays: Int?) -> String, content: @Composable () -> Unit) {
     val locked = !LocalPro.current.isPro
-    val trialDays = LocalPro.current.trialDays
+    val pro = LocalPro.current
     var showPaywall by remember { mutableStateOf(false) }
 
     Box(Modifier.fillMaxSize()) {
@@ -396,7 +400,7 @@ fun ProLocked(title: String, message: (trialDays: Int) -> String, content: @Comp
                     .pointerInput(Unit) {}
             )
             Column(
-                Modifier.align(Alignment.Center).padding(horizontal = 28.dp).fillMaxWidth()
+                Modifier.align(Alignment.Center).pageColumn(480.dp).padding(horizontal = 28.dp).fillMaxWidth()
                     .shadow(24.dp, RoundedCornerShape(24.dp)).clip(RoundedCornerShape(24.dp)).background(Palette.bg).padding(22.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -405,10 +409,10 @@ fun ProLocked(title: String, message: (trialDays: Int) -> String, content: @Comp
                     Icon(Icons.Rounded.Lock, null, tint = Color.White, modifier = Modifier.size(24.dp))
                 }
                 Text(title, style = figtree(22, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
-                Text(message(trialDays), style = figtree(15), color = Palette.muted, textAlign = TextAlign.Center)
+                Text(message(pro.trialDays), style = figtree(15), color = Palette.muted, textAlign = TextAlign.Center)
                 Text(L("You also unlock every lesson, the quizzes and the artwork of the day widget."),
                     style = figtree(14), color = Palette.muted, textAlign = TextAlign.Center)
-                PillButton(L("Try %@ days free", "$trialDays"), Modifier.padding(top = 4.dp)) { showPaywall = true }
+                PillButton(pro.trialLabel, Modifier.padding(top = 4.dp)) { showPaywall = true }
             }
         }
     }

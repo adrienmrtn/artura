@@ -34,65 +34,72 @@ struct TrainingGame: View {
     @State private var index = 0
     @State private var picked: String?
     @State private var score = 0
+    @State private var short = false
 
     private var round: Round? { rounds.indices.contains(index) ? rounds[index] : nil }
     private var isLast: Bool { index >= rounds.count - 1 }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        VStack(spacing: 0) {
             if let round {
-                HStack {
-                    // L: game type, then question number out of the day's total, e.g. "Palette · 3 of 30"
-                    TagPill(text: L("%@ · %@ of %@", round.kind, "\(offset + index + 1)", "\(offset + rounds.count)"))
-                    Spacer()
-                    Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
-                        .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
-                }
-                Text(round.prompt).font(.aTitleSmall).foregroundStyle(Palette.ink)
-                    .fixedSize(horizontal: false, vertical: true)
+                FitScroll(showsEnd: picked != nil) {
+                    VStack(alignment: .leading, spacing: 14) {
+                        HStack {
+                            // L: game type, then question number out of the day's total, e.g. "Palette · 3 of 30"
+                            TagPill(text: L("%@ · %@ of %@", round.kind, "\(offset + index + 1)", "\(offset + rounds.count)"))
+                            Spacer()
+                            Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
+                                .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
+                        }
+                        Text(round.prompt).font(.aTitleSmall).foregroundStyle(Palette.ink)
+                            .fixedSize(horizontal: false, vertical: true)
 
-                if let image = round.image {
-                    ArtImage(name: image, zoom: picked == nil ? round.zoom : 1, anchor: round.anchor)
-                        .frame(height: round.statement == nil ? 230 : 170)
-                        .clipShape(RoundedRectangle(cornerRadius: 20))
-                        .animation(.easeOut(duration: 0.3), value: picked)
-                }
-                if let statement = round.statement {
-                    Text(statement)
-                        .font(.figtree(20, .semibold)).foregroundStyle(Palette.ink)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
+                        if let image = round.image {
+                            ArtImage(name: image, zoom: picked == nil ? round.zoom : 1, anchor: round.anchor)
+                                .frame(height: round.statement == nil ? (short ? 150 : 230) : (short ? 110 : 170))
+                                .clipShape(RoundedRectangle(cornerRadius: 20))
+                                .animation(.easeOut(duration: 0.3), value: picked)
+                        }
+                        if let statement = round.statement {
+                            Text(statement)
+                                .font(.figtree(20, .semibold)).foregroundStyle(Palette.ink)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
 
-                VStack(spacing: 8) {
-                    ForEach(round.choices) { choice in
-                        choiceButton(choice, round: round)
+                        VStack(spacing: 8) {
+                            ForEach(round.choices) { choice in
+                                choiceButton(choice, round: round)
+                            }
+                        }
+
+                        if picked != nil {
+                            Text(round.explanation)
+                                .font(.aSmall).foregroundStyle(Palette.ink)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .padding(12)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .background(RoundedRectangle(cornerRadius: 12).fill(picked == round.correct ? Palette.greenSoft : Palette.redSoft))
+                                .transition(.opacity)
+                        }
+
                     }
+                    .padding(.horizontal, 24)
                 }
-
-                if picked != nil {
-                    Text(round.explanation)
-                        .font(.aSmall).foregroundStyle(Palette.ink)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .padding(12)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(RoundedRectangle(cornerRadius: 12).fill(picked == round.correct ? Palette.greenSoft : Palette.redSoft))
-                        .transition(.opacity)
-                }
-
-                Spacer(minLength: 0)
 
                 if picked != nil {
                     Button(isLast ? L("Finish practice") : L("Next")) { advance() }
                         .buttonStyle(.primary)
+                        .padding(.horizontal, 24)
+                        .padding(.top, 14)
                         .transition(.opacity)
                 }
             }
         }
         .id(index)
-        .padding(.horizontal, 24)
         .padding(.top, 12)
         .padding(.bottom, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .shortScreen($short)
         .onAppear {
             if rounds.isEmpty {
                 offset = user.trainingDoneToday

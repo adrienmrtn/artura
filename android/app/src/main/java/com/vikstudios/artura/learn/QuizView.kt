@@ -1,5 +1,15 @@
 package com.vikstudios.artura.learn
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.layout.onSizeChanged
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
+import androidx.compose.ui.platform.LocalConfiguration
+import com.vikstudios.artura.core.WholePainting
+import com.vikstudios.artura.core.isWideScreen
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
@@ -83,6 +93,9 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
     val isLast = index >= count - 1
     val isCorrect = selected == question.answer
 
+    val short = isShortScreen()
+    var feedbackHeight by remember { mutableIntStateOf(0) }
+
     fun pick(i: Int) {
         if (selected != null) return
         Analytics.track("quiz_answer", mapOf(
@@ -120,7 +133,7 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
 
     Box(Modifier.fillMaxSize().background(Palette.bg)) {
         Column(
-            Modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
+            Modifier.fillMaxSize().pageColumn().statusBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             Row(
@@ -140,6 +153,7 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
                 )
             }
 
+            FitScroll(verticalArrangement = Arrangement.spacedBy(14.dp), showsEnd = short && selected != null, key = index) {
             AnimatedContent(
                 targetState = index,
                 transitionSpec = { (slideInHorizontally(tween(240)) { it } + fadeIn(tween(240))) togetherWith fadeOut(tween(200)) },
@@ -152,7 +166,8 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
                 }
             }
 
-            ArtImage(artwork.image, Modifier.fillMaxWidth().height(190.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
+            if (isWideScreen()) WholePainting(artwork, if (LocalConfiguration.current.screenHeightDp > 800) 360.dp else if (short) 150.dp else 190.dp)
+            else ArtImage(artwork.image, Modifier.fillMaxWidth().height(if (short) 110.dp else 190.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
 
             Column(
                 Modifier.fillMaxWidth().graphicsLayer { translationX = shake.value.dp.toPx() },
@@ -162,7 +177,10 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
                     OptionButton(option, answered = selected != null, isAnswer = i == question.answer, isPicked = i == selected) { pick(i) }
                 }
             }
-            Spacer(Modifier.weight(1f))
+            if (short) Spacer(Modifier.height(16.dp))
+            }
+            // The answers stay reachable above the feedback when there is no room for both.
+            if (short && selected != null) Spacer(Modifier.height(with(LocalDensity.current) { feedbackHeight.toDp() }))
         }
 
         AnimatedVisibility(
@@ -174,15 +192,19 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
             Column(
                 Modifier
                     .fillMaxWidth()
+                    .onSizeChanged { feedbackHeight = it.height }
                     .background(Palette.mist, ArcTopShape)
                     .navigationBarsPadding()
+                    .pageColumn()
                     .padding(horizontal = 24.dp)
                     .padding(top = 34.dp, bottom = 16.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                     Text(if (isCorrect) L("Good eye!") else L("Not quite"), style = figtree(17, FontWeight.SemiBold), color = Palette.ink)
-                    Text(question.explanation, style = AType.small, color = Palette.ink)
+                    Text(question.explanation, style = AType.small, color = Palette.ink,
+                        modifier = if (short) Modifier.heightIn(max = (LocalConfiguration.current.screenHeightDp * 0.3f).dp).verticalScroll(rememberScrollState())
+                            else Modifier)
                 }
                 PillButton(if (isLast) L("Finish quiz") else L("Next question")) { advance() }
             }

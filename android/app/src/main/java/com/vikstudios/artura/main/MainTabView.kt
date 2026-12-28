@@ -1,5 +1,6 @@
 package com.vikstudios.artura.main
 
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.animateFloatAsState
@@ -154,7 +155,7 @@ fun MainTabView() {
 
         Column(Modifier.fillMaxWidth().background(Palette.bg)) {
             Box(Modifier.fillMaxWidth().height(1.dp).background(if (Palette.isDark) hexColor(0x2E2B29) else hexColor(0xEFE9E5)))
-            Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp).padding(top = 6.dp).navigationBarsPadding()) {
+            Row(Modifier.pageColumn().padding(horizontal = 8.dp).padding(top = 6.dp).navigationBarsPadding()) {
                 AppTab.entries.forEach { item ->
                     val selected = tab == item
                     val scale by animateFloatAsState(if (selected) 1.06f else 1f, Anim.snappy(), label = "tab")
@@ -185,7 +186,12 @@ fun MainTabView() {
  * Present it with `FullScreenCover(visible, onDismiss) { CourseFlow(artwork, onDismiss) }`.
  */
 @Composable
-fun CourseFlow(artwork: Artwork, onDismiss: () -> Unit) {
+fun CourseFlow(
+    artwork: Artwork,
+    /** Opened from the widget or a reminder: read in full, whatever was read before today. */
+    alwaysFree: Boolean = false,
+    onDismiss: () -> Unit,
+) {
     val content = LocalContent.current
     var ready by remember { mutableStateOf(if (artwork.lesson.isEmpty()) null else artwork) }
     var failed by remember { mutableStateOf(false) }
@@ -208,10 +214,10 @@ fun CourseFlow(artwork: Artwork, onDismiss: () -> Unit) {
     Box(Modifier.fillMaxSize().background(Palette.bg)) {
         val r = ready
         if (r != null) {
-            CourseContent(r, onDismiss)
+            CourseContent(r, alwaysFree || artwork.id == content.artworkOfTheDay?.id, onDismiss)
         } else {
             Column(
-                Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
+                Modifier.fillMaxSize().pageColumn().statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(16.dp),
             ) {
@@ -247,7 +253,12 @@ private enum class LessonWall {
 }
 
 @Composable
-private fun CourseContent(artwork: Artwork, onDismiss: () -> Unit) {
+private fun CourseContent(
+    artwork: Artwork,
+    /** The artwork of the day, and the one of the widget or a reminder, are always free. */
+    alwaysFree: Boolean,
+    onDismiss: () -> Unit,
+) {
     val user = LocalUser.current
     val pro = LocalPro.current
     var phase by rememberSaveable { mutableIntStateOf(0) }
@@ -261,7 +272,7 @@ private fun CourseContent(artwork: Artwork, onDismiss: () -> Unit) {
     LaunchedEffect(Unit) {
         user.markOpened(artwork.id)
         RatingPrompt.noteOpened(context, artwork.id)
-        if (!pro.isPro) freeToday = user.claimFreeLesson(artwork.id)
+        if (!pro.isPro) freeToday = user.claimFreeLesson(artwork.id) || alwaysFree
     }
 
     AnimatedContent(
@@ -362,7 +373,7 @@ fun ResultView(
         if (celebrate) Haptics.success() else Haptics.soft()
     }
     Column(
-        Modifier.fillMaxSize().background(Palette.bg).statusBarsPadding().navigationBarsPadding()
+        Modifier.fillMaxSize().background(Palette.bg).pageColumn().statusBarsPadding().navigationBarsPadding()
             .padding(horizontal = 24.dp).padding(bottom = 16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(16.dp),

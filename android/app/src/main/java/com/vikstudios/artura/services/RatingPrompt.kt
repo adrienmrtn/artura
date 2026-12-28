@@ -1,5 +1,6 @@
 package com.vikstudios.artura.services
 
+import com.vikstudios.artura.core.findActivity
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
@@ -34,9 +35,7 @@ object RatingPrompt {
 
     /** Shows the Play in-app review (Google decides whether it actually appears). Never throws. */
     fun request(context: Context) {
-        var c = context
-        while (c !is Activity && c is ContextWrapper) c = c.baseContext
-        val activity = c as? Activity ?: return
+        val activity = context.findActivity() ?: return
         runCatching {
             val manager = ReviewManagerFactory.create(activity)
             manager.requestReviewFlow().addOnCompleteListener { request ->

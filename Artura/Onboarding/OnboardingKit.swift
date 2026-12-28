@@ -29,19 +29,9 @@ extension View {
 
 // MARK: - Featured numbers
 
-/// Numbers shown in the onboarding.
-/// To be replaced with the real ones (users, App Store rating) before release.
+/// Number shown in the onboarding: the rating on the App Store (4.76 on 28 December 2026).
 enum SocialProof {
-    static let learners = "100,000"
     static let rating = "4.8"
-    /// Sample reviews: to be replaced with real App Store reviews.
-    static var reviews: [String] {
-        [
-            L("Five minutes in the morning, and I finally see paintings differently."),
-            L("The mini-games really help me remember names and dates."),
-            L("I knew nothing about art. Now I look forward to the notification.")
-        ]
-    }
 }
 
 // MARK: - The character: the Mona Lisa

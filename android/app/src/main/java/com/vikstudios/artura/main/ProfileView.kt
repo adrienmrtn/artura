@@ -1,5 +1,6 @@
 package com.vikstudios.artura.main
 
+import com.vikstudios.artura.core.pageColumn
 import android.Manifest
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -139,7 +140,7 @@ fun ProfileView() {
         }
 
         Column(
-            Modifier.padding(horizontal = 24.dp).offset(y = (-16).dp).padding(bottom = 10.dp),
+            Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-16).dp).padding(bottom = 10.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             Text(L("Choose your avatar"), style = AType.heading, color = Palette.ink)
@@ -209,7 +210,7 @@ fun ProfileView() {
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text("Artura Pro", style = figtree(15, FontWeight.SemiBold), color = Palette.ink, modifier = Modifier.weight(1f))
-                    Text(if (pro.isPro) L("Active") else L("Try %@ days free", "${pro.trialDays}"), style = AType.small, color = if (pro.isPro) Palette.green else Palette.blueText)
+                    Text(if (pro.isPro) L("Active") else pro.trialLabel, style = AType.small, color = if (pro.isPro) Palette.green else Palette.blueText)
                 }
             }
             SupportSection()

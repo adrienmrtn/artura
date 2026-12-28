@@ -260,6 +260,9 @@ final class UserStore: ObservableObject {
     // MARK: Account (progress saved online)
 
     private var uploadTask: Task<Void, Never>?
+    /// The account whose saved progress was brought in since the app was opened. Nothing is sent before that:
+    /// this phone's profile could be an empty one, and would take the place of the saved one.
+    private var mergedAccount: String?
 
     /// Sends the profile a couple of seconds after the last change (several changes, one request).
     private func scheduleUpload() {
@@ -269,7 +272,11 @@ final class UserStore: ObservableObject {
         uploadTask = Task {
             try? await Task.sleep(nanoseconds: 2_000_000_000)
             guard !Task.isCancelled, let session = await SupabaseAuth.validSession() else { return }
-            try? await ProgressSync.push(snapshot, session)
+            if mergedAccount == session.userId {
+                try? await ProgressSync.push(snapshot, session)
+            } else {
+                await pullAndMerge(session)
+            }
         }
     }
 
@@ -328,7 +335,15 @@ final class UserStore: ObservableObject {
 
     @MainActor
     private func pullAndMerge(_ session: SupabaseAuth.Session) async {
-        guard let remote = try? await ProgressSync.pull(session) else {
+        let saved: Profile?
+        do {
+            saved = try await ProgressSync.pull(session)
+        } catch {
+            // Offline, or an answer that can't be read: not "nothing saved". Tried again at the next change or return.
+            return
+        }
+        mergedAccount = session.userId
+        guard let remote = saved else {
             try? await ProgressSync.push(profile, session)
             return
         }
@@ -341,6 +356,7 @@ final class UserStore: ObservableObject {
     @MainActor
     func signOut() async {
         uploadTask?.cancel()
+        mergedAccount = nil
         await SupabaseAuth.signOut()
         await RevenueCatBridge.forget()
         accountProvider = nil
@@ -352,6 +368,7 @@ final class UserStore: ObservableObject {
     func deleteAccount() async throws {
         uploadTask?.cancel()
         try await SupabaseAuth.deleteAccount()
+        mergedAccount = nil
         await RevenueCatBridge.forget()
         accountProvider = nil
         profile.appleUserId = nil

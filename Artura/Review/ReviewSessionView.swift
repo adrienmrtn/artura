@@ -4,6 +4,7 @@ import SwiftUI
 struct ReviewSessionView: View {
     @EnvironmentObject private var user: UserStore
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.horizontalSizeClass) private var sizeClass
     let deck: ReviewDeck
 
     @State private var index = 0
@@ -32,8 +33,10 @@ struct ReviewSessionView: View {
                         .id(index)
                         .transition(.opacity)
                 }
+                .pageColumn()
             }
         }
+        .edgeToEdge()
         .onAppear { Haptics.soft() }
     }
 
@@ -71,7 +74,7 @@ struct ReviewSessionView: View {
 
                     if let image = card.image {
                         ArtImage(name: image, anchor: card.anchor)
-                            .frame(height: card.statement == nil ? 200 : 150)
+                            .frame(height: (card.statement == nil ? 200 : 150) * (sizeClass == .regular ? 1.4 : 1))
                             .clipShape(RoundedRectangle(cornerRadius: 20))
                     }
                     if let statement = card.statement {

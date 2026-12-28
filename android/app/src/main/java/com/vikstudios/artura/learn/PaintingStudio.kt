@@ -1,5 +1,6 @@
 package com.vikstudios.artura.learn
 
+import com.vikstudios.artura.core.findActivity
 import com.vikstudios.artura.core.PhysicalDirection
 import android.app.Activity
 import android.graphics.BitmapFactory
@@ -158,7 +159,7 @@ fun PaintingStudio(artwork: Artwork, block: LessonBlock, onDone: () -> Unit) {
     // Light status bar icons on the dark background.
     val view = LocalView.current
     DisposableEffect(Unit) {
-        val window = (view.context as? Activity)?.window
+        val window = view.context.findActivity()?.window
         val controller = window?.let { WindowCompat.getInsetsController(it, view) }
         val old = controller?.isAppearanceLightStatusBars
         controller?.isAppearanceLightStatusBars = false

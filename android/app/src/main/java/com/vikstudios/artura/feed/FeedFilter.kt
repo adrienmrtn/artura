@@ -1,5 +1,6 @@
 package com.vikstudios.artura.feed
 
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
@@ -177,7 +178,7 @@ fun SheetPanel(onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Uni
             Column(
                 Modifier
                     .weight(1f)
-                    .fillMaxWidth()
+                    .pageColumn()
                     .graphicsLayer { translationY = drag.value }
                     .background(Palette.bg, RoundedCornerShape(topStart = 14.dp, topEnd = 14.dp))
                     .clickable(remember { MutableInteractionSource() }, null) {}

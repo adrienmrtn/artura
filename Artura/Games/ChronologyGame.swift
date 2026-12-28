@@ -7,6 +7,7 @@ struct ChronologyGame: View {
 
     @State private var items: [Artwork] = []
     @State private var checked = false
+    @State private var short = false
 
     private var sortedIDs: [String] { items.sorted { $0.year < $1.year }.map(\.id) }
 
@@ -20,7 +21,8 @@ struct ChronologyGame: View {
                 Text(L("From oldest to newest")).font(.aTitleSmall).foregroundStyle(Palette.ink)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(checked ? (score == 1 ? L("1 artwork in the right spot.") : L("%@ artworks in the right spot.", "\(score)")) : L("Drag the artworks by the handle to put them in order."))
-                    .font(.aBody).foregroundStyle(Palette.muted)
+                    .font(short ? .aSmall : .aBody).foregroundStyle(Palette.muted)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             .padding(.horizontal, 24)
 
@@ -35,7 +37,7 @@ struct ChronologyGame: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .scrollDisabled(true)
+            .scrollBounceBehavior(.basedOnSize)
             .environment(\.editMode, .constant(checked ? .inactive : .active))
 
             Button(checked ? L("See my score") : L("Check the order")) {
@@ -51,6 +53,7 @@ struct ChronologyGame: View {
             .padding(.bottom, 16)
         }
         .padding(.top, 12)
+        .shortScreen($short)
         .onAppear {
             if items.isEmpty { items = Array(content.artworks.shuffled().prefix(4)) }
         }
@@ -60,7 +63,7 @@ struct ChronologyGame: View {
         let wellPlaced = sortedIDs.indices.contains(position) && sortedIDs[position] == art.id
         return HStack(spacing: 12) {
             ArtImage(name: art.image)
-                .frame(width: 64, height: 64)
+                .frame(width: short ? 48 : 64, height: short ? 48 : 64)
                 .clipShape(RoundedRectangle(cornerRadius: 12))
             VStack(alignment: .leading, spacing: 2) {
                 Text(art.title).font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)

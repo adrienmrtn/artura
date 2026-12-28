@@ -1,5 +1,10 @@
 package com.vikstudios.artura.learn
 
+import androidx.compose.ui.unit.coerceIn
+import androidx.compose.ui.platform.LocalDensity
+import com.vikstudios.artura.core.WholePainting
+import com.vikstudios.artura.core.isWideScreen
+import com.vikstudios.artura.core.pageColumn
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -161,7 +166,7 @@ fun LessonView(
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Row(
-                Modifier.fillMaxWidth().padding(start = 12.dp, end = 24.dp).height(44.dp),
+                Modifier.pageColumn().padding(start = 12.dp, end = 24.dp).height(44.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
@@ -187,6 +192,7 @@ fun LessonView(
                     .fillMaxWidth()
                     .onGloballyPositioned { viewport = it.size.height }
                     .verticalScroll(scroll)
+                    .pageColumn()
                     .padding(horizontal = 24.dp)
                     .padding(top = 4.dp),
                 verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -196,7 +202,8 @@ fun LessonView(
                     Text(artwork.title, style = figtree(28, FontWeight.SemiBold), color = Palette.ink)
                     Text("${artwork.meta} · ${artwork.museum}", style = AType.small, color = Palette.muted)
                 }
-                ArtImage(artwork.image, Modifier.fillMaxWidth().height(270.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
+                if (isWideScreen()) WholePainting(artwork, with(LocalDensity.current) { (viewport * 0.62f).toDp() }.coerceIn(270.dp, 560.dp))
+                else ArtImage(artwork.image, Modifier.fillMaxWidth().height(270.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
                 artwork.credit?.let { Text(it, style = figtree(11), color = Palette.muted) }
 
                 lesson.take(revealed).forEachIndexed { index, block ->
@@ -217,7 +224,7 @@ fun LessonView(
 
             PillButton(
                 if (isDone) finishText else L("Continue"),
-                Modifier.padding(horizontal = 24.dp).padding(bottom = 16.dp),
+                Modifier.pageColumn().padding(horizontal = 24.dp).padding(bottom = 16.dp),
             ) {
                 if (isDone) {
                     Haptics.success()
@@ -300,7 +307,7 @@ private fun BlockView(artwork: Artwork, block: LessonBlock) {
         "image" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             ArtImage(
                 artwork.image,
-                Modifier.fillMaxWidth().height(220.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork),
+                Modifier.fillMaxWidth().height(if (isWideScreen()) 340.dp else 220.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork),
                 zoom = (block.zoom ?: 2.0).toFloat(), anchor = block.unitAnchor,
             )
             block.caption?.let { Text(it, style = AType.caption, color = Palette.muted) }

@@ -25,8 +25,8 @@ android {
         targetSdk = 36
         // Each upload to Google Play needs a higher number (153 is online). This one is used by Android Studio:
         // raise it before each upload. The release workflow passes its own (200 + its run number).
-        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 154
-        versionName = "2.7.1"
+        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 155
+        versionName = "2.7.2"
     }
 
     signingConfigs {
@@ -78,6 +78,8 @@ android {
         unitTests.isIncludeAndroidResources = true
         unitTests.all {
             it.maxHeapSize = "3g"
+            // The captures leave their pictures in memory: a new process every few classes.
+            it.setForkEvery(4)
             it.systemProperty("artura.dark", (project.findProperty("artura.dark") ?: "false").toString())
             it.systemProperty("robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2")
         }

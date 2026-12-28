@@ -43,7 +43,8 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
 |---|---|
 | `-onbStep graph` | Démarre l'onboarding à cette étape (nom d'un cas de `OnbStep`) |
 | `-onbName Max` | Prénom utilisé dans les écrans |
-| `-onbPreviewOffer YES` | Affiche les écrans d'essai avec des prix d'exemple, sans StoreKit |
+| `-onbPreviewOffer YES` | Affiche les écrans d'essai avec des prix d'exemple, sans StoreKit (`-onbNoTrial YES` : sans essai gratuit) |
+| `-noPlans YES` | L'App Store ne donne aucune offre : écrans « Prix indisponible » |
 | `-onbGiftOpen YES` | Écran cadeau déjà ouvert |
 | `-onbExitOffer YES` | Ouvre l'offre « 7 jours » dès l'écran d'essai |
 | `-onbQuotesShown 3` | Nombre de citations déjà affichées sur l'écran des citations |
@@ -65,6 +66,8 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
 | `-exploreFilter Museums` | Onglet Explorer sur ce filtre (`Movements`, `Artists`, `Periods`, `Museums`) |
 | `-museumMap YES` | Avec `-appTab explore` : carte des musées ouverte |
 | `-reviewMode practice` | Onglet Review sur « Practice » |
+| `-openGame training` | Avec `-appTab games` : jeu ouvert (`zoom`, `chronology`, `palette`, `trueFalse`, `training`) |
+| `-openQuiz YES` | Quiz de La Nuit étoilée ouvert |
 | `-reviewSession YES` | Lance directement les cartes du jour |
 | `-profileSheet widget` | Ouvre la page du widget depuis le profil |
 | `-profileScroll bottom` | Profil ouvert en bas de page (réglages) |
@@ -124,11 +127,10 @@ L'appli ne peut qu'ajouter des lignes ; pour les lire, utiliser le tableau de bo
 
 - Déclarer dans App Store Connect (confidentialité) les données d'usage collectées : identifiant de l'appareil et interactions avec l'appli, non liées à l'identité.
 
-- Remplacer le contenu de `SocialProof` (`OnboardingKit.swift` : « 100 000 apprenants », « 4,8 », les trois avis) par les vrais chiffres et de vrais avis de l'appli.
-- L'onboarding annonce deux choses qui n'existent pas encore : la photo d'une œuvre expliquée par Artura et « près de 400 tableaux et artistes en un an » (le contenu compte aujourd'hui 8 œuvres).
+- Tenir à jour `SocialProof.rating` (`OnboardingKit.swift` et `OnboardingKit.kt`) : la note moyenne sur l'App Store (4,76 le 28 décembre 2026, affichée « 4,8 »).
+- L'onboarding annonce « près de 400 tableaux et artistes en un an » : à vérifier avec le nombre d'œuvres du catalogue.
 - Connexion Google : renseigner `GoogleAuth.clientID` (`Artura/Services/GoogleAuth.swift`) avec un identifiant client OAuth de type iOS créé dans Google Cloud Console. Sans lui, le bouton n'apparaît qu'en build Debug.
-- Renseigner `Legal.privacy` (`OnboardingPaywall.swift`) avec l'adresse de la politique de confidentialité.
-- Fixer les prix et créer les produits dans App Store Connect. Tant qu'ils n'existent pas, les écrans cadeau et essai gratuit s'affichent avec des prix d'exemple (`TrialOffer(previewDays:)`, 29,99 $ et 17,99 $ pour l'offre cadeau) et le bouton d'essai ouvre simplement l'appli : à ne pas publier tel quel.
+- Les prix et l'essai gratuit viennent toujours de l'App Store ou de Google Play. Sans réponse, les écrans disent « Prix indisponible », proposent de réessayer ou de continuer gratuitement ; les prix d'exemple n'existent qu'en Debug (`-onbPreviewOffer YES`).
 - Vérifier les licences des reproductions (Wikimedia Commons) et celle des illustrations générées.
 - Renseigner `AppLinks.appStore` (`Artura/Feed/ArtworkShare.swift`) : le lien ajouté aux partages. L'adresse de support est `support@vikstudios.com`.
 - Widget : à tester sur un vrai téléphone (ajout à l'écran d'accueil, changement d'œuvre à minuit).

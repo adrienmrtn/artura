@@ -1,5 +1,9 @@
 package com.vikstudios.artura.onboarding
 
+import androidx.compose.foundation.layout.ColumnScope
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
+import com.vikstudios.artura.core.bleedingBackground
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
@@ -222,31 +226,35 @@ private fun nameInCurrentLanguage(code: String, selection: String): String? {
 @Composable
 fun DailyScreen(onNext: () -> Unit) {
     Column(Modifier.fillMaxSize().background(Palette.bg).padding(top = 8.dp, bottom = 16.dp)) {
-        FloatingWall(Modifier.enter())
-        Column(
-            Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 26.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            Text(L("One masterpiece a day"), style = figtree(34, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center,
-                modifier = Modifier.enter(2.0))
-            Text(L("Get cultured without even noticing."), style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center,
-                modifier = Modifier.enter(3.0))
-        }
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 24.dp).enter(5.0),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            Proof(SocialProof.learners, L("people already learning"), Modifier.weight(1f)) {
-                Icon(Icons.Rounded.People, null, tint = Palette.blue, modifier = Modifier.size(18.dp))
+        val announcement: @Composable ColumnScope.() -> Unit = {
+            FloatingWall(Modifier.enter(), tile = if (isShortScreen()) 62.dp else 80.dp)
+            Column(
+                Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 26.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Text(L("One masterpiece a day"), style = figtree(34, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center,
+                    modifier = Modifier.enter(2.0))
+                Text(L("Get cultured without even noticing."), style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center,
+                    modifier = Modifier.enter(3.0))
             }
-            Proof(SocialProof.rating, L("average rating"), Modifier.weight(1f)) {
-                Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-                    repeat(5) { Icon(Icons.Rounded.Star, null, tint = Palette.yellow, modifier = Modifier.size(13.dp)) }
+            Row(
+                Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 24.dp).enter(5.0),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Proof(SocialProof.rating, L("average rating"), Modifier.weight(1f)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
+                        repeat(5) { Icon(Icons.Rounded.Star, null, tint = Palette.yellow, modifier = Modifier.size(13.dp)) }
+                    }
                 }
             }
         }
-        Spacer(Modifier.weight(1f).heightIn(min = 16.dp))
+        if (isShortScreen()) FitScroll(content = announcement)
+        else {
+            announcement()
+            Spacer(Modifier.weight(1f))
+        }
+        Spacer(Modifier.height(16.dp))
         Box(Modifier.padding(horizontal = 24.dp)) { com.vikstudios.artura.core.PillButton(L("Continue")) { onNext() } }
     }
 }
@@ -272,19 +280,6 @@ fun PocketMuseumScreen(onNext: () -> Unit) {
         image = "ill_musee",
         title = L("Artura is a museum in your pocket."),
         subtitle = L("Built for art lovers, and for everyone who wants to become one."),
-        onNext = onNext,
-    )
-}
-
-// MARK: At the museum too
-
-@Composable
-fun PhotoScreen(onNext: () -> Unit) {
-    StoryScaffold(
-        image = "ill_photo",
-        tag = L("At the museum?"),
-        title = L("Snap any artwork. Artura explains it."),
-        subtitle = L("And save the ones you want to remember to your collection."),
         onNext = onNext,
     )
 }
@@ -319,7 +314,7 @@ fun QuotesScreen(onBack: () -> Unit, onNext: () -> Unit) {
         }
     }
 
-    Box(Modifier.fillMaxSize().background(Color.Black).tapAnywhere { advance() }) {
+    Box(Modifier.fillMaxSize().bleedingBackground(Color.Black).tapAnywhere { advance() }) {
         Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp).padding(bottom = 16.dp)) {
             Box(
                 Modifier.padding(top = 8.dp).offset(x = (-12).dp).size(44.dp).pressable { onBack() },

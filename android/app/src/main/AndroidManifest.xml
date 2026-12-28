@@ -45,10 +45,13 @@
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
             </intent-filter>
         </receiver>
 
         <!-- "Artwork of the day" home screen widget (widget/ArturaWidget.kt). -->
+        <receiver android:name=".widget.WidgetMidnightReceiver" android:exported="false" />
         <receiver
             android:name=".widget.DailyArtworkWidgetReceiver"
             android:exported="true"

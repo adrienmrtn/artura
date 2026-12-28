@@ -65,12 +65,16 @@ struct ReviewView: View {
                 .padding(.horizontal, 24)
                 .padding(.top, -30)
                 .padding(.bottom, 24)
+                .pageColumn()
             }
         }
         .scrollIndicators(.hidden)
         .ignoresSafeArea(edges: .top)
         .proLocked(title: L("Training is part of Artura Pro"),
-                   message: { L("To unlock training, activate Artura Pro. You can try it free for %@ days!", "\($0)") })
+                   message: { days in
+                       days.map { L("To unlock training, activate Artura Pro. You can try it free for %@ days!", "\($0)") }
+                           ?? L("To unlock training, activate Artura Pro.")
+                   })
         .fullScreenCover(item: $deck) { ReviewSessionView(deck: $0) }
         .fullScreenCover(item: $course) { CourseFlow(artwork: $0) }
         .sheet(item: $library) { tab in

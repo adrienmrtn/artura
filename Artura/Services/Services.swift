@@ -4,29 +4,71 @@ import UserNotifications
 
 // MARK: - Reminders
 
+/// Used from the main thread only.
 enum Reminder {
+    /// What a reminder opens, in its `userInfo` (`ReminderTap`): the id of an artwork, or `LessonLink.today`.
+    static let artworkKey = "artwork"
+    private static let daily = "artura.daily"
+
+    /// Time chosen, in minutes since midnight. Nil when the reminder is off.
+    private static var minutes: Int?
+    /// The artworks of the coming days, as the widget has them.
+    private static var days: [(day: Date, artwork: Artwork)] = []
+
     static func requestPermission() async -> Bool {
         let center = UNUserNotificationCenter.current()
         return (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
     }
 
-    /// Schedules the daily notification at the chosen time (minutes since midnight).
-    static func scheduleDaily(atMinutes minutes: Int) {
-        let center = UNUserNotificationCenter.current()
-        center.removePendingNotificationRequests(withIdentifiers: ["artura.daily"])
-        let content = UNMutableNotificationContent()
-        content.title = L("Your artwork of the day is waiting")
-        content.body = L("Five minutes to look, understand, and remember.")
-        content.sound = .default
-        var components = DateComponents()
-        components.hour = minutes / 60
-        components.minute = minutes % 60
-        let trigger = UNCalendarNotificationTrigger(dateMatching: components, repeats: true)
-        center.add(UNNotificationRequest(identifier: "artura.daily", content: content, trigger: trigger))
+    /// Schedules the daily reminders at the chosen time (minutes since midnight).
+    static func scheduleDaily(atMinutes chosen: Int) {
+        minutes = chosen
+        plan()
     }
 
     static func cancelDaily() {
-        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["artura.daily"])
+        minutes = nil
+        removeDaily()
+    }
+
+    /// The setting saved in the profile, each time the app comes to the front.
+    static func restore(on: Bool, minutes chosen: Int) {
+        guard on else { return }
+        scheduleDaily(atMinutes: chosen)
+    }
+
+    /// The artworks of the coming days, in the app's language: the reminders name them.
+    static func update(_ coming: [(day: Date, artwork: Artwork)]) {
+        days = coming
+        plan()
+    }
+
+    /// All the reminders are written again each time: always the artworks and the language of now, never twice the same day.
+    private static func plan() {
+        guard let minutes else { return }
+        removeDaily()
+        let center = UNUserNotificationCenter.current()
+        for (index, item) in ReminderPlan.items(days: days.map(\.day), minutes: minutes).enumerated() {
+            let content = UNMutableNotificationContent()
+            content.title = L("Your artwork of the day is waiting")
+            if let named = item.named {
+                let artwork = days[named].artwork
+                content.body = "\(artwork.title) · \(artwork.artist)"
+                content.userInfo = [artworkKey: artwork.id]
+            } else {
+                content.body = L("Five minutes to look, understand, and remember.")
+                content.userInfo = [artworkKey: LessonLink.today]
+            }
+            content.sound = .default
+            let trigger = UNCalendarNotificationTrigger(dateMatching: item.date, repeats: item.repeats)
+            center.add(UNNotificationRequest(identifier: "\(daily).\(index)", content: content, trigger: trigger))
+        }
+    }
+
+    private static func removeDaily() {
+        // "artura.daily" alone: the reminder of the versions before 2.7.2, the same every day.
+        let ids = [daily] + (0..<ReminderPlan.limit).map { "\(daily).\($0)" }
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ids)
     }
 
     /// Notifies one day before the free trial ends (3 days by default).
@@ -39,6 +81,20 @@ enum Reminder {
         content.sound = .default
         let trigger = UNTimeIntervalNotificationTrigger(timeInterval: Double(max(1, trialDays - 1)) * 24 * 3600, repeats: false)
         center.add(UNNotificationRequest(identifier: "artura.trial", content: content, trigger: trigger))
+    }
+}
+
+/// A reminder was tapped: the lesson of its artwork opens (`LessonLink`), even if the app was closed.
+final class ReminderTap: NSObject, UNUserNotificationCenterDelegate {
+    static let shared = ReminderTap()
+
+    func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse,
+                                withCompletionHandler completionHandler: @escaping () -> Void) {
+        let id = response.notification.request.content.userInfo[Reminder.artworkKey] as? String
+        if let id, response.actionIdentifier == UNNotificationDefaultActionIdentifier {
+            Task { @MainActor in LessonLink.shared.request(id, from: "reminder") }
+        }
+        completionHandler()
     }
 }
 
@@ -81,6 +137,8 @@ struct PlanSet: Codable, Equatable, Sendable {
 @MainActor
 final class ProStore: ObservableObject {
     @Published var products: [Product] = []
+    /// The plans are being asked to the App Store.
+    @Published private(set) var isLoading = false
     /// Products shown by the paywalls (see `PlanSet`).
     @Published private(set) var plans = PlanSet.saved ?? .builtIn
     @Published var isPro = false
@@ -91,6 +149,8 @@ final class ProStore: ObservableObject {
     private var storePro = false
     /// The Artura account has Pro from the web (see `RevenueCatBridge.webPro`).
     private var webPro = RevenueCatBridge.savedWebPro
+    /// Subscription groups whose free trial this Apple account has already used: it would be charged at once.
+    private var usedTrials: Set<String> = []
 
     private var updatesTask: Task<Void, Never>?
     private var webTask: Task<Void, Never>?
@@ -127,10 +187,30 @@ final class ProStore: ObservableObject {
     /// Exit offer of the onboarding paywall (nil: none).
     var yearlyExtended: Product? { plans.exit.flatMap { product($0, fallback: PlanSet.builtIn.exit) } }
 
-    /// Free trial of the yearly plan, for the texts that announce it ("Try 3 days free").
-    var trialDays: Int { yearly?.trialDays ?? 3 }
+    /// Free trial of the yearly plan, for the texts that announce it ("Try 3 days free"). Nil: nothing to promise.
+    var trialDays: Int? { trialDays(of: yearly) }
+
+    /// "Try 3 days free", or "Unlock Artura Pro" without a free trial.
+    var trialLabel: String { trialDays.map { L("Try %@ days free", "\($0)") } ?? L("Unlock Artura Pro") }
+
+    /// Free trial this visitor would really get with a plan.
+    func trialDays(of product: Product?) -> Int? {
+        guard let product, let days = product.trialDays else { return nil }
+        if let group = product.subscription?.subscriptionGroupID, usedTrials.contains(group) { return nil }
+        return days
+    }
+
+    /// `allowNoTrial`: also a plan without free trial (trialDays 0).
+    func offer(_ product: Product?, allowNoTrial: Bool = false) -> TrialOffer? {
+        guard let product, let days = trialDays(of: product) ?? (allowNoTrial ? 0 : nil) else { return nil }
+        return TrialOffer(product, trialDays: days)
+    }
 
     func loadProducts() async {
+        // One request at a time: a second screen waits for the first one's answer (`isLoading`).
+        guard !isLoading else { return }
+        isLoading = true
+        defer { isLoading = false }
         // First the plans known on this phone, so the paywalls never wait for RevenueCat…
         await load(plans)
         // …then the ones of RevenueCat's current offering (they change only with a test or a new offering).
@@ -145,7 +225,19 @@ final class ProStore: ObservableObject {
 
     private func load(_ set: PlanSet) async {
         do {
-            products = try await Product.products(for: set.ids.union(PlanSet.builtIn.ids))
+            let loaded: [Product] = try await (AppDebug.flag("noPlans") ? [] : Product.products(for: set.ids.union(PlanSet.builtIn.ids)))
+            // An empty answer is a failure too: the plans already known stay.
+            guard !loaded.isEmpty else {
+                if products.isEmpty { lastError = L("Couldn't load the plans.") }
+                return
+            }
+            var used: Set<String> = []
+            var known: Set<String> = []
+            for subscription in loaded.compactMap(\.subscription) where known.insert(subscription.subscriptionGroupID).inserted {
+                if await !subscription.isEligibleForIntroOffer { used.insert(subscription.subscriptionGroupID) }
+            }
+            usedTrials = used
+            products = loaded
             lastError = nil
         } catch {
             lastError = L("Couldn't load the plans.")
@@ -250,19 +342,18 @@ struct TrialOffer {
     /// Yearly price as a number, to compute the discount of the gift offer.
     let yearlyAmount: Decimal
 
-    /// `allowNoTrial`: also a plan without free trial (trialDays 0), for the exit offer.
-    init?(_ product: Product?, allowNoTrial: Bool = false) {
-        guard let product, let days = product.trialDays ?? (allowNoTrial ? 0 : nil) else { return nil }
+    /// See `ProStore.offer`, which knows the free trial this visitor can really have (0: none).
+    init(_ product: Product, trialDays: Int) {
         self.product = product
-        trialDays = days
+        self.trialDays = trialDays
         yearlyPrice = product.displayPrice
         yearlyAmount = product.price
         monthlyPrice = (product.price / 12).formatted(product.priceFormatStyle)
         zeroPrice = Decimal(0).formatted(product.priceFormatStyle)
     }
 
-    /// Sample values, used while the StoreKit product is not available (products not yet created in
-    /// App Store Connect, screenshots). Nothing can be bought with it: the trial button just opens the app.
+    #if DEBUG
+    /// Sample values, for the screenshots only (`-onbPreviewOffer YES`): never a price made up in the real app.
     init(previewDays: Int, gift: Bool = false) {
         product = nil
         trialDays = previewDays
@@ -271,4 +362,5 @@ struct TrialOffer {
         monthlyPrice = gift ? "$1.50" : "$2.50"
         zeroPrice = "$0.00"
     }
+    #endif
 }

@@ -113,7 +113,7 @@ class MainActivity : ComponentActivity() {
             AppGraph.user.applyDebug { OnboardingDebug.prepare(AppDebug.prepare(it)) }
             // A web purchase link that opened the app (not again when the screen is recreated).
             RevenueCatBridge.redeem(intent)
-            // The widget was tapped: its lesson.
+            // The widget or a reminder was tapped: its lesson.
             LessonLink.read(intent)
         }
         val graph = AppGraph
@@ -192,7 +192,10 @@ fun RootView() {
     }
     // A new day, perhaps: the feed and the widget show its artwork.
     val content = LocalContent.current
-    LifecycleEventEffect(Lifecycle.Event.ON_START) { content.becameActive() }
+    LifecycleEventEffect(Lifecycle.Event.ON_START) {
+        content.becameActive()
+        pro.appStarted()
+    }
     // Special offers (Christmas…), from the Supabase table promo_campaigns. Once per launch.
     LaunchedEffect(Unit) { PromoCenter.start(context, pro) }
     val offer = PromoCenter.presented
@@ -215,14 +218,17 @@ fun RootView() {
 
     CompositionLocalProvider(LocalCoverHost provides host) {
         Box(Modifier.fillMaxSize().background(Palette.bg), contentAlignment = Alignment.TopCenter) {
-            // On tablets, the interface keeps a phone width, centered.
-            Box(Modifier.widthIn(max = 520.dp).fillMaxSize()) {
+            Box(Modifier.fillMaxSize()) {
                 AnimatedContent(
                     targetState = user.profile.onboarded,
                     transitionSpec = { fadeIn(tween(240)) togetherWith fadeOut(tween(240)) },
                     label = "root",
                 ) { onboarded ->
-                    if (onboarded) MainTabView() else OnboardingFlow()
+                    if (onboarded) MainTabView()
+                    // On tablets, the onboarding keeps a phone width, centered. The rest uses the whole screen.
+                    else Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+                        Box(Modifier.widthIn(max = 520.dp).fillMaxSize()) { OnboardingFlow() }
+                    }
                 }
                 LinkedLesson(ready = !splash && user.profile.onboarded)
                 CoverLayer(host)

@@ -1,5 +1,9 @@
 package com.vikstudios.artura.onboarding
 
+import com.vikstudios.artura.core.isShortScreen
+import com.vikstudios.artura.core.FitScroll
+import com.vikstudios.artura.core.findActivity
+import com.vikstudios.artura.core.bleeds
 import android.Manifest
 import android.app.Activity
 import android.content.ContextWrapper
@@ -405,9 +409,7 @@ fun MadeByScreen(onNext: () -> Unit) {
     LaunchedEffect(Unit) {
         if (ratingAsked) return@LaunchedEffect
         delay(500)
-        var c = context
-        while (c !is Activity && c is ContextWrapper) c = c.baseContext
-        val activity = c as? Activity ?: return@LaunchedEffect
+        val activity = context.findActivity() ?: return@LaunchedEffect
         ratingAsked = true
         Analytics.track("rating_prompt", mapOf("from" to "onboarding"))
         val manager = ReviewManagerFactory.create(activity)
@@ -651,97 +653,6 @@ private fun Recap(label: String, value: String) {
     }
 }
 
-// MARK: Social proof: learners and reviews
-
-/** A laurel branch (SF Symbols "laurel.leading" / "laurel.trailing"). */
-@Composable
-private fun Laurel(mirrored: Boolean, color: Color, modifier: Modifier = Modifier) {
-    Canvas(modifier.size(40.dp, 62.dp).graphicsLayer { if (mirrored) scaleX = -1f }) {
-        val w = size.width
-        val h = size.height
-        val stem = Path().apply {
-            moveTo(w * 0.85f, h * 0.98f)
-            quadraticTo(w * 0.05f, h * 0.7f, w * 0.55f, h * 0.04f)
-        }
-        drawPath(stem, color, style = Stroke(2.2.dp.toPx(), cap = StrokeCap.Round))
-        val leaves = 6
-        for (i in 0 until leaves) {
-            val t = (i + 0.6f) / (leaves + 0.4f)
-            // Point on the quadratic stem
-            val x = (1 - t) * (1 - t) * w * 0.85f + 2 * (1 - t) * t * w * 0.05f + t * t * w * 0.55f
-            val y = (1 - t) * (1 - t) * h * 0.98f + 2 * (1 - t) * t * h * 0.7f + t * t * h * 0.04f
-            val lw = w * 0.42f
-            val lh = w * 0.18f
-            rotate(-55f + 10f * i, Offset(x, y)) {
-                drawOval(color, Offset(x - lw, y - lh / 2), Size(lw, lh))
-            }
-            rotate(35f - 6f * i, Offset(x, y)) {
-                drawOval(color, Offset(x, y - lh / 2), Size(lw * 0.85f, lh * 0.9f))
-            }
-        }
-    }
-}
-
-@Composable
-fun SocialProofScreen(onNext: () -> Unit) {
-    var stars by remember { mutableIntStateOf(0) }
-    LaunchedEffect(Unit) {
-        delay(600)
-        for (i in 1..5) { delay(140); stars = i; Haptics.whisper() }
-    }
-
-    Box(Modifier.navigationBarsPadding()) {
-    OnbScaffold(title = L("You're in good company"), cta = L("Join them"), onNext = onNext) {
-        // The number, between two laurels
-        Column(
-            Modifier.fillMaxWidth().enter(2.0)
-                .semantics { contentDescription = L("More than %@ learners, rated %@ out of 5 on Google Play", SocialProof.learners, SocialProof.rating) }
-                .clip(RoundedCornerShape(24.dp)).background(Palette.mistLight).border(1.dp, Palette.mist, RoundedCornerShape(24.dp))
-                .padding(vertical = 20.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(10.dp),
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Laurel(false, Palette.yellow)
-                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("+ ${SocialProof.learners}", style = figtree(38, FontWeight.Bold), color = Palette.ink, maxLines = 1)
-                    Text(L("learners"), style = figtree(17, FontWeight.SemiBold), color = Palette.muted)
-                }
-                Laurel(true, Palette.yellow)
-            }
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(SocialProof.rating, style = figtree(17, FontWeight.Bold), color = Palette.ink)
-                Row(horizontalArrangement = Arrangement.spacedBy(3.dp)) {
-                    for (i in 0 until 5) {
-                        val on by animateFloatAsState(if (i < stars) 1f else 0f, Anim.snappy(), label = "star$i")
-                        Icon(Icons.Rounded.Star, null, tint = Palette.yellow,
-                            modifier = Modifier.size(17.dp).graphicsLayer { val s = 0.5f + 0.5f * on; scaleX = s; scaleY = s; alpha = on })
-                    }
-                }
-                Text(L("on Google Play"), style = figtree(15), color = Palette.muted)
-            }
-        }
-
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            SocialProof.reviews.forEachIndexed { i, review ->
-                Row(
-                    Modifier.fillMaxWidth().enter(i * 1.5 + 4).clip(RoundedCornerShape(20.dp)).background(Palette.card).padding(14.dp),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
-                ) {
-                    ArtImage(avatarImages[i % avatarImages.size], Modifier.size(40.dp).clip(CircleShape))
-                    Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
-                        Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-                            repeat(5) { Icon(Icons.Rounded.Star, null, tint = Palette.yellow, modifier = Modifier.size(12.dp)) }
-                        }
-                        Text(L("“%@”", review), style = figtree(15, FontWeight.Medium), color = Palette.ink)
-                    }
-                }
-            }
-        }
-    }
-    }
-}
-
 // MARK: Account
 
 @Composable
@@ -750,8 +661,8 @@ fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit, login: Boolean = false
 
     Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding().padding(bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         // Grainy illustration at the top, under a tilted arc.
-        Box(Modifier.fillMaxWidth().height(320.dp)) {
-            ArtImage("ill_galerie", Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.7f))
+        Box(Modifier.fillMaxWidth().height(if (isShortScreen()) 190.dp else 320.dp)) {
+            ArtImage("ill_galerie", Modifier.bleeds().fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.7f))
             Box(
                 Modifier.statusBarsPadding().padding(start = 16.dp, top = 8.dp).size(44.dp)
                     .semantics { contentDescription = L("Back") }
@@ -762,16 +673,16 @@ fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit, login: Boolean = false
             }
         }
 
-        Column(
-            Modifier.padding(horizontal = 24.dp).offset(y = (-24).dp).enter(1.0),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            Text(L("Keep your streak and your collection"), style = figtree(28, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center)
-            Text(L("An account so you don't lose anything if you change phones."), style = AType.body, color = Palette.muted, textAlign = TextAlign.Center)
+        FitScroll(horizontalAlignment = Alignment.CenterHorizontally, lift = 24.dp) {
+            Column(
+                Modifier.padding(horizontal = 24.dp).enter(1.0),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(L("Keep your streak and your collection"), style = figtree(28, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center)
+                Text(L("An account so you don't lose anything if you change phones."), style = AType.body, color = Palette.muted, textAlign = TextAlign.Center)
+            }
         }
-
-        Spacer(Modifier.weight(1f).heightIn(min = 16.dp))
 
         Column(
             Modifier.padding(horizontal = 24.dp).enter(3.0),
@@ -814,9 +725,7 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () -> 
         }
         // In the profile, the buttons are in a bottom sheet: its context only wraps the Activity, and a plain
         // cast made the Google button do nothing there. Unwrapped as in MadeByScreen.
-        var c = context
-        while (c !is Activity && c is ContextWrapper) c = c.baseContext
-        val activity = c as? Activity
+        val activity = context.findActivity()
         if (activity == null) {
             Analytics.track("account_failed", mapOf("provider" to "google", "stage" to "provider", "reason" to "no activity"))
             Haptics.warning()
@@ -850,8 +759,9 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () -> 
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         if (showsGoogle) {
             Row(
-                Modifier.fillMaxWidth().height(56.dp).pressable(enabled = !busy) { signIn() }
-                    .clip(CircleShape).background(Palette.bg).border(1.5.dp, Palette.lip, CircleShape),
+                Modifier.fillMaxWidth().heightIn(min = 56.dp).pressable(enabled = !busy) { signIn() }
+                    .clip(CircleShape).background(Palette.bg).border(1.5.dp, Palette.lip, CircleShape)
+                    .padding(horizontal = 20.dp, vertical = 6.dp),
                 horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
