@@ -69,6 +69,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -219,10 +220,12 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
         Column(Modifier.fillMaxWidth().background(Palette.sky)) {
             // Blue header behind the buttons, up to the top of the screen.
             Spacer(Modifier.windowInsetsTopHeight(WindowInsets.statusBars))
+            // A 360 dp phone has no room for the wide gaps: the last button would slide under its neighbour.
+            val narrow = LocalConfiguration.current.screenWidthDp < 390
             Row(
-                Modifier.pageColumn(1040.dp).padding(horizontal = 16.dp).padding(top = 6.dp, bottom = 10.dp),
+                Modifier.pageColumn(1040.dp).padding(horizontal = if (narrow) 10.dp else 16.dp).padding(top = 6.dp, bottom = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                horizontalArrangement = Arrangement.spacedBy(if (narrow) 3.dp else 8.dp),
             ) {
                 BarButton(
                     if (pro.isPro) Icons.Rounded.WorkspacePremium else Icons.Outlined.WorkspacePremium,
