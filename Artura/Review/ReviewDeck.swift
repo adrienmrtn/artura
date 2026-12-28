@@ -78,7 +78,12 @@ struct ReviewDeck: Identifiable {
             }
 
             // Name the artwork.
-            let otherTitles = all.filter { $0.id != art.id }.shuffled().prefix(3)
+            // Several artworks share a title (The Kiss, David…): never twice the same one among the answers.
+            var titles: Set = [art.title]
+            var otherTitles: [Artwork] = []
+            for other in all.shuffled() where otherTitles.count < 3 {
+                if titles.insert(other.title).inserted { otherTitles.append(other) }
+            }
             if otherTitles.count == 3 {
                 let options = (otherTitles + [art]).shuffled()
                 cards.append(ReviewCard(

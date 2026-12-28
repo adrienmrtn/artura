@@ -74,7 +74,8 @@ data class ReviewDeck(
                 }
 
                 // Name the artwork.
-                val otherTitles = all.filter { it.id != art.id }.shuffled().take(3)
+                // Several artworks share a title (The Kiss, David…): never twice the same one among the answers.
+                val otherTitles = all.filter { it.title != art.title }.shuffled().distinctBy { it.title }.take(3)
                 if (otherTitles.size == 3) {
                     val options = (otherTitles + art).shuffled()
                     cards += ReviewCard(
