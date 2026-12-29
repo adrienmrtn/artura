@@ -1,0 +1,22 @@
+name: App Store version
+
+# À lancer à la main : crée la version, y met les « Nouveautés » (fastlane/metadata) et le build. Rien n'est soumis.
+on:
+  workflow_dispatch:
+    inputs:
+      version: {type: string, default: "2.7.2"}
+      build: {type: string, default: "latest", description: "Numéro du build, ou latest"}
+permissions: {contents: read}
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyjwt cryptography && python3 -u fastlane/version/prepare.py "$VERSION" "$BUILD"
+        env:
+          VERSION: ${{ inputs.version }}
+          BUILD: ${{ inputs.build }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
