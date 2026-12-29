@@ -34,11 +34,14 @@ enum MetaBridge {
         Settings.shared.clientToken = clientToken
         Settings.shared.displayName = "Artura"
         Settings.shared.isAutoLogAppEventsEnabled = false
+        // Apple's anonymous counter is filled by `AdCounter`: with Meta's SDK too, each would erase the other's value.
+        Settings.shared.isSKAdNetworkReportEnabled = false
         // Trials, subscriptions and renewals reach Meta from RevenueCat's servers (its Meta integration), so
         // "log in-app events automatically" is off in the app's settings at Meta, or they would count twice.
         // With that setting off, the install and each launch are declared here.
         ApplicationDelegate.shared.application(UIApplication.shared, didFinishLaunchingWithOptions: nil)
         AppEvents.shared.activateApp()
+        AdCounter.countInstall()
         linkRevenueCat()
     }
 

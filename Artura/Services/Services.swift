@@ -285,6 +285,7 @@ final class ProStore: ObservableObject {
             switch result {
             case .success(let verification):
                 if case .verified(let transaction) = verification {
+                    if transaction.startsFreeTrial { AdCounter.countTrial() }
                     await transaction.finish()
                     await refreshEntitlements()
                     Analytics.track("purchase_succeeded", ["product": product.id, "price": product.displayPrice])

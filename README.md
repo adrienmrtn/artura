@@ -113,6 +113,14 @@ Produits attendus :
 
 `Artura/Artura.storekit` permet de tester les achats dans le simulateur sans App Store Connect ; le schéma partagé le référence déjà. **Les prix qu'il contient (29,99, 6,99 et 17,99) reprennent la zone 1 d'App Store Connect**, où les tarifs sont définis par pays.
 
+### Comptage des essais pour les pubs Meta (iOS)
+
+L'essai arrive chez Meta par RevenueCat. Pour les personnes qui refusent le suivi, l'appli prévient en plus le compteur anonyme d'Apple (SKAdNetwork, `Artura/Services/AdCounter.swift`) : 0 à l'installation, 62 (« low ») au début d'un essai gratuit.
+
+- **Avant de sortir une version avec ce comptage** : dans le Gestionnaire d'événements de Meta, configuration SKAdNetwork de l'app, choisir une intégration personnalisée et associer « Démarrage d'essai » à la valeur 62 et à la valeur approximative « faible ».
+- Il ne sert qu'aux campagnes mesurées avec SKAdNetwork. Celles mesurées avec l'« Aggregated Event Measurement » de Meta n'en tiennent pas compte.
+- Ne pas envoyer aussi l'essai avec le SDK de Meta : il serait compté deux fois.
+
 ## Connexion
 
 *Sign in with Apple* est branché (capacité déclarée dans `Artura.entitlements`), avec une option « Continuer sans compte ». La connexion Google passe par OAuth 2 dans la fenêtre d'authentification du système, sans bibliothèque externe. Dans les deux cas l'identifiant du compte est seulement mémorisé sur l'appareil : il n'y a pas encore de serveur.
