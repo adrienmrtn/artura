@@ -3,10 +3,8 @@ name: Android release check
 # Compile la version « release » (celle envoyée à Google Play, code réduit par R8) et l'ouvre sur
 # des téléphones simulés : échoue si l'appli plante ou ne s'affiche pas au lancement.
 # La compilation de debug (workflow « Build Android ») ne voit pas ces pannes.
+# Lancement à la main seulement (Actions > Run workflow).
 on:
-  push:
-    branches: ["claude/**"]
-    paths: ["android/**", "Artura/Resources/**", ".github/workflows/android-release-check.yml"]
   workflow_dispatch:
 
 concurrency:

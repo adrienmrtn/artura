@@ -1,7 +1,7 @@
 name: Build iOS
 
-# Compile l'appli pour le simulateur à chaque push sur une branche de travail.
-# Avec « [captures] » dans le message du commit, prend aussi une capture de chaque écran de l'onboarding
+# Compile l'appli pour le simulateur, à la main (Actions > Run workflow) : un push ordinaire ne lance rien.
+# Avec « [captures] » dans le message du commit d'une branche claude/**, compile et prend aussi une capture de chaque écran de l'onboarding
 # (ou de quelques-uns seulement : « [captures:33_account,28_widgetLock] »).
 # « [captures:app] » : seulement les écrans de l'appli (fil, bibliothèque, Review, profil).
 # Avec « [dark] » en plus, les captures sont prises en mode sombre.
@@ -11,12 +11,14 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: build-${{ github.ref }}
+  # Un push ordinaire ne lance rien : il ne doit pas non plus annuler une vérification en cours.
+  group: build-${{ github.ref }}-${{ (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[captures')) && 'run' || github.run_id }}
   cancel-in-progress: true
 
 jobs:
   build:
     name: Xcode ${{ matrix.xcode }}
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[captures')
     runs-on: macos-15
     timeout-minutes: 45
     strategy:

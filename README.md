@@ -95,7 +95,7 @@ Le calendrier est dans la table Supabase `daily_artworks` : une ligne par date. 
 
 ## Build automatique
 
-`.github/workflows/build.yml` compile l'appli pour le simulateur à chaque push sur une branche `claude/**`. Si le message du commit contient `[captures]`, le même job lance l'appli dans un simulateur et prend une capture de chaque écran de l'onboarding et de l'appli (visibles dans les logs du job). `[captures:app]` ne prend que les écrans de l'appli, `[captures:nom1,nom2]` seulement les captures citées.
+`.github/workflows/build.yml` compile l'appli pour le simulateur, à la main (Actions > « Build iOS » > Run workflow). Si le message d'un commit poussé sur une branche `claude/**` contient `[captures]`, le même job part tout seul, lance l'appli dans un simulateur et prend une capture de chaque écran de l'onboarding et de l'appli (visibles dans les logs du job). `[captures:app]` ne prend que les écrans de l'appli, `[captures:nom1,nom2]` seulement les captures citées.
 
 ## Contenu
 

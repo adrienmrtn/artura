@@ -1,13 +1,9 @@
 name: Build Android
 
-# Compile l'appli Android (APK de debug) à chaque push sur une branche de travail qui touche
-# android/ ou le contenu partagé avec iOS (images, textes, traductions dans Artura/).
+# Compile l'appli Android (APK de debug). Lancement à la main seulement (Actions > Run workflow).
 # L'APK est téléchargeable dans les « Artifacts » du job, et les captures d'écran (rendues sans
 # téléphone, voir android/README.md) aussi.
 on:
-  push:
-    branches: ["claude/**"]
-    paths: ["android/**", "Artura/Assets.xcassets/**", "Artura/Resources/**", "Artura/Fonts/**", "ArturaWidget/**", ".github/workflows/android.yml"]
   workflow_dispatch:
 
 concurrency:
