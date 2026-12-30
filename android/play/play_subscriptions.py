@@ -72,7 +72,7 @@ LANGUAGES = {
     "es-ES": "es-ES", "et": "et", "fi": "fi-FI", "fr-FR": "fr-FR", "he": "iw-IL", "hr": "hr", "hu": "hu-HU",
     "it": "it-IT", "ja": "ja-JP", "lt": "lt", "lv": "lv", "nl-NL": "nl-NL", "no": "no-NO", "pl": "pl-PL",
     "pt-BR": "pt-BR", "pt-PT": "pt-PT", "ro": "ro", "ru": "ru-RU", "sk": "sk", "sl": "sl", "sr-Latn": "sr",
-    "sv": "sv-SE", "tr": "tr-TR",
+    "sv": "sv-SE", "tr": "tr-TR", "zh-Hans": "zh-CN", "zh-Hant": "zh-TW",
 }
 
 # ISO alpha-3 (pricing.json) → alpha-2 (Google Play regions).
