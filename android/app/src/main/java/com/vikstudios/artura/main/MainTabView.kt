@@ -271,7 +271,6 @@ private fun CourseContent(
 
     LaunchedEffect(Unit) {
         user.markOpened(artwork.id)
-        RatingPrompt.noteOpened(context, artwork.id)
         if (!pro.isPro) freeToday = user.claimFreeLesson(artwork.id) || alwaysFree
     }
 
@@ -290,8 +289,8 @@ private fun CourseContent(
                 artwork = artwork,
                 freeTaps = if (pro.isPro || freeToday) null else 2,
                 onBlocked = { wall = LessonWall.Lesson },
-                onContinue = { taps ->
-                    if (RatingPrompt.shouldAsk(context, artwork.id, taps)) {
+                onContinue = { revealed, total ->
+                    if (RatingPrompt.shouldAsk(context, revealed, total)) {
                         // After the block has settled (and an interactive block has opened).
                         scope.launch {
                             delay(800)

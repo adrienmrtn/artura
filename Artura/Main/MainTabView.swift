@@ -220,8 +220,8 @@ private struct CourseContent: View {
                 LessonView(artwork: artwork,
                            freeTaps: pro.isPro || freeToday ? nil : 2,
                            onBlocked: { wall = .lesson },
-                           onContinue: { taps in
-                               guard RatingPrompt.shouldAsk(artwork: artwork.id, taps: taps) else { return }
+                           onContinue: { revealed, total in
+                               guard RatingPrompt.shouldAsk(revealed: revealed, total: total) else { return }
                                // After the block has settled (and an interactive block has opened).
                                DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
                                    Analytics.track("rating_prompt", ["from": "first_lesson", "artwork": artwork.id])
@@ -260,7 +260,6 @@ private struct CourseContent: View {
         }
         .onAppear {
             user.markOpened(artwork.id)
-            RatingPrompt.noteOpened(artwork.id)
             if !pro.isPro { freeToday = user.claimFreeLesson(artwork.id) || alwaysFree }
         }
         .fullScreenCover(item: $wall) { kind in
