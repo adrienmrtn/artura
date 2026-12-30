@@ -1,0 +1,42 @@
+name: Fiche Google Play, une langue de plus
+
+# À la main seulement. Ajoute une langue à la fiche Google Play (textes et images) sans toucher aux autres.
+on:
+  workflow_dispatch:
+    inputs:
+      store: {type: string, default: "zh-Hant", description: "La langue, comme sur l'App Store"}
+      play: {type: string, default: "zh-TW", description: "La même, comme sur Google Play"}
+      mode: {type: choice, options: [look, add], default: look}
+permissions: {contents: read}
+concurrency: play-listing
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: {STORE: "${{ inputs.store }}", PLAY: "${{ inputs.play }}", MODE: "${{ inputs.mode }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests playwright
+      - if: inputs.mode == 'add'
+        run: |
+          python3 -m playwright install --with-deps chromium
+          (cd screenshots && npm install --no-audit --no-fund)
+          python3 screenshots/render_android.py "$STORE"
+          python3 - <<'P'
+          import os, pathlib, shutil, sys
+          sys.path.insert(0, "android/play")
+          import play_listing
+          store, out = os.environ["STORE"], pathlib.Path("page")
+          (out / "images/phoneScreenshots").mkdir(parents=True)
+          page = play_listing.listing(store)
+          for name, key in (("title", "title"), ("short_description", "shortDescription"), ("full_description", "fullDescription")):
+              (out / f"{name}.txt").write_text(page[key], encoding="utf-8")
+          drawn = pathlib.Path("screenshots/out-android")
+          for shot in sorted((drawn / store).glob("[0-9]_*.png")):
+              shutil.copy(shot, out / "images/phoneScreenshots" / shot.name)
+          shutil.copy(drawn / store / "feature.png", out / "images/featureGraphic.png")
+          shutil.copy(drawn / "icon.png", out / "images/icon.png")
+          P
+      - run: python3 -u android/play/add_listing.py com.vikstudios.artura "$MODE" "$PLAY" page
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}

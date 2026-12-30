@@ -78,7 +78,8 @@ def feature_graphic(H, rtl, locale=""):
     links = "".join(f'<link rel="stylesheet" href="{(HERE / c).as_uri()}">' for c in R.FONT_CSS)
     img = lambda f: (HERE / "img" / f).as_uri()
     joiner = "" if locale in ("ja",) else " "
-    headline = R.esc(H["hero"].replace("\n", joiner))
+    # Chinese has no spaces to break at: its two lines are kept as they are.
+    headline = "<br>".join(map(R.esc, H["hero"].split("\n"))) if locale.startswith("zh") else R.esc(H["hero"].replace("\n", joiner))
     return f'''<!doctype html><html dir="{"rtl" if rtl else "ltr"}"><head><meta charset="utf-8">{links}
 <style>body{{margin:0}}</style></head><body>
 <div style="width:1024px; height:500px; position:relative; overflow:hidden; background:linear-gradient(135deg,#EAF2FF,#FFFFFF 60%); font-family:{R.FAMILY}">
