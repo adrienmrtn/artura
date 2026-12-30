@@ -82,7 +82,7 @@ def feature_graphic(H, rtl, locale=""):
     headline = "<br>".join(map(R.esc, H["hero"].split("\n"))) if locale.startswith("zh") else R.esc(H["hero"].replace("\n", joiner))
     return f'''<!doctype html><html dir="{"rtl" if rtl else "ltr"}"><head><meta charset="utf-8">{links}
 <style>body{{margin:0}}</style></head><body>
-<div style="width:1024px; height:500px; position:relative; overflow:hidden; background:linear-gradient(135deg,#EAF2FF,#FFFFFF 60%); font-family:{R.FAMILY}">
+<div style="width:1024px; height:500px; position:relative; overflow:hidden; background:linear-gradient(135deg,#EAF2FF,#FFFFFF 60%); font-family:{R.family(locale)}">
   <div style="position:absolute; left:640px; top:120px; width:420px; height:420px; border-radius:210px; background:#DCEBFF; filter:blur(40px)"></div>
   <img src="{img('perle.jpg')}" style="position:absolute; left:610px; top:40px; width:110px; height:140px; object-fit:cover; border:8px solid #2D2C2B; transform:rotate(-6deg)">
   <img src="{img('nuit.jpg')}" style="position:absolute; left:740px; top:24px; width:150px; height:118px; object-fit:cover; border:8px solid #2D2C2B">
