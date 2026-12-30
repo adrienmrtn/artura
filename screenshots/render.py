@@ -19,7 +19,7 @@ LOCALES = {  # App Store locale -> app language (None: app not translated, Engli
     "es-MX": "es", "it": "it", "pt-BR": "pt-BR", "pt-PT": "pt-PT", "nl-NL": "nl", "da": "da",
     "sv": "sv", "no": "nb", "fi": "fi", "pl": "pl", "cs": "cs", "sk": "sk", "sl-SI": "sl",
     "hr": "hr", "hu": "hu", "ro": "ro", "tr": "tr", "el": "el", "ru": "ru", "ar-SA": "ar",
-    "he": "he", "ja": "ja", "ko": None,
+    "he": "he", "ja": "ja", "ko": None, "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant",
 }
 RTL = {"ar-SA", "he"}
 SCREENS = [("B1-Hero", "1_learn_art"), ("B2-Story", "2_story"), ("B3-Details", "3_closer_look"),
@@ -38,9 +38,15 @@ BLOBS = {
 }
 FONT_CSS = [f"node_modules/@fontsource/figtree/{w}.css" for w in (400, 500, 600, 700, 800, 900)] + [
     f"node_modules/@fontsource/{p}/{w}.css"
-    for p in ("noto-sans", "noto-sans-arabic", "noto-sans-hebrew", "noto-sans-jp", "noto-sans-kr")
+    for p in ("noto-sans", "noto-sans-arabic", "noto-sans-hebrew", "noto-sans-jp", "noto-sans-kr", "noto-sans-sc", "noto-sans-tc")
     for w in (400, 600, 700, 800, 900) if (HERE / f"node_modules/@fontsource/{p}/{w}.css").exists()]
 FAMILY = "'Figtree', 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', 'Noto Sans JP', 'Noto Sans KR', sans-serif"
+
+
+def family(locale):
+    """The Chinese signs come before the Japanese ones, which are drawn otherwise."""
+    first = {"zh-Hans": "'Noto Sans SC'", "zh-Hant": "'Noto Sans TC'"}.get(locale)
+    return FAMILY.replace("'Noto Sans JP'", f"{first}, 'Noto Sans JP'") if first else FAMILY
 
 
 def load_strings(lang):
@@ -106,7 +112,7 @@ def build(name, locale, T, H, weekdays):
     body = src.split("</helmet>", 1)[1].split("</x-dc>", 1)[0]
     for blob, f in BLOBS.items():
         body = body.replace(f"/_blob/{blob}", (HERE / "img" / f).as_uri())
-    body = body.replace("font-family: 'Figtree', system-ui, sans-serif", f"font-family: {FAMILY}")
+    body = body.replace("font-family: 'Figtree', system-ui, sans-serif", f"font-family: {family(locale)}")
     e = {k: esc(v) for k, v in T.items()}
     if name == "B1-Hero":
         body = rep(body, ">Learn<br>Art.</h1>", f' data-fit="1">{esc(H["hero"])}</h1>')
@@ -149,7 +155,7 @@ def build(name, locale, T, H, weekdays):
         body = rep(body, "left: 100px; top: 2120px; width: 760px;", "left: 100px; bottom: 406px; width: 760px;")
         body = rep(body, ">Hi, I'm Artura. Every day, I'll show you one masterpiece and its story.<",
                    f' data-fith="300">{e["hello"]}<')
-    lang_attr = locale.split("-")[0]
+    lang_attr = locale if locale.startswith("zh") else locale.split("-")[0]
     links = "".join(f'<link rel="stylesheet" href="{(HERE / c).as_uri()}">' for c in FONT_CSS)
     return (f'<!doctype html><html lang="{lang_attr}" dir="{"rtl" if locale in RTL else "ltr"}"><head>'
             f'<meta charset="utf-8">{links}<style>body{{margin:0}} h1[data-fit]{{white-space:nowrap}}</style>'

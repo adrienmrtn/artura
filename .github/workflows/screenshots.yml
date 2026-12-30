@@ -1,7 +1,7 @@
 name: App Store screenshots
 
 # À lancer à la main : onglet Actions > « App Store screenshots » > Run workflow.
-# 1. Génère les 6 captures (version B) dans les 29 langues avec screenshots/render.py,
+# 1. Génère les 6 captures (version B) dans les 31 langues avec screenshots/render.py,
 #    à partir de screenshots/headlines.json et des traductions de l'app (Artura/Resources).
 # 2. Les met à disposition en téléchargement (artefact « screenshots ») pour les vérifier.
 # 3. Si « upload » est coché, les envoie sur App Store Connect en remplaçant celles en ligne.
@@ -11,8 +11,12 @@ on:
     inputs:
       version:
         description: "Version de l'app dans App Store Connect"
-        default: "2.7"
+        default: "2.7.2"
         required: true
+      only:
+        description: "Seulement ces langues (codes App Store séparés par des espaces ; vide : toutes). Les autres ne sont pas touchées"
+        type: string
+        default: ""
       upload:
         description: "Envoyer sur App Store Connect (décoché : génère seulement)"
         type: boolean
@@ -37,12 +41,13 @@ jobs:
           npm install --no-audit --no-fund
           pip install playwright
           python -m playwright install --with-deps chromium
-      - name: Génération des captures (29 langues)
+      - name: Génération des captures (31 langues)
         working-directory: screenshots
         env:
           ARTURA_APP: ${{ github.workspace }}/Artura/Resources
           SHOTS_OUT: ${{ github.workspace }}/fastlane/screenshots
-        run: python render.py
+          ONLY: ${{ inputs.only }}
+        run: python render.py $ONLY
       - uses: actions/upload-artifact@v4
         with:
           name: screenshots
