@@ -300,8 +300,8 @@ final class ContentStore: ObservableObject {
         updateWidget()
         let age = CatalogCache.indexAge
         // No online text in the current language (language changed in the iPhone's Settings, or its download failed):
-        // the catalog is not complete, whatever its age.
-        let untranslated = !AppLanguage.isEnglish && translation == nil
+        // the catalog is not complete, whatever its age, unless the app carries all of it in that language.
+        let untranslated = !AppLanguage.isEnglish && translation == nil && TranslatedCatalog.current?.others.isEmpty != false
         let old = !usesCatalog || age == nil || (age ?? 0) > 6 * 3600 || untranslated
         guard !refreshing, old || !dailyDownloaded else { return }
         refreshing = true
@@ -366,19 +366,33 @@ final class ContentStore: ObservableObject {
     func withLesson(_ artwork: Artwork) async -> Artwork? {
         if !artwork.lesson.isEmpty { return artwork }
         if let known = byId[artwork.id], !known.lesson.isEmpty { return known }
-        let downloaded: LessonContent?
-        if AppLanguage.isEnglish {
-            downloaded = try? await RemoteCatalog.lesson(artwork.id)
-        } else {
-            downloaded = try? await RemoteCatalog.translatedLesson(artwork.id, language: AppLanguage.code)
-        }
-        guard let content = downloaded else { return nil }
-        CatalogCache.saveLesson(content, slug: Self.lessonKey(artwork.id))
+        guard let content = await Self.lessonContent(artwork.id, online: translation?.artworks[artwork.id] != nil) else { return nil }
         var full = byId[artwork.id] ?? artwork
         full.lesson = content.lesson
         full.quiz = content.quiz
         if let i = artworks.firstIndex(where: { $0.id == full.id }) { artworks[i] = full }
         return full
+    }
+
+    /// The lesson and quiz: downloaded, then kept on the device; or the one that came with the app, when the online
+    /// catalog does not have it in this language (`online` false) or cannot be reached.
+    @MainActor
+    private static func lessonContent(_ id: String, online: Bool) async -> LessonContent? {
+        let language = AppLanguage.code
+        let key = lessonKey(id)
+        if !AppLanguage.isEnglish, !online, let own = await TranslatedCatalog.otherLesson(id, language: language) { return own }
+        let downloaded: LessonContent?
+        if AppLanguage.isEnglish {
+            downloaded = try? await RemoteCatalog.lesson(id)
+        } else {
+            downloaded = try? await RemoteCatalog.translatedLesson(id, language: language)
+        }
+        if let downloaded {
+            CatalogCache.saveLesson(downloaded, slug: key)
+            return downloaded
+        }
+        guard online else { return nil }
+        return await TranslatedCatalog.otherLesson(id, language: language)
     }
 
     /// Catalog text in the app's language (nil in English, or when it cannot be downloaded).
@@ -427,6 +441,21 @@ struct TranslatedCatalog: Decodable {
 
     let movements: [String: MovementText]
     let lessons: [String: Lesson]
+    /// Titles, teasers and facts of the rest of the catalog, for a language the database does not have
+    /// (Resources/texts.<code>.json, today Traditional Chinese only; empty otherwise). The online ones win.
+    var others: [String: RemoteTranslation.ArtworkText] = [:]
+
+    private enum CodingKeys: String, CodingKey { case movements, lessons }
+
+    /// Lesson and quiz of one of `others` (Resources/lessons-more.<code>.json, read when a lesson is opened: it is a large file).
+    static func otherLesson(_ slug: String, language: String) async -> LessonContent? {
+        guard let url = Bundle.main.url(forResource: "lessons-more.\(language)", withExtension: "json") else { return nil }
+        return await Task.detached(priority: .userInitiated) { () -> LessonContent? in
+            guard let data = try? Data(contentsOf: url),
+                  let lessons = try? JSONDecoder().decode([String: LessonContent].self, from: data) else { return nil }
+            return lessons[slug]
+        }.value
+    }
 
     /// The bundled translations of the current language (nil in English). Reloaded when the language changes.
     static var current: TranslatedCatalog? {
@@ -442,8 +471,12 @@ struct TranslatedCatalog: Decodable {
         guard !AppLanguage.isEnglish else { return nil }
         guard let url = Bundle.main.url(forResource: "lessons.\(AppLanguage.code)", withExtension: "json"),
               let data = try? Data(contentsOf: url),
-              let catalog = try? JSONDecoder().decode(TranslatedCatalog.self, from: data) else {
+              var catalog = try? JSONDecoder().decode(TranslatedCatalog.self, from: data) else {
             return TranslatedCatalog(movements: [:], lessons: [:])
+        }
+        if let url = Bundle.main.url(forResource: "texts.\(AppLanguage.code)", withExtension: "json"),
+           let data = try? Data(contentsOf: url) {
+            catalog.others = (try? JSONDecoder().decode([String: RemoteTranslation.ArtworkText].self, from: data)) ?? [:]
         }
         return catalog
     }
@@ -452,7 +485,7 @@ struct TranslatedCatalog: Decodable {
     func applied(to bundle: ContentBundle, online: RemoteTranslation?) -> ContentBundle {
         let artworks = bundle.artworks.compactMap { a -> Artwork? in
             let local = lessons[a.id]
-            let remote = online?.artworks[a.id]
+            let remote = online?.artworks[a.id] ?? others[a.id]
             guard let title = remote?.title ?? local?.meta.title,
                   let artist = remote?.artist ?? local?.meta.artist else { return nil }
             let facts = remote.map { $0.facts.isEmpty ? (local?.facts ?? []) : $0.facts } ?? (local?.facts ?? [])

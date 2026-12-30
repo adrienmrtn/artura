@@ -1,0 +1,780 @@
+{
+ "artworks": {
+  "thutmose-bust-of-nefertiti": {
+   "title": "奈費爾提蒂胸像",
+   "artist": "圖特摩斯",
+   "year_label": "西元前1345年",
+   "museum": "新博物館，柏林"
+  },
+  "mask-of-tutankhamun": {
+   "title": "圖坦卡蒙黃金面具",
+   "artist": "佚名（古埃及）",
+   "year_label": "西元前1323年",
+   "museum": "大埃及博物館，吉薩"
+  },
+  "winged-victory-of-samothrace": {
+   "title": "薩莫色雷斯的勝利女神",
+   "artist": "佚名（古希臘）",
+   "year_label": "西元前190年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "antioch-venus-de-milo": {
+   "title": "米洛的維納斯",
+   "artist": "安提阿的亞歷山德羅斯",
+   "year_label": "西元前120年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "giotto-lamentation-the-mourning-of-christ": {
+   "title": "哀悼基督",
+   "artist": "喬托",
+   "year_label": "1305年",
+   "museum": "斯克羅威尼禮拜堂，帕多瓦"
+  },
+  "brothers-tres-riches-heures-du-duc-de-berry": {
+   "title": "貝里公爵的豪華時禱書：一月",
+   "artist": "林堡兄弟",
+   "year_label": "1416年",
+   "museum": "孔代博物館，尚蒂伊"
+  },
+  "eyck-arnolfini-portrait": {
+   "title": "阿諾菲尼夫婦像",
+   "artist": "揚·范·艾克",
+   "year_label": "1434年",
+   "museum": "英國國家藝廊，倫敦"
+  },
+  "weyden-the-descent-from-the-cross": {
+   "title": "下十字架",
+   "artist": "羅吉爾·范·德·魏登",
+   "year_label": "1435年",
+   "museum": "普拉多美術館，馬德里"
+  },
+  "bosch-the-garden-of-earthly-delights": {
+   "title": "人間樂園",
+   "artist": "耶羅尼米斯·波希",
+   "year_label": "1500年",
+   "museum": "普拉多美術館，馬德里"
+  },
+  "botticelli-the-birth-of-venus": {
+   "title": "維納斯的誕生",
+   "artist": "山德羅·波提切利",
+   "year_label": "1485年",
+   "museum": "烏菲茲美術館，佛羅倫斯"
+  },
+  "vinci-mona-lisa": {
+   "title": "蒙娜麗莎",
+   "artist": "李奧納多·達文西",
+   "year_label": "1503年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "vinci-the-last-supper": {
+   "title": "最後的晚餐",
+   "artist": "李奧納多·達文西",
+   "year_label": "1498年",
+   "museum": "聖母感恩教堂，米蘭"
+  },
+  "vinci-vitruvian-man": {
+   "title": "維特魯威人",
+   "artist": "李奧納多·達文西",
+   "year_label": "1490年",
+   "museum": "威尼斯學院美術館，威尼斯"
+  },
+  "michelangelo-the-creation-of-adam": {
+   "title": "創造亞當",
+   "artist": "米開朗基羅",
+   "year_label": "1512年",
+   "museum": "西斯汀禮拜堂，梵蒂岡"
+  },
+  "michelangelo-david": {
+   "title": "大衛",
+   "artist": "米開朗基羅",
+   "year_label": "1504年",
+   "museum": "學院美術館，佛羅倫斯"
+  },
+  "michelangelo-pieta": {
+   "title": "聖殤",
+   "artist": "米開朗基羅",
+   "year_label": "1499年",
+   "museum": "聖彼得大教堂，梵蒂岡"
+  },
+  "raphael-the-school-of-athens": {
+   "title": "雅典學院",
+   "artist": "拉斐爾",
+   "year_label": "1511年",
+   "museum": "梵蒂岡博物館，梵蒂岡"
+  },
+  "titian-venus-of-urbino": {
+   "title": "烏爾比諾的維納斯",
+   "artist": "提香",
+   "year_label": "1538年",
+   "museum": "烏菲茲美術館，佛羅倫斯"
+  },
+  "durer-young-hare": {
+   "title": "野兔",
+   "artist": "阿爾布雷希特·杜勒",
+   "year_label": "1502年",
+   "museum": "阿爾貝蒂娜博物館，維也納"
+  },
+  "younger-the-ambassadors": {
+   "title": "大使",
+   "artist": "小漢斯·霍爾拜因",
+   "year_label": "1533年",
+   "museum": "英國國家藝廊，倫敦"
+  },
+  "elder-the-hunters-in-the-snow": {
+   "title": "雪中獵人",
+   "artist": "老彼得·布勒哲爾",
+   "year_label": "1565年",
+   "museum": "藝術史博物館，維也納"
+  },
+  "elder-the-tower-of-babel": {
+   "title": "巴別塔",
+   "artist": "老彼得·布勒哲爾",
+   "year_label": "1563年",
+   "museum": "藝術史博物館，維也納"
+  },
+  "parmigianino-madonna-with-the-long-neck": {
+   "title": "長頸聖母",
+   "artist": "帕米賈尼諾",
+   "year_label": "1540年",
+   "museum": "烏菲茲美術館，佛羅倫斯"
+  },
+  "greco-the-burial-of-the-count-of-orgaz": {
+   "title": "奧爾加斯伯爵的葬禮",
+   "artist": "艾爾·葛雷柯",
+   "year_label": "1586年",
+   "museum": "聖多美教堂，托雷多"
+  },
+  "arcimboldo-vertumnus": {
+   "title": "維爾圖努斯",
+   "artist": "朱塞佩·阿爾欽博托",
+   "year_label": "1591年",
+   "museum": "斯科克洛斯特城堡，瑞典"
+  },
+  "caravaggio-the-calling-of-saint-matthew": {
+   "title": "聖馬太蒙召",
+   "artist": "卡拉瓦喬",
+   "year_label": "1600年",
+   "museum": "聖王路易堂，羅馬"
+  },
+  "gentileschi-judith-slaying-holofernes": {
+   "title": "茱蒂絲斬殺赫羅弗尼斯",
+   "artist": "阿提米西亞·真蒂萊斯基",
+   "year_label": "1620年",
+   "museum": "烏菲茲美術館，佛羅倫斯"
+  },
+  "velazquez-las-meninas": {
+   "title": "侍女",
+   "artist": "迪亞哥·維拉斯奎茲",
+   "year_label": "1656年",
+   "museum": "普拉多美術館，馬德里"
+  },
+  "rubens-the-three-graces": {
+   "title": "美惠三女神",
+   "artist": "彼得·保羅·魯本斯",
+   "year_label": "1635年",
+   "museum": "普拉多美術館，馬德里"
+  },
+  "bernini-apollo-and-daphne": {
+   "title": "阿波羅與達芙妮",
+   "artist": "吉安·洛倫佐·貝尼尼",
+   "year_label": "1625年",
+   "museum": "波格賽美術館，羅馬"
+  },
+  "bernini-ecstasy-of-saint-teresa": {
+   "title": "聖特蕾莎的狂喜",
+   "artist": "吉安·洛倫佐·貝尼尼",
+   "year_label": "1652年",
+   "museum": "勝利之後聖母堂，羅馬"
+  },
+  "rembrandt-the-night-watch": {
+   "title": "夜巡",
+   "artist": "林布蘭",
+   "year_label": "1642年",
+   "museum": "荷蘭國家博物館，阿姆斯特丹"
+  },
+  "rembrandt-the-anatomy-lesson-of-dr-nicolaes-tulp": {
+   "title": "杜爾普醫生的解剖課",
+   "artist": "林布蘭",
+   "year_label": "1632年",
+   "museum": "莫瑞泰斯皇家美術館，海牙"
+  },
+  "vermeer-girl-with-a-pearl-earring": {
+   "title": "戴珍珠耳環的少女",
+   "artist": "約翰尼斯·維梅爾",
+   "year_label": "1665年",
+   "museum": "莫瑞泰斯皇家美術館，海牙"
+  },
+  "vermeer-the-milkmaid": {
+   "title": "倒牛奶的女僕",
+   "artist": "約翰尼斯·維梅爾",
+   "year_label": "1660年",
+   "museum": "荷蘭國家博物館，阿姆斯特丹"
+  },
+  "fabritius-the-goldfinch": {
+   "title": "金翅雀",
+   "artist": "卡雷爾·法布里蒂烏斯",
+   "year_label": "1654年",
+   "museum": "莫瑞泰斯皇家美術館，海牙"
+  },
+  "watteau-pilgrimage-to-cythera": {
+   "title": "舟發西苔島",
+   "artist": "安托萬·華鐸",
+   "year_label": "1717年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "fragonard-the-swing": {
+   "title": "鞦韆",
+   "artist": "尚-歐諾黑·福拉哥納爾",
+   "year_label": "1767年",
+   "museum": "華萊士收藏館，倫敦"
+  },
+  "brun-self-portrait-in-a-straw-hat": {
+   "title": "戴草帽的自畫像",
+   "artist": "伊莉莎白·維傑-勒布倫",
+   "year_label": "1782年",
+   "museum": "英國國家藝廊，倫敦"
+  },
+  "david-the-death-of-marat": {
+   "title": "馬拉之死",
+   "artist": "賈克-路易·大衛",
+   "year_label": "1793年",
+   "museum": "比利時皇家美術博物館，布魯塞爾"
+  },
+  "david-napoleon-crossing-the-alps": {
+   "title": "拿破崙翻越阿爾卑斯山",
+   "artist": "賈克-路易·大衛",
+   "year_label": "1801年",
+   "museum": "馬爾邁松城堡"
+  },
+  "ingres-grande-odalisque": {
+   "title": "大宮女",
+   "artist": "尚-奧古斯特-多明尼克·安格爾",
+   "year_label": "1814年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "canova-psyche-revived-by-cupid-s-kiss": {
+   "title": "丘比特之吻喚醒的賽姬",
+   "artist": "安東尼奧·卡諾瓦",
+   "year_label": "1793年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "goya-the-third-of-may-1808": {
+   "title": "1808年5月3日",
+   "artist": "法蘭西斯科·哥雅",
+   "year_label": "1814年",
+   "museum": "普拉多美術館，馬德里"
+  },
+  "delacroix-liberty-leading-the-people": {
+   "title": "自由領導人民",
+   "artist": "歐仁·德拉克洛瓦",
+   "year_label": "1830年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "gericault-the-raft-of-the-medusa": {
+   "title": "梅杜莎之筏",
+   "artist": "泰奧多爾·傑利柯",
+   "year_label": "1819年",
+   "museum": "羅浮宮，巴黎"
+  },
+  "friedrich-wanderer-above-the-sea-of-fog": {
+   "title": "霧海上的旅人",
+   "artist": "卡斯巴·大衛·弗里德里希",
+   "year_label": "1818年",
+   "museum": "漢堡美術館"
+  },
+  "turner-the-fighting-temeraire": {
+   "title": "戰艦無畏號",
+   "artist": "J. M. W. 透納",
+   "year_label": "1839年",
+   "museum": "英國國家藝廊，倫敦"
+  },
+  "hayez-the-kiss": {
+   "title": "吻",
+   "artist": "法蘭切斯科·海耶茲",
+   "year_label": "1859年",
+   "museum": "布雷拉美術館，米蘭"
+  },
+  "hokusai-the-great-wave-off-kanagawa": {
+   "title": "神奈川沖浪裏",
+   "artist": "葛飾北齋",
+   "year_label": "1831年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "hokusai-fine-wind-clear-morning-red-fuji": {
+   "title": "凱風快晴（赤富士）",
+   "artist": "葛飾北齋",
+   "year_label": "1831年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "hiroshige-sudden-shower-over-shin-ohashi-bridge-and-atake": {
+   "title": "大橋安宅驟雨",
+   "artist": "歌川廣重",
+   "year_label": "1857年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "zeduan-along-the-river-during-the-qingming-festival": {
+   "title": "清明上河圖",
+   "artist": "張擇端",
+   "year_label": "1100年",
+   "museum": "故宮博物院，北京"
+  },
+  "sotatsu-wind-god-and-thunder-god": {
+   "title": "風神雷神圖",
+   "artist": "俵屋宗達",
+   "year_label": "1630年",
+   "museum": "建仁寺，京都"
+  },
+  "courbet-the-desperate-man": {
+   "title": "絕望的人",
+   "artist": "古斯塔夫·庫爾貝",
+   "year_label": "1845年",
+   "museum": "私人收藏"
+  },
+  "millet-the-gleaners": {
+   "title": "拾穗",
+   "artist": "尚-法蘭索瓦·米勒",
+   "year_label": "1857年",
+   "museum": "奧塞美術館，巴黎"
+  },
+  "manet-olympia": {
+   "title": "奧林匹亞",
+   "artist": "愛德華·馬奈",
+   "year_label": "1863年",
+   "museum": "奧塞美術館，巴黎"
+  },
+  "manet-le-dejeuner-sur-l-herbe": {
+   "title": "草地上的午餐",
+   "artist": "愛德華·馬奈",
+   "year_label": "1863年",
+   "museum": "奧塞美術館，巴黎"
+  },
+  "wood-american-gothic": {
+   "title": "美國哥德式",
+   "artist": "格蘭特·伍德",
+   "year_label": "1930年",
+   "museum": "芝加哥藝術博物館"
+  },
+  "sargent-madame-x": {
+   "title": "X夫人",
+   "artist": "約翰·辛格·薩金特",
+   "year_label": "1884年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "whistler-arrangement-in-grey-and-black-no-1-whistler-s-mother": {
+   "title": "灰與黑的協奏曲第1號（惠斯勒的母親）",
+   "artist": "詹姆斯·麥克尼爾·惠斯勒",
+   "year_label": "1871年",
+   "museum": "奧塞美術館，巴黎"
+  },
+  "millais-ophelia": {
+   "title": "奧菲莉亞",
+   "artist": "約翰·艾佛雷特·米雷",
+   "year_label": "1852年",
+   "museum": "泰德不列顛美術館，倫敦"
+  },
+  "waterhouse-the-lady-of-shalott": {
+   "title": "夏洛特夫人",
+   "artist": "約翰·威廉·沃特豪斯",
+   "year_label": "1888年",
+   "museum": "泰德不列顛美術館，倫敦"
+  },
+  "cabanel-the-birth-of-venus": {
+   "title": "維納斯的誕生",
+   "artist": "亞歷山大·卡巴內爾",
+   "year_label": "1863年",
+   "museum": "奧塞美術館，巴黎"
+  },
+  "gerome-pollice-verso": {
+   "title": "拇指朝下",
+   "artist": "尚-里昂·傑洛姆",
+   "year_label": "1872年",
+   "museum": "鳳凰城藝術博物館"
+  },
+  "monet-impression-sunrise": {
+   "title": "印象·日出",
+   "artist": "克勞德·莫內",
+   "year_label": "1872年",
+   "museum": "瑪摩丹莫內美術館，巴黎"
+  },
+  "monet-woman-with-a-parasol-madame-monet-and-her-son": {
+   "title": "撐陽傘的女人（莫內夫人和她的兒子）",
+   "artist": "克勞德·莫內",
+   "year_label": "1875年",
+   "museum": "美國國家藝廊，華盛頓"
+  },
+  "monet-water-lilies": {
+   "title": "睡蓮",
+   "artist": "克勞德·莫內",
+   "year_label": "1906年",
+   "museum": "芝加哥藝術博物館"
+  },
+  "renoir-bal-du-moulin-de-la-galette": {
+   "title": "煎餅磨坊的舞會",
+   "artist": "皮耶-奧古斯特·雷諾瓦",
+   "year_label": "1876年",
+   "museum": "奧塞美術館，巴黎"
+  },
+  "degas-the-dance-class": {
+   "title": "舞蹈課",
+   "artist": "艾德加·竇加",
+   "year_label": "1874年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "morisot-the-cradle": {
+   "title": "搖籃",
+   "artist": "貝爾特·莫里索",
+   "year_label": "1872年",
+   "museum": "奧塞美術館，巴黎"
+  },
+  "sorolla-walk-on-the-beach": {
+   "title": "海濱漫步",
+   "artist": "華金·索羅拉",
+   "year_label": "1909年",
+   "museum": "索羅拉博物館，馬德里"
+  },
+  "seurat-a-sunday-on-la-grande-jatte": {
+   "title": "大碗島的星期天下午",
+   "artist": "喬治·秀拉",
+   "year_label": "1886年",
+   "museum": "芝加哥藝術博物館"
+  },
+  "gogh-the-starry-night": {
+   "title": "星夜",
+   "artist": "文森·梵谷",
+   "year_label": "1889年",
+   "museum": "現代藝術博物館，紐約"
+  },
+  "gogh-sunflowers": {
+   "title": "向日葵",
+   "artist": "文森·梵谷",
+   "year_label": "1888年",
+   "museum": "英國國家藝廊，倫敦"
+  },
+  "cezanne-the-card-players": {
+   "title": "玩紙牌的人",
+   "artist": "保羅·塞尚",
+   "year_label": "1892年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "gauguin-where-do-we-come-from-what-are-we-where-are-we-going": {
+   "title": "我們從哪裡來？我們是誰？我們向何處去？",
+   "artist": "保羅·高更",
+   "year_label": "1897年",
+   "museum": "波士頓美術館"
+  },
+  "toulouse-lautrec-moulin-rouge-la-goulue": {
+   "title": "紅磨坊：拉古留",
+   "artist": "亨利·德·土魯斯-羅特列克",
+   "year_label": "1891年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "rousseau-the-sleeping-gypsy": {
+   "title": "沉睡的吉卜賽人",
+   "artist": "亨利·盧梭",
+   "year_label": "1897年",
+   "museum": "現代藝術博物館，紐約"
+  },
+  "munch-the-scream": {
+   "title": "吶喊",
+   "artist": "愛德華·孟克",
+   "year_label": "1893年",
+   "museum": "挪威國家博物館，奧斯陸"
+  },
+  "bocklin-island-of-the-dead": {
+   "title": "死之島",
+   "artist": "阿諾德·勃克林",
+   "year_label": "1880年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "rodin-the-thinker": {
+   "title": "思想者",
+   "artist": "奧古斯特·羅丹",
+   "year_label": "1904年",
+   "museum": "羅丹博物館，巴黎"
+  },
+  "klimt-the-kiss": {
+   "title": "吻",
+   "artist": "古斯塔夫·克林姆",
+   "year_label": "1908年",
+   "museum": "美景宮，維也納"
+  },
+  "klimt-portrait-of-adele-bloch-bauer-i": {
+   "title": "艾蒂兒·布洛赫-鮑爾肖像一號",
+   "artist": "古斯塔夫·克林姆",
+   "year_label": "1907年",
+   "museum": "新畫廊，紐約"
+  },
+  "matisse-dance": {
+   "title": "舞蹈",
+   "artist": "亨利·馬諦斯",
+   "year_label": "1910年",
+   "museum": "隱士廬博物館，聖彼得堡"
+  },
+  "matisse-woman-with-a-hat": {
+   "title": "戴帽子的女人",
+   "artist": "亨利·馬諦斯",
+   "year_label": "1905年",
+   "museum": "舊金山現代藝術博物館"
+  },
+  "marc-the-large-blue-horses": {
+   "title": "大藍馬",
+   "artist": "法蘭茲·馬爾克",
+   "year_label": "1911年",
+   "museum": "沃克藝術中心，明尼阿波利斯"
+  },
+  "modigliani-reclining-nude": {
+   "title": "斜躺的裸女",
+   "artist": "亞美迪歐·莫迪里亞尼",
+   "year_label": "1917年",
+   "museum": "大都會藝術博物館，紐約"
+  },
+  "gris-portrait-of-pablo-picasso": {
+   "title": "畢卡索肖像",
+   "artist": "胡安·葛利斯",
+   "year_label": "1912年",
+   "museum": "芝加哥藝術博物館"
+  },
+  "delaunay-eiffel-tower": {
+   "title": "艾菲爾鐵塔與樹",
+   "artist": "羅伯特·德洛內",
+   "year_label": "1910年",
+   "museum": "所羅門·R·古根漢博物館，紐約"
+  },
+  "boccioni-unique-forms-of-continuity-in-space": {
+   "title": "空間中連續性的獨特形式",
+   "artist": "翁貝托·薄丘尼",
+   "year_label": "1913年",
+   "museum": "現代藝術博物館，紐約"
+  },
+  "boccioni-the-city-rises": {
+   "title": "城市的興起",
+   "artist": "翁貝托·薄丘尼",
+   "year_label": "1910年",
+   "museum": "現代藝術博物館，紐約"
+  },
+  "kandinsky-composition-viii": {
+   "title": "構成第八號",
+   "artist": "瓦西里·康丁斯基",
+   "year_label": "1923年",
+   "museum": "所羅門·R·古根漢博物館，紐約"
+  },
+  "malevich-black-square": {
+   "title": "黑色方塊",
+   "artist": "卡西米爾·馬列維奇",
+   "year_label": "1915年",
+   "museum": "特列季亞科夫美術館，莫斯科"
+  },
+  "mondrian-composition-ii-in-red-blue-and-yellow": {
+   "title": "紅、藍、黃的構成第二號",
+   "artist": "皮特·蒙德里安",
+   "year_label": "1930年",
+   "museum": "蘇黎世美術館"
+  },
+  "klee-senecio": {
+   "title": "塞內西奧",
+   "artist": "保羅·克利",
+   "year_label": "1922年",
+   "museum": "巴塞爾美術館"
+  },
+  "schwitters-das-undbild": {
+   "title": "Das Undbild",
+   "artist": "庫爾特·施維特斯",
+   "year_label": "1919年",
+   "museum": "斯圖加特國立美術館"
+  },
+  "terracotta-army": {
+   "title": "兵馬俑",
+   "artist": "佚名（中國）",
+   "year_label": "西元前210年",
+   "museum": "秦始皇帝陵博物院，西安"
+  },
+  "aztec-sun-stone": {
+   "title": "阿茲特克太陽石",
+   "artist": "佚名（阿茲特克）",
+   "year_label": "1510年",
+   "museum": "國家人類學博物館，墨西哥城"
+  },
+  "hoa-hakananai-a-moai": {
+   "title": "霍阿·哈卡納奈亞（摩艾石像）",
+   "artist": "佚名（拉帕努伊）",
+   "year_label": "1200年",
+   "museum": "大英博物館，倫敦"
+  }
+ },
+ "movements": {
+  "antiquity": {
+   "name": "古代世界",
+   "period": "西元前2600年至西元300年",
+   "summary": "神祇、君王與理想的身體",
+   "description": "從埃及到希臘、羅馬，藝術家們雕刻君王、神祇和運動員，希望它們永世長存。他們對理想身體的追求，成了此後幾百年西方藝術的典範。"
+  },
+  "gothic": {
+   "name": "哥德與前文藝復興",
+   "period": "1280年至1430年",
+   "summary": "金色背景與最初的真情實感",
+   "description": "在教堂和禮拜堂裡，畫家們仍在金底上作畫，但畫中人開始流淚、轉身，有了分量。用圖畫講故事的方式，正在被重新發明。"
+  },
+  "early_netherlandish": {
+   "name": "早期尼德蘭繪畫",
+   "period": "1420年至1500年",
+   "summary": "油畫顏料與驚人的細節",
+   "description": "在法蘭德斯，畫家們把油畫技法打磨到極致，用它描繪一切：皮毛、玻璃、一滴淚、一道反光。神聖的場景走進了看起來像真實人家的房間。"
+  },
+  "renaissance": {
+   "name": "義大利文藝復興",
+   "period": "1420年至1570年",
+   "summary": "透視法與古典的回歸",
+   "description": "先是在義大利，隨後遍及歐洲，藝術家們重新發現古代，研究人體，發明了透視法。畫面從此變成一扇望向世界的窗。"
+  },
+  "northern_renaissance": {
+   "name": "北方文藝復興",
+   "period": "1490年至1570年",
+   "summary": "銳利的線條、版畫與奇異的幻象",
+   "description": "在阿爾卑斯山以北，藝術家們把義大利的新思想和對細節、對日常生活的熱愛融為一體。版畫讓他們的圖像傳遍了歐洲。"
+  },
+  "mannerism": {
+   "name": "矯飾主義",
+   "period": "1520年至1610年",
+   "summary": "把優雅推向極限",
+   "description": "在偉大的大師們之後，畫家們故意打破規則：拉長的身體、扭轉的姿勢、尖銳的色彩。風格本身成了主角。"
+  },
+  "baroque": {
+   "name": "巴洛克",
+   "period": "1600年至1700年",
+   "summary": "戲劇性、動感與濃重的陰影",
+   "description": "藝術要打動觀看的人。強烈的明暗對比、運動中的身體和舞台般的佈局，把你一下子拉進畫中。"
+  },
+  "siecledor": {
+   "name": "荷蘭黃金時代",
+   "period": "1600年至1700年",
+   "summary": "日常生活與光",
+   "description": "在富裕的荷蘭共和國，藝術家們為市民家庭作畫：安靜的室內、肖像、靜物。光成了真正的主角。"
+  },
+  "rococo": {
+   "name": "洛可可與18世紀",
+   "period": "1715年至1790年",
+   "summary": "輕盈、歡愉與粉彩色調",
+   "description": "在18世紀的沙龍裡，繪畫變得俏皮而親密：園林遊樂、肖像、柔和的色彩。與此同時，也有幾位藝術家靜靜地注視著平凡的生活。"
+  },
+  "neoclassicism": {
+   "name": "新古典主義",
+   "period": "1760年至1860年",
+   "summary": "清晰的線條與古代的美德",
+   "description": "受羅馬和龐貝遺蹟的啟發，藝術家們回歸樸素的素描和英雄題材。繪畫不僅要悅人，更要教化人心。"
+  },
+  "romanticism": {
+   "name": "浪漫主義",
+   "period": "1780年至1860年",
+   "summary": "情感、自然與崇高",
+   "description": "感情取代了理性。風暴、廢墟、起義和孤獨的身影，表達著藝術家面對一個大到無法掌控的世界時的心緒。"
+  },
+  "ukiyoe": {
+   "name": "浮世繪",
+   "period": "1680年至1860年",
+   "summary": "「浮世」的版畫",
+   "description": "在日本，成套印製的木版畫描繪演員、風景和日常生活。它們平塗的色彩和大膽的構圖，後來讓歐洲畫家深受震撼。"
+  },
+  "east_asian": {
+   "name": "中國與日本繪畫",
+   "period": "750年至1720年",
+   "summary": "水墨、絹素與留白",
+   "description": "在中國和日本，畫家們用筆墨在絹、紙和屏風上作畫。寥寥幾筆，大片留白，就足以讓人感受到一座山或一個季節。"
+  },
+  "realism": {
+   "name": "寫實主義",
+   "period": "1845年至1890年",
+   "summary": "普通人，如實描繪",
+   "description": "畫家們不再畫英雄和神話，轉而描繪農民、工人和現代生活，絕不美化。呈現真實，本身就是一種表態。"
+  },
+  "american": {
+   "name": "美國繪畫",
+   "period": "1780年至1930年",
+   "summary": "一個新國家審視自己",
+   "description": "從年輕共和國的肖像，到遼闊的風景和城市生活場景，美國畫家們一直在尋找屬於自己的題材，還有屬於自己的光。"
+  },
+  "preraphaelite": {
+   "name": "前拉斐爾派與維多利亞時代",
+   "period": "1848年至1900年",
+   "summary": "明豔的色彩、傳說與細節",
+   "description": "在維多利亞時代的英國，一群年輕畫家拒絕學院的套路。他們用濃烈的色彩和近乎執念的精確，描繪傳說與詩歌。"
+  },
+  "academic": {
+   "name": "學院派藝術",
+   "period": "1830年至1900年",
+   "summary": "官方沙龍的精緻藝術",
+   "description": "這些畫家在頂尖的美術學院裡受訓，精通解剖、歷史題材和完美光滑的畫面。他們曾是那個時代的明星，後來才被前衛派搶去了光芒。"
+  },
+  "impressionnisme": {
+   "name": "印象派",
+   "period": "1867年至1910年",
+   "summary": "描繪此刻的光",
+   "description": "一群畫家走出畫室，在戶外用短小快速的筆觸作畫。他們追求的不再是細節，而是某個瞬間光線留下的效果。"
+  },
+  "neo_impressionism": {
+   "name": "新印象派",
+   "period": "1884年至1910年",
+   "summary": "色彩，一點一點來",
+   "description": "畫家們把科學用在色彩上：純色的小點並排擺放，在觀者眼中自然混合。畫面像馬賽克一樣，被慢慢搭建起來。"
+  },
+  "postimp": {
+   "name": "後印象派",
+   "period": "1885年至1910年",
+   "summary": "色彩與情感優先",
+   "description": "印象派之後，每個人都在尋找自己的路。色彩不再模仿現實，而是表達畫家內心的感受。"
+  },
+  "symbolism": {
+   "name": "象徵主義",
+   "period": "1860年至1915年",
+   "summary": "夢境、神話與內心世界",
+   "description": "這些藝術家不去描繪可見的世界，而是暗示觀念、夢想與恐懼。他們的畫，要先感受，再理解。"
+  },
+  "secession": {
+   "name": "新藝術運動與維也納分離派",
+   "period": "1890年至1918年",
+   "summary": "金色、裝飾與曲線",
+   "description": "在維也納，一群年輕藝術家與學院決裂。他們把繪畫、裝飾和手工藝融為一體，讓裝飾本身成為一種語言。"
+  },
+  "fauvism": {
+   "name": "野獸派",
+   "period": "1904年至1917年",
+   "summary": "純粹的色彩，直接從顏料管裡擠出",
+   "description": "在短短幾年爆發式的時間裡，畫家們使用強烈而不自然的色彩和奔放的筆觸。評論家稱他們為「野獸」，這個名字就此流傳下來。"
+  },
+  "expressionism": {
+   "name": "表現主義",
+   "period": "1903年至1925年",
+   "summary": "扭曲的形體，赤裸的情感",
+   "description": "藝術家們扭曲形狀、把色彩推向極端，來表達焦慮、慾望或反抗。重要的不是世界看起來怎樣，而是它讓人感覺怎樣。"
+  },
+  "cubism": {
+   "name": "立體派",
+   "period": "1909年至1925年",
+   "summary": "同時從多個角度看物體",
+   "description": "畫家們把物體拆成許多塊面，在同一幅畫裡從幾個角度同時呈現。延續了五個世紀的透視法，突然遭到質疑。"
+  },
+  "futurism": {
+   "name": "未來主義",
+   "period": "1909年至1920年",
+   "summary": "速度、機器與現代都市",
+   "description": "義大利藝術家們歌頌汽車、人群和電力。他們透過重複和分解形體，試圖畫出運動本身。"
+  },
+  "abstraction": {
+   "name": "抽象與前衛派",
+   "period": "1907年至1930年",
+   "summary": "沒有題材的繪畫",
+   "description": "線條、形狀和色彩不再代表任何東西：它們本身就是畫。藝術家們在尋找一種像音樂一樣直接的視覺語言。"
+  },
+  "dada_surrealism": {
+   "name": "達達與早期超現實主義",
+   "period": "1912年至1930年",
+   "summary": "偶然、荒誕與夢境",
+   "description": "達達誕生於對第一次世界大戰的厭惡，它連藝術本身也一起嘲弄。緊隨其後的超現實主義，則去探索夢境、偶然和潛意識。"
+  },
+  "world": {
+   "name": "非洲、亞洲與美洲",
+   "period": "西元前1200年至1600年",
+   "summary": "聖物與宮廷藝術",
+   "description": "來自非洲、亞洲和美洲的青銅器、面具、石雕巨像和儀式器物。早在博物館出現之前，它們就是為典禮、神廟和君王而造的。"
+  }
+ }
+}

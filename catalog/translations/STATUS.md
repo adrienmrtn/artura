@@ -2,7 +2,7 @@
 
 100 lessons (`selection.txt`) adapted from English into 30 languages. All of them pass `python3 build.py check <lang>` (structure identical to English, no empty string, no em dash, length limits, glossary file complete) and `python3 build.py merge <lang>` produces `build/<lang>/<slug>.json` (git-ignored, about 34 MB for the 2900 files).
 
-Languages (folder = code): fr it es de pt (Brazilian, stored as `pt-BR`) pt-PT tr hr nb sv da pl ro nl el hu bg cs ru sl sk sr (Latin script) ar he fi et lt lv ja ko (Korean, added 2026-12-17) zh (Simplified Chinese, shipped as `zh-Hans`, added 2026-12-18); all 31 are in Supabase.
+Languages (folder = code): fr it es de pt (Brazilian, stored as `pt-BR`) pt-PT tr hr nb sv da pl ro nl el hu bg cs ru sl sk sr (Latin script) ar he fi et lt lv ja ko (Korean, added 2026-12-17) zh (Simplified Chinese, shipped as `zh-Hans`, added 2026-12-18); all 31 are in Supabase. zh-Hant (Traditional Chinese for Taiwan and Hong Kong, added 2026-12-30) is NOT in Supabase yet: the app carries all 560 lessons in that language (`COMPLETE` in `app/app.py`: `texts.zh-Hant.json` and `lessons-more.zh-Hant.json`, used wherever the database has nothing). To load it: `python3 app/app.py loader zh-Hant <dir>` writes `zh-Hant.sql` (SQL editor or psql) and `lessons.zh-Hant.json` (all 560, input of `load_supabase.py`); then empty `COMPLETE` and delete the two files.
 
 Files: `BRIEF.md` (rules), `TASK.md` / `GLOSSARY_TASK.md` (how one batch / one glossary is done), `<lang>/meta.json` (titles, artists, museums, movements: the glossary), `<lang>/lessons/<slug>.json`, `build.py` (extract / check / merge).
 

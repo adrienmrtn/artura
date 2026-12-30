@@ -5,6 +5,7 @@ import androidx.compose.ui.graphics.Color
 import com.vikstudios.artura.core.L
 import com.vikstudios.artura.core.hexColor
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.Transient
 import kotlinx.serialization.json.Json
 
 /** JSON settings shared by the whole app (same field names as the iOS Codable types). */
@@ -154,6 +155,11 @@ val avatarLabels: List<String>
 data class TranslatedCatalog(
     val movements: Map<String, MovementText> = emptyMap(),
     val lessons: Map<String, Lesson> = emptyMap(),
+    /**
+     * Titles, teasers and facts of the rest of the catalog, for a language the database does not have
+     * (assets texts.<code>.json, today Traditional Chinese only; empty otherwise). The online ones win.
+     */
+    @Transient val others: Map<String, RemoteTranslation.ArtworkText> = emptyMap(),
 ) {
     @Serializable
     data class Meta(val title: String, val artist: String, val year_label: String? = null, val museum: String? = null)
@@ -174,7 +180,7 @@ data class TranslatedCatalog(
     fun applied(bundle: ContentBundle, online: RemoteTranslation?): ContentBundle {
         val artworks = bundle.artworks.mapNotNull { a ->
             val local = lessons[a.id]
-            val remote = online?.artworks?.get(a.id)
+            val remote = online?.artworks?.get(a.id) ?: others[a.id]
             val title = remote?.title ?: local?.meta?.title ?: return@mapNotNull null
             val artist = remote?.artist ?: local?.meta?.artist ?: return@mapNotNull null
             val facts = if (remote != null) remote.facts.ifEmpty { local?.facts ?: emptyList() } else local?.facts ?: emptyList()

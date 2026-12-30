@@ -12,6 +12,8 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
 import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 
@@ -152,8 +154,8 @@ class ContentStore(private val context: Context) {
         updateWidget()
         val age = CatalogCache.indexAge
         // No online text in the current language (language changed in the phone's settings, or its download failed):
-        // the catalog is not complete, whatever its age.
-        val untranslated = !AppLanguage.isEnglish && translation == null
+        // the catalog is not complete, whatever its age, unless the app carries all of it in that language.
+        val untranslated = !AppLanguage.isEnglish && translation == null && TranslatedCatalog.current(context)?.others.isNullOrEmpty()
         val old = !usesCatalog || age == null || age > 6 * 3600 || untranslated
         if (refreshing || !(old || !dailyDownloaded)) return
         refreshing = true
@@ -213,17 +215,32 @@ class ContentStore(private val context: Context) {
     suspend fun withLesson(artwork: Artwork): Artwork? {
         if (artwork.lesson.isNotEmpty()) return artwork
         byId[artwork.id]?.let { if (it.lesson.isNotEmpty()) return it }
-        val downloaded = withContext(Dispatchers.IO) {
-            runCatching {
-                if (AppLanguage.isEnglish) RemoteCatalog.lesson(artwork.id)
-                else RemoteCatalog.translatedLesson(artwork.id, AppLanguage.code)
-            }.getOrNull()
-        } ?: return null
-        withContext(Dispatchers.IO) { CatalogCache.saveLesson(downloaded, lessonKey(artwork.id)) }
-        val full = (byId[artwork.id] ?: artwork).copy(lesson = downloaded.lesson, quiz = downloaded.quiz)
+        val content = lessonContent(artwork.id, online = translation?.artworks?.containsKey(artwork.id) == true) ?: return null
+        val full = (byId[artwork.id] ?: artwork).copy(lesson = content.lesson, quiz = content.quiz)
         val i = artworks.indexOfFirst { it.id == full.id }
         if (i >= 0) replaceArtworks(artworks.toMutableList().also { it[i] = full })
         return full
+    }
+
+    /**
+     * The lesson and quiz: downloaded, then kept on the device; or the one that came with the app, when the online
+     * catalog does not have it in this language (`online` false) or cannot be reached.
+     */
+    private suspend fun lessonContent(id: String, online: Boolean): LessonContent? {
+        val language = AppLanguage.code
+        val english = AppLanguage.isEnglish
+        val key = lessonKey(id)
+        return withContext(Dispatchers.IO) {
+            if (!english && !online) TranslatedCatalog.otherLesson(context, id, language)?.let { return@withContext it }
+            val downloaded = runCatching {
+                if (english) RemoteCatalog.lesson(id) else RemoteCatalog.translatedLesson(id, language)
+            }.getOrNull()
+            if (downloaded != null) {
+                CatalogCache.saveLesson(downloaded, key)
+                return@withContext downloaded
+            }
+            if (online) TranslatedCatalog.otherLesson(context, id, language) else null
+        }
     }
 
     private suspend fun downloadTranslation(): RemoteTranslation? {
@@ -266,8 +283,29 @@ fun TranslatedCatalog.Companion.current(context: Context): TranslatedCatalog? {
         AppJson.decodeFromString(TranslatedCatalog.serializer(),
             context.assets.open("lessons.${AppLanguage.code}.json").bufferedReader().use { it.readText() })
     } catch (_: Exception) { TranslatedCatalog() }
-    TranslatedCatalogCache.cached = AppLanguage.code to catalog
-    return catalog
+    val complete = catalog.copy(others = others(context, AppLanguage.code))
+    TranslatedCatalogCache.cached = AppLanguage.code to complete
+    return complete
+}
+
+/** Texts of the rest of the catalog: only for a language with a file texts.<code>.json. */
+private fun others(context: Context, language: String): Map<String, RemoteTranslation.ArtworkText> {
+    val name = "texts.$language.json"
+    if (!AppLanguage.assetExists(name)) return emptyMap()
+    return try {
+        AppJson.decodeFromString(MapSerializer(String.serializer(), RemoteTranslation.ArtworkText.serializer()),
+            context.assets.open(name).bufferedReader().use { it.readText() })
+    } catch (_: Exception) { emptyMap() }
+}
+
+/** Lesson and quiz of one of the `others` (assets lessons-more.<code>.json, read when a lesson is opened: it is a large file). */
+fun TranslatedCatalog.Companion.otherLesson(context: Context, slug: String, language: String): LessonContent? {
+    val name = "lessons-more.$language.json"
+    if (!AppLanguage.assetExists(name)) return null
+    return try {
+        AppJson.decodeFromString(MapSerializer(String.serializer(), LessonContent.serializer()),
+            context.assets.open(name).bufferedReader().use { it.readText() })[slug]
+    } catch (_: Exception) { null }
 }
 
 fun TranslatedCatalog.Companion.reset() { TranslatedCatalogCache.cached = null }

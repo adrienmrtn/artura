@@ -7,6 +7,11 @@
                                       Artura/Resources/<code>.lproj/Localizable.strings (and a copy in ArturaWidget/)
                                       Artura/Resources/content.<code>.json   (onboarding and widget artworks)
                                       Artura/Resources/lessons.<code>.json   (the 100 translated catalog lessons)
+                                    and, for the languages of COMPLETE, the other lessons of the catalog:
+                                      Artura/Resources/texts.<code>.json         (titles, teasers and true/false facts)
+                                      Artura/Resources/lessons-more.<code>.json  (lessons and quizzes, read one by one)
+  python3 app.py loader <lang> <dir>  writes the whole catalog in one language for the database: lessons.<code>.json
+                                    (input of load_supabase.py) and <code>.sql (same content, for the SQL editor)
 Folder names are the codes of ../build.py; <code> is the iOS localization (pt -> pt-BR, sr -> sr-Latn).
 """
 import glob, json, os, re, sys
@@ -21,6 +26,9 @@ import build  # noqa: E402
 
 LANGS = build.LANGS
 IOS_CODE = {'pt': 'pt-BR', 'sr': 'sr-Latn', 'zh': 'zh-Hans'}
+# Languages that carry the whole catalog in the app, because the database does not have them (yet).
+# What the database has wins; a language leaves this list once it is loaded there.
+COMPLETE = ('zh-Hant',)
 ITEMS = {'spots': ('title', 'text'), 'lines': ('label', 'text'), 'swatches': ('name', 'text')}
 PLACEHOLDER = re.compile(r'%(?:\d+\$)?@')
 
@@ -84,6 +92,55 @@ def merged_content(lang):
     return build.typeset(c) if lang == 'fr' else c
 
 
+# ---------- the whole catalog ----------
+
+def all_slugs():
+    return sorted(f[:-5] for f in os.listdir(os.path.join(build.CATALOG, 'lessons')) if f.endswith('.json'))
+
+
+def write_json(path, value):
+    with open(path, 'w', encoding='utf-8') as out:
+        json.dump(value, out, ensure_ascii=False, separators=(',', ':'))
+
+
+def write_rest(lang):
+    """The lessons beyond the 100 of lessons.<code>.json, in two files: what the lists show, and what opens one by one."""
+    texts, lessons = {}, {}
+    for slug in all_slugs():
+        if slug in build.SLUGS:
+            continue
+        d = build.merged(slug, lang)
+        m = d['meta']
+        texts[slug] = {'title': m['title'], 'artist': m['artist'], 'yearLabel': m['year_label'], 'museum': m['museum'],
+                       'teaser': d['teaser'], 'facts': d['facts']}
+        lessons[slug] = {'lesson': d['lesson'], 'quiz': d['quiz']}
+    write_json(os.path.join(APP, 'Resources', f'texts.{ios(lang)}.json'), texts)
+    write_json(os.path.join(APP, 'Resources', f'lessons-more.{ios(lang)}.json'), lessons)
+    return len(lessons)
+
+
+def write_loader(lang, folder):
+    """Everything the database needs for one language. Sends nothing."""
+    os.makedirs(folder, exist_ok=True)
+    code = ios(lang)
+    movements = json.load(open(os.path.join(TR, lang, 'meta.json')))['movements']
+    lessons = {slug: build.merged(slug, lang) for slug in all_slugs()}
+    write_json(os.path.join(folder, f'lessons.{code}.json'), {'movements': movements, 'lessons': lessons})
+
+    def quoted(v):
+        text = json.dumps(v, ensure_ascii=False, separators=(',', ':'))
+        assert '$artura$' not in text
+        return f'$artura${text}$artura$::jsonb'
+    with open(os.path.join(folder, f'{code}.sql'), 'w', encoding='utf-8') as out:
+        out.write(f"-- {len(movements)} movements and {len(lessons)} lessons in {code}, with the functions of "
+                  "supabase/migrations/20261122120000_translations.sql.\n-- Can be run again: every row is replaced.\nbegin;\n")
+        out.write(f"select private.upsert_movement_translations('{code}', {quoted(movements)});\n")
+        for slug, d in lessons.items():
+            out.write(f"select private.upsert_lesson_translation('{slug}', '{code}', {quoted(d)});\n")
+        out.write('commit;\n')
+    return len(lessons)
+
+
 # ---------- interface strings ----------
 
 KEY = re.compile(r'\bL\(\s*"((?:[^"\\\n]|\\.)*)"')
@@ -106,6 +163,14 @@ def strings_file(pairs):
     def esc(s):
         return s.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '\\n')
     return ''.join(f'"{esc(k)}" = "{esc(v)}";\n' for k, v in pairs.items())
+
+
+def write_strings(path, text):
+    """Writes the generated texts, and keeps the ones added by hand at the end of the file: the sections that start with a comment."""
+    old = open(path, encoding='utf-8').read() if os.path.exists(path) else ''
+    at = re.search(r'^\n?/\*', old, re.M)
+    with open(path, 'w', encoding='utf-8') as out:
+        out.write(text + (old[at.start():] if at else ''))
 
 
 # ---------- checks ----------
@@ -194,7 +259,7 @@ def main():
         # English: identity table, so that iOS lists English among the app's languages.
         for base in (os.path.join(APP, 'Resources'), WIDGET):
             os.makedirs(os.path.join(base, 'en.lproj'), exist_ok=True)
-            open(os.path.join(base, 'en.lproj', 'Localizable.strings'), 'w').write(strings_file({k: k for k in src_ui}))
+            write_strings(os.path.join(base, 'en.lproj', 'Localizable.strings'), strings_file({k: k for k in src_ui}))
         done = []
         for lang in LANGS:
             if check(lang):
@@ -207,7 +272,7 @@ def main():
             text = strings_file({k: ui[k] for k in src_ui})
             for base in (os.path.join(APP, 'Resources'), WIDGET):
                 os.makedirs(os.path.join(base, f'{code}.lproj'), exist_ok=True)
-                open(os.path.join(base, f'{code}.lproj', 'Localizable.strings'), 'w').write(text)
+                write_strings(os.path.join(base, f'{code}.lproj', 'Localizable.strings'), text)
             json.dump(merged_content(lang), open(os.path.join(APP, 'Resources', f'content.{code}.json'), 'w'),
                       ensure_ascii=False, separators=(',', ':'))
             lessons = {}
@@ -218,9 +283,13 @@ def main():
             json.dump({'movements': meta['movements'], 'lessons': lessons},
                       open(os.path.join(APP, 'Resources', f'lessons.{code}.json'), 'w'),
                       ensure_ascii=False, separators=(',', ':'))
+            if lang in COMPLETE:
+                print(f'{lang}: {write_rest(lang)} more lessons')
             done.append(code)
         print('built:', ' '.join(done))
         print('iOS codes:', json.dumps(['en'] + done))
+    elif cmd == 'loader':
+        print(write_loader(sys.argv[2], sys.argv[3]), 'lessons written for the database')
     else:
         print(__doc__)
 

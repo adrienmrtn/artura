@@ -9,7 +9,7 @@ import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.dirname(HERE)
-LANGS = ('fr', 'it', 'es', 'de', 'pt', 'tr', 'hr', 'nb', 'sv', 'da', 'pl', 'pt-PT', 'ro', 'nl', 'el', 'hu', 'bg', 'cs', 'ru', 'sl', 'sk', 'sr', 'ar', 'he', 'fi', 'et', 'lt', 'lv', 'ja', 'ko', 'zh')
+LANGS = ('fr', 'it', 'es', 'de', 'pt', 'tr', 'hr', 'nb', 'sv', 'da', 'pl', 'pt-PT', 'ro', 'nl', 'el', 'hu', 'bg', 'cs', 'ru', 'sl', 'sk', 'sr', 'ar', 'he', 'fi', 'et', 'lt', 'lv', 'ja', 'ko', 'zh', 'zh-Hant')
 # Folder name = language code used in the database, except 'pt' (Brazilian Portuguese), stored as 'pt-BR'.
 DB_CODE = {'pt': 'pt-BR'}
 SLUGS = open(os.path.join(HERE, 'selection.txt')).read().split()
@@ -136,7 +136,10 @@ def merged(slug, lang):
         q.update(question=tq['question'], options=tq['options'], explanation=tq['explanation'])
     for f, tf in zip(d['facts'], t['facts']):
         f.update(text=tf['text'], explanation=tf['explanation'])
-    d['meta'] = json.load(open(os.path.join(HERE, lang, 'meta.json')))['artworks'][slug]
+    meta = json.load(open(os.path.join(HERE, lang, 'meta.json')))['artworks']
+    if slug not in meta:  # not one of the 100: its title, artist and museum are with the plans
+        meta = json.load(open(os.path.join(HERE, 'plans', 'meta', lang + '.json')))
+    d['meta'] = meta[slug]
     return typeset(d) if lang == 'fr' else d
 
 

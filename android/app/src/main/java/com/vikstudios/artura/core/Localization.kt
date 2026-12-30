@@ -50,7 +50,7 @@ fun formatIos(format: String, values: List<String>): String {
 object AppLanguage {
     /** The app's languages, in the order of the language lists. */
     val all = listOf("en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv", "hu", "bg",
-        "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja", "ko", "zh-Hans")
+        "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja", "ko", "zh-Hans", "zh-Hant")
 
     private const val prefsKey = "artura.language"
     private lateinit var app: Context
@@ -79,12 +79,16 @@ object AppLanguage {
             lang == "sr" -> "sr-Latn"
             lang == "no" || lang == "nb" || lang == "nn" -> "nb"
             lang == "iw" -> "he"
-            lang == "zh" -> "zh-Hans"
+            lang == "zh" -> if (isTraditional(locale)) "zh-Hant" else "zh-Hans"
             all.contains(tag) -> tag
             all.contains(lang) -> lang
             else -> "en"
         }
     }
+
+    /** Chinese in traditional characters: said by the script when the phone gives it, by the region otherwise (Taiwan, Hong Kong, Macau). */
+    private fun isTraditional(locale: Locale): Boolean =
+        if (locale.script.isEmpty()) locale.country in listOf("TW", "HK", "MO") else locale.script == "Hant"
 
     val isEnglish: Boolean get() = code == "en" || code.startsWith("en-")
 
@@ -96,6 +100,9 @@ object AppLanguage {
 
     /** Name of a language in that language: "Français", "Deutsch", "日本語"… */
     fun name(language: String): String {
+        // The two Chinese scripts, each named in its own characters as phones do ("中文（简体）" otherwise).
+        if (language == "zh-Hans") return "简体中文"
+        if (language == "zh-Hant") return "繁體中文"
         val own = Locale.forLanguageTag(language)
         val name = own.getDisplayName(own).ifEmpty { language }
         return name.replaceFirstChar { it.titlecase(own) }

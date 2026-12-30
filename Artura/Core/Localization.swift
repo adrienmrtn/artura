@@ -25,7 +25,7 @@ extension Notification.Name {
 enum AppLanguage {
     /// The app's languages, in the order of the language lists.
     static let all = ["en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv", "hu", "bg",
-                      "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja", "ko", "zh-Hans"]
+                      "cs", "da", "nb", "ru", "hr", "sl", "sk", "sr-Latn", "ar", "he", "fi", "et", "lt", "lv", "ja", "ko", "zh-Hans", "zh-Hant"]
 
     /// Current language: "en", "fr", "pt-BR", "sr-Latn"… At launch, the one iOS chose for the app
     /// (Settings > Artura > Language, or the phone's language); then the one picked in the onboarding.
@@ -44,6 +44,9 @@ enum AppLanguage {
 
     /// Name of a language in that language: "Français", "Deutsch", "日本語"…
     static func name(of language: String) -> String {
+        // The two Chinese scripts, each named in its own characters as phones do ("中文" alone would not tell them apart).
+        if language == "zh-Hans" { return "简体中文" }
+        if language == "zh-Hant" { return "繁體中文" }
         let own = Locale(identifier: language)
         let name = own.localizedString(forIdentifier: language) ?? language
         return String(name.prefix(1)).uppercased(with: own) + String(name.dropFirst())
